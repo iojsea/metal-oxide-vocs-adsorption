@@ -1,0 +1,55 @@
+# ============================================================
+# 吸附能预测项目 —— Git 忽略规则
+# 原则：仅上传「源码 + 配置 + 文档」
+# 数据与训练产物体积约 30 GB 且含敏感信息，不放进仓库
+# ============================================================
+
+# 纯数据目录（原始输入，不上传）
+data/
+metal_oxides/
+voc_molecules/
+
+# 大型二进制 / 训练产物
+*.cif
+*.pt
+*.pth
+*.pkl
+*.onnx
+*.npz
+*.npy
+*.bin
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+
+# 生成的图像 / 表格结果
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.svg
+*.csv
+*.xlsx
+
+# 日志
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# 工具 / 环境 / 私有记忆
+.workbuddy/
+node_modules/
+.vscode/
+.idea/
+.DS_Store

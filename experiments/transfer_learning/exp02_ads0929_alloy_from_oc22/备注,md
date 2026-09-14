@@ -1,0 +1,5 @@
+#这是ads0929和Alloy+VOCs的合并数据
+#在使用OC22初始数据训练的模型在来进行迁移学习
+
+
+python transfer_learning\transfer_learning.py --config transfer_learning\config.json --pretrained-model D:\Projects\adsorption_energy_prediction_project\training_results_20251120_210426\checkpoints\best_model.pt --new-data D:\Projects\adsorption_energy_prediction_project\new_data_0105\prepared_data\adsorption_data.json --crystal-graph-dir D:\Projects\adsorption_energy_prediction_project\new_data_0105\prepared_data\crystal_graphs --molecule-graph-dir D:\Projects\adsorption_energy_prediction_project\new_data_0105\prepared_data\molecule_graphs --output-dir D:\Projects\adsorption_energy_prediction_project\new_data_0105\transfer_learning_results --batch-size 8 --epochs 200 --lr 0.0001 --device cpu 
