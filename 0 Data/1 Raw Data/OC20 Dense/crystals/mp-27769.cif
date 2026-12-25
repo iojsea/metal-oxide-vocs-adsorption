@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       C2V6As2
+_chemical_formula_sum              "C2 V6 As2"
+_cell_length_a       3.13186086
+_cell_length_b       5.33754505373639
+_cell_length_c       7.72271455
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    107.0604368940815
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  C   C1        1.0  0.5  0.0  0.5  1.0000
+  C   C2        1.0  0.5  0.0  0.0  1.0000
+  V   V1        1.0  0.12653536  0.25307071  0.55094693  1.0000
+  V   V2        1.0  0.54528989  0.09057977  0.25  1.0000
+  V   V3        1.0  0.45471011000000006  0.9094202300000002  0.7500000000000001  1.0000
+  V   V4        1.0  0.12653536  0.25307071  0.94905307  1.0000
+  V   V5        1.0  0.87346464  0.74692929  0.05094693  1.0000
+  V   V6        1.0  0.87346464  0.74692929  0.44905307  1.0000
+  As  As1       1.0  0.2416423  0.48328461000000006  0.25  1.0000
+  As  As2       1.0  0.7583577000000001  0.51671539  0.7500000000000001  1.0000

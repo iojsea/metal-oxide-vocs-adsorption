@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       CuCl2
+_chemical_formula_sum              "Cu1 Cl2"
+_cell_length_a       6.985056415615065
+_cell_length_b       6.98505626046249
+_cell_length_c       6.985056525851799
+_cell_angle_alpha    29.73320316949592
+_cell_angle_beta     29.73320389089147
+_cell_angle_gamma    29.733208403306282
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.99999939  0.9999993899999999  0.9999993900000004  1.0000
+  Cl  Cl1       1.0  0.7347319999999997  0.734732  0.7347320000000002  1.0000
+  Cl  Cl2       1.0  0.26526859999999997  0.2652686  0.2652686000000001  1.0000

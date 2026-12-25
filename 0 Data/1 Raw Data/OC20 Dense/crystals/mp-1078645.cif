@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Y2Co2Ge4
+_chemical_formula_sum              "Y2 Co2 Ge4"
+_cell_length_a       4.28248887
+_cell_length_b       4.19730897
+_cell_length_c       8.453662025627123
+_cell_angle_alpha    104.37421039977164
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.75  0.10734333  0.21468665  1.0000
+  Y   Y2        1.0  0.25  0.8926566699999999  0.7853133499999999  1.0000
+  Co  Co1       1.0  0.75  0.3165726  0.63314519  1.0000
+  Co  Co2       1.0  0.25  0.6834274  0.36685481  1.0000
+  Ge  Ge1       1.0  0.75  0.45569666  0.91139332  1.0000
+  Ge  Ge2       1.0  0.25  0.5443033399999999  0.08860668  1.0000
+  Ge  Ge3       1.0  0.75  0.7471869500000001  0.49437390000000003  1.0000
+  Ge  Ge4       1.0  0.25  0.25281305  0.5056261  1.0000

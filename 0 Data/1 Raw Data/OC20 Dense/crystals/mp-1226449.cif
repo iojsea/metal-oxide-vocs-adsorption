@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Co4Si2Ge2
+_chemical_formula_sum              "Co4 Si2 Ge2"
+_cell_length_a       4.5709285133098705
+_cell_length_b       4.565252453047255
+_cell_length_c       4.56698739
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.71843318917995
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.85395035  0.6435878399999999  0.36178853  1.0000
+  Co  Co2       1.0  0.64604965  0.3564121599999999  0.8617885300000001  1.0000
+  Co  Co3       1.0  0.36767086  0.86439864  0.64066283  1.0000
+  Co  Co4       1.0  0.13232914  0.13560135999999998  0.14066283  1.0000
+  Si  Si1       1.0  0.6623781  0.15633442  0.33998457  1.0000
+  Si  Si2       1.0  0.8376219  0.8436655799999999  0.83998457  1.0000
+  Ge  Ge1       1.0  0.15580086  0.33862573999999995  0.65756406  1.0000
+  Ge  Ge2       1.0  0.34419914  0.66137426  0.15756406  1.0000

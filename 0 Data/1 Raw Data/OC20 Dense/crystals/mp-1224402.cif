@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4Al4Mo4
+_chemical_formula_sum              "Hf4 Al4 Mo4"
+_cell_length_a       5.3233372951445475
+_cell_length_b       5.323333967037345
+_cell_length_c       8.77036547
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    59.572736820921115
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.33463791  0.33462339  0.56347288  1.0000
+  Hf  Hf2       1.0  0.67073687  0.6707457899999999  0.43485175  1.0000
+  Hf  Hf3       1.0  0.67073687  0.6707457899999999  0.06514825  1.0000
+  Hf  Hf4       1.0  0.33463791  0.33462339  0.93652712  1.0000
+  Al  Al1       1.0  0.9962824200000001  0.99627973  0.5009071200000002  1.0000
+  Al  Al2       1.0  0.9962824200000001  0.99627973  0.99909288  1.0000
+  Al  Al3       1.0  0.8290713800000001  0.3411126299999999  0.75  1.0000
+  Al  Al4       1.0  0.34111634  0.8290584999999999  0.75  1.0000
+  Mo  Mo1       1.0  0.830706  0.8307082700000001  0.75  1.0000
+  Mo  Mo2       1.0  0.17027002  0.65584623  0.25  1.0000
+  Mo  Mo3       1.0  0.6558357  0.17028203999999994  0.25  1.0000
+  Mo  Mo4       1.0  0.16968613  0.1696945  0.25  1.0000

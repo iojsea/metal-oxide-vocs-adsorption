@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Zr4Cu2Si8
+_chemical_formula_sum              "Zr4 Cu2 Si8"
+_cell_length_a       3.70414703
+_cell_length_b       3.72925598
+_cell_length_c       16.723558686758334
+_cell_angle_alpha    96.40162469067938
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.75  0.3239407  0.6478814  1.0000
+  Zr  Zr2       1.0  0.24999999999999997  0.6760593  0.3521186  1.0000
+  Zr  Zr3       1.0  0.75  0.04662  0.09324001  1.0000
+  Zr  Zr4       1.0  0.24999999999999997  0.9533799999999999  0.90675999  1.0000
+  Cu  Cu1       1.0  0.75  0.74991853  0.49983705999999994  1.0000
+  Cu  Cu2       1.0  0.24999999999999997  0.2500814699999999  0.5001629399999998  1.0000
+  Si  Si1       1.0  0.75  0.47613318999999993  0.95226638  1.0000
+  Si  Si2       1.0  0.24999999999999997  0.52386681  0.04773361999999999  1.0000
+  Si  Si3       1.0  0.75  0.6118263199999999  0.22365262999999996  1.0000
+  Si  Si4       1.0  0.24999999999999997  0.38817367999999997  0.77634737  1.0000
+  Si  Si5       1.0  0.75  0.8878627199999999  0.77572543  1.0000
+  Si  Si6       1.0  0.24999999999999997  0.11213728  0.22427457  1.0000
+  Si  Si7       1.0  0.75  0.20288815  0.40577629  1.0000
+  Si  Si8       1.0  0.24999999999999997  0.79711185  0.59422371  1.0000

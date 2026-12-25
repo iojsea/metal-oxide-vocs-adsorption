@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ti4Fe4P4
+_chemical_formula_sum              "Ti4 Fe4 P4"
+_cell_length_a       3.6351776
+_cell_length_b       6.03146841
+_cell_length_c       6.82808962
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.75  0.47954639  0.68277644  1.0000
+  Ti  Ti2       1.0  0.75  0.9795463899999999  0.8172235600000001  1.0000
+  Ti  Ti3       1.0  0.25  0.5204536099999999  0.31722356000000007  1.0000
+  Ti  Ti4       1.0  0.25  0.02045361  0.18277644  1.0000
+  Fe  Fe1       1.0  0.75  0.3510049599999999  0.062491000000000005  1.0000
+  Fe  Fe2       1.0  0.75  0.85100496  0.43750900000000004  1.0000
+  Fe  Fe3       1.0  0.25  0.64899504  0.9375090000000001  1.0000
+  Fe  Fe4       1.0  0.25  0.14899504  0.562491  1.0000
+  P   P1        1.0  0.75  0.7240690099999999  0.11939589  1.0000
+  P   P2        1.0  0.75  0.22406901  0.38060411  1.0000
+  P   P3        1.0  0.25  0.27593098999999993  0.88060411  1.0000
+  P   P4        1.0  0.25  0.7759309899999999  0.6193958900000001  1.0000

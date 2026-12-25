@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ga2Ag6
+_chemical_formula_sum              "Ga2 Ag6"
+_cell_length_a       5.87010630369791
+_cell_length_b       5.870511880489932
+_cell_length_c       4.887505812827947
+_cell_angle_alpha    89.87942393013886
+_cell_angle_beta     90.12054108845653
+_cell_angle_gamma    120.03511532530457
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.33331895  0.66670312  0.7499518300000001  1.0000
+  Ga  Ga2       1.0  0.66668251  0.33329469  0.25004759  1.0000
+  Ag  Ag1       1.0  0.16746693  0.33489528  0.24997872000000002  1.0000
+  Ag  Ag2       1.0  0.66508576  0.8325245799999998  0.24997815  1.0000
+  Ag  Ag3       1.0  0.16750249  0.8324996599999999  0.25001581  1.0000
+  Ag  Ag4       1.0  0.8325298700000001  0.66510679  0.7500228600000001  1.0000
+  Ag  Ag5       1.0  0.33491393  0.16747299  0.7500212800000001  1.0000
+  Ag  Ag6       1.0  0.83249756  0.16749788000000002  0.74998376  1.0000

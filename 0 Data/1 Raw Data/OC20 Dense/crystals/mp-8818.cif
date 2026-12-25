@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       N2Ca2Zn
+_chemical_formula_sum              "N2 Ca2 Zn1"
+_cell_length_a       3.635513590109664
+_cell_length_b       3.6355135906454246
+_cell_length_c       6.874522499450646
+_cell_angle_alpha    105.33245356240745
+_cell_angle_beta     105.33245357991744
+_cell_angle_gamma    89.99999992365285
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.85369926  0.85369926  0.70739852  1.0000
+  N   N2        1.0  0.14630074  0.14630073999999998  0.29260148  1.0000
+  Ca  Ca1       1.0  0.66344925  0.66344925  0.32689849  1.0000
+  Ca  Ca2       1.0  0.33655075  0.33655074999999995  0.6731015099999998  1.0000
+  Zn  Zn1       1.0  0.0  0.0  0.0  1.0000

@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       CaGa4
+_chemical_formula_sum              "Ca1 Ga4"
+_cell_length_a       4.447961445611345
+_cell_length_b       4.447961442684564
+_cell_length_c       6.312635913711306
+_cell_angle_alpha    110.628437155131
+_cell_angle_beta     110.62843715706622
+_cell_angle_gamma    89.99999998158793
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.0  0.0  0.0  1.0000
+  Ga  Ga1       1.0  0.75  0.25  0.5  1.0000
+  Ga  Ga2       1.0  0.25  0.75  0.5  1.0000
+  Ga  Ga3       1.0  0.38515868999999997  0.3851586900000001  0.7703173800000002  1.0000
+  Ga  Ga4       1.0  0.61484131  0.61484131  0.22968262000000003  1.0000

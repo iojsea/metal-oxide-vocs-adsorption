@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       S6K4
+_chemical_formula_sum              "S6 K4"
+_cell_length_a       6.421637291716926
+_cell_length_b       6.42163728146813
+_cell_length_c       7.73906727
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    108.64218017795507
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.38710911  0.07263751  0.50038416  1.0000
+  S   S2        1.0  0.61289089  0.92736249  0.00038416  1.0000
+  S   S3        1.0  0.92736249  0.61289089  0.50038416  1.0000
+  S   S4        1.0  0.07263751000000002  0.38710911000000003  0.00038416  1.0000
+  S   S5        1.0  0.80019022  0.19980978  0.84596599  1.0000
+  S   S6        1.0  0.19980978000000005  0.8001902200000001  0.34596599  1.0000
+  K   K1        1.0  0.41748096  0.58251904  0.65702139  1.0000
+  K   K2        1.0  0.58251904  0.41748096  0.15702139  1.0000
+  K   K3        1.0  0.8943189700000002  0.10568103  0.3869443  1.0000
+  K   K4        1.0  0.10568102999999998  0.89431897  0.8869443  1.0000

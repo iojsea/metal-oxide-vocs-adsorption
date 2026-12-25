@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Fe6Pt2
+_chemical_formula_sum              "Fe6 Pt2"
+_cell_length_a       5.074109142521657
+_cell_length_b       5.074109134075183
+_cell_length_c       5.074109131257314
+_cell_angle_alpha    93.60362719023742
+_cell_angle_beta     117.9417163642169
+_cell_angle_gamma    117.94171634301591
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.50001125  0.25000562  0.25000562000000004  1.0000
+  Fe  Fe2       1.0  0.0  0.25000562  0.7499943800000001  1.0000
+  Fe  Fe3       1.0  0.0  0.75000757  0.7500075700000001  1.0000
+  Fe  Fe4       1.0  0.0  0.24999243  0.24999243000000004  1.0000
+  Fe  Fe5       1.0  0.49998875  0.74999438  0.74999438  1.0000
+  Fe  Fe6       1.0  0.0  0.7499943800000001  0.25000562000000004  1.0000
+  Pt  Pt1       1.0  0.5  0.24999999999999994  0.7500000000000001  1.0000
+  Pt  Pt2       1.0  0.5  0.75  0.25  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Co8Si4
+_chemical_formula_sum              "Co8 Si4"
+_cell_length_a       3.73095382
+_cell_length_b       4.91422338
+_cell_length_c       7.08013631
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.75  0.46279146000000004  0.21685338  1.0000
+  Co  Co2       1.0  0.75  0.96279146  0.28314662  1.0000
+  Co  Co3       1.0  0.25  0.53720854  0.78314662  1.0000
+  Co  Co4       1.0  0.25  0.03720854  0.71685338  1.0000
+  Co  Co5       1.0  0.75  0.32593808  0.56402631  1.0000
+  Co  Co6       1.0  0.75  0.82593808  0.93597369  1.0000
+  Co  Co7       1.0  0.25  0.67406192  0.43597369  1.0000
+  Co  Co8       1.0  0.25  0.17406192  0.06402631  1.0000
+  Si  Si1       1.0  0.75  0.29552997  0.89290087  1.0000
+  Si  Si2       1.0  0.75  0.7955299700000001  0.60709913  1.0000
+  Si  Si3       1.0  0.25  0.70447003  0.10709913  1.0000
+  Si  Si4       1.0  0.25  0.20447003  0.39290087  1.0000

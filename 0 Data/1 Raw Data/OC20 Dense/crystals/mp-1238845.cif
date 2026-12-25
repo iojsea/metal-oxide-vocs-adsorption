@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Cs2Cr4S8
+_chemical_formula_sum              "Cs2 Cr4 S8"
+_cell_length_a       16.359462505810562
+_cell_length_b       3.52981062
+_cell_length_c       5.765029781724752
+_cell_angle_alpha    90.0
+_cell_angle_beta     103.2343304100671
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.0  0.5  0.5  1.0000
+  Cs  Cs2       1.0  0.5  0.0  0.5  1.0000
+  Cr  Cr1       1.0  0.24565027  0.0  0.22905249  1.0000
+  Cr  Cr2       1.0  0.7543497300000002  0.0  0.77094751  1.0000
+  Cr  Cr3       1.0  0.74565027  0.5  0.22905248999999997  1.0000
+  Cr  Cr4       1.0  0.25434973000000005  0.5  0.77094751  1.0000
+  S   S1        1.0  0.16274024  0.5  0.027122940000000016  1.0000
+  S   S2        1.0  0.83725976  0.5  0.97287706  1.0000
+  S   S3        1.0  0.6627402400000001  0.0  0.027122940000000074  1.0000
+  S   S4        1.0  0.33725976  0.0  0.97287706  1.0000
+  S   S5        1.0  0.17614714000000004  0.0  0.5445112  1.0000
+  S   S6        1.0  0.82385286  0.0  0.4554888000000001  1.0000
+  S   S7        1.0  0.67614714  0.5  0.5445112  1.0000
+  S   S8        1.0  0.3238528600000001  0.5  0.4554888000000001  1.0000

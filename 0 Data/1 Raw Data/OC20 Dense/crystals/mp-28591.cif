@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Na4P2Hg
+_chemical_formula_sum              "Na4 P2 Hg1"
+_cell_length_a       9.169948581899769
+_cell_length_b       9.169948581492788
+_cell_length_c       9.169948576445602
+_cell_angle_alpha    32.11046980999436
+_cell_angle_beta     32.110469833964814
+_cell_angle_gamma    32.11046981563572
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.7928039499999998  0.7928039499999999  0.7928039500000005  1.0000
+  Na  Na2       1.0  0.5971985999999998  0.5971986  0.5971986000000002  1.0000
+  Na  Na3       1.0  0.20719604999999996  0.20719605  0.20719605000000002  1.0000
+  Na  Na4       1.0  0.4028014  0.4028014  0.40280140000000003  1.0000
+  P   P1        1.0  0.09369902999999996  0.09369903  0.09369903000000003  1.0000
+  P   P2        1.0  0.9063009699999998  0.90630097  0.90630097  1.0000
+  Hg  Hg1       1.0  0.0  0.0  0.0  1.0000

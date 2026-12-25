@@ -1,0 +1,42 @@
+data_image0
+_chemical_formula_structural       SrRu4Sb12
+_chemical_formula_sum              "Sr1 Ru4 Sb12"
+_cell_length_a       8.200981916203279
+_cell_length_b       8.200981917289967
+_cell_length_c       8.20098192
+_cell_angle_alpha    109.47122064118471
+_cell_angle_beta     109.47122064386892
+_cell_angle_gamma    109.4712206922928
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.0  0.0  0.0  1.0000
+  Ru  Ru1       1.0  0.5  0.5  0.5  1.0000
+  Ru  Ru2       1.0  0.0  0.5  2.7075368180427752e-17  1.0000
+  Ru  Ru3       1.0  0.0  0.0  0.5  1.0000
+  Ru  Ru4       1.0  0.5  0.0  0.0  1.0000
+  Sb  Sb1       1.0  0.34241036  0.15938677  0.50179713  1.0000
+  Sb  Sb2       1.0  0.8406132300000001  0.49820287  0.6575896400000001  1.0000
+  Sb  Sb3       1.0  0.18302359  0.34241036  0.84061323  1.0000
+  Sb  Sb4       1.0  0.15938677  0.81697641  0.65758964  1.0000
+  Sb  Sb5       1.0  0.49820287  0.65758964  0.84061323  1.0000
+  Sb  Sb6       1.0  0.8406132300000001  0.18302359  0.3424103600000001  1.0000
+  Sb  Sb7       1.0  0.81697641  0.65758964  0.15938677  1.0000
+  Sb  Sb8       1.0  0.5017971299999999  0.34241036  0.15938677  1.0000
+  Sb  Sb9       1.0  0.15938677  0.50179713  0.34241036  1.0000
+  Sb  Sb10      1.0  0.65758964  0.84061323  0.4982028700000001  1.0000
+  Sb  Sb11      1.0  0.34241036  0.84061323  0.18302359000000007  1.0000
+  Sb  Sb12      1.0  0.65758964  0.15938677  0.81697641  1.0000

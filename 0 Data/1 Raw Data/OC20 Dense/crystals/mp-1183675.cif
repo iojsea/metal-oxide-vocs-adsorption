@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cd2Pd6
+_chemical_formula_sum              "Cd2 Pd6"
+_cell_length_a       5.775938697638889
+_cell_length_b       5.775977232392151
+_cell_length_c       4.702140406238006
+_cell_angle_alpha    89.98462325467689
+_cell_angle_beta     90.01524728311325
+_cell_angle_gamma    120.00531507226148
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  0.33333087000000006  0.66666627  0.7500005799999999  1.0000
+  Cd  Cd2       1.0  0.6666691100000001  0.33333071  0.25000236  1.0000
+  Pd  Pd1       1.0  0.16454505  0.32908608  0.25002948  1.0000
+  Pd  Pd2       1.0  0.67091938  0.83545477  0.25003165999999993  1.0000
+  Pd  Pd3       1.0  0.16455357  0.83545477  0.24991386999999998  1.0000
+  Pd  Pd4       1.0  0.8354541400000001  0.67091098  0.74997327  1.0000
+  Pd  Pd5       1.0  0.32908602  0.16454604  0.7499613199999999  1.0000
+  Pd  Pd6       1.0  0.8354408500000001  0.16454737  0.7500834499999999  1.0000

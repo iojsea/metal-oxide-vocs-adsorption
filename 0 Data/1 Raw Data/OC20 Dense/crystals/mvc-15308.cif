@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ca4Cr2N4
+_chemical_formula_sum              "Ca4 Cr2 N4"
+_cell_length_a       5.05589806499886
+_cell_length_b       6.077814362397447
+_cell_length_c       6.698856500148445
+_cell_angle_alpha    63.23104024740582
+_cell_angle_beta     67.82911955716725
+_cell_angle_gamma    65.42206836458574
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.68059632  0.25246353000000005  0.38634483000000003  1.0000
+  Ca  Ca2       1.0  0.31940367999999997  0.7475364700000001  0.6136551699999999  1.0000
+  Ca  Ca3       1.0  0.03843439000000001  0.70401697  0.21911323999999996  1.0000
+  Ca  Ca4       1.0  0.96156561  0.29598303  0.7808867599999999  1.0000
+  Cr  Cr1       1.0  0.36840254  0.12864449  0.13455142999999994  1.0000
+  Cr  Cr2       1.0  0.63159746  0.87135551  0.86544857  1.0000
+  N   N1        1.0  0.19377319999999998  0.24059038000000002  0.37186421999999997  1.0000
+  N   N2        1.0  0.8062267999999999  0.75940962  0.6281357800000001  1.0000
+  N   N3        1.0  0.48833613  0.22161850000000002  0.8017092399999999  1.0000
+  N   N4        1.0  0.5116638699999999  0.7783815  0.19829076000000007  1.0000

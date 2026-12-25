@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Ca2FeH6
+_chemical_formula_sum              "Ca2 Fe1 H6"
+_cell_length_a       5.016967584509838
+_cell_length_b       5.016967584509838
+_cell_length_c       5.016967584509838
+_cell_angle_alpha    60.00000000000001
+_cell_angle_beta     60.00000000000001
+_cell_angle_gamma    60.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.7499999999999998  0.7500000000000002  0.7500000000000001  1.0000
+  Ca  Ca2       1.0  0.25  0.25  0.25  1.0000
+  Fe  Fe1       1.0  0.0  0.0  0.0  1.0000
+  H   H1        1.0  0.77272692  0.77272692  0.22727307999999996  1.0000
+  H   H2        1.0  0.22727307999999996  0.22727308000000007  0.7727269200000001  1.0000
+  H   H3        1.0  0.77272692  0.22727308000000007  0.77272692  1.0000
+  H   H4        1.0  0.22727308000000007  0.77272692  0.22727307999999996  1.0000
+  H   H5        1.0  0.22727308000000007  0.77272692  0.77272692  1.0000
+  H   H6        1.0  0.77272692  0.2272730800000001  0.22727307999999996  1.0000

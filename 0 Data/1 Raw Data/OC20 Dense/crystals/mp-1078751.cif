@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Na4Pd2Se4
+_chemical_formula_sum              "Na4 Pd2 Se4"
+_cell_length_a       3.78840804
+_cell_length_b       5.785510280813671
+_cell_length_c       11.5117183
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    109.11132900814431
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.56404032  0.12808064  0.62860549  1.0000
+  Na  Na2       1.0  0.43595968000000007  0.8719193600000001  0.12860548999999996  1.0000
+  Na  Na3       1.0  0.17545764  0.35091528000000005  0.90287917  1.0000
+  Na  Na4       1.0  0.82454236  0.64908472  0.40287916999999995  1.0000
+  Pd  Pd1       1.0  0.86368482  0.7273696400000002  0.7493813  1.0000
+  Pd  Pd2       1.0  0.13631518  0.27263036  0.24938129999999997  1.0000
+  Se  Se1       1.0  0.27848876  0.55697752  0.62752277  1.0000
+  Se  Se2       1.0  0.72151124  0.44302248000000005  0.12752276999999998  1.0000
+  Se  Se3       1.0  0.45060235  0.9012047  0.8696112599999999  1.0000
+  Se  Se4       1.0  0.54939765  0.0987953  0.36961126  1.0000

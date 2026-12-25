@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Rb2H4N2
+_chemical_formula_sum              "Rb2 H4 N2"
+_cell_length_a       4.949724240114883
+_cell_length_b       4.28474605
+_cell_length_c       6.552337799376182
+_cell_angle_alpha    90.0
+_cell_angle_beta     98.50640405961708
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rb  Rb1       1.0  0.19535394  0.25  0.2956043  1.0000
+  Rb  Rb2       1.0  0.80464606  0.7500000000000001  0.7043957  1.0000
+  H   H1        1.0  0.34387211  0.43829056  0.84591301  1.0000
+  H   H2        1.0  0.65612789  0.9382905600000001  0.15408699  1.0000
+  H   H3        1.0  0.65612789  0.56170944  0.15408699  1.0000
+  H   H4        1.0  0.34387211  0.06170944  0.84591301  1.0000
+  N   N1        1.0  0.26369289  0.25  0.75415007  1.0000
+  N   N2        1.0  0.73630711  0.7500000000000001  0.24584993  1.0000

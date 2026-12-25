@@ -1,0 +1,729 @@
+{
+    "metadata": {
+        "num_samples": 72,
+        "created_at": "2026-01-05 14:23:15",
+        "description": "Adsorption energy prediction dataset"
+    },
+    "data": [
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\21",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\13-C3H6",
+            "crystal_name": "21",
+            "molecule_name": "13-C3H6",
+            "adsorption_energy": -0.94,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\21",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\14-C3H8",
+            "crystal_name": "21",
+            "molecule_name": "14-C3H8",
+            "adsorption_energy": -0.48,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\21",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\15-C7H8",
+            "crystal_name": "21",
+            "molecule_name": "15-C7H8",
+            "adsorption_energy": -0.87,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\21",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\16-CH3CN",
+            "crystal_name": "21",
+            "molecule_name": "16-CH3CN",
+            "adsorption_energy": -0.91,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\21",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\17-CH3NH2",
+            "crystal_name": "21",
+            "molecule_name": "17-CH3NH2",
+            "adsorption_energy": -1.21,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\21",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\18-CH3OH",
+            "crystal_name": "21",
+            "molecule_name": "18-CH3OH",
+            "adsorption_energy": -1.04,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\21",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\19-CH3SH",
+            "crystal_name": "21",
+            "molecule_name": "19-CH3SH",
+            "adsorption_energy": -1.03,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\21",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\20-EA",
+            "crystal_name": "21",
+            "molecule_name": "20-EA",
+            "adsorption_energy": -0.76,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\21",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\21-H2S",
+            "crystal_name": "21",
+            "molecule_name": "21-H2S",
+            "adsorption_energy": -0.92,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\22",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\13-C3H6",
+            "crystal_name": "22",
+            "molecule_name": "13-C3H6",
+            "adsorption_energy": -1.05,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\22",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\14-C3H8",
+            "crystal_name": "22",
+            "molecule_name": "14-C3H8",
+            "adsorption_energy": -0.54,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\22",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\15-C7H8",
+            "crystal_name": "22",
+            "molecule_name": "15-C7H8",
+            "adsorption_energy": -0.99,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\22",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\16-CH3CN",
+            "crystal_name": "22",
+            "molecule_name": "16-CH3CN",
+            "adsorption_energy": -1.02,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\22",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\17-CH3NH2",
+            "crystal_name": "22",
+            "molecule_name": "17-CH3NH2",
+            "adsorption_energy": -1.31,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\22",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\18-CH3OH",
+            "crystal_name": "22",
+            "molecule_name": "18-CH3OH",
+            "adsorption_energy": -1.08,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\22",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\19-CH3SH",
+            "crystal_name": "22",
+            "molecule_name": "19-CH3SH",
+            "adsorption_energy": -1.14,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\22",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\20-EA",
+            "crystal_name": "22",
+            "molecule_name": "20-EA",
+            "adsorption_energy": -0.87,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\22",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\21-H2S",
+            "crystal_name": "22",
+            "molecule_name": "21-H2S",
+            "adsorption_energy": -1.03,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\23",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\13-C3H6",
+            "crystal_name": "23",
+            "molecule_name": "13-C3H6",
+            "adsorption_energy": -0.71,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\23",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\14-C3H8",
+            "crystal_name": "23",
+            "molecule_name": "14-C3H8",
+            "adsorption_energy": -0.29,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\23",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\15-C7H8",
+            "crystal_name": "23",
+            "molecule_name": "15-C7H8",
+            "adsorption_energy": -0.66,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\23",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\16-CH3CN",
+            "crystal_name": "23",
+            "molecule_name": "16-CH3CN",
+            "adsorption_energy": -0.73,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\23",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\17-CH3NH2",
+            "crystal_name": "23",
+            "molecule_name": "17-CH3NH2",
+            "adsorption_energy": -1.02,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\23",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\18-CH3OH",
+            "crystal_name": "23",
+            "molecule_name": "18-CH3OH",
+            "adsorption_energy": -0.82,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\23",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\19-CH3SH",
+            "crystal_name": "23",
+            "molecule_name": "19-CH3SH",
+            "adsorption_energy": -0.77,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\23",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\20-EA",
+            "crystal_name": "23",
+            "molecule_name": "20-EA",
+            "adsorption_energy": -0.64,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\23",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\21-H2S",
+            "crystal_name": "23",
+            "molecule_name": "21-H2S",
+            "adsorption_energy": -0.68,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\24",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\13-C3H6",
+            "crystal_name": "24",
+            "molecule_name": "13-C3H6",
+            "adsorption_energy": -1.23,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\24",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\14-C3H8",
+            "crystal_name": "24",
+            "molecule_name": "14-C3H8",
+            "adsorption_energy": -0.61,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\24",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\15-C7H8",
+            "crystal_name": "24",
+            "molecule_name": "15-C7H8",
+            "adsorption_energy": -1.08,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\24",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\16-CH3CN",
+            "crystal_name": "24",
+            "molecule_name": "16-CH3CN",
+            "adsorption_energy": -1.09,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\24",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\17-CH3NH2",
+            "crystal_name": "24",
+            "molecule_name": "17-CH3NH2",
+            "adsorption_energy": -1.53,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\24",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\18-CH3OH",
+            "crystal_name": "24",
+            "molecule_name": "18-CH3OH",
+            "adsorption_energy": -1.24,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\24",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\19-CH3SH",
+            "crystal_name": "24",
+            "molecule_name": "19-CH3SH",
+            "adsorption_energy": -1.58,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\24",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\20-EA",
+            "crystal_name": "24",
+            "molecule_name": "20-EA",
+            "adsorption_energy": -1.05,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\24",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\21-H2S",
+            "crystal_name": "24",
+            "molecule_name": "21-H2S",
+            "adsorption_energy": -1.41,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\25",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\13-C3H6",
+            "crystal_name": "25",
+            "molecule_name": "13-C3H6",
+            "adsorption_energy": -0.98,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\25",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\14-C3H8",
+            "crystal_name": "25",
+            "molecule_name": "14-C3H8",
+            "adsorption_energy": -0.46,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\25",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\15-C7H8",
+            "crystal_name": "25",
+            "molecule_name": "15-C7H8",
+            "adsorption_energy": -1.05,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\25",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\16-CH3CN",
+            "crystal_name": "25",
+            "molecule_name": "16-CH3CN",
+            "adsorption_energy": -0.97,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\25",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\17-CH3NH2",
+            "crystal_name": "25",
+            "molecule_name": "17-CH3NH2",
+            "adsorption_energy": -1.38,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\25",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\18-CH3OH",
+            "crystal_name": "25",
+            "molecule_name": "18-CH3OH",
+            "adsorption_energy": -1.12,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\25",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\19-CH3SH",
+            "crystal_name": "25",
+            "molecule_name": "19-CH3SH",
+            "adsorption_energy": -1.51,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\25",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\20-EA",
+            "crystal_name": "25",
+            "molecule_name": "20-EA",
+            "adsorption_energy": -0.93,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\25",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\21-H2S",
+            "crystal_name": "25",
+            "molecule_name": "21-H2S",
+            "adsorption_energy": -1.27,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "1"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\26",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\13-C3H6",
+            "crystal_name": "26",
+            "molecule_name": "13-C3H6",
+            "adsorption_energy": -1.07,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\26",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\14-C3H8",
+            "crystal_name": "26",
+            "molecule_name": "14-C3H8",
+            "adsorption_energy": -0.52,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\26",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\15-C7H8",
+            "crystal_name": "26",
+            "molecule_name": "15-C7H8",
+            "adsorption_energy": -0.96,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\26",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\16-CH3CN",
+            "crystal_name": "26",
+            "molecule_name": "16-CH3CN",
+            "adsorption_energy": -0.88,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\26",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\17-CH3NH2",
+            "crystal_name": "26",
+            "molecule_name": "17-CH3NH2",
+            "adsorption_energy": -1.25,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\26",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\18-CH3OH",
+            "crystal_name": "26",
+            "molecule_name": "18-CH3OH",
+            "adsorption_energy": -1.03,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\26",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\19-CH3SH",
+            "crystal_name": "26",
+            "molecule_name": "19-CH3SH",
+            "adsorption_energy": -1.42,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\26",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\20-EA",
+            "crystal_name": "26",
+            "molecule_name": "20-EA",
+            "adsorption_energy": -0.81,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\26",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\21-H2S",
+            "crystal_name": "26",
+            "molecule_name": "21-H2S",
+            "adsorption_energy": -1.19,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\27",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\13-C3H6",
+            "crystal_name": "27",
+            "molecule_name": "13-C3H6",
+            "adsorption_energy": -0.32,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\27",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\14-C3H8",
+            "crystal_name": "27",
+            "molecule_name": "14-C3H8",
+            "adsorption_energy": -0.18,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\27",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\15-C7H8",
+            "crystal_name": "27",
+            "molecule_name": "15-C7H8",
+            "adsorption_energy": -0.41,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\27",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\16-CH3CN",
+            "crystal_name": "27",
+            "molecule_name": "16-CH3CN",
+            "adsorption_energy": -0.53,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\27",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\17-CH3NH2",
+            "crystal_name": "27",
+            "molecule_name": "17-CH3NH2",
+            "adsorption_energy": -0.68,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\27",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\18-CH3OH",
+            "crystal_name": "27",
+            "molecule_name": "18-CH3OH",
+            "adsorption_energy": -0.57,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\27",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\19-CH3SH",
+            "crystal_name": "27",
+            "molecule_name": "19-CH3SH",
+            "adsorption_energy": -0.36,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\27",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\20-EA",
+            "crystal_name": "27",
+            "molecule_name": "20-EA",
+            "adsorption_energy": -0.49,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\27",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\21-H2S",
+            "crystal_name": "27",
+            "molecule_name": "21-H2S",
+            "adsorption_energy": -0.25,
+            "miller_h": "1",
+            "miller_k": "0",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\28",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\13-C3H6",
+            "crystal_name": "28",
+            "molecule_name": "13-C3H6",
+            "adsorption_energy": -0.83,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\28",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\14-C3H8",
+            "crystal_name": "28",
+            "molecule_name": "14-C3H8",
+            "adsorption_energy": -0.37,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\28",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\15-C7H8",
+            "crystal_name": "28",
+            "molecule_name": "15-C7H8",
+            "adsorption_energy": -0.79,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\28",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\16-CH3CN",
+            "crystal_name": "28",
+            "molecule_name": "16-CH3CN",
+            "adsorption_energy": -0.94,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\28",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\17-CH3NH2",
+            "crystal_name": "28",
+            "molecule_name": "17-CH3NH2",
+            "adsorption_energy": -1.14,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\28",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\18-CH3OH",
+            "crystal_name": "28",
+            "molecule_name": "18-CH3OH",
+            "adsorption_energy": -0.86,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\28",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\19-CH3SH",
+            "crystal_name": "28",
+            "molecule_name": "19-CH3SH",
+            "adsorption_energy": -0.75,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\28",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\20-EA",
+            "crystal_name": "28",
+            "molecule_name": "20-EA",
+            "adsorption_energy": -0.72,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        },
+        {
+            "crystal": "D:\\Projects\\adsorption_energy_prediction_project\\28",
+            "molecule": "D:\\Projects\\adsorption_energy_prediction_project\\21-H2S",
+            "crystal_name": "28",
+            "molecule_name": "21-H2S",
+            "adsorption_energy": -0.66,
+            "miller_h": "1",
+            "miller_k": "1",
+            "miller_l": "0"
+        }
+    ]
+}

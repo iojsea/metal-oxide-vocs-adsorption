@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Na2Ca2H6
+_chemical_formula_sum              "Na2 Ca2 H6"
+_cell_length_a       5.937566298592419
+_cell_length_b       5.937566298592419
+_cell_length_c       6.182850271286168
+_cell_angle_alpha    61.303876402843876
+_cell_angle_beta     61.303876402843876
+_cell_angle_gamma    60.0000031355904
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.7174095899999999  0.7174095900000002  0.8477712300000001  1.0000
+  Na  Na2       1.0  0.2174095899999999  0.21740958999999999  0.34777123  1.0000
+  Ca  Ca1       1.0  0.4988606199999999  0.4988606199999999  0.50341815  1.0000
+  Ca  Ca2       1.0  0.9988606200000001  0.9988606199999999  0.0034181499999999996  1.0000
+  H   H1        1.0  0.8073309599999999  0.11493460999999987  0.69427021  1.0000
+  H   H2        1.0  0.11493461000000005  0.3834642200000001  0.69427021  1.0000
+  H   H3        1.0  0.3834642200000001  0.8073309599999998  0.69427021  1.0000
+  H   H4        1.0  0.3073309599999997  0.8834642200000001  0.19427021  1.0000
+  H   H5        1.0  0.88346422  0.6149346099999998  0.19427021  1.0000
+  H   H6        1.0  0.6149346099999999  0.3073309599999999  0.19427021  1.0000

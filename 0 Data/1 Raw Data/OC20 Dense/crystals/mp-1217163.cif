@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       Ti5S8
+_chemical_formula_sum              "Ti5 S8"
+_cell_length_a       3.442675571614411
+_cell_length_b       11.989967050206438
+_cell_length_c       5.993638891414581
+_cell_angle_alpha    81.52748447032467
+_cell_angle_beta     89.9999977820249
+_cell_angle_gamma    90.00000186768462
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.9999999999999999  0.0007805800000000002  0.98751197  1.0000
+  Ti  Ti2       1.0  0.4999999999999999  0.0007514299999999992  0.5071742299999998  1.0000
+  Ti  Ti3       1.0  1.8618877690496242e-17  0.50410826  0.50329604  1.0000
+  Ti  Ti4       1.0  0.5  0.4970113  0.00790806999999996  1.0000
+  Ti  Ti5       1.0  0.5  0.73546686  0.58539065  1.0000
+  S   S1        1.0  0.5  0.38425768  0.70051287  1.0000
+  S   S2        1.0  0.0  0.3787337  0.20538988  1.0000
+  S   S3        1.0  0.5  0.62668111  0.28522676999999996  1.0000
+  S   S4        1.0  0.0  0.62813366  0.80616995  1.0000
+  S   S5        1.0  0.0  0.86958708  0.37184006  1.0000
+  S   S6        1.0  0.5000000000000001  0.8730150700000001  0.86752548  1.0000
+  S   S7        1.0  1.8618877690496242e-17  0.1221633  0.62919027  1.0000
+  S   S8        1.0  0.5  0.11356996000000001  0.13144376999999996  1.0000

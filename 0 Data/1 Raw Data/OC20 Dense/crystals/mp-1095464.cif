@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Y4Al4Pd4
+_chemical_formula_sum              "Y4 Al4 Pd4"
+_cell_length_a       4.51858051
+_cell_length_b       6.94744823
+_cell_length_c       7.85219381
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.75  0.46691073000000005  0.17970195999999997  1.0000
+  Y   Y2        1.0  0.75  0.96691073  0.32029804  1.0000
+  Y   Y3        1.0  0.25  0.53308927  0.82029804  1.0000
+  Y   Y4        1.0  0.25  0.03308927  0.67970196  1.0000
+  Al  Al1       1.0  0.75  0.35439872  0.56050576  1.0000
+  Al  Al2       1.0  0.75  0.8543987200000001  0.93949424  1.0000
+  Al  Al3       1.0  0.25  0.6456012800000002  0.43949424  1.0000
+  Al  Al4       1.0  0.25  0.14560128000000003  0.06050576  1.0000
+  Pd  Pd1       1.0  0.75  0.22621406000000002  0.88008963  1.0000
+  Pd  Pd2       1.0  0.75  0.72621406  0.61991037  1.0000
+  Pd  Pd3       1.0  0.25  0.77378594  0.11991036999999999  1.0000
+  Pd  Pd4       1.0  0.25  0.27378594  0.38008963  1.0000

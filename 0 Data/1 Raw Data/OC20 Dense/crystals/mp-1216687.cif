@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       TiVH4
+_chemical_formula_sum              "Ti1 V1 H4"
+_cell_length_a       3.0707267668348996
+_cell_length_b       3.0707267668348996
+_cell_length_c       5.317732251330078
+_cell_angle_alpha    73.21834823557425
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.0  0.0  0.0  1.0000
+  V   V1        1.0  0.5  0.0  0.5  1.0000
+  H   H1        1.0  0.6215023000000001  0.24300460000000007  0.13549309000000004  1.0000
+  H   H2        1.0  0.12836817000000014  0.2567363500000001  0.6148954800000002  1.0000
+  H   H3        1.0  0.8716318300000001  0.7432636500000003  0.38510452000000006  1.0000
+  H   H4        1.0  0.3784977000000001  0.7569954000000002  0.8645069100000001  1.0000

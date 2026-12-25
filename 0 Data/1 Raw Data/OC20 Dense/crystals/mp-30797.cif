@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Nb5Te4
+_chemical_formula_sum              "Nb5 Te4"
+_cell_length_a       3.7109509761593658
+_cell_length_b       7.650723031218112
+_cell_length_c       7.650723038849172
+_cell_angle_alpha    86.62806767152462
+_cell_angle_beta     75.96450836063455
+_cell_angle_gamma    75.96450844097441
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.0  0.0  0.0  1.0000
+  Nb  Nb2       1.0  0.31118943999999993  0.06890281000000001  0.30871829999999995  1.0000
+  Nb  Nb3       1.0  0.6199077499999999  0.6912817  0.06890280999999998  1.0000
+  Nb  Nb4       1.0  0.38009225  0.3087183  0.9310971899999999  1.0000
+  Nb  Nb5       1.0  0.6888105599999998  0.93109719  0.6912817000000001  1.0000
+  Te  Te1       1.0  0.06049121999999999  0.22452209000000004  0.65449548  1.0000
+  Te  Te2       1.0  0.7149867  0.34550452000000004  0.22452208999999995  1.0000
+  Te  Te3       1.0  0.2850133  0.6544954800000001  0.77547791  1.0000
+  Te  Te4       1.0  0.9395087799999998  0.77547791  0.34550452  1.0000

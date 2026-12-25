@@ -1,0 +1,11 @@
+{
+  "surface": "CeO2_100",
+  "target_source": "Exp07_prediction",
+  "best_epoch": 126,
+  "train": 571,
+  "val": 82,
+  "test": 163,
+  "r2": 0.8798023206448752,
+  "mae": 0.07615809681956753,
+  "rmse": 0.10559587024504052
+}

@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Ca6Co2N6
+_chemical_formula_sum              "Ca6 Co2 N6"
+_cell_length_a       7.222080238365704
+_cell_length_b       7.221876239651228
+_cell_length_c       5.01067506
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.03445299778286
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.9150456399999998  0.6383416399999999  0.25  1.0000
+  Ca  Ca2       1.0  0.72363861  0.08510405999999998  0.25  1.0000
+  Ca  Ca3       1.0  0.36128390999999993  0.2764877499999999  0.25  1.0000
+  Ca  Ca4       1.0  0.08495435999999999  0.36165836  0.75  1.0000
+  Ca  Ca5       1.0  0.2763613899999999  0.9148959399999999  0.75  1.0000
+  Ca  Ca6       1.0  0.6387160899999998  0.7235122499999997  0.75  1.0000
+  Co  Co1       1.0  0.6666481599999999  0.33327271999999997  0.75  1.0000
+  Co  Co2       1.0  0.33335183999999995  0.66672728  0.25  1.0000
+  N   N1        1.0  0.8959388999999998  0.59499639  0.75  1.0000
+  N   N2        1.0  0.6991108199999999  0.10406670999999999  0.75  1.0000
+  N   N3        1.0  0.40519475999999993  0.30123299  0.75  1.0000
+  N   N4        1.0  0.10406109999999999  0.40500361  0.25  1.0000
+  N   N5        1.0  0.3008891799999999  0.89593329  0.25  1.0000
+  N   N6        1.0  0.5948052399999998  0.6987670099999999  0.25  1.0000

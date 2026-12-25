@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Zr2Ni8P4
+_chemical_formula_sum              "Zr2 Ni8 P4"
+_cell_length_a       3.59719563
+_cell_length_b       6.99975605
+_cell_length_c       6.99975605
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.5  0.0  0.0  1.0000
+  Zr  Zr2       1.0  0.0  0.49999999999999994  0.49999999999999994  1.0000
+  Ni  Ni1       1.0  0.5  0.83473722  0.41484708  1.0000
+  Ni  Ni2       1.0  0.0  0.33473721999999995  0.08515291999999998  1.0000
+  Ni  Ni3       1.0  0.0  0.9148470799999999  0.6652627799999999  1.0000
+  Ni  Ni4       1.0  0.0  0.08515291999999998  0.33473721999999995  1.0000
+  Ni  Ni5       1.0  0.5  0.5851529199999999  0.16526278  1.0000
+  Ni  Ni6       1.0  0.5  0.41484708  0.83473722  1.0000
+  Ni  Ni7       1.0  0.0  0.6652627799999999  0.9148470799999999  1.0000
+  Ni  Ni8       1.0  0.5  0.16526278  0.5851529199999999  1.0000
+  P   P1        1.0  0.5  0.28164366999999996  0.28164366999999996  1.0000
+  P   P2        1.0  0.5  0.71835633  0.71835633  1.0000
+  P   P3        1.0  0.0  0.21835633  0.7816436699999999  1.0000
+  P   P4        1.0  0.0  0.7816436699999999  0.21835633  1.0000

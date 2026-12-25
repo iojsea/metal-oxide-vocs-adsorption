@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Zr6S8
+_chemical_formula_sum              "Zr6 S8"
+_cell_length_a       7.328034051260895
+_cell_length_b       7.372054884345341
+_cell_length_c       7.411566455643127
+_cell_angle_alpha    90.0
+_cell_angle_beta     59.62220159982422
+_cell_angle_gamma    120.19891572915209
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.5  0.5  0.0  1.0000
+  Zr  Zr2       1.0  0.5  0.0  0.0  1.0000
+  Zr  Zr3       1.0  0.0  0.0  0.5  1.0000
+  Zr  Zr4       1.0  0.0  0.0  0.0  1.0000
+  Zr  Zr5       1.0  0.5000000000000001  0.0  0.5  1.0000
+  Zr  Zr6       1.0  0.5000000000000001  0.5000000000000001  0.5  1.0000
+  S   S1        1.0  8.49638892975055e-17  0.7443884100000001  0.24999999999999994  1.0000
+  S   S2        1.0  1.2744583394625826e-16  0.25561159000000006  0.24999999999999992  1.0000
+  S   S3        1.0  0.5224173799999998  0.26120868999999985  0.7387913100000001  1.0000
+  S   S4        1.0  0.52241738  0.26120869  0.23879131000000003  1.0000
+  S   S5        1.0  4.248194464875275e-17  0.25561159000000006  0.75  1.0000
+  S   S6        1.0  2.548916678925165e-16  0.7443884100000001  0.7499999999999999  1.0000
+  S   S7        1.0  0.47758262000000007  0.73879131  0.26120869  1.0000
+  S   S8        1.0  0.4775826200000001  0.73879131  0.7612086899999999  1.0000

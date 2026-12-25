@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       H6Cl2Ge2
+_chemical_formula_sum              "H6 Cl2 Ge2"
+_cell_length_a       4.889537557919805
+_cell_length_b       4.889537560156523
+_cell_length_c       8.71607859
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    105.83343473946226
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  H   H1        1.0  0.21727528  0.55067087  0.54035331  1.0000
+  H   H2        1.0  0.78272472  0.44932913  0.04035331  1.0000
+  H   H3        1.0  0.4493291300000002  0.7827247200000002  0.04035331  1.0000
+  H   H4        1.0  0.55067087  0.21727528000000002  0.54035331  1.0000
+  H   H5        1.0  0.6716600400000001  0.6716600400000001  0.36970042  1.0000
+  H   H6        1.0  0.32833996000000004  0.32833996000000004  0.86970042  1.0000
+  Cl  Cl1       1.0  0.8148868200000001  0.81488682  0.75630746  1.0000
+  Cl  Cl2       1.0  0.18511318000000002  0.18511318000000002  0.25630746  1.0000
+  Ge  Ge1       1.0  0.5625761200000001  0.5625761200000001  0.95045549  1.0000
+  Ge  Ge2       1.0  0.43742388000000004  0.43742388  0.45045549  1.0000

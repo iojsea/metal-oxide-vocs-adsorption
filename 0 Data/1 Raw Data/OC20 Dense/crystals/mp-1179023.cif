@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Sr4Zn4Sb8
+_chemical_formula_sum              "Sr4 Zn4 Sb8"
+_cell_length_a       4.49189195
+_cell_length_b       4.53444772
+_cell_length_c       23.29954276
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.25  0.77155213  0.61582287  1.0000
+  Sr  Sr2       1.0  0.7500000000000001  0.22844787  0.3841771299999999  1.0000
+  Sr  Sr3       1.0  0.7500000000000001  0.27155213  0.88417713  1.0000
+  Sr  Sr4       1.0  0.25  0.72844787  0.11582287  1.0000
+  Zn  Zn1       1.0  0.25  0.2751213  0.75000064  1.0000
+  Zn  Zn2       1.0  0.7500000000000001  0.7248787  0.24999935999999998  1.0000
+  Zn  Zn3       1.0  0.7500000000000001  0.7751213  0.74999936  1.0000
+  Zn  Zn4       1.0  0.25  0.2248787  0.25000064  1.0000
+  Sb  Sb1       1.0  0.25  0.21603752  0.00107786  1.0000
+  Sb  Sb2       1.0  0.7500000000000001  0.78396248  0.99892214  1.0000
+  Sb  Sb3       1.0  0.7500000000000001  0.71603752  0.49892213999999996  1.0000
+  Sb  Sb4       1.0  0.25  0.28396248  0.50107786  1.0000
+  Sb  Sb5       1.0  0.25  0.72612435  0.32352858  1.0000
+  Sb  Sb6       1.0  0.7500000000000001  0.27387565  0.67647142  1.0000
+  Sb  Sb7       1.0  0.7500000000000001  0.22612435  0.17647142  1.0000
+  Sb  Sb8       1.0  0.25  0.77387565  0.8235285799999998  1.0000

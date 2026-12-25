@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       S3AsTl3
+_chemical_formula_sum              "S3 As1 Tl3"
+_cell_length_a       6.287094549604887
+_cell_length_b       6.287094548564887
+_cell_length_c       6.287094542929059
+_cell_angle_alpha    105.70154846976634
+_cell_angle_beta     105.70154841575403
+_cell_angle_gamma    105.70154849487236
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.05982921  0.42141417  0.42141417000000003  1.0000
+  S   S2        1.0  0.42141417  0.42141417  0.05982921000000002  1.0000
+  S   S3        1.0  0.42141417  0.05982921  0.42141417000000003  1.0000
+  As  As1       1.0  0.43653314000000004  0.4365331400000001  0.4365331400000001  1.0000
+  Tl  Tl1       1.0  0.61363075  0.01108928  0.011089280000000033  1.0000
+  Tl  Tl2       1.0  0.01108928  0.011089279999999998  0.61363075  1.0000
+  Tl  Tl3       1.0  0.01108927999999997  0.61363075  0.011089280000000033  1.0000

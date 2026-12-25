@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       S2CrAu
+_chemical_formula_sum              "S2 Cr1 Au1"
+_cell_length_a       7.334172082572932
+_cell_length_b       7.334172082642072
+_cell_length_c       7.334172078501215
+_cell_angle_alpha    27.66529212624171
+_cell_angle_beta     27.66529214254522
+_cell_angle_gamma    27.665292118261473
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.7244812400000004  0.72448124  0.7244812399999998  1.0000
+  S   S2        1.0  0.9413707300000005  0.9413707299999998  0.9413707299999999  1.0000
+  Cr  Cr1       1.0  0.3329222199999999  0.33292222  0.3329222200000001  1.0000
+  Au  Au1       1.0  0.8329258000000005  0.8329257999999999  0.8329257999999997  1.0000

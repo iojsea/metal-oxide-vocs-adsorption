@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sn4Rh8
+_chemical_formula_sum              "Sn4 Rh8"
+_cell_length_a       4.32030711
+_cell_length_b       5.61175558
+_cell_length_c       8.12894538
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sn  Sn1       1.0  0.75  0.80415074  0.10292313000000002  1.0000
+  Sn  Sn2       1.0  0.75  0.30415074  0.39707687  1.0000
+  Sn  Sn3       1.0  0.25  0.19584926  0.8970768700000001  1.0000
+  Sn  Sn4       1.0  0.25  0.69584926  0.60292313  1.0000
+  Rh  Rh1       1.0  0.25  0.17383163  0.56707874  1.0000
+  Rh  Rh2       1.0  0.75  0.45945324  0.7230848500000001  1.0000
+  Rh  Rh3       1.0  0.75  0.9594532399999999  0.77691515  1.0000
+  Rh  Rh4       1.0  0.75  0.8261683699999999  0.43292126  1.0000
+  Rh  Rh5       1.0  0.75  0.32616837  0.06707874  1.0000
+  Rh  Rh6       1.0  0.25  0.67383163  0.93292126  1.0000
+  Rh  Rh7       1.0  0.25  0.04054676  0.22308485  1.0000
+  Rh  Rh8       1.0  0.25  0.54054676  0.27691515  1.0000

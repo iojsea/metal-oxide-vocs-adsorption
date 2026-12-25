@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       K2PtC2
+_chemical_formula_sum              "K2 Pt1 C2"
+_cell_length_a       5.23851603
+_cell_length_b       5.238365795992241
+_cell_length_c       5.300868840033373
+_cell_angle_alpha    90.00034385687471
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00093589726687
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.3333150999999999  0.66668129  0.27545655  1.0000
+  K   K2        1.0  0.6666328  0.33331771  0.72454345  1.0000
+  Pt  Pt1       1.0  0.9999841099999999  0.999999  6.391653691733025e-22  1.0000
+  C   C1        1.0  0.9999839699999999  0.99999995  0.37822095000000006  1.0000
+  C   C2        1.0  0.9999840199999999  0.99999905  0.62177805  1.0000

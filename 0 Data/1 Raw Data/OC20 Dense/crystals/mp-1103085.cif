@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cr4Si4Ni4
+_chemical_formula_sum              "Cr4 Si4 Ni4"
+_cell_length_a       3.60938777
+_cell_length_b       5.74716065
+_cell_length_c       6.8850381
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.7500000000000001  0.4709056200000001  0.18102322  1.0000
+  Cr  Cr2       1.0  0.7500000000000001  0.9709056200000001  0.31897678  1.0000
+  Cr  Cr3       1.0  0.25  0.52909438  0.8189767799999998  1.0000
+  Cr  Cr4       1.0  0.25  0.02909438  0.68102322  1.0000
+  Si  Si1       1.0  0.7500000000000001  0.24418900000000002  0.87458341  1.0000
+  Si  Si2       1.0  0.7500000000000001  0.7441890000000001  0.62541659  1.0000
+  Si  Si3       1.0  0.25  0.755811  0.12541659  1.0000
+  Si  Si4       1.0  0.25  0.255811  0.37458340999999995  1.0000
+  Ni  Ni1       1.0  0.7500000000000001  0.35297284000000007  0.55869821  1.0000
+  Ni  Ni2       1.0  0.7500000000000001  0.8529728400000001  0.94130179  1.0000
+  Ni  Ni3       1.0  0.25  0.64702716  0.44130178999999997  1.0000
+  Ni  Ni4       1.0  0.25  0.14702716  0.058698209999999994  1.0000

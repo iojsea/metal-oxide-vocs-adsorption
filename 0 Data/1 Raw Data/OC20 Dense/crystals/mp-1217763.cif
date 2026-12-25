@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       SrZnGe
+_chemical_formula_sum              "Sr1 Zn1 Ge1"
+_cell_length_a       4.3980461765744945
+_cell_length_b       4.398003010017033
+_cell_length_c       4.72947519
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.000005837001595
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.99999446  0.9999998899999999  0.0  1.0000
+  Zn  Zn1       1.0  0.66661201  0.66667768  0.5  1.0000
+  Ge  Ge1       1.0  0.33329353  0.33332242  0.5  1.0000

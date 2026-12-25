@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cu4Ti2Te6
+_chemical_formula_sum              "Cu4 Ti2 Te6"
+_cell_length_a       4.050902820386173
+_cell_length_b       7.238818529866818
+_cell_length_c       10.287434820327043
+_cell_angle_alpha    96.38506669040267
+_cell_angle_beta     101.35492166626261
+_cell_angle_gamma    89.99999751959182
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.71335244  0.92747838  0.42670487  1.0000
+  Cu  Cu2       1.0  0.28664756  0.07252162  0.5732951299999999  1.0000
+  Cu  Cu3       1.0  0.04513337  0.65335463  0.09026673000000002  1.0000
+  Cu  Cu4       1.0  0.9548666300000002  0.34664536999999995  0.9097332699999999  1.0000
+  Ti  Ti1       1.0  0.64574322  0.56142724  0.29148643  1.0000
+  Ti  Ti2       1.0  0.35425677999999994  0.43857275999999995  0.7085135699999999  1.0000
+  Te  Te1       1.0  0.7523552600000001  0.29194079  0.50471052  1.0000
+  Te  Te2       1.0  0.24764474000000003  0.70805921  0.49528947999999995  1.0000
+  Te  Te3       1.0  0.58209315  0.86876603  0.16418628999999998  1.0000
+  Te  Te4       1.0  0.41790685  0.13123397  0.8358137099999999  1.0000
+  Te  Te5       1.0  0.9123516500000001  0.67155  0.82470331  1.0000
+  Te  Te6       1.0  0.08764835  0.32845  0.17529668999999998  1.0000

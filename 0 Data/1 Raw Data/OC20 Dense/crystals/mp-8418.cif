@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       P4Co4Zr4
+_chemical_formula_sum              "P4 Co4 Zr4"
+_cell_length_a       3.71401669
+_cell_length_b       6.3715622
+_cell_length_c       7.20054807
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.25  0.7755376500000001  0.61287816  1.0000
+  P   P2        1.0  0.25  0.27553765  0.8871218400000002  1.0000
+  P   P3        1.0  0.7500000000000001  0.22446235  0.38712184  1.0000
+  P   P4        1.0  0.7500000000000001  0.72446235  0.11287816  1.0000
+  Co  Co1       1.0  0.7500000000000001  0.36181039  0.06059664  1.0000
+  Co  Co2       1.0  0.25  0.13818961  0.56059664  1.0000
+  Co  Co3       1.0  0.7500000000000001  0.86181039  0.4394033600000001  1.0000
+  Co  Co4       1.0  0.25  0.6381896100000001  0.93940336  1.0000
+  Zr  Zr1       1.0  0.25  0.5191403  0.31691556  1.0000
+  Zr  Zr2       1.0  0.25  0.0191403  0.18308444000000001  1.0000
+  Zr  Zr3       1.0  0.7500000000000001  0.9808597  0.81691556  1.0000
+  Zr  Zr4       1.0  0.7500000000000001  0.4808597  0.68308444  1.0000

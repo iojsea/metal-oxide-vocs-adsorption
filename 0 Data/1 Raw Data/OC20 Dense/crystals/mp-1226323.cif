@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cr3NiP4
+_chemical_formula_sum              "Cr3 Ni1 P4"
+_cell_length_a       3.08501964
+_cell_length_b       5.356601810339867
+_cell_length_c       5.980439359847116
+_cell_angle_alpha    90.0966550332772
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.75  0.99144548  0.80905158  1.0000
+  Cr  Cr2       1.0  0.25  0.50647169  0.29463063  1.0000
+  Cr  Cr3       1.0  0.25  0.00672127  0.19654222  1.0000
+  Ni  Ni1       1.0  0.75  0.49353365  0.69738738  1.0000
+  P   P1        1.0  0.75  0.30672848  0.06620278  1.0000
+  P   P2        1.0  0.75  0.81573745  0.43845761999999994  1.0000
+  P   P3        1.0  0.25  0.69235535  0.93236127  1.0000
+  P   P4        1.0  0.25  0.18700664000000003  0.56536651  1.0000

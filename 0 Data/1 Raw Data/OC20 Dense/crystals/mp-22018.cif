@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       HfMn6Ge6
+_chemical_formula_sum              "Hf1 Mn6 Ge6"
+_cell_length_a       5.078485459493986
+_cell_length_b       5.078655924675122
+_cell_length_c       8.05723652
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99888113482157
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.99985217  0.0  0.0  1.0000
+  Mn  Mn1       1.0  0.50001907  0.0  0.24898743  1.0000
+  Mn  Mn2       1.0  0.49995723  0.49998598  0.24900907  1.0000
+  Mn  Mn3       1.0  0.9999712500000001  0.5000140199999998  0.24900907  1.0000
+  Mn  Mn4       1.0  0.50001907  0.0  0.75101257  1.0000
+  Mn  Mn5       1.0  0.49995723  0.49998598  0.75099093  1.0000
+  Mn  Mn6       1.0  0.9999712500000001  0.5000140199999998  0.75099093  1.0000
+  Ge  Ge1       1.0  0.3334309899999998  0.6669148699999999  0.5  1.0000
+  Ge  Ge2       1.0  0.66651612  0.33308513  0.5  1.0000
+  Ge  Ge3       1.0  0.3333797399999999  0.6667980599999999  0.0  1.0000
+  Ge  Ge4       1.0  0.66658168  0.3332019399999999  0.0  1.0000
+  Ge  Ge5       1.0  7.21e-05  0.0  0.338712  1.0000
+  Ge  Ge6       1.0  7.21e-05  0.0  0.661288  1.0000

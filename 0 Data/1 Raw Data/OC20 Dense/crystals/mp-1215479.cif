@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Zr2V3Fe
+_chemical_formula_sum              "Zr2 V3 Fe1"
+_cell_length_a       5.237547791276164
+_cell_length_b       5.237547791276164
+_cell_length_c       5.07079538097628
+_cell_angle_alpha    90.0
+_cell_angle_beta     58.90608216171093
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.49812648000000004  0.74906324  0.75281029  1.0000
+  Zr  Zr2       1.0  0.0018735200000000733  0.0009367600000000367  0.99718971  1.0000
+  V   V1        1.0  0.25000000000000006  0.37500000000000006  0.375  1.0000
+  V   V2        1.0  0.25000000000000017  0.8750000000000001  0.375  1.0000
+  V   V3        1.0  0.7500000000000001  0.37500000000000006  0.375  1.0000
+  Fe  Fe1       1.0  0.7500000000000001  0.37500000000000006  0.875  1.0000

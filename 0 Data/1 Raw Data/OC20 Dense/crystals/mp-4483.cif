@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       AsSe2Ag
+_chemical_formula_sum              "As1 Se2 Ag1"
+_cell_length_a       7.023939261249098
+_cell_length_b       7.023939262120246
+_cell_length_c       7.023939272813934
+_cell_angle_alpha    32.77649841728788
+_cell_angle_beta     32.77649838658496
+_cell_angle_gamma    32.77649839116288
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.0  0.0  0.0  1.0000
+  Se  Se1       1.0  0.74533621  0.74533621  0.7453362100000002  1.0000
+  Se  Se2       1.0  0.2546637899999999  0.25466379000000006  0.25466379000000006  1.0000
+  Ag  Ag1       1.0  0.49999999999999994  0.5  0.49999999999999994  1.0000

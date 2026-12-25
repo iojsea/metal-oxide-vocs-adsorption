@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Y3Cu4Ge4
+_chemical_formula_sum              "Y3 Cu4 Ge4"
+_cell_length_a       4.26376049
+_cell_length_b       6.72796471
+_cell_length_c       8.0987373683961
+_cell_angle_alpha    114.54269908677368
+_cell_angle_beta     105.2621660966467
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.5  0.0  1.0000
+  Y   Y2        1.0  0.87054237  0.87054237  0.74108473  1.0000
+  Y   Y3        1.0  0.12945763  0.12945763  0.25891527  1.0000
+  Cu  Cu1       1.0  0.66935787  0.4793957300000001  0.33871575  1.0000
+  Cu  Cu2       1.0  0.66935787  0.85932002  0.33871575  1.0000
+  Cu  Cu3       1.0  0.33064213  0.14067998000000004  0.66128425  1.0000
+  Cu  Cu4       1.0  0.33064213  0.5206042700000001  0.66128425  1.0000
+  Ge  Ge1       1.0  0.78354728  0.28354728  0.56709455  1.0000
+  Ge  Ge2       1.0  0.21645272  0.71645272  0.43290545  1.0000
+  Ge  Ge3       1.0  0.5  0.8086094  0.0  1.0000
+  Ge  Ge4       1.0  0.5  0.1913906  0.0  1.0000

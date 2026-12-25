@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ca4Cd2As4
+_chemical_formula_sum              "Ca4 Cd2 As4"
+_cell_length_a       4.39746453
+_cell_length_b       7.27069137
+_cell_length_c       8.68401532605564
+_cell_angle_alpha    90.0
+_cell_angle_beta     104.66654464737206
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.30021816  0.9331696300000001  0.60043632  1.0000
+  Ca  Ca2       1.0  0.69978184  0.4331696300000001  0.39956368  1.0000
+  Ca  Ca3       1.0  0.46804034999999994  0.27170435000000004  0.9360806999999999  1.0000
+  Ca  Ca4       1.0  0.53195965  0.7717043500000001  0.0639193  1.0000
+  Cd  Cd1       1.0  0.09925376999999999  0.10671472  0.19850753999999998  1.0000
+  Cd  Cd2       1.0  0.9007462299999999  0.6067147200000002  0.8014924599999999  1.0000
+  As  As1       1.0  0.06468548999999998  0.48551992000000005  0.12937097999999997  1.0000
+  As  As2       1.0  0.93531451  0.9855199200000001  0.8706290199999999  1.0000
+  As  As3       1.0  0.31891486999999996  0.49844138  0.6378297399999999  1.0000
+  As  As4       1.0  0.68108513  0.9984413800000002  0.36217025999999997  1.0000

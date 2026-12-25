@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Ti3Se4
+_chemical_formula_sum              "Ti3 Se4"
+_cell_length_a       3.5580853
+_cell_length_b       6.559334182203403
+_cell_length_c       7.085385200463752
+_cell_angle_alpha    117.06184370249667
+_cell_angle_beta     104.54180340213313
+_cell_angle_gamma    90.0000000000255
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.0  0.0  0.0  1.0000
+  Ti  Ti2       1.0  0.7486499  0.70286449  0.49729978999999996  1.0000
+  Ti  Ti3       1.0  0.2513501  0.29713551  0.50270021  1.0000
+  Se  Se1       1.0  0.63415766  0.96550365  0.26831533  1.0000
+  Se  Se2       1.0  0.36584234  0.034496349999999926  0.7316846699999999  1.0000
+  Se  Se3       1.0  0.8899400400000002  0.5536607699999999  0.7798800799999999  1.0000
+  Se  Se4       1.0  0.11005996  0.4463392299999999  0.22011992  1.0000

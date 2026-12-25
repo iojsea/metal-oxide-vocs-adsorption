@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Zn4Sr4
+_chemical_formula_sum              "Zn4 Sr4"
+_cell_length_a       4.57473869
+_cell_length_b       6.54874961
+_cell_length_c       9.02603774
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.25  0.8981726200000001  0.5275584100000001  1.0000
+  Zn  Zn2       1.0  0.75  0.10182738000000001  0.47244159  1.0000
+  Zn  Zn3       1.0  0.75  0.39817262  0.97244159  1.0000
+  Zn  Zn4       1.0  0.25  0.6018273800000001  0.027558410000000002  1.0000
+  Sr  Sr1       1.0  0.25  0.38685002  0.67910978  1.0000
+  Sr  Sr2       1.0  0.75  0.61314998  0.32089022  1.0000
+  Sr  Sr3       1.0  0.75  0.8868500200000001  0.82089022  1.0000
+  Sr  Sr4       1.0  0.25  0.11314998000000001  0.17910978000000002  1.0000

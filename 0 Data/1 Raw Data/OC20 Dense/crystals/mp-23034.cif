@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cl8Zn2Sr2
+_chemical_formula_sum              "Cl8 Zn2 Sr2"
+_cell_length_a       6.686340668760436
+_cell_length_b       6.686340674692916
+_cell_length_c       8.824724505168547
+_cell_angle_alpha    112.26193023058319
+_cell_angle_beta     112.26193028097258
+_cell_angle_gamma    89.99999999830428
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.71551146  0.36204319  0.9118576199999999  1.0000
+  Cl  Cl2       1.0  0.8620431899999998  0.69634615  0.41185762000000004  1.0000
+  Cl  Cl3       1.0  0.28448854  0.63795681  0.08814238000000002  1.0000
+  Cl  Cl4       1.0  0.45018557  0.78448854  0.58814238  1.0000
+  Cl  Cl5       1.0  0.54981443  0.21551146  0.41185762  1.0000
+  Cl  Cl6       1.0  0.80365385  0.9501855700000001  0.08814237999999999  1.0000
+  Cl  Cl7       1.0  0.13795681  0.30365385  0.58814238  1.0000
+  Cl  Cl8       1.0  0.19634614999999997  0.04981443  0.9118576199999999  1.0000
+  Zn  Zn1       1.0  0.6249999999999999  0.875  0.25000000000000006  1.0000
+  Zn  Zn2       1.0  0.375  0.125  0.75  1.0000
+  Sr  Sr1       1.0  0.875  0.6250000000000001  0.75  1.0000
+  Sr  Sr2       1.0  0.125  0.37499999999999994  0.25000000000000006  1.0000

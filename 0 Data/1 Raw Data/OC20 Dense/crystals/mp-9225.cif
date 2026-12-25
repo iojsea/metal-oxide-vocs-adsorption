@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sc4Si4Pt4
+_chemical_formula_sum              "Sc4 Si4 Pt4"
+_cell_length_a       4.17072859
+_cell_length_b       6.65272004
+_cell_length_c       7.39466077
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.7500000000000001  0.50108162  0.20092901  1.0000
+  Sc  Sc2       1.0  0.25  0.9989183799999999  0.70092901  1.0000
+  Sc  Sc3       1.0  0.7500000000000001  0.00108162  0.29907099  1.0000
+  Sc  Sc4       1.0  0.25  0.49891838  0.79907099  1.0000
+  Si  Si1       1.0  0.25  0.80654639  0.0941292  1.0000
+  Si  Si2       1.0  0.25  0.30654639  0.4058708  1.0000
+  Si  Si3       1.0  0.7500000000000001  0.19345361  0.9058708  1.0000
+  Si  Si4       1.0  0.7500000000000001  0.69345361  0.5941292  1.0000
+  Pt  Pt1       1.0  0.25  0.6992512  0.41624882  1.0000
+  Pt  Pt2       1.0  0.25  0.1992512  0.08375118  1.0000
+  Pt  Pt3       1.0  0.7500000000000001  0.8007487999999999  0.91624882  1.0000
+  Pt  Pt4       1.0  0.7500000000000001  0.3007488  0.58375118  1.0000

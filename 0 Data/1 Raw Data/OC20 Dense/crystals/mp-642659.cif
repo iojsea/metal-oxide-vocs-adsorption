@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       V8H4
+_chemical_formula_sum              "V8 H4"
+_cell_length_a       5.349644389726578
+_cell_length_b       5.349644389726578
+_cell_length_c       5.349644389726578
+_cell_angle_alpha    112.95611632818938
+_cell_angle_beta     112.95611632818938
+_cell_angle_gamma    102.70598046221771
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.7308714799999999  0.7324114199999999  0.50153994  1.0000
+  V   V2        1.0  0.7324114199999999  0.73087148  0.0015399399999999877  1.0000
+  V   V3        1.0  0.22933153000000006  0.73087148  0.4984600599999999  1.0000
+  V   V4        1.0  0.73087148  0.2293315299999999  0.9984600599999999  1.0000
+  V   V5        1.0  0.26912852  0.26758858  0.4984600599999999  1.0000
+  V   V6        1.0  0.26758857999999996  0.26912852000000004  0.99846006  1.0000
+  V   V7        1.0  0.7706684700000002  0.2691285199999999  0.5015399399999999  1.0000
+  V   V8        1.0  0.26912852000000004  0.77066847  0.0015399400000000133  1.0000
+  H   H1        1.0  0.0  0.5  0.0  1.0000
+  H   H2        1.0  0.5  0.0  0.5  1.0000
+  H   H3        1.0  0.0  0.0  0.0  1.0000
+  H   H4        1.0  0.0  0.0  0.5  1.0000

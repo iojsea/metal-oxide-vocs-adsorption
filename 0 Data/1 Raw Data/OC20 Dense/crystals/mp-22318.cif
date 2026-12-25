@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Sr2Al4
+_chemical_formula_sum              "Sr2 Al4"
+_cell_length_a       4.85714056
+_cell_length_b       6.162260512818514
+_cell_length_c       6.162260512818514
+_cell_angle_alpha    81.25591082897743
+_cell_angle_beta     66.78990796747003
+_cell_angle_gamma    66.78990796747003
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.7500000000000001  0.6999284299999999  0.8000715699999998  1.0000
+  Sr  Sr2       1.0  0.25  0.30007157  0.19992843  1.0000
+  Al  Al1       1.0  0.9316818  0.9072644299999999  0.22937197999999995  1.0000
+  Al  Al2       1.0  0.0683182  0.09273557  0.77062802  1.0000
+  Al  Al3       1.0  0.4316818  0.7293719799999999  0.40726442999999996  1.0000
+  Al  Al4       1.0  0.5683181999999997  0.2706280200000002  0.5927355700000001  1.0000

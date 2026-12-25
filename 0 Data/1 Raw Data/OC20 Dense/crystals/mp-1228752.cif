@@ -1,0 +1,44 @@
+data_image0
+_chemical_formula_structural       Al4Cu15
+_chemical_formula_sum              "Al4 Cu15"
+_cell_length_a       3.66420675
+_cell_length_b       3.66420675
+_cell_length_c       18.73974237
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.0  0.0  0.19104841999999997  1.0000
+  Al  Al2       1.0  0.0  0.0  0.39665299  1.0000
+  Al  Al3       1.0  0.0  0.0  0.60334701  1.0000
+  Al  Al4       1.0  0.0  0.0  0.80895158  1.0000
+  Cu  Cu1       1.0  0.5  0.5  0.0  1.0000
+  Cu  Cu2       1.0  0.5  0.5  0.18961621  1.0000
+  Cu  Cu3       1.0  0.5  0.5  0.39659894999999995  1.0000
+  Cu  Cu4       1.0  0.5  0.5  0.60340105  1.0000
+  Cu  Cu5       1.0  0.5  0.5  0.81038379  1.0000
+  Cu  Cu6       1.0  0.5  0.0  0.09000096  1.0000
+  Cu  Cu7       1.0  0.5  0.0  0.29269983999999993  1.0000
+  Cu  Cu8       1.0  0.5  0.0  0.5  1.0000
+  Cu  Cu9       1.0  0.5  0.0  0.70730016  1.0000
+  Cu  Cu10      1.0  0.5  0.0  0.90999904  1.0000
+  Cu  Cu11      1.0  0.0  0.5  0.09000096  1.0000
+  Cu  Cu12      1.0  0.0  0.5  0.29269983999999993  1.0000
+  Cu  Cu13      1.0  0.0  0.5  0.5  1.0000
+  Cu  Cu14      1.0  0.0  0.5  0.70730016  1.0000
+  Cu  Cu15      1.0  0.0  0.5  0.90999904  1.0000

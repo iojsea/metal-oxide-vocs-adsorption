@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       As8Cd8
+_chemical_formula_sum              "As8 Cd8"
+_cell_length_a       6.18480046
+_cell_length_b       8.05345096
+_cell_length_c       8.29834973
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.63257341  0.06465242  0.40422461  1.0000
+  As  As2       1.0  0.13257341  0.43534758000000007  0.59577539  1.0000
+  As  As3       1.0  0.36742659  0.56465242  0.09577539  1.0000
+  As  As4       1.0  0.86742659  0.9353475800000001  0.90422461  1.0000
+  As  As5       1.0  0.36742659  0.9353475800000001  0.59577539  1.0000
+  As  As6       1.0  0.86742659  0.56465242  0.40422461  1.0000
+  As  As7       1.0  0.63257341  0.43534758000000007  0.90422461  1.0000
+  As  As8       1.0  0.13257341  0.06465242  0.09577539  1.0000
+  Cd  Cd1       1.0  0.04666997  0.6303027  0.86195602  1.0000
+  Cd  Cd2       1.0  0.54666997  0.8696973  0.13804398  1.0000
+  Cd  Cd3       1.0  0.95333003  0.1303027  0.63804398  1.0000
+  Cd  Cd4       1.0  0.45333003  0.3696973  0.36195601999999993  1.0000
+  Cd  Cd5       1.0  0.95333003  0.3696973  0.13804398  1.0000
+  Cd  Cd6       1.0  0.45333003  0.1303027  0.86195602  1.0000
+  Cd  Cd7       1.0  0.04666997  0.8696973  0.36195601999999993  1.0000
+  Cd  Cd8       1.0  0.54666997  0.6303027  0.63804398  1.0000

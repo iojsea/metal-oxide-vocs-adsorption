@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Si6Sc6Ni4
+_chemical_formula_sum              "Si6 Sc6 Ni4"
+_cell_length_a       4.01829601
+_cell_length_b       5.2806868863818295
+_cell_length_c       13.20718389
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    112.36285806103415
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.34037594  0.68075188  0.25  1.0000
+  Si  Si2       1.0  0.65962406  0.31924812  0.75  1.0000
+  Si  Si3       1.0  0.38353912  0.76707825  0.53902969  1.0000
+  Si  Si4       1.0  0.61646088  0.23292175000000004  0.46097031  1.0000
+  Si  Si5       1.0  0.61646088  0.23292175000000004  0.03902969  1.0000
+  Si  Si6       1.0  0.38353912  0.76707825  0.9609703099999999  1.0000
+  Sc  Sc1       1.0  0.08276194000000002  0.16552388000000004  0.88836788  1.0000
+  Sc  Sc2       1.0  0.91723806  0.8344761200000002  0.11163212  1.0000
+  Sc  Sc3       1.0  0.91723806  0.8344761200000002  0.38836788  1.0000
+  Sc  Sc4       1.0  0.361566  0.723132  0.75  1.0000
+  Sc  Sc5       1.0  0.08276194000000002  0.16552388000000004  0.61163212  1.0000
+  Sc  Sc6       1.0  0.638434  0.276868  0.25  1.0000
+  Ni  Ni1       1.0  0.20801810999999998  0.41603622  0.40397713  1.0000
+  Ni  Ni2       1.0  0.79198189  0.58396378  0.59602287  1.0000
+  Ni  Ni3       1.0  0.20801810999999998  0.41603622  0.09602287  1.0000
+  Ni  Ni4       1.0  0.79198189  0.58396378  0.90397713  1.0000

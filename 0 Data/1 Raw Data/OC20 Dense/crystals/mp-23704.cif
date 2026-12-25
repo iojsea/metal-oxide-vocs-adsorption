@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       H8Na2Al2
+_chemical_formula_sum              "H8 Na2 Al2"
+_cell_length_a       5.030034393200948
+_cell_length_b       5.030034397696042
+_cell_length_c       6.631541330688711
+_cell_angle_alpha    112.28728179814627
+_cell_angle_beta     112.28728167794455
+_cell_angle_gamma    90.00000000505487
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  H   H1        1.0  0.69180232  0.34849192000000007  0.91189937  1.0000
+  H   H2        1.0  0.56340745  0.19180232000000003  0.41189937000000004  1.0000
+  H   H3        1.0  0.84849192  0.7200970500000001  0.4118993700000001  1.0000
+  H   H4        1.0  0.22009705  0.06340745000000002  0.91189937  1.0000
+  H   H5        1.0  0.7799029500000002  0.9365925500000001  0.08810063000000007  1.0000
+  H   H6        1.0  0.15150808  0.27990295000000004  0.5881006300000001  1.0000
+  H   H7        1.0  0.43659255  0.80819768  0.5881006300000001  1.0000
+  H   H8        1.0  0.30819768  0.65150808  0.08810063  1.0000
+  Na  Na1       1.0  0.125  0.3750000000000001  0.2500000000000001  1.0000
+  Na  Na2       1.0  0.875  0.625  0.75  1.0000
+  Al  Al1       1.0  0.625  0.8749999999999999  0.25000000000000006  1.0000
+  Al  Al2       1.0  0.375  0.125  0.7500000000000002  1.0000

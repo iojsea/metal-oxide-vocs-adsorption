@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ti2AlSi3
+_chemical_formula_sum              "Ti2 Al1 Si3"
+_cell_length_a       3.65403689
+_cell_length_b       3.61609303
+_cell_length_c       7.032761622764803
+_cell_angle_alpha    90.0
+_cell_angle_beta     74.94258967180343
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.09688938  0.7500000000000001  0.80622124  1.0000
+  Ti  Ti2       1.0  0.9035485  0.25  0.19290299999999996  1.0000
+  Al  Al1       1.0  0.7506021  0.7500000000000001  0.4987958  1.0000
+  Si  Si1       1.0  0.24942929999999996  0.25  0.50114139  1.0000
+  Si  Si2       1.0  0.43783478  0.7500000000000001  0.12433044000000001  1.0000
+  Si  Si3       1.0  0.56169593  0.25  0.87660813  1.0000

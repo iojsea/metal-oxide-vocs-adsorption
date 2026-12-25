@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Sr2CdN2
+_chemical_formula_sum              "Sr2 Cd1 N2"
+_cell_length_a       3.9318062026105784
+_cell_length_b       5.559991390969022
+_cell_length_c       7.5044910712618735
+_cell_angle_alpha    90.0000002601493
+_cell_angle_beta     105.1763964683493
+_cell_angle_gamma    134.99564860376185
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.670141  0.335071  0.17028699999999997  1.0000
+  Sr  Sr2       1.0  0.32985899999999996  0.664929  0.829713  1.0000
+  Cd  Cd1       1.0  0.0  0.0  0.49999999999999994  1.0000
+  N   N1        1.0  0.302064  0.151032  0.80162  1.0000
+  N   N2        1.0  0.697936  0.848968  0.19837999999999997  1.0000

@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       VMo2S4
+_chemical_formula_sum              "V1 Mo2 S4"
+_cell_length_a       3.2223003124307654
+_cell_length_b       6.0334465777053135
+_cell_length_c       6.5917653095357345
+_cell_angle_alpha    113.53975230316767
+_cell_angle_beta     104.14747757743542
+_cell_angle_gamma    89.99999626384077
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.0  0.0  0.0  1.0000
+  Mo  Mo1       1.0  0.25855403  0.31546853  0.5171080700000001  1.0000
+  Mo  Mo2       1.0  0.74144597  0.68453147  0.48289193  1.0000
+  S   S1        1.0  0.89523544  0.55977156  0.7904708800000001  1.0000
+  S   S2        1.0  0.6364919  0.97248432  0.27298379000000006  1.0000
+  S   S3        1.0  0.3635081  0.02751568  0.7270162100000003  1.0000
+  S   S4        1.0  0.10476456  0.44022844  0.20952912000000007  1.0000

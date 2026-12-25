@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       TiSi6Mo2
+_chemical_formula_sum              "Ti1 Si6 Mo2"
+_cell_length_a       4.727396631890381
+_cell_length_b       4.6963933362054435
+_cell_length_c       6.50831175
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.21861574835052
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.5  0.0  0.16666700000000004  1.0000
+  Si  Si1       1.0  0.84225768  0.68451536  0.16666700000000004  1.0000
+  Si  Si2       1.0  0.84002749  0.16461091000000003  0.49784099000000004  1.0000
+  Si  Si3       1.0  0.32458343  0.16461091000000003  0.8354920100000001  1.0000
+  Si  Si4       1.0  0.15774232  0.31548464  0.16666700000000004  1.0000
+  Si  Si5       1.0  0.15997251  0.83538909  0.49784099000000004  1.0000
+  Si  Si6       1.0  0.67541657  0.8353890900000001  0.8354920100000001  1.0000
+  Mo  Mo1       1.0  0.5  0.5  0.49856209000000007  1.0000
+  Mo  Mo2       1.0  0.0  0.5  0.8347709100000001  1.0000

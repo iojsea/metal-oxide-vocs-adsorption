@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Na6ZnSn2
+_chemical_formula_sum              "Na6 Zn1 Sn2"
+_cell_length_a       5.58572137
+_cell_length_b       5.852917163391803
+_cell_length_c       9.559007580963248
+_cell_angle_alpha    96.91935560355728
+_cell_angle_beta     90.0
+_cell_angle_gamma    118.50100233166684
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.47027416  0.9405483100000002  0.27536529  1.0000
+  Na  Na2       1.0  0.17353088  0.34706177  0.59088524  1.0000
+  Na  Na3       1.0  0.29291312  0.58582624  0.9298305999999998  1.0000
+  Na  Na4       1.0  0.82646912  0.65293823  0.40911476  1.0000
+  Na  Na5       1.0  0.52972584  0.05945169  0.72463471  1.0000
+  Na  Na6       1.0  0.7070868800000001  0.41417376000000006  0.07016940000000002  1.0000
+  Zn  Zn1       1.0  0.0  0.0  0.0  1.0000
+  Sn  Sn1       1.0  0.14561323  0.29122647  0.25063244  1.0000
+  Sn  Sn2       1.0  0.85438677  0.70877353  0.74936756  1.0000

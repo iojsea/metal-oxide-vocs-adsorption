@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       S4Cl4Hg6
+_chemical_formula_sum              "S4 Cl4 Hg6"
+_cell_length_a       8.099502109582817
+_cell_length_b       8.099502115417035
+_cell_length_c       8.09950212
+_cell_angle_alpha    109.47122064595284
+_cell_angle_beta     109.4712206605444
+_cell_angle_gamma    109.4712206645853
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  5.815514723103398e-17  0.9758524600000001  0.5000000000000001  1.0000
+  S   S2        1.0  0.5  0.0  0.9758524599999999  1.0000
+  S   S3        1.0  0.97585246  0.5  5.482919854462148e-17  1.0000
+  S   S4        1.0  0.52414754  0.52414754  0.52414754  1.0000
+  Cl  Cl1       1.0  0.0  0.48905176  0.5  1.0000
+  Cl  Cl2       1.0  0.5  0.0  0.48905176  1.0000
+  Cl  Cl3       1.0  0.01094824  0.01094824  0.01094824  1.0000
+  Cl  Cl4       1.0  0.48905176  0.5  5.482919854462148e-17  1.0000
+  Hg  Hg1       1.0  0.75  0.94732587  0.19732586999999996  1.0000
+  Hg  Hg2       1.0  0.30267412999999993  0.25  0.55267413  1.0000
+  Hg  Hg3       1.0  0.55267413  0.30267413  0.25  1.0000
+  Hg  Hg4       1.0  0.19732587  0.75  0.9473258699999999  1.0000
+  Hg  Hg5       1.0  0.9473258700000001  0.19732587000000001  0.7500000000000001  1.0000
+  Hg  Hg6       1.0  0.25  0.55267413  0.3026741300000001  1.0000

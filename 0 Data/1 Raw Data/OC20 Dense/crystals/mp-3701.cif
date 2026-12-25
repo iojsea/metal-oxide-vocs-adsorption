@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       Al8ScFe4
+_chemical_formula_sum              "Al8 Sc1 Fe4"
+_cell_length_a       5.0125097247889325
+_cell_length_b       6.586866154370802
+_cell_length_c       6.586866150394398
+_cell_angle_alpha    81.67576501141794
+_cell_angle_beta     67.63579151333258
+_cell_angle_gamma    67.63579146680054
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.6644370300000001  0.33556297  0.33556297  1.0000
+  Al  Al2       1.0  0.0  0.66443703  0.3355629700000001  1.0000
+  Al  Al3       1.0  0.0  0.33556297  0.6644370300000001  1.0000
+  Al  Al4       1.0  0.33556297  0.66443703  0.6644370300000001  1.0000
+  Al  Al5       1.0  0.7178569600000002  0.7821430399999999  0.7821430400000001  1.0000
+  Al  Al6       1.0  0.28214304  0.21785696  0.21785696000000002  1.0000
+  Al  Al7       1.0  0.5000000000000001  0.7821430399999999  0.21785696000000002  1.0000
+  Al  Al8       1.0  0.5  0.21785696  0.7821430400000001  1.0000
+  Sc  Sc1       1.0  0.0  0.0  0.0  1.0000
+  Fe  Fe1       1.0  0.5  0.5  3.373212783652804e-17  1.0000
+  Fe  Fe2       1.0  0.0  0.5  0.0  1.0000
+  Fe  Fe3       1.0  0.5  0.0  0.5000000000000001  1.0000
+  Fe  Fe4       1.0  0.0  0.0  0.5  1.0000

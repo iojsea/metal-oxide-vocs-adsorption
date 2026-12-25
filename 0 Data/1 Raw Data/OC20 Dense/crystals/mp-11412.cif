@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Sc2Ga4
+_chemical_formula_sum              "Sc2 Ga4"
+_cell_length_a       4.171323147221023
+_cell_length_b       5.647447165099917
+_cell_length_c       5.647447163931483
+_cell_angle_alpha    72.82772793916028
+_cell_angle_beta     68.32689935817609
+_cell_angle_gamma    68.32689928459945
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.56070203  0.68929797  0.18929797000000004  1.0000
+  Sc  Sc2       1.0  0.43929797  0.31070203  0.8107020300000001  1.0000
+  Ga  Ga1       1.0  0.15804121  0.29594321  0.38797438  1.0000
+  Ga  Ga2       1.0  0.84195879  0.7040567900000001  0.61202562  1.0000
+  Ga  Ga3       1.0  0.15804120999999993  0.88797438  0.79594321  1.0000
+  Ga  Ga4       1.0  0.84195879  0.11202562  0.20405679000000002  1.0000

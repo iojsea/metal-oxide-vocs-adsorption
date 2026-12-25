@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cl8Zn4
+_chemical_formula_sum              "Cl8 Zn4"
+_cell_length_a       6.44859934
+_cell_length_b       6.66986906
+_cell_length_c       8.21078026
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.9859049900000001  0.59073618  0.85919929  1.0000
+  Cl  Cl2       1.0  0.48590499000000004  0.40926382000000006  0.14080071  1.0000
+  Cl  Cl3       1.0  0.48590499000000004  0.90926382  0.35919929  1.0000
+  Cl  Cl4       1.0  0.9859049900000001  0.09073618  0.64080071  1.0000
+  Cl  Cl5       1.0  0.012298760000000002  0.06309242  0.11243075999999999  1.0000
+  Cl  Cl6       1.0  0.5122987600000001  0.9369075800000001  0.88756924  1.0000
+  Cl  Cl7       1.0  0.5122987600000001  0.43690758  0.61243076  1.0000
+  Cl  Cl8       1.0  0.012298760000000002  0.56309242  0.38756924  1.0000
+  Zn  Zn1       1.0  0.37469625  0.57650656  0.37508504  1.0000
+  Zn  Zn2       1.0  0.8746962500000001  0.42349344  0.62491496  1.0000
+  Zn  Zn3       1.0  0.8746962500000001  0.92349344  0.8750850399999999  1.0000
+  Zn  Zn4       1.0  0.37469625  0.07650656000000002  0.12491495999999999  1.0000

@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Zr2FeS4
+_chemical_formula_sum              "Zr2 Fe1 S4"
+_cell_length_a       3.671530306000474
+_cell_length_b       7.0088354933202375
+_cell_length_c       6.304098717141609
+_cell_angle_alpha    63.19616629119274
+_cell_angle_beta     90.00476883047638
+_cell_angle_gamma    105.18998751422666
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.49882225000000013  0.99766025  0.49378027999999985  1.0000
+  Zr  Zr2       1.0  0.9944593  0.98879214  0.017450299999999926  1.0000
+  Fe  Fe1       1.0  0.31733995000000004  0.6348153300000001  0.34788985999999994  1.0000
+  S   S1        1.0  0.6226098300000001  0.24502465000000004  0.04454527999999998  1.0000
+  S   S2        1.0  0.12303118999999998  0.24620234000000008  0.54035952  1.0000
+  S   S3        1.0  0.37355251  0.74693876  0.9525509199999999  1.0000
+  S   S4        1.0  0.86523497  0.73056654  0.47507384  1.0000

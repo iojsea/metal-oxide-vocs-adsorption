@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Ge4Rh4
+_chemical_formula_sum              "Zr4 Ge4 Rh4"
+_cell_length_a       4.04784107
+_cell_length_b       6.6873326
+_cell_length_c       7.65873469
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.75  0.47780876999999994  0.6875094599999999  1.0000
+  Zr  Zr2       1.0  0.75  0.9778087699999999  0.8124905399999999  1.0000
+  Zr  Zr3       1.0  0.25  0.52219123  0.31249054  1.0000
+  Zr  Zr4       1.0  0.25  0.022191229999999996  0.18750946  1.0000
+  Ge  Ge1       1.0  0.75  0.73198802  0.12047367999999999  1.0000
+  Ge  Ge2       1.0  0.75  0.23198802  0.3795263199999999  1.0000
+  Ge  Ge3       1.0  0.25  0.26801198  0.8795263199999999  1.0000
+  Ge  Ge4       1.0  0.25  0.7680119799999999  0.6204736799999999  1.0000
+  Rh  Rh1       1.0  0.75  0.35318762  0.062158069999999996  1.0000
+  Rh  Rh2       1.0  0.75  0.85318762  0.43784192999999993  1.0000
+  Rh  Rh3       1.0  0.25  0.64681238  0.93784193  1.0000
+  Rh  Rh4       1.0  0.25  0.14681238  0.56215807  1.0000

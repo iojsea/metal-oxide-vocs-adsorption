@@ -1,0 +1,43 @@
+data_image0
+_chemical_formula_structural       C2Ge6Mo10
+_chemical_formula_sum              "C2 Ge6 Mo10"
+_cell_length_a       7.4869011
+_cell_length_b       7.48690110154009
+_cell_length_c       5.3534824
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999999319536
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  C   C1        1.0  0.0  0.0  0.5  1.0000
+  C   C2        1.0  0.0  0.0  0.0  1.0000
+  Ge  Ge1       1.0  0.40367919  0.0  0.75  1.0000
+  Ge  Ge2       1.0  0.40367918999999997  0.40367918999999997  0.25  1.0000
+  Ge  Ge3       1.0  0.0  0.59632081  0.25  1.0000
+  Ge  Ge4       1.0  0.0  0.40367918999999997  0.75  1.0000
+  Ge  Ge5       1.0  0.59632081  0.59632081  0.75  1.0000
+  Ge  Ge6       1.0  0.59632081  0.0  0.25  1.0000
+  Mo  Mo1       1.0  0.66666667  0.33333333  0.0  1.0000
+  Mo  Mo2       1.0  0.3333333299999999  0.6666666699999999  0.5  1.0000
+  Mo  Mo3       1.0  0.66666667  0.33333333  0.5  1.0000
+  Mo  Mo4       1.0  0.3333333299999999  0.6666666699999999  0.0  1.0000
+  Mo  Mo5       1.0  0.77405824  0.0  0.75  1.0000
+  Mo  Mo6       1.0  0.7740582399999999  0.7740582399999999  0.25  1.0000
+  Mo  Mo7       1.0  0.0  0.22594175999999996  0.25  1.0000
+  Mo  Mo8       1.0  0.9999999999999999  0.7740582399999999  0.75  1.0000
+  Mo  Mo9       1.0  0.22594175999999996  0.22594175999999996  0.75  1.0000
+  Mo  Mo10      1.0  0.22594176  0.0  0.25  1.0000

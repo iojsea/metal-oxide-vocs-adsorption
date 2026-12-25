@@ -1,0 +1,43 @@
+data_image0
+_chemical_formula_structural       V16N2
+_chemical_formula_sum              "V16 N2"
+_cell_length_a       2.99616478
+_cell_length_b       8.71700106
+_cell_length_c       8.71700106
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.5  0.34212064  0.65787936  1.0000
+  V   V2        1.0  0.5  0.65787936  0.34212064  1.0000
+  V   V3        1.0  0.0  0.15787936  0.15787936  1.0000
+  V   V4        1.0  0.0  0.84212064  0.84212064  1.0000
+  V   V5        1.0  0.5  0.88740281  0.11259719  1.0000
+  V   V6        1.0  0.5  0.11259719  0.88740281  1.0000
+  V   V7        1.0  0.0  0.61259719  0.61259719  1.0000
+  V   V8        1.0  0.0  0.38740281  0.38740281  1.0000
+  V   V9        1.0  0.5  0.38557399  0.12650204  1.0000
+  V   V10       1.0  0.5  0.61442601  0.87349796  1.0000
+  V   V11       1.0  0.0  0.11442601  0.62650204  1.0000
+  V   V12       1.0  0.0  0.88557399  0.37349796  1.0000
+  V   V13       1.0  0.5  0.12650204  0.38557399  1.0000
+  V   V14       1.0  0.5  0.87349796  0.61442601  1.0000
+  V   V15       1.0  0.0  0.62650204  0.11442601  1.0000
+  V   V16       1.0  0.0  0.37349796  0.88557399  1.0000
+  N   N1        1.0  0.5  0.5  0.5  1.0000
+  N   N2        1.0  0.0  0.0  0.0  1.0000

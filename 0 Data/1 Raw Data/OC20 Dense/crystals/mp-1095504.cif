@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4Cu4Ge4
+_chemical_formula_sum              "Hf4 Cu4 Ge4"
+_cell_length_a       4.01589809
+_cell_length_b       6.53180039
+_cell_length_c       7.50552016
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.75  0.48364974000000005  0.6934595499999999  1.0000
+  Hf  Hf2       1.0  0.75  0.9836497400000002  0.80654045  1.0000
+  Hf  Hf3       1.0  0.25  0.51635026  0.30654045  1.0000
+  Hf  Hf4       1.0  0.25  0.01635026  0.19345955  1.0000
+  Cu  Cu1       1.0  0.75  0.3359203  0.07143513  1.0000
+  Cu  Cu2       1.0  0.75  0.8359203000000001  0.42856486999999993  1.0000
+  Cu  Cu3       1.0  0.25  0.6640797000000002  0.92856487  1.0000
+  Cu  Cu4       1.0  0.25  0.16407970000000002  0.5714351299999999  1.0000
+  Ge  Ge1       1.0  0.75  0.7294766600000001  0.10721513  1.0000
+  Ge  Ge2       1.0  0.75  0.22947666  0.39278487  1.0000
+  Ge  Ge3       1.0  0.25  0.27052334  0.8927848699999998  1.0000
+  Ge  Ge4       1.0  0.25  0.7705233400000001  0.60721513  1.0000

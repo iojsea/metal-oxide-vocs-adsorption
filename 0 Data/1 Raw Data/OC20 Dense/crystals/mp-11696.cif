@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       As6W4
+_chemical_formula_sum              "As6 W4"
+_cell_length_a       3.3148676193488256
+_cell_length_b       6.962759690940404
+_cell_length_c       8.244188175710391
+_cell_angle_alpha    78.973294938633
+_cell_angle_beta     78.40206041415287
+_cell_angle_gamma    76.2289548981399
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.8939206499999998  0.5814588600000001  0.6306998400000001  1.0000
+  As  As2       1.0  0.10607935  0.41854114  0.36930016  1.0000
+  As  As3       1.0  0.5839702500000001  0.1453129  0.6867465900000002  1.0000
+  As  As4       1.0  0.4160297499999999  0.8546871  0.31325341  1.0000
+  As  As5       1.0  0.12492721999999994  0.7969448200000001  0.9532007500000002  1.0000
+  As  As6       1.0  0.8750727799999998  0.20305518000000003  0.04679925000000003  1.0000
+  W   W1        1.0  0.6527307  0.56568129  0.12885730999999997  1.0000
+  W   W2        1.0  0.34726930000000006  0.43431871  0.8711426899999999  1.0000
+  W   W3        1.0  0.75276378  0.1220995  0.37237293  1.0000
+  W   W4        1.0  0.24723622  0.8779005000000001  0.62762707  1.0000

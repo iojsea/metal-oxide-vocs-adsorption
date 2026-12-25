@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ge2Se6Rb4
+_chemical_formula_sum              "Ge2 Se6 Rb4"
+_cell_length_a       7.383622874050046
+_cell_length_b       8.175199644035
+_cell_length_c       9.470787516604865
+_cell_angle_alpha    72.97303282088819
+_cell_angle_beta     67.05729773645771
+_cell_angle_gamma    63.15446927456248
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.8809517999999998  0.05576164  0.18233475999999996  1.0000
+  Ge  Ge2       1.0  0.1190482  0.94423836  0.81766524  1.0000
+  Se  Se1       1.0  0.29722287999999997  0.62910218  0.7764520500000001  1.0000
+  Se  Se2       1.0  0.7027771199999999  0.37089782  0.22354795  1.0000
+  Se  Se3       1.0  0.25007929999999995  9.333280579160563e-20  1.1692706266243449e-17  1.0000
+  Se  Se4       1.0  0.7499207  0.0  0.0  1.0000
+  Se  Se5       1.0  0.8872788899999998  0.82349024  0.4019519800000001  1.0000
+  Se  Se6       1.0  0.11272110999999999  0.17650976  0.59804802  1.0000
+  Rb  Rb1       1.0  0.81301955  0.55284867  0.82111222  1.0000
+  Rb  Rb2       1.0  0.18698045  0.44715133  0.17888777999999997  1.0000
+  Rb  Rb3       1.0  0.5890827199999998  0.19760184  0.6242327200000001  1.0000
+  Rb  Rb4       1.0  0.41091727999999994  0.80239816  0.37576728000000004  1.0000

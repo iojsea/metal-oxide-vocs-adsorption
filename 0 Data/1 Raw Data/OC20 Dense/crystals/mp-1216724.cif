@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       VFe2S4
+_chemical_formula_sum              "V1 Fe2 S4"
+_cell_length_a       3.21737634
+_cell_length_b       5.746469459948486
+_cell_length_c       6.144555526295694
+_cell_angle_alpha    114.34264070960798
+_cell_angle_beta     74.82268468155162
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.73953915  0.31514216  0.52092171  1.0000
+  Fe  Fe1       1.0  0.99705937  0.0015643300000000003  0.005881269999999999  1.0000
+  Fe  Fe2       1.0  0.26496761  0.68133636  0.47006476999999997  1.0000
+  S   S1        1.0  0.36031445  0.9746137700000002  0.27937109999999993  1.0000
+  S   S2        1.0  0.6386224200000001  0.011312799999999972  0.72275517  1.0000
+  S   S3        1.0  0.89319163  0.44719097  0.21361674  1.0000
+  S   S4        1.0  0.10630538000000002  0.5688396  0.78738925  1.0000

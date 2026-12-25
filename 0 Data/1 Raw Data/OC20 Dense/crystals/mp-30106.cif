@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cl10As2
+_chemical_formula_sum              "Cl10 As2"
+_cell_length_a       6.85713539
+_cell_length_b       7.81397736
+_cell_length_c       8.14384429
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.82617716  0.25  0.47023263  1.0000
+  Cl  Cl2       1.0  0.82617716  0.25  0.02976737  1.0000
+  Cl  Cl3       1.0  0.339247  0.50837649  0.25  1.0000
+  Cl  Cl4       1.0  0.339247  0.99162351  0.25  1.0000
+  Cl  Cl5       1.0  0.6607529999999999  0.008376489999999999  0.75  1.0000
+  Cl  Cl6       1.0  0.6607529999999999  0.49162351  0.75  1.0000
+  Cl  Cl7       1.0  0.85476803  0.75  0.25  1.0000
+  Cl  Cl8       1.0  0.14523197  0.25  0.75  1.0000
+  Cl  Cl9       1.0  0.17382284  0.75  0.97023263  1.0000
+  Cl  Cl10      1.0  0.17382284  0.75  0.5297673700000001  1.0000
+  As  As1       1.0  0.82513538  0.25  0.75  1.0000
+  As  As2       1.0  0.17486462  0.75  0.25  1.0000

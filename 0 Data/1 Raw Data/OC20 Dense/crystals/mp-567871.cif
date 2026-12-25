@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Nb10Si6
+_chemical_formula_sum              "Nb10 Si6"
+_cell_length_a       7.61652699
+_cell_length_b       7.616526601099973
+_cell_length_c       5.32353487
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000173248353
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.74921082  0.74921082  0.25  1.0000
+  Nb  Nb2       1.0  0.0  0.25078918  0.25  1.0000
+  Nb  Nb3       1.0  0.74921082  0.0  0.75  1.0000
+  Nb  Nb4       1.0  0.333333  0.666667  0.0  1.0000
+  Nb  Nb5       1.0  0.25078917999999994  0.0  0.25  1.0000
+  Nb  Nb6       1.0  0.666667  0.33333299999999993  0.0  1.0000
+  Nb  Nb7       1.0  0.0  0.74921082  0.75  1.0000
+  Nb  Nb8       1.0  0.333333  0.666667  0.5  1.0000
+  Nb  Nb9       1.0  0.25078917999999994  0.25078918  0.75  1.0000
+  Nb  Nb10      1.0  0.666667  0.33333299999999993  0.5  1.0000
+  Si  Si1       1.0  0.6075142099999999  0.60751421  0.75  1.0000
+  Si  Si2       1.0  0.39248579  0.0  0.75  1.0000
+  Si  Si3       1.0  0.6075142099999999  0.0  0.25  1.0000
+  Si  Si4       1.0  0.0  0.39248578999999995  0.75  1.0000
+  Si  Si5       1.0  0.39248578999999995  0.39248578999999995  0.25  1.0000
+  Si  Si6       1.0  0.0  0.60751421  0.25  1.0000

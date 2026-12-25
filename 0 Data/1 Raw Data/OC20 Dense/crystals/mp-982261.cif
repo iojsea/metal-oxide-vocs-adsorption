@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Pb2Se4
+_chemical_formula_sum              "Pb2 Se4"
+_cell_length_a       6.118317315486244
+_cell_length_b       6.118317315486244
+_cell_length_c       6.118317315486244
+_cell_angle_alpha    115.10710545556789
+_cell_angle_beta     115.10710545556789
+_cell_angle_gamma    98.70670837972709
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Pb  Pb1       1.0  0.250001  0.250001  1.330573609901234e-18  1.0000
+  Pb  Pb2       1.0  0.75  0.75  0.0  1.0000
+  Se  Se1       1.0  0.6309170500000002  0.13091804999999995  0.76183411  1.0000
+  Se  Se2       1.0  0.36908195000000005  0.86908195  0.23816489  1.0000
+  Se  Se3       1.0  0.86908195  0.63091705  0.5  1.0000
+  Se  Se4       1.0  0.13091805000000004  0.36908294999999997  0.5  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ga4BiAs3
+_chemical_formula_sum              "Ga4 Bi1 As3"
+_cell_length_a       4.23957499738518
+_cell_length_b       7.346872502333158
+_cell_length_c       7.346872502333158
+_cell_angle_alpha    70.73618134696525
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.5  0.3609345  0.3609345  1.0000
+  Ga  Ga2       1.0  0.0  0.36709229000000004  0.89436108  1.0000
+  Ga  Ga3       1.0  0.0  0.89436108  0.36709229  1.0000
+  Ga  Ga4       1.0  0.5  0.8761442399999999  0.87614424  1.0000
+  Bi  Bi1       1.0  0.0  0.5012896600000001  0.5012896600000001  1.0000
+  As  As1       1.0  7.233241150959968e-20  0.00047827  0.00047827000000000004  1.0000
+  As  As2       1.0  0.5000000000000001  5.925000000001403e-05  0.4996407100000001  1.0000
+  As  As3       1.0  0.5000000000000001  0.49964071  5.924999999997212e-05  1.0000

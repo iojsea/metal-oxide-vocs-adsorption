@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       CoZn13
+_chemical_formula_sum              "Co1 Zn13"
+_cell_length_a       5.119677792492833
+_cell_length_b       6.697268583691882
+_cell_length_c       6.697268576356279
+_cell_angle_alpha    70.18533706399239
+_cell_angle_beta     80.65110904249558
+_cell_angle_gamma    80.65110912770164
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.5  0.0  0.0  1.0000
+  Zn  Zn1       1.0  0.0  0.0  0.0  1.0000
+  Zn  Zn2       1.0  0.92968927  0.38695556000000003  0.38695556000000003  1.0000
+  Zn  Zn3       1.0  0.07031072999999997  0.61304444  0.6130444400000001  1.0000
+  Zn  Zn4       1.0  0.37241369999999996  0.77860817  0.77860817  1.0000
+  Zn  Zn5       1.0  0.6275863  0.22139183000000007  0.22139182999999996  1.0000
+  Zn  Zn6       1.0  0.31709781  0.62902412  0.21619032  1.0000
+  Zn  Zn7       1.0  0.68290219  0.78380968  0.37097588  1.0000
+  Zn  Zn8       1.0  0.68290219  0.37097588  0.78380968  1.0000
+  Zn  Zn9       1.0  0.31709781  0.21619032  0.62902412  1.0000
+  Zn  Zn10      1.0  0.8010870500000001  0.64464531  0.003229799999999983  1.0000
+  Zn  Zn11      1.0  0.19891294999999998  0.9967702000000002  0.35535469  1.0000
+  Zn  Zn12      1.0  0.19891295000000006  0.3553546899999999  0.9967702000000003  1.0000
+  Zn  Zn13      1.0  0.8010870500000001  0.0032298  0.64464531  1.0000

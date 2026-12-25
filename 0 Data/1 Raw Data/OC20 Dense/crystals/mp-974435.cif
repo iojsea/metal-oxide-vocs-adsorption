@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Re3N
+_chemical_formula_sum              "Re3 N1"
+_cell_length_a       2.8386178202270136
+_cell_length_b       2.8386207192235666
+_cell_length_c       7.20005312
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00140985419462
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Re  Re1       1.0  0.33333451  0.6666684900000001  0.1984666  1.0000
+  Re  Re2       1.0  0.33333451  0.6666684900000001  0.8015323999999999  1.0000
+  Re  Re3       1.0  0.66665244  0.33335055999999996  0.49999999999999994  1.0000
+  N   N1        1.0  0.66668155  0.33331845  0.0  1.0000

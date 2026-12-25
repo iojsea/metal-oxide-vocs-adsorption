@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cs4Co2S4
+_chemical_formula_sum              "Cs4 Co2 S4"
+_cell_length_a       6.217881607897147
+_cell_length_b       7.351230264693959
+_cell_length_c       8.42566017353098
+_cell_angle_alpha    115.86528696060208
+_cell_angle_beta     111.64854050479406
+_cell_angle_gamma    89.99598588373237
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.14776763000000004  0.47888784000000006  0.29549630999999993  1.0000
+  Cs  Cs2       1.0  0.85223237  0.52111216  0.7045036899999999  1.0000
+  Cs  Cs3       1.0  0.35223013  0.18334688  0.7044828  1.0000
+  Cs  Cs4       1.0  0.64776987  0.81665312  0.2955171999999999  1.0000
+  Co  Co1       1.0  0.75001788  0.9999973  0.9999949399999998  1.0000
+  Co  Co2       1.0  0.24998212  2.699999999999958e-06  5.0599999999897795e-06  1.0000
+  S   S1        1.0  0.41103801  0.7495897499999999  0.8220337399999998  1.0000
+  S   S2        1.0  0.58896199  0.25041025  0.17796626  1.0000
+  S   S3        1.0  0.9110020900000001  0.0724213  0.8220025899999999  1.0000
+  S   S4        1.0  0.08899791  0.9275787  0.17799741  1.0000

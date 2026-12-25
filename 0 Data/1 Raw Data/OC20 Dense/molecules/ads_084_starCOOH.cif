@@ -1,0 +1,15 @@
+data_image0
+_chemical_formula_structural       O2CH
+_chemical_formula_sum              "O2 C1 H1"
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_Cartn_x
+  _atom_site_Cartn_y
+  _atom_site_Cartn_z
+  _atom_site_occupancy
+  O   O1        1.0  -1.1685  0.1825  0.0  1.0000
+  O   O2        1.0  1.1146  0.2103  0.0  1.0000
+  C   C1        1.0  0.0538  -0.3927  0.0  1.0000
+  H   H1        1.0  -1.1142  1.162  0.0  1.0000

@@ -1,0 +1,43 @@
+#======================================================================
+
+# CRYSTAL DATA
+
+#----------------------------------------------------------------------
+
+data_VESTA_phase_1
+
+
+_chemical_name_common                  ''
+_cell_length_a                         5.16875
+_cell_length_b                         5.16875
+_cell_length_c                         5.16875
+_cell_angle_alpha                      90
+_cell_angle_beta                       90
+_cell_angle_gamma                      90
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   C1         1.0     0.731023      0.468755      0.499961     Biso  1.000000 C
+   C2         1.0     0.483981      0.624324      0.499961     Biso  1.000000 C
+   O1         1.0     0.492938      0.857862      0.499961     Biso  1.000000 O
+   C3         1.0     0.225736      0.488140      0.499961     Biso  1.000000 C
+   O2         1.0     0.264895      0.219739      0.499961     Biso  1.000000 O
+   H1         1.0     0.900000      0.602230      0.499961     Biso  1.000000 H
+   H2         1.0     0.737640      0.344740      0.675865     Biso  1.000000 H
+   H3         1.0     0.737640      0.344624      0.324135     Biso  1.000000 H
+   H4         1.0     0.115033      0.544421      0.675865     Biso  1.000000 H
+   H5         1.0     0.114917      0.544479      0.324135     Biso  1.000000 H
+   H6         1.0     0.100000      0.142138      0.499961     Biso  1.000000 H

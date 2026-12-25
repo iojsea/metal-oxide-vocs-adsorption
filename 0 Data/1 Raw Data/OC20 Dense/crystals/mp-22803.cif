@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       S8Cr4Cu2
+_chemical_formula_sum              "S8 Cr4 Cu2"
+_cell_length_a       6.872583696678921
+_cell_length_b       6.872583696064426
+_cell_length_c       6.87258369
+_cell_angle_alpha    59.99999998105695
+_cell_angle_beta     59.99999998401469
+_cell_angle_gamma    60.00000001417493
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.7421223800000001  0.74212238  0.74212238  1.0000
+  S   S2        1.0  0.25787762  0.25787762  0.72636714  1.0000
+  S   S3        1.0  0.2578776199999999  0.72636714  0.25787762  1.0000
+  S   S4        1.0  0.7263671400000001  0.25787762  0.2578776200000001  1.0000
+  S   S5        1.0  0.7421223800000001  0.27363286  0.74212238  1.0000
+  S   S6        1.0  0.27363286  0.74212238  0.74212238  1.0000
+  S   S7        1.0  0.25787762  0.25787762  0.2578776199999999  1.0000
+  S   S8        1.0  0.7421223800000001  0.74212238  0.27363286000000003  1.0000
+  Cr  Cr1       1.0  0.5  0.5  0.49999999999999994  1.0000
+  Cr  Cr2       1.0  0.5  0.5  0.0  1.0000
+  Cr  Cr3       1.0  0.5  0.0  0.49999999999999994  1.0000
+  Cr  Cr4       1.0  0.0  0.5  0.49999999999999994  1.0000
+  Cu  Cu1       1.0  0.8750000000000001  0.875  0.875  1.0000
+  Cu  Cu2       1.0  0.125  0.125  0.12499999999999999  1.0000

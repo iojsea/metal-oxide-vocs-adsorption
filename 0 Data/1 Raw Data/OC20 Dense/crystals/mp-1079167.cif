@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Hf3Ge3Rh3
+_chemical_formula_sum              "Hf3 Ge3 Rh3"
+_cell_length_a       3.92997857
+_cell_length_b       6.6741472542248115
+_cell_length_c       6.674221806761412
+_cell_angle_alpha    119.99961925783272
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.5  0.57819365  0.0  1.0000
+  Hf  Hf2       1.0  0.5  0.42180522  0.42181160000000006  1.0000
+  Hf  Hf3       1.0  0.5  0.9999936200000001  0.5781884  1.0000
+  Ge  Ge1       1.0  0.0  0.33332945999999997  0.6666711899999999  1.0000
+  Ge  Ge2       1.0  0.0  0.6666582799999999  0.3333288099999999  1.0000
+  Ge  Ge3       1.0  0.5  0.99999055  0.0  1.0000
+  Rh  Rh1       1.0  0.0  0.24860515000000002  0.0  1.0000
+  Rh  Rh2       1.0  0.0  0.7513370199999999  0.7513499599999999  1.0000
+  Rh  Rh3       1.0  0.0  0.9999870599999999  0.24865003999999988  1.0000

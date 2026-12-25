@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       V2FeSe4
+_chemical_formula_sum              "V2 Fe1 Se4"
+_cell_length_a       3.39264244
+_cell_length_b       6.219703315465116
+_cell_length_c       6.822135120348242
+_cell_angle_alpha    116.4319960759581
+_cell_angle_beta     75.60237836382537
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.00048495000000003567  0.0027408499999999757  0.9990301  1.0000
+  V   V2        1.0  0.7498019200000001  0.31452537  0.50039616  1.0000
+  Fe  Fe1       1.0  0.25174247  0.67964468  0.49651506999999995  1.0000
+  Se  Se1       1.0  0.11004114999999998  0.5461187  0.7799177  1.0000
+  Se  Se2       1.0  0.8892207100000001  0.45615347000000006  0.22155858  1.0000
+  Se  Se3       1.0  0.36058899  0.97881366  0.27882201  1.0000
+  Se  Se4       1.0  0.63811981  0.02200326000000003  0.72376039  1.0000

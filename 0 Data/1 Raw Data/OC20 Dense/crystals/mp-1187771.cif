@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Y2CuPt
+_chemical_formula_sum              "Y2 Cu1 Pt1"
+_cell_length_a       4.978589604529263
+_cell_length_b       4.978336387996181
+_cell_length_c       4.9784097298146115
+_cell_angle_alpha    60.00291056803494
+_cell_angle_beta     59.99792045857295
+_cell_angle_gamma    59.99788913415534
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  1.5200000000029865e-06  3.21999999987898e-06  0.99999674  1.0000
+  Y   Y2        1.0  0.49999869000000013  0.4999966800000001  0.5000031399999999  1.0000
+  Cu  Cu1       1.0  0.25000095000000006  0.2500007799999999  0.2500008899999999  1.0000
+  Pt  Pt1       1.0  0.7499988399999998  0.7499993199999999  0.7499992300000001  1.0000

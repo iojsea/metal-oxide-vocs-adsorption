@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Hf2CoTc
+_chemical_formula_sum              "Hf2 Co1 Tc1"
+_cell_length_a       4.553131918205559
+_cell_length_b       4.553133558693365
+_cell_length_c       4.553132285901126
+_cell_angle_alpha    59.999982533110504
+_cell_angle_beta     59.99998191662953
+_cell_angle_gamma    60.000013357031264
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  1.3999999990191081e-07  4.999999984810574e-08  0.99999995  1.0000
+  Hf  Hf2       1.0  0.50000055  0.5000008499999999  0.50000083  1.0000
+  Co  Co1       1.0  0.2500001  0.24999982999999995  0.25000008000000007  1.0000
+  Tc  Tc1       1.0  0.7500002200000002  0.7500002700000001  0.7500001399999999  1.0000

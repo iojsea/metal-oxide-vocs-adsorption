@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Y2Ge4Pt4
+_chemical_formula_sum              "Y2 Ge4 Pt4"
+_cell_length_a       4.348860722384639
+_cell_length_b       4.3326374
+_cell_length_c       10.234606513541666
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.08246620708424
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.74888068  0.74375291  0.24972026000000003  1.0000
+  Y   Y2        1.0  0.25111932  0.24375290999999996  0.75027974  1.0000
+  Ge  Ge1       1.0  0.75528373  0.76797682  0.8652961100000002  1.0000
+  Ge  Ge2       1.0  0.24471627  0.26797682  0.13470389000000002  1.0000
+  Ge  Ge3       1.0  0.25082335  0.72377774  0.50056355  1.0000
+  Ge  Ge4       1.0  0.74917665  0.22377774000000003  0.4994364500000001  1.0000
+  Pt  Pt1       1.0  0.75194633  0.72309065  0.6274389300000001  1.0000
+  Pt  Pt2       1.0  0.24805367000000003  0.22309065  0.37256107  1.0000
+  Pt  Pt3       1.0  0.2557714  0.76940188  5.1810000000000176e-05  1.0000
+  Pt  Pt4       1.0  0.7442286  0.26940188  0.9999481900000001  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ag3Bi3Te6
+_chemical_formula_sum              "Ag3 Bi3 Te6"
+_cell_length_a       4.497824300615307
+_cell_length_b       4.497933588938955
+_cell_length_c       21.207092881138287
+_cell_angle_alpha    90.00000000922957
+_cell_angle_beta     89.99898259220842
+_cell_angle_gamma    120.00079444031452
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ag  Ag1       1.0  0.0  0.0  0.0  1.0000
+  Ag  Ag2       1.0  0.66671182  0.33335591000000003  0.33057863000000004  1.0000
+  Ag  Ag3       1.0  0.33328817999999993  0.6666440899999999  0.6694213700000001  1.0000
+  Bi  Bi1       1.0  0.0  0.0  0.5  1.0000
+  Bi  Bi2       1.0  0.66665424  0.33332712  0.8351928600000001  1.0000
+  Bi  Bi3       1.0  0.33334576000000005  0.6666728800000001  0.16480714000000002  1.0000
+  Te  Te1       1.0  0.00010728  5.3639999999999995e-05  0.7458369000000001  1.0000
+  Te  Te2       1.0  0.99989272  0.99994636  0.25416310000000003  1.0000
+  Te  Te3       1.0  0.6666274300000001  0.33331372000000004  0.07562533  1.0000
+  Te  Te4       1.0  0.33337257000000003  0.6666862800000001  0.9243746700000001  1.0000
+  Te  Te5       1.0  0.66664433  0.33332216  0.5903187000000001  1.0000
+  Te  Te6       1.0  0.33335567  0.66667784  0.4096813000000001  1.0000

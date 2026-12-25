@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Cu2SnSe4
+_chemical_formula_sum              "Cu2 Sn1 Se4"
+_cell_length_a       5.706657038877317
+_cell_length_b       5.706657197637714
+_cell_length_c       6.76041772097847
+_cell_angle_alpha    114.96495962042201
+_cell_angle_beta     114.96495497583382
+_cell_angle_gamma    90.00000169202553
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.25  0.75  0.5000000000000001  1.0000
+  Cu  Cu2       1.0  0.75  0.25  0.5000000000000001  1.0000
+  Sn  Sn1       1.0  0.5  0.5  6.677409818443489e-17  1.0000
+  Se  Se1       1.0  0.65082661  0.6508266099999999  0.7435772800000001  1.0000
+  Se  Se2       1.0  0.34917339  0.9072493199999998  0.25642271999999994  1.0000
+  Se  Se3       1.0  0.90724932  0.34917339  0.25642272000000005  1.0000
+  Se  Se4       1.0  0.09275068  0.09275068  0.7435772800000001  1.0000

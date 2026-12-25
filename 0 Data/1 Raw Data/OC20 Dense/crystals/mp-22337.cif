@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Ga6Hf10
+_chemical_formula_sum              "Ga6 Hf10"
+_cell_length_a       8.04800905
+_cell_length_b       8.048009054936072
+_cell_length_c       5.72849435
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000002081428
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.60716599  0.0  0.25  1.0000
+  Ga  Ga2       1.0  0.60716599  0.60716599  0.7500000000000001  1.0000
+  Ga  Ga3       1.0  0.0  0.39283400999999996  0.7500000000000001  1.0000
+  Ga  Ga4       1.0  0.0  0.60716599  0.25  1.0000
+  Ga  Ga5       1.0  0.39283401000000007  0.39283400999999996  0.25  1.0000
+  Ga  Ga6       1.0  0.39283401000000007  0.0  0.7500000000000001  1.0000
+  Hf  Hf1       1.0  0.33333333  0.66666667  0.0  1.0000
+  Hf  Hf2       1.0  0.66666667  0.33333333  0.5  1.0000
+  Hf  Hf3       1.0  0.66666667  0.33333333  0.0  1.0000
+  Hf  Hf4       1.0  0.33333333  0.66666667  0.5  1.0000
+  Hf  Hf5       1.0  0.24169496000000001  0.0  0.25  1.0000
+  Hf  Hf6       1.0  0.24169496  0.24169495999999996  0.7500000000000001  1.0000
+  Hf  Hf7       1.0  0.0  0.75830504  0.7500000000000001  1.0000
+  Hf  Hf8       1.0  0.0  0.24169495999999996  0.25  1.0000
+  Hf  Hf9       1.0  0.75830504  0.75830504  0.25  1.0000
+  Hf  Hf10      1.0  0.75830504  0.0  0.7500000000000001  1.0000

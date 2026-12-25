@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       BiPd6Se
+_chemical_formula_sum              "Bi1 Pd6 Se1"
+_cell_length_a       4.631337921133634
+_cell_length_b       4.631337921133634
+_cell_length_c       7.988230689045493
+_cell_angle_alpha    73.14892337973535
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Bi  Bi1       1.0  0.0  0.0  0.0  1.0000
+  Pd  Pd1       1.0  0.61499564  0.22999128999999993  0.15501306999999998  1.0000
+  Pd  Pd2       1.0  0.13253081999999985  0.2650616299999997  0.6024075499999999  1.0000
+  Pd  Pd3       1.0  0.8674691799999997  0.7349383699999998  0.39759244999999993  1.0000
+  Pd  Pd4       1.0  0.38500435999999993  0.7700087099999998  0.8449869299999999  1.0000
+  Pd  Pd5       1.0  0.25641017999999993  0.51282035  0.23076946999999998  1.0000
+  Pd  Pd6       1.0  0.74358982  0.4871796500000001  0.7692305299999999  1.0000
+  Se  Se1       1.0  0.49999999999999994  0.9999999999999999  0.49999999999999994  1.0000

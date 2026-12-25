@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Cr2SbAs
+_chemical_formula_sum              "Cr2 Sb1 As1"
+_cell_length_a       3.714367050266281
+_cell_length_b       3.714367050266281
+_cell_length_c       5.72102583
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.98628606779857
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.99998542  1.4579999999985232e-05  0.51609986  1.0000
+  Cr  Cr2       1.0  0.99998542  1.4579999999985232e-05  0.98390014  1.0000
+  Sb  Sb1       1.0  0.33337591  0.66662409  0.25  1.0000
+  As  As1       1.0  0.66665324  0.33334675999999996  0.7499999999999999  1.0000

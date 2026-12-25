@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Se6Hf2
+_chemical_formula_sum              "Se6 Hf2"
+_cell_length_a       3.77165213
+_cell_length_b       5.480357534263025
+_cell_length_c       10.258379168178006
+_cell_angle_alpha    83.81959583208916
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Se  Se1       1.0  0.24999999999999997  0.09242771  0.19462114  1.0000
+  Se  Se2       1.0  0.75  0.9075722899999998  0.80537886  1.0000
+  Se  Se3       1.0  0.75  0.75989748  0.45056962  1.0000
+  Se  Se4       1.0  0.24999999999999997  0.24010252000000004  0.5494303799999999  1.0000
+  Se  Se5       1.0  0.75  0.46904015999999993  0.80524405  1.0000
+  Se  Se6       1.0  0.24999999999999997  0.53095984  0.19475595  1.0000
+  Hf  Hf1       1.0  0.24999999999999997  0.7205895499999999  0.6460319800000001  1.0000
+  Hf  Hf2       1.0  0.75  0.27941045  0.35396802  1.0000

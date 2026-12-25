@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Ti2MnRh
+_chemical_formula_sum              "Ti2 Mn1 Rh1"
+_cell_length_a       4.314567199993183
+_cell_length_b       4.314564993820325
+_cell_length_c       4.314562787648816
+_cell_angle_alpha    60.00001452929192
+_cell_angle_beta     59.99992193208554
+_cell_angle_gamma    59.99997614593802
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.9999999699999998  4.999999998997006e-08  0.99999978  1.0000
+  Ti  Ti2       1.0  0.49999989  0.4999995799999999  0.50000024  1.0000
+  Mn  Mn1       1.0  0.24999900000000005  0.24999909999999997  0.24999920999999994  1.0000
+  Rh  Rh1       1.0  0.74999914  0.74999928  0.7499987699999999  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ti3VS6
+_chemical_formula_sum              "Ti3 V1 S6"
+_cell_length_a       5.915712778303356
+_cell_length_b       5.914983419105853
+_cell_length_c       6.7311077183215495
+_cell_angle_alpha    63.92496858511596
+_cell_angle_beta     90.00416794972962
+_cell_angle_gamma    120.00240996717935
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.33333300000000005  0.6666670000000001  0.0  1.0000
+  Ti  Ti2       1.0  0.6654904200000001  0.33096748  0.003571519999999999  1.0000
+  Ti  Ti3       1.0  0.001176580000000082  0.0023655200000001634  0.9964284799999998  1.0000
+  V   V1        1.0  0.8333330000000002  0.6666670000000001  0.5  1.0000
+  S   S1        1.0  0.9160648400000001  0.4977605100000001  0.25460711999999996  1.0000
+  S   S2        1.0  0.5816546300000001  0.82924748  0.25460031  1.0000
+  S   S3        1.0  0.24762478000000004  0.16370010000000004  0.25461697  1.0000
+  S   S4        1.0  0.41904122  0.1696339  0.74538303  1.0000
+  S   S5        1.0  0.08501237000000002  0.50408552  0.74539969  1.0000
+  S   S6        1.0  0.7506021600000001  0.8355724900000001  0.74539288  1.0000

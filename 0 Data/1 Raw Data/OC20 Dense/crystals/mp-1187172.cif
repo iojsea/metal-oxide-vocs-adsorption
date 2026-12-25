@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sr4H4N4
+_chemical_formula_sum              "Sr4 H4 N4"
+_cell_length_a       7.64942592
+_cell_length_b       3.98461056
+_cell_length_c       5.78027435
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.35052389000000006  0.750001  0.18085082000000002  1.0000
+  Sr  Sr2       1.0  0.85052389  0.750001  0.31914918  1.0000
+  Sr  Sr3       1.0  0.14947711  0.250001  0.6808498200000002  1.0000
+  Sr  Sr4       1.0  0.64947611  0.250001  0.81914918  1.0000
+  H   H1        1.0  0.022377750000000002  0.250001  0.10251223  1.0000
+  H   H2        1.0  0.5223777500000001  0.250001  0.39748677  1.0000
+  H   H3        1.0  0.47762225  0.750001  0.60251223  1.0000
+  H   H4        1.0  0.9776222500000001  0.750001  0.89748677  1.0000
+  N   N1        1.0  0.11191035000000002  0.250001  0.23985589  1.0000
+  N   N2        1.0  0.61190935  0.250001  0.26014611  1.0000
+  N   N3        1.0  0.38808965000000006  0.750001  0.7398548900000002  1.0000
+  N   N4        1.0  0.88809065  0.750001  0.7601451100000001  1.0000

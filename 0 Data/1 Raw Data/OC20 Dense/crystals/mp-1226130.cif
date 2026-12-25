@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Cr5NiS8
+_chemical_formula_sum              "Cr5 Ni1 S8"
+_cell_length_a       3.36308651
+_cell_length_b       5.85326305991822
+_cell_length_c       10.655155151349744
+_cell_angle_alpha    88.88867656019669
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.5  0.4852375299999999  0.24267473999999994  1.0000
+  Cr  Cr2       1.0  0.0  0.98532842  0.7312174399999999  1.0000
+  Cr  Cr3       1.0  0.0  0.01467158  0.26878255999999995  1.0000
+  Cr  Cr4       1.0  0.5  0.51476247  0.7573252599999999  1.0000
+  Cr  Cr5       1.0  0.0  0.0  0.0  1.0000
+  Ni  Ni1       1.0  0.5  0.5  0.4999999999999999  1.0000
+  S   S1        1.0  0.0  0.32397646  0.12442442999999997  1.0000
+  S   S2        1.0  0.5  0.8248366  0.6196165099999998  1.0000
+  S   S3        1.0  0.5  0.1751634  0.38038348999999994  1.0000
+  S   S4        1.0  0.0  0.67602354  0.8755755699999999  1.0000
+  S   S5        1.0  0.5  0.84490975  0.13143196  1.0000
+  S   S6        1.0  0.0  0.34508898  0.6330655099999999  1.0000
+  S   S7        1.0  0.0  0.65491102  0.36693448999999995  1.0000
+  S   S8        1.0  0.5  0.15509025  0.8685680399999999  1.0000

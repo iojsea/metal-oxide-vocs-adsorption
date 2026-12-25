@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Mn6As4
+_chemical_formula_sum              "Mn6 As4"
+_cell_length_a       3.3797891903850137
+_cell_length_b       6.485519616976505
+_cell_length_c       6.558889537615925
+_cell_angle_alpha    80.88659141006723
+_cell_angle_beta     75.07418874606147
+_cell_angle_gamma    74.90521566005627
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.6942544500000001  0.9351192699999997  0.6762971399999999  1.0000
+  Mn  Mn2       1.0  0.30574555  0.06488073  0.32370286  1.0000
+  Mn  Mn3       1.0  0.6068371700000001  0.69543755  0.09081216  1.0000
+  Mn  Mn4       1.0  0.39316283  0.30456245  0.9091878400000001  1.0000
+  Mn  Mn5       1.0  0.5  0.4999999999999999  0.5  1.0000
+  Mn  Mn6       1.0  0.0  0.0  0.0  1.0000
+  As  As1       1.0  0.9392794299999999  0.7753791799999998  0.3460264900000001  1.0000
+  As  As2       1.0  0.060720570000000015  0.22462081999999997  0.65397351  1.0000
+  As  As3       1.0  0.75032086  0.3203435  0.17921015  1.0000
+  As  As4       1.0  0.24967914000000005  0.6796565  0.8207898500000002  1.0000

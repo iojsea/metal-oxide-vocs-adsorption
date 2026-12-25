@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Rb2Ag6S4
+_chemical_formula_sum              "Rb2 Ag6 S4"
+_cell_length_a       4.4176827
+_cell_length_b       8.53908270141472
+_cell_length_c       9.12710890771239
+_cell_angle_alpha    113.84774750379133
+_cell_angle_beta     90.0
+_cell_angle_gamma    104.9914150945849
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rb  Rb1       1.0  0.13453582  0.26907165  0.04451302999999999  1.0000
+  Rb  Rb2       1.0  0.86546418  0.73092835  0.9554869699999999  1.0000
+  Ag  Ag1       1.0  0.59838604  0.19677208  0.6536277299999999  1.0000
+  Ag  Ag2       1.0  0.40161396000000005  0.8032279200000001  0.34637227  1.0000
+  Ag  Ag3       1.0  0.68737515  0.37475029  0.4167994199999999  1.0000
+  Ag  Ag4       1.0  0.31262485  0.62524971  0.5832005799999999  1.0000
+  Ag  Ag5       1.0  0.05728868  0.11457737  0.39978544999999993  1.0000
+  Ag  Ag6       1.0  0.94271132  0.88542263  0.60021455  1.0000
+  S   S1        1.0  0.19683305  0.3936661  0.6969747199999999  1.0000
+  S   S2        1.0  0.80316695  0.6063339  0.30302528  1.0000
+  S   S3        1.0  0.51745131  0.03490262  0.22528668  1.0000
+  S   S4        1.0  0.48254869  0.96509738  0.7747133199999999  1.0000

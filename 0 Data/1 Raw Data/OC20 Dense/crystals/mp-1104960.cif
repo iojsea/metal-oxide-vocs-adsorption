@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Sc3Cu4Si4
+_chemical_formula_sum              "Sc3 Cu4 Si4"
+_cell_length_a       4.00719051
+_cell_length_b       6.49094378
+_cell_length_c       7.618576849744705
+_cell_angle_alpha    115.21363170387369
+_cell_angle_beta     105.24743840192848
+_cell_angle_gamma    90.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  2.508473029955346e-25  0.5  5.0169470740194855e-25  1.0000
+  Sc  Sc2       1.0  0.87482839  0.87482839  0.74965678  1.0000
+  Sc  Sc3       1.0  0.12517161  0.12517161  0.25034322  1.0000
+  Cu  Cu1       1.0  0.6712626  0.47760667000000007  0.3425251999999999  1.0000
+  Cu  Cu2       1.0  0.6712626  0.86491853  0.3425251999999999  1.0000
+  Cu  Cu3       1.0  0.3287374  0.13508147000000004  0.6574748  1.0000
+  Cu  Cu4       1.0  0.3287374  0.52239333  0.6574748  1.0000
+  Si  Si1       1.0  0.78272093  0.28272093  0.56544185  1.0000
+  Si  Si2       1.0  0.21727906999999994  0.71727907  0.4345581499999999  1.0000
+  Si  Si3       1.0  0.5  0.8127559  0.0  1.0000
+  Si  Si4       1.0  0.5  0.1872441  0.0  1.0000

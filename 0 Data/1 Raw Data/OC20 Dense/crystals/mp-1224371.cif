@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ge2As2Au2
+_chemical_formula_sum              "Ge2 As2 Au2"
+_cell_length_a       4.985258029848339
+_cell_length_b       4.985258029848339
+_cell_length_c       6.470210172892882
+_cell_angle_alpha    68.7641717907303
+_cell_angle_beta     68.7641717907303
+_cell_angle_gamma    79.98644259056071
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.9337824599999999  0.19297447999999992  0.33006179  1.0000
+  Ge  Ge2       1.0  0.30702552000000005  0.56621754  0.16993820999999992  1.0000
+  As  As1       1.0  0.06398838000000001  0.8082004  0.6638618299999999  1.0000
+  As  As2       1.0  0.6917996  0.43601162  0.83613817  1.0000
+  Au  Au1       1.0  0.5032592200000001  0.49985517  0.4970638099999999  1.0000
+  Au  Au2       1.0  0.00014482999999998803  0.99674078  0.0029361899999999215  1.0000

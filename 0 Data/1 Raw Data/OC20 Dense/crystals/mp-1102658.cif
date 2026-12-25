@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Nb4Si4Ni4
+_chemical_formula_sum              "Nb4 Si4 Ni4"
+_cell_length_a       3.72366213
+_cell_length_b       6.29160553
+_cell_length_c       7.13690276
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.75  0.48107278  0.32357238000000005  1.0000
+  Nb  Nb2       1.0  0.75  0.9810727800000001  0.17642762000000003  1.0000
+  Nb  Nb3       1.0  0.25  0.51892722  0.6764276200000001  1.0000
+  Nb  Nb4       1.0  0.25  0.018927220000000005  0.82357238  1.0000
+  Si  Si1       1.0  0.75  0.71939567  0.88296182  1.0000
+  Si  Si2       1.0  0.75  0.21939567  0.6170381800000001  1.0000
+  Si  Si3       1.0  0.25  0.28060433000000007  0.11703818000000002  1.0000
+  Si  Si4       1.0  0.25  0.7806043300000001  0.38296182000000006  1.0000
+  Ni  Ni1       1.0  0.75  0.34538360000000007  0.9325774400000001  1.0000
+  Ni  Ni2       1.0  0.75  0.8453836000000001  0.56742256  1.0000
+  Ni  Ni3       1.0  0.25  0.6546164  0.06742256000000002  1.0000
+  Ni  Ni4       1.0  0.25  0.15461640000000001  0.43257744000000004  1.0000

@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Tl4Pt2
+_chemical_formula_sum              "Tl4 Pt2"
+_cell_length_a       5.747549799598462
+_cell_length_b       5.800008058431233
+_cell_length_c       5.800008479232921
+_cell_angle_alpha    75.78872349786319
+_cell_angle_beta     60.298743840646715
+_cell_angle_gamma    60.29874723425493
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Tl  Tl1       1.0  0.66073427  0.17853145  0.49999999999999994  1.0000
+  Tl  Tl2       1.0  0.8392657299999999  0.5  0.8214685500000001  1.0000
+  Tl  Tl3       1.0  0.33926573  0.82146855  0.49999999999999994  1.0000
+  Tl  Tl4       1.0  0.16073427  0.5  0.17853144999999998  1.0000
+  Pt  Pt1       1.0  0.25  0.0  1.9088958420284293e-17  1.0000
+  Pt  Pt2       1.0  0.7499999999999999  0.0  7.635583368113717e-17  1.0000

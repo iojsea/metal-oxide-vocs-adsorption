@@ -1,0 +1,43 @@
+data_image0
+_chemical_formula_structural       Zr6Sn6Ir6
+_chemical_formula_sum              "Zr6 Sn6 Ir6"
+_cell_length_a       7.43756258
+_cell_length_b       7.4375626053372805
+_cell_length_c       7.42635305
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.9999999762616
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.40587567999999996  0.020408229999999996  0.25  1.0000
+  Zr  Zr2       1.0  0.5941243199999999  0.6145325499999998  0.75  1.0000
+  Zr  Zr3       1.0  0.6145325499999998  0.59412432  0.25  1.0000
+  Zr  Zr4       1.0  0.9795917699999999  0.38546745  0.25  1.0000
+  Zr  Zr5       1.0  0.020408229999999958  0.40587567999999996  0.75  1.0000
+  Zr  Zr6       1.0  0.38546744999999993  0.97959177  0.75  1.0000
+  Sn  Sn1       1.0  0.2704725599999999  0.27047256  0.5  1.0000
+  Sn  Sn2       1.0  0.2704725599999999  0.27047256  0.0  1.0000
+  Sn  Sn3       1.0  0.72952744  0.0  0.0  1.0000
+  Sn  Sn4       1.0  0.9999999999999999  0.7295274399999999  0.5  1.0000
+  Sn  Sn5       1.0  0.72952744  0.0  0.5  1.0000
+  Sn  Sn6       1.0  0.9999999999999999  0.7295274399999999  0.0  1.0000
+  Ir  Ir1       1.0  0.6666669999999999  0.33333299999999993  0.5374753  1.0000
+  Ir  Ir2       1.0  0.6666669999999999  0.33333299999999993  0.9625247  1.0000
+  Ir  Ir3       1.0  0.333333  0.666667  0.0374753  1.0000
+  Ir  Ir4       1.0  0.333333  0.666667  0.4625247  1.0000
+  Ir  Ir5       1.0  0.0  0.0  0.75  1.0000
+  Ir  Ir6       1.0  0.0  0.0  0.25  1.0000

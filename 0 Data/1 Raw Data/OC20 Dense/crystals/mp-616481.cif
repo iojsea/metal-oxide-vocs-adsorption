@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Nb4Fe4Te8
+_chemical_formula_sum              "Nb4 Fe4 Te8"
+_cell_length_a       6.30045256
+_cell_length_b       7.49685417
+_cell_length_c       8.09056187
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.5  0.5  0.70378928  1.0000
+  Nb  Nb2       1.0  0.0  0.5  0.20378928  1.0000
+  Nb  Nb3       1.0  0.0  0.5  0.79621072  1.0000
+  Nb  Nb4       1.0  0.5  0.5  0.2962107199999999  1.0000
+  Fe  Fe1       1.0  0.14219785  0.61105642  0.5  1.0000
+  Fe  Fe2       1.0  0.6421978499999998  0.38894358  0.0  1.0000
+  Fe  Fe3       1.0  0.85780215  0.38894358  0.5  1.0000
+  Fe  Fe4       1.0  0.35780215  0.61105642  0.0  1.0000
+  Te  Te1       1.0  0.75  0.18679443  0.25  1.0000
+  Te  Te2       1.0  0.24682414  0.27686834  0.0  1.0000
+  Te  Te3       1.0  0.7531758599999999  0.72313166  0.0  1.0000
+  Te  Te4       1.0  0.25  0.81320557  0.25  1.0000
+  Te  Te5       1.0  0.74682414  0.72313166  0.5  1.0000
+  Te  Te6       1.0  0.25317586  0.27686834  0.5  1.0000
+  Te  Te7       1.0  0.25  0.81320557  0.7499999999999999  1.0000
+  Te  Te8       1.0  0.75  0.18679443  0.7499999999999999  1.0000

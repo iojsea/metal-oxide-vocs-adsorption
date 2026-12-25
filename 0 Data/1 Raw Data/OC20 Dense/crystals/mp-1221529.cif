@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Mn2Zn2S8
+_chemical_formula_sum              "Mn2 Zn2 S8"
+_cell_length_a       5.74898805
+_cell_length_b       5.7388985469917415
+_cell_length_c       5.765154079172251
+_cell_angle_alpha    90.43291261006482
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.5  0.0  0.49999999999999994  1.0000
+  Mn  Mn2       1.0  0.0  0.5  0.5  1.0000
+  Zn  Zn1       1.0  0.5  0.5  0.0  1.0000
+  Zn  Zn2       1.0  0.0  0.0  0.0  1.0000
+  S   S1        1.0  0.9041065599999999  0.40481426  0.12681543  1.0000
+  S   S2        1.0  0.40410655999999995  0.09518574  0.8731845700000002  1.0000
+  S   S3        1.0  0.12349707999999998  0.8752229800000001  0.41231477999999994  1.0000
+  S   S4        1.0  0.62349708  0.62477702  0.58768522  1.0000
+  S   S5        1.0  0.09589344  0.59518574  0.87318457  1.0000
+  S   S6        1.0  0.59589344  0.90481426  0.12681543  1.0000
+  S   S7        1.0  0.8765029199999999  0.12477702000000002  0.58768522  1.0000
+  S   S8        1.0  0.37650292  0.37522298  0.41231478000000005  1.0000

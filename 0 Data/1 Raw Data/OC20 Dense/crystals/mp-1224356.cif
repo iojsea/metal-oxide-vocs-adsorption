@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ge5Te4Se
+_chemical_formula_sum              "Ge5 Te4 Se1"
+_cell_length_a       4.226411695536509
+_cell_length_b       15.479896041397991
+_cell_length_c       4.226411695536509
+_cell_angle_alpha    82.153886032329
+_cell_angle_beta     90.0
+_cell_angle_gamma    82.153886032329
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.20000352000000002  0.5999929700000001  0.20000352000000002  1.0000
+  Ge  Ge2       1.0  0.5999964800000004  0.80000703  0.5999964800000003  1.0000
+  Ge  Ge3       1.0  0.9988453800000002  0.00230924  0.9988453800000001  1.0000
+  Ge  Ge4       1.0  0.4000000000000001  0.2  0.4  1.0000
+  Ge  Ge5       1.0  0.8011546200000003  0.39769076  0.8011546200000002  1.0000
+  Te  Te1       1.0  0.30016104  0.39967792  0.30016104  1.0000
+  Te  Te2       1.0  0.7001461300000001  0.5997077400000002  0.7001461300000001  1.0000
+  Te  Te3       1.0  0.09985387  0.80029226  0.09985387  1.0000
+  Te  Te4       1.0  0.49983896  0.00032208  0.49983896  1.0000
+  Se  Se1       1.0  0.9000000000000002  0.2  0.9000000000000001  1.0000

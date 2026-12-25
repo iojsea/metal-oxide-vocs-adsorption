@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       CoTeSe
+_chemical_formula_sum              "Co1 Te1 Se1"
+_cell_length_a       3.665031446442175
+_cell_length_b       3.6650305960768206
+_cell_length_c       5.464994404259332
+_cell_angle_alpha    89.88884271613966
+_cell_angle_beta     89.88884269494899
+_cell_angle_gamma    59.90554529311237
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  8.018000000000001e-05  8.018e-05  0.01817828  1.0000
+  Te  Te1       1.0  0.33347864  0.33347864  0.75192343  1.0000
+  Se  Se1       1.0  0.6664411900000001  0.66644119  0.22989829  1.0000

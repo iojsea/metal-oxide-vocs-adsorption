@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Y2CrN3
+_chemical_formula_sum              "Y2 Cr1 N3"
+_cell_length_a       6.734282616727256
+_cell_length_b       3.3808071649514426
+_cell_length_c       12.504137380113354
+_cell_angle_alpha    89.99999872421145
+_cell_angle_beta     21.814142111143834
+_cell_angle_gamma    75.46243953152576
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.0  0.64972879  1.0000
+  Y   Y2        1.0  0.9999999999999999  6.785016453802489e-17  0.35027121000000006  1.0000
+  Cr  Cr1       1.0  0.0  0.0  0.0  1.0000
+  N   N1        1.0  1.6486410758197863e-17  0.49999999999999994  0.5  1.0000
+  N   N2        1.0  0.9999999999999994  0.0  0.8389035100000002  1.0000
+  N   N3        1.0  0.9999999999999999  5.0887623403518666e-17  0.16109649000000006  1.0000

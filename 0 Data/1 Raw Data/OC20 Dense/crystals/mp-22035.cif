@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       S6K2Fe4
+_chemical_formula_sum              "S6 K2 Fe4"
+_cell_length_a       5.2106337
+_cell_length_b       7.233954883363732
+_cell_length_c       7.2339548846455
+_cell_angle_alpha    103.88304067348236
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.7500000000000001  0.17282755  0.38456827999999993  1.0000
+  S   S2        1.0  0.25  0.82717245  0.61543172  1.0000
+  S   S3        1.0  0.25  0.38456828  0.17282755  1.0000
+  S   S4        1.0  0.7500000000000001  0.10782717  0.89217283  1.0000
+  S   S5        1.0  0.25  0.89217283  0.10782717000000001  1.0000
+  S   S6        1.0  0.7500000000000001  0.61543172  0.8271724499999998  1.0000
+  K   K1        1.0  0.25  0.32624584000000006  0.6737541599999999  1.0000
+  K   K2        1.0  0.7500000000000001  0.6737541600000001  0.32624584  1.0000
+  Fe  Fe1       1.0  0.0  0.8560833900000001  0.85608339  1.0000
+  Fe  Fe2       1.0  0.5  0.14391661000000003  0.14391661  1.0000
+  Fe  Fe3       1.0  0.0  0.14391661000000003  0.14391661  1.0000
+  Fe  Fe4       1.0  0.5  0.8560833900000001  0.85608339  1.0000

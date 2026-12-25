@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ga2As2Rh8
+_chemical_formula_sum              "Ga2 As2 Rh8"
+_cell_length_a       4.08916343
+_cell_length_b       5.55806634
+_cell_length_c       7.69870394
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.25  0.71553511  0.11241992  1.0000
+  Ga  Ga2       1.0  0.25  0.21553511  0.38758008000000005  1.0000
+  As  As1       1.0  0.7500000000000001  0.29379511  0.90521372  1.0000
+  As  As2       1.0  0.7500000000000001  0.79379511  0.59478628  1.0000
+  Rh  Rh1       1.0  0.7500000000000001  0.46272903  0.20905563  1.0000
+  Rh  Rh2       1.0  0.7500000000000001  0.9627290300000001  0.29094437  1.0000
+  Rh  Rh3       1.0  0.25  0.52262974  0.80187274  1.0000
+  Rh  Rh4       1.0  0.25  0.02262974  0.69812726  1.0000
+  Rh  Rh5       1.0  0.7500000000000001  0.34318516000000004  0.57951709  1.0000
+  Rh  Rh6       1.0  0.7500000000000001  0.84318516  0.9204829100000002  1.0000
+  Rh  Rh7       1.0  0.25  0.66212585  0.43947197  1.0000
+  Rh  Rh8       1.0  0.25  0.16212585  0.06052803  1.0000

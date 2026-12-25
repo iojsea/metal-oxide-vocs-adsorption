@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Ni4W
+_chemical_formula_sum              "Ni4 W1"
+_cell_length_a       3.577959402136496
+_cell_length_b       4.460286994682931
+_cell_length_c       4.460286998714836
+_cell_angle_alpha    80.74238383641173
+_cell_angle_beta     66.3536179928819
+_cell_angle_gamma    66.35361794793272
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.19919348999999997  0.20121113  0.4004019  1.0000
+  Ni  Ni2       1.0  0.59959538  0.5995981  0.20121112999999993  1.0000
+  Ni  Ni3       1.0  0.40040462  0.4004018999999999  0.7987888699999999  1.0000
+  Ni  Ni4       1.0  0.80080651  0.79878887  0.5995980999999999  1.0000
+  W   W1        1.0  0.0  0.0  0.0  1.0000

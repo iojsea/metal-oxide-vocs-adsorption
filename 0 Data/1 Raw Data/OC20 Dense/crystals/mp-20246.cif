@@ -1,0 +1,42 @@
+data_image0
+_chemical_formula_structural       Mn4Ge6Ir7
+_chemical_formula_sum              "Mn4 Ge6 Ir7"
+_cell_length_a       6.9202696946227675
+_cell_length_b       6.920269684805882
+_cell_length_c       6.92026969
+_cell_angle_alpha    109.47122062042286
+_cell_angle_beta     109.47122059168672
+_cell_angle_gamma    109.47122062323668
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.5  0.5  0.5  1.0000
+  Mn  Mn2       1.0  0.5  0.0  0.0  1.0000
+  Mn  Mn3       1.0  0.0  0.5  0.0  1.0000
+  Mn  Mn4       1.0  0.0  0.0  0.5  1.0000
+  Ge  Ge1       1.0  0.30609249  0.30609249  0.0  1.0000
+  Ge  Ge2       1.0  0.69390751  0.69390751  0.0  1.0000
+  Ge  Ge3       1.0  0.69390751  0.0  0.6939075100000001  1.0000
+  Ge  Ge4       1.0  0.30609249  0.0  0.30609249  1.0000
+  Ge  Ge5       1.0  0.0  0.69390751  0.6939075100000001  1.0000
+  Ge  Ge6       1.0  0.0  0.30609249  0.30609249  1.0000
+  Ir  Ir1       1.0  0.5  0.25  0.7500000000000001  1.0000
+  Ir  Ir2       1.0  0.25  0.75  0.5  1.0000
+  Ir  Ir3       1.0  0.25  0.5  0.7500000000000001  1.0000
+  Ir  Ir4       1.0  0.75  0.5  0.25  1.0000
+  Ir  Ir5       1.0  0.5  0.75  0.25  1.0000
+  Ir  Ir6       1.0  0.0  0.0  0.0  1.0000
+  Ir  Ir7       1.0  0.75  0.25  0.5  1.0000

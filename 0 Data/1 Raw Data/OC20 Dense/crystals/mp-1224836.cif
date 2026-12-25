@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       GaGe3Rh4
+_chemical_formula_sum              "Ga1 Ge3 Rh4"
+_cell_length_a       4.926429465361094
+_cell_length_b       4.926429465361094
+_cell_length_c       4.926429465361094
+_cell_angle_alpha    90.66745299750842
+_cell_angle_beta     89.33254700249158
+_cell_angle_gamma    90.66745299750842
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.15955085  0.34044915  0.6595508500000001  1.0000
+  Ge  Ge1       1.0  0.33468688  0.6581175900000001  0.16106010000000004  1.0000
+  Ge  Ge2       1.0  0.6610601  0.16531312  0.3418824100000001  1.0000
+  Ge  Ge3       1.0  0.8418824099999997  0.8389399  0.8346868800000002  1.0000
+  Rh  Rh1       1.0  0.86234396  0.63765604  0.3623439600000001  1.0000
+  Rh  Rh2       1.0  0.63649412  0.3651539000000001  0.8691355700000001  1.0000
+  Rh  Rh3       1.0  0.36913557  0.86350588  0.6348461  1.0000
+  Rh  Rh4       1.0  0.1348461  0.13086443  0.13649412000000002  1.0000

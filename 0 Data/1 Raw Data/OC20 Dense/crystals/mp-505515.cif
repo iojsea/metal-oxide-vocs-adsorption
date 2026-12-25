@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Sr2Cu4Sb4
+_chemical_formula_sum              "Sr2 Cu4 Sb4"
+_cell_length_a       4.6231251
+_cell_length_b       4.6231251
+_cell_length_c       11.13769096
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.25  0.25  0.23708455999999997  1.0000
+  Sr  Sr2       1.0  0.7500000000000001  0.7500000000000001  0.76291544  1.0000
+  Cu  Cu1       1.0  0.25  0.25  0.63614079  1.0000
+  Cu  Cu2       1.0  0.7500000000000001  0.25  0.0  1.0000
+  Cu  Cu3       1.0  0.7500000000000001  0.7500000000000001  0.36385920999999993  1.0000
+  Cu  Cu4       1.0  0.25  0.7500000000000001  0.0  1.0000
+  Sb  Sb1       1.0  0.7500000000000001  0.7500000000000001  0.12982729  1.0000
+  Sb  Sb2       1.0  0.25  0.7500000000000001  0.49999999999999994  1.0000
+  Sb  Sb3       1.0  0.7500000000000001  0.25  0.49999999999999994  1.0000
+  Sb  Sb4       1.0  0.25  0.25  0.8701727099999998  1.0000

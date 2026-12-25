@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Tc2Os6
+_chemical_formula_sum              "Tc2 Os6"
+_cell_length_a       5.52350225
+_cell_length_b       5.523501468523813
+_cell_length_c       4.35762326
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999241897704
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Tc  Tc1       1.0  0.333333  0.666666  0.7500009999999999  1.0000
+  Tc  Tc2       1.0  0.666668  0.3333340000000001  0.2500009999999999  1.0000
+  Os  Os1       1.0  0.16737821  0.33475543  0.2500009999999999  1.0000
+  Os  Os2       1.0  0.6652445700000001  0.8326237900000001  0.2500009999999999  1.0000
+  Os  Os3       1.0  0.16737821000000006  0.8326237900000001  0.2500009999999999  1.0000
+  Os  Os4       1.0  0.83262279  0.6652435700000001  0.7500009999999999  1.0000
+  Os  Os5       1.0  0.33475642999999994  0.16737821  0.7500009999999999  1.0000
+  Os  Os6       1.0  0.83262279  0.16737821  0.7500009999999999  1.0000

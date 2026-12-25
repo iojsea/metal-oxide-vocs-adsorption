@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ca2Ni10
+_chemical_formula_sum              "Ca2 Ni10"
+_cell_length_a       5.00631141
+_cell_length_b       6.360268556154537
+_cell_length_c       6.360268556154538
+_cell_angle_alpha    77.27459879458073
+_cell_angle_beta     66.82372234948963
+_cell_angle_gamma    66.82372234948963
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.0492494  0.0  0.0  1.0000
+  Ca  Ca2       1.0  0.01362742999999998  0.5  0.5  1.0000
+  Ni  Ni1       1.0  0.66990599  0.3339906  0.3339906  1.0000
+  Ni  Ni2       1.0  0.33788718  0.6660093999999999  0.6660094000000001  1.0000
+  Ni  Ni3       1.0  0.7239545400000001  0.83482336  0.83482336  1.0000
+  Ni  Ni4       1.0  0.39360125000000007  0.16517664  0.16517664  1.0000
+  Ni  Ni5       1.0  0.53079335  0.7496542900000001  0.25034571  1.0000
+  Ni  Ni6       1.0  0.5307933499999998  0.2503457100000001  0.74965429  1.0000
+  Ni  Ni7       1.0  0.53032788  0.5094429399999999  0.9909950600000001  1.0000
+  Ni  Ni8       1.0  0.030765869999999976  0.49055706000000004  0.00900494000000003  1.0000
+  Ni  Ni9       1.0  0.030765869999999952  0.009004939999999984  0.49055706000000004  1.0000
+  Ni  Ni10      1.0  0.5303278799999996  0.9909950600000001  0.5094429400000002  1.0000

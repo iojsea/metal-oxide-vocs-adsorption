@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       K6Ge8Au2
+_chemical_formula_sum              "K6 Ge8 Au2"
+_cell_length_a       6.29523502
+_cell_length_b       6.82013878
+_cell_length_c       12.37223309
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.42165232  0.75  0.7499999999999999  1.0000
+  K   K2        1.0  0.57834768  0.25  0.25  1.0000
+  K   K3        1.0  0.16880625  0.25  0.48720654999999996  1.0000
+  K   K4        1.0  0.16880625  0.25  0.01279345  1.0000
+  K   K5        1.0  0.83119375  0.75  0.51279345  1.0000
+  K   K6        1.0  0.83119375  0.75  0.98720655  1.0000
+  Ge  Ge1       1.0  0.94227717  0.45736254000000004  0.7499999999999999  1.0000
+  Ge  Ge2       1.0  0.6727411099999999  0.25  0.86445162  1.0000
+  Ge  Ge3       1.0  0.32725889  0.75  0.3644516199999999  1.0000
+  Ge  Ge4       1.0  0.32725889  0.75  0.13554838  1.0000
+  Ge  Ge5       1.0  0.05772283  0.95736254  0.25  1.0000
+  Ge  Ge6       1.0  0.05772283  0.54263746  0.25  1.0000
+  Ge  Ge7       1.0  0.6727411099999999  0.25  0.63554838  1.0000
+  Ge  Ge8       1.0  0.94227717  0.04263746000000001  0.7499999999999999  1.0000
+  Au  Au1       1.0  0.6908202  0.75  0.25  1.0000
+  Au  Au2       1.0  0.3091798  0.25  0.7499999999999999  1.0000

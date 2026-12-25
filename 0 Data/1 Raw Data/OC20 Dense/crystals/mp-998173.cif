@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       RbPdCl3
+_chemical_formula_sum              "Rb1 Pd1 Cl3"
+_cell_length_a       5.105623958123574
+_cell_length_b       5.104700885736769
+_cell_length_c       5.100785395850922
+_cell_angle_alpha    90.09543623258375
+_cell_angle_beta     90.06408228163397
+_cell_angle_gamma    89.9971225668627
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rb  Rb1       1.0  0.99972581  0.0066594  0.9998325500000002  1.0000
+  Pd  Pd1       1.0  0.50028324  0.5143277900000001  0.50316118  1.0000
+  Cl  Cl1       1.0  0.00028137  0.5131657600000001  0.5037400400000001  1.0000
+  Cl  Cl2       1.0  0.49854175000000006  0.014336879999999998  0.50011737  1.0000
+  Cl  Cl3       1.0  0.50116683  0.51150916  0.00314686  1.0000

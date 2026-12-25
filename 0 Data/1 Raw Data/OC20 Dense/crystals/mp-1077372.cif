@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Zr4Cu2
+_chemical_formula_sum              "Zr4 Cu2"
+_cell_length_a       3.32989645
+_cell_length_b       5.682352937554431
+_cell_length_c       6.950407805392951
+_cell_angle_alpha    78.71170287362634
+_cell_angle_beta     76.14020392511341
+_cell_angle_gamma    72.96215423849556
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.9204256000000002  0.31577741  0.84337139  1.0000
+  Zr  Zr2       1.0  0.07957439999999999  0.68422259  0.15662861  1.0000
+  Zr  Zr3       1.0  0.34154273999999996  0.7573151799999999  0.55959935  1.0000
+  Zr  Zr4       1.0  0.6584572599999999  0.24268482  0.44040065  1.0000
+  Cu  Cu1       1.0  0.63029507  0.89428396  0.84512591  1.0000
+  Cu  Cu2       1.0  0.36970493  0.10571603999999998  0.15487409  1.0000

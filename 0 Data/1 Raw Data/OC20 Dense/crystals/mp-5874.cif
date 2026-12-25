@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ag4Te4Tl4
+_chemical_formula_sum              "Ag4 Te4 Tl4"
+_cell_length_a       5.02017668
+_cell_length_b       8.20746625
+_cell_length_c       8.90853352
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ag  Ag1       1.0  0.25  0.58729779  0.16904544999999999  1.0000
+  Ag  Ag2       1.0  0.7500000000000001  0.41270221  0.83095455  1.0000
+  Ag  Ag3       1.0  0.7500000000000001  0.08729779  0.33095454999999996  1.0000
+  Ag  Ag4       1.0  0.25  0.91270221  0.6690454499999999  1.0000
+  Te  Te1       1.0  0.7500000000000001  0.40265571  0.18693186999999997  1.0000
+  Te  Te2       1.0  0.7500000000000001  0.09734429  0.6869318699999999  1.0000
+  Te  Te3       1.0  0.25  0.5973442899999999  0.81306813  1.0000
+  Te  Te4       1.0  0.25  0.90265571  0.31306812999999994  1.0000
+  Tl  Tl1       1.0  0.25  0.18253658  0.9878058299999999  1.0000
+  Tl  Tl2       1.0  0.7500000000000001  0.68253658  0.51219417  1.0000
+  Tl  Tl3       1.0  0.25  0.31746342  0.48780582999999994  1.0000
+  Tl  Tl4       1.0  0.7500000000000001  0.81746342  0.01219417  1.0000

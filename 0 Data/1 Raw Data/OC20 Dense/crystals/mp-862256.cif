@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Cu2PdAu
+_chemical_formula_sum              "Cu2 Pd1 Au1"
+_cell_length_a       4.367074064571907
+_cell_length_b       4.367077861737434
+_cell_length_c       4.367078498133318
+_cell_angle_alpha    60.000073808235
+_cell_angle_beta     60.00015152669105
+_cell_angle_gamma    60.00015838263455
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.50000094  0.5000018499999999  0.49999700999999996  1.0000
+  Cu  Cu2       1.0  0.9999974400000001  0.9999989499999998  0.9999986399999999  1.0000
+  Pd  Pd1       1.0  0.7499998799999998  0.7499959599999997  0.7500042200000001  1.0000
+  Au  Au1       1.0  0.25000075  0.25000223999999993  0.24999912999999999  1.0000

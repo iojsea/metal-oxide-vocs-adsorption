@@ -1,0 +1,14 @@
+data_image0
+_chemical_formula_structural       NO2
+_chemical_formula_sum              "N1 O2"
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_Cartn_x
+  _atom_site_Cartn_y
+  _atom_site_Cartn_z
+  _atom_site_occupancy
+  N   N1        1.0  0.2735000000000001  0.8205000000000001  -0.05500000000000005  1.0000
+  O   O1        1.0  0.7265000000000001  1.4615  1.0550000000000002  1.0000
+  O   O2        1.0  0.7265000000000001  -0.4614999999999999  -0.05500000000000005  1.0000

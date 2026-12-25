@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       Hg3
+_chemical_formula_sum              "Hg3"
+_cell_length_a       4.517880083706519
+_cell_length_b       4.4384137012432445
+_cell_length_c       10.765308139830752
+_cell_angle_alpha    80.63948056659376
+_cell_angle_beta     77.90090363972122
+_cell_angle_gamma    59.367053013426684
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hg  Hg1       1.0  0.23517516  0.19329847  0.33631348  1.0000
+  Hg  Hg2       1.0  0.7648248399999998  0.80670153  0.6636865200000001  1.0000
+  Hg  Hg3       1.0  0.0  0.0  0.0  1.0000

@@ -1,0 +1,45 @@
+data_image0
+_chemical_formula_structural       Si10C10
+_chemical_formula_sum              "Si10 C10"
+_cell_length_a       3.10819012
+_cell_length_b       3.108189926259898
+_cell_length_c       25.41979601
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.0000020619303
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.666667  0.333333  0.19991834  1.0000
+  Si  Si2       1.0  0.666667  0.333333  0.39995352  1.0000
+  Si  Si3       1.0  0.0  0.0  0.29998136  1.0000
+  Si  Si4       1.0  0.666667  0.333333  0.5999586  1.0000
+  Si  Si5       1.0  0.0  0.0  0.99996895  1.0000
+  Si  Si6       1.0  0.0  0.0  0.69998018  1.0000
+  Si  Si7       1.0  0.333333  0.666667  0.89990546  1.0000
+  Si  Si8       1.0  0.666667  0.333333  0.80002335  1.0000
+  Si  Si9       1.0  0.333333  0.666667  0.10001584  1.0000
+  Si  Si10      1.0  0.333333  0.666667  0.4999699100000001  1.0000
+  C   C1        1.0  0.0  0.0  0.7751805300000001  1.0000
+  C   C2        1.0  0.0  0.0  0.07517808  1.0000
+  C   C3        1.0  0.666667  0.333333  0.67488962  1.0000
+  C   C4        1.0  0.666667  0.333333  0.27492771  1.0000
+  C   C5        1.0  0.333333  0.666667  0.17498942000000003  1.0000
+  C   C6        1.0  0.333333  0.666667  0.57517825  1.0000
+  C   C7        1.0  0.666667  0.333333  0.47488881  1.0000
+  C   C8        1.0  0.333333  0.666667  0.97491186  1.0000
+  C   C9        1.0  0.0  0.0  0.3751761  1.0000
+  C   C10       1.0  0.666667  0.333333  0.87500413  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       MnCd4S5
+_chemical_formula_sum              "Mn1 Cd4 S5"
+_cell_length_a       4.136644616944098
+_cell_length_b       4.136644616944098
+_cell_length_c       16.990709695051446
+_cell_angle_alpha    96.99210315198529
+_cell_angle_beta     83.00789684801471
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.4004460900000003  0.5995539100000005  0.7986617400000001  1.0000
+  Cd  Cd1       1.0  0.001323160000000709  0.9986768400000019  0.9960305300000002  1.0000
+  Cd  Cd2       1.0  0.60018949  0.39981051000000006  0.19943154  1.0000
+  Cd  Cd3       1.0  0.19973867000000017  0.8002613300000004  0.40078399000000003  1.0000
+  Cd  Cd4       1.0  0.79814371  0.2018562900000002  0.60556886  1.0000
+  S   S1        1.0  0.95080412  0.04919588000000022  0.14758765  1.0000
+  S   S2        1.0  0.5500192800000001  0.4499807199999999  0.34994216  1.0000
+  S   S3        1.0  0.1493212100000002  0.8506787900000002  0.55203638  1.0000
+  S   S4        1.0  0.7472467100000001  0.25275329000000035  0.75825987  1.0000
+  S   S5        1.0  0.3527675700000003  0.6472324300000004  0.9416972800000001  1.0000

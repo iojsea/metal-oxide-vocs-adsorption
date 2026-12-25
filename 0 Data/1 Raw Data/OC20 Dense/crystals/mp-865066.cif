@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       HfInRh2
+_chemical_formula_sum              "Hf1 In1 Rh2"
+_cell_length_a       4.608020627056679
+_cell_length_b       4.607794958091314
+_cell_length_c       4.608075558289839
+_cell_angle_alpha    59.98375365176531
+_cell_angle_beta     59.99325799927849
+_cell_angle_gamma    59.97973887227832
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.24999208999999994  0.25000437  0.25000237  1.0000
+  In  In1       1.0  0.7500011300000002  0.7499979499999998  0.75000248  1.0000
+  Rh  Rh1       1.0  0.99998813  3.200000000104866e-06  0.9999754499999998  1.0000
+  Rh  Rh2       1.0  0.50001765  0.49999347999999993  0.50001869  1.0000

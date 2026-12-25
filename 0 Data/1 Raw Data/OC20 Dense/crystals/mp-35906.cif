@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ag3Cl6Y
+_chemical_formula_sum              "Ag3 Cl6 Y1"
+_cell_length_a       7.515288053333216
+_cell_length_b       7.515288338719217
+_cell_length_c       7.515288127373621
+_cell_angle_alpha    56.56392169535172
+_cell_angle_beta     56.56392245564948
+_cell_angle_gamma    56.56392353412445
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ag  Ag1       1.0  0.20749607  0.20749607  0.20749607  1.0000
+  Ag  Ag2       1.0  0.49999999999999994  0.5  0.49999999999999994  1.0000
+  Ag  Ag3       1.0  0.7925039299999999  0.79250393  0.79250393  1.0000
+  Cl  Cl1       1.0  0.1030114399999999  0.38265951000000004  0.77016099  1.0000
+  Cl  Cl2       1.0  0.38265950999999987  0.7701609900000003  0.10301143999999998  1.0000
+  Cl  Cl3       1.0  0.7701609899999999  0.10301144  0.38265951  1.0000
+  Cl  Cl4       1.0  0.22983900999999993  0.8969885599999999  0.61734049  1.0000
+  Cl  Cl5       1.0  0.6173404899999999  0.22983901000000004  0.89698856  1.0000
+  Cl  Cl6       1.0  0.89698856  0.6173404900000001  0.22983901  1.0000
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000

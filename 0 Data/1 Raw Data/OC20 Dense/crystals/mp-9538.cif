@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       S8As2Ag6
+_chemical_formula_sum              "S8 As2 Ag6"
+_cell_length_a       6.77136762
+_cell_length_b       7.11811811
+_cell_length_c       8.05108603
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.3906906  0.66528069  0.27042778  1.0000
+  S   S2        1.0  0.8906906  0.33471931  0.22957222  1.0000
+  S   S3        1.0  0.8906906  0.33471931  0.77042778  1.0000
+  S   S4        1.0  0.3906906  0.66528069  0.72957222  1.0000
+  S   S5        1.0  0.32983622  0.18352656  0.0  1.0000
+  S   S6        1.0  0.8744894900000001  0.88654403  0.0  1.0000
+  S   S7        1.0  0.8298362200000001  0.81647344  0.5  1.0000
+  S   S8        1.0  0.37448949  0.11345597  0.5  1.0000
+  As  As1       1.0  0.49773522000000003  0.81952089  0.5  1.0000
+  As  As2       1.0  0.9977352200000001  0.18047910999999997  0.0  1.0000
+  Ag  Ag1       1.0  0.98852862  0.14915710999999998  0.5  1.0000
+  Ag  Ag2       1.0  0.01296463  0.6835576  0.7593237  1.0000
+  Ag  Ag3       1.0  0.51296463  0.3164424  0.7406763  1.0000
+  Ag  Ag4       1.0  0.4885286200000001  0.85084289  0.0  1.0000
+  Ag  Ag5       1.0  0.51296463  0.3164424  0.2593237  1.0000
+  Ag  Ag6       1.0  0.01296463  0.6835576  0.2406763  1.0000

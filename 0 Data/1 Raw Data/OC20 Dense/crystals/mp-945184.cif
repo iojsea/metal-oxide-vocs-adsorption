@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Y2Cu2Te4
+_chemical_formula_sum              "Y2 Cu2 Te4"
+_cell_length_a       8.762772771302382
+_cell_length_b       4.397159680047579
+_cell_length_c       6.9991519438054475
+_cell_angle_alpha    89.9999970562226
+_cell_angle_beta     90.5248778629132
+_cell_angle_gamma    120.11916499521455
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000
+  Y   Y2        1.0  0.5  0.0  0.0  1.0000
+  Cu  Cu1       1.0  0.83747873  0.33747873000000006  0.35120405  1.0000
+  Cu  Cu2       1.0  0.16252127  0.66252127  0.64879595  1.0000
+  Te  Te1       1.0  0.33856943  0.33856943  0.7335312299999999  1.0000
+  Te  Te2       1.0  0.8250959299999999  0.32509593000000003  0.73874975  1.0000
+  Te  Te3       1.0  0.17490407000000002  0.6749040700000001  0.26125025  1.0000
+  Te  Te4       1.0  0.6614305700000002  0.6614305700000003  0.26646877  1.0000

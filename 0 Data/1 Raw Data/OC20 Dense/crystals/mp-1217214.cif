@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ti4Al4Cu4
+_chemical_formula_sum              "Ti4 Al4 Cu4"
+_cell_length_a       5.027995961653431
+_cell_length_b       5.1213573033353725
+_cell_length_c       8.14405984
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.62261045564847
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.6682224599999999  0.33410878999999993  0.55745492  1.0000
+  Ti  Ti2       1.0  0.32691681  0.66344744  0.43099661  1.0000
+  Ti  Ti3       1.0  0.32691681  0.66344744  0.06900339  1.0000
+  Ti  Ti4       1.0  0.6682224599999999  0.33410878999999993  0.94254508  1.0000
+  Al  Al1       1.0  0.9881700499999998  0.9940827699999998  0.48865932  1.0000
+  Al  Al2       1.0  0.9881700499999998  0.9940827699999998  0.01134068  1.0000
+  Al  Al3       1.0  0.18289512  0.34811817  0.75  1.0000
+  Al  Al4       1.0  0.18289822000000003  0.83477137  0.75  1.0000
+  Cu  Cu1       1.0  0.67140134  0.8356908799999999  0.75  1.0000
+  Cu  Cu2       1.0  0.8269227399999999  0.6518908099999999  0.25  1.0000
+  Cu  Cu3       1.0  0.8269167699999999  0.17506489999999986  0.25  1.0000
+  Cu  Cu4       1.0  0.34234718  0.17118587999999996  0.25  1.0000

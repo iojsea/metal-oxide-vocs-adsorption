@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Ti10Co2Sb4
+_chemical_formula_sum              "Ti10 Co2 Sb4"
+_cell_length_a       5.07121442
+_cell_length_b       7.885686200602805
+_cell_length_c       7.885686200602805
+_cell_angle_alpha    84.06549621048326
+_cell_angle_beta     71.24358176530212
+_cell_angle_gamma    71.24358176530212
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.24999999999999992  0.5  0.5  1.0000
+  Ti  Ti2       1.0  0.75  0.5  0.5  1.0000
+  Ti  Ti3       1.0  0.07040702  0.13004075  0.72914522  1.0000
+  Ti  Ti4       1.0  0.92959298  0.86995925  0.27085477999999996  1.0000
+  Ti  Ti5       1.0  0.79955224  0.27085478  0.13004075  1.0000
+  Ti  Ti6       1.0  0.42959298000000007  0.27085478  0.86995925  1.0000
+  Ti  Ti7       1.0  0.20044776000000003  0.72914522  0.86995925  1.0000
+  Ti  Ti8       1.0  0.57040702  0.72914522  0.13004075  1.0000
+  Ti  Ti9       1.0  0.7004477599999999  0.86995925  0.72914522  1.0000
+  Ti  Ti10      1.0  0.29955224  0.13004075  0.27085478  1.0000
+  Co  Co1       1.0  0.25  0.0  0.0  1.0000
+  Co  Co2       1.0  0.75  0.0  0.0  1.0000
+  Sb  Sb1       1.0  0.16459811000000005  0.5  0.17080377  1.0000
+  Sb  Sb2       1.0  0.83540189  0.5  0.82919623  1.0000
+  Sb  Sb3       1.0  0.3354018899999999  0.82919623  0.5  1.0000
+  Sb  Sb4       1.0  0.66459811  0.17080376999999997  0.5  1.0000

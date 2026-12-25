@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Sr2ZnAs2
+_chemical_formula_sum              "Sr2 Zn1 As2"
+_cell_length_a       4.436587851054168
+_cell_length_b       4.436587851054168
+_cell_length_c       8.67563419
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.02286110339266
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.99980095  0.00019904999999995944  0.54446572  1.0000
+  Sr  Sr2       1.0  0.99980095  0.00019904999999995944  0.9555342799999998  1.0000
+  Zn  Zn1       1.0  0.6667591900000001  0.33324081000000005  0.25  1.0000
+  As  As1       1.0  0.6669116200000001  0.33308837999999996  0.75  1.0000
+  As  As2       1.0  0.3334273000000001  0.6665727000000001  0.25  1.0000

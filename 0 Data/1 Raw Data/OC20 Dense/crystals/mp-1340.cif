@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ga4Se6
+_chemical_formula_sum              "Ga4 Se6"
+_cell_length_a       6.896188526994008
+_cell_length_b       6.8540174320532925
+_cell_length_c       6.982274161014585
+_cell_angle_alpha    80.95245428648224
+_cell_angle_beta     60.40701432989747
+_cell_angle_gamma    71.43174927136876
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.71927424  0.50514227  0.4977473199999999  1.0000
+  Ga  Ga2       1.0  0.21702156000000003  0.005142269999999999  0.50225268  1.0000
+  Ga  Ga3       1.0  0.41605691000000006  0.50098926  0.17011425  1.0000
+  Ga  Ga4       1.0  0.58617116  0.0009892600000000005  0.8298857499999998  1.0000
+  Se  Se1       1.0  0.25962059  0.88661949  0.15594399  1.0000
+  Se  Se2       1.0  0.41556458  0.38661949  0.8440560099999999  1.0000
+  Se  Se3       1.0  0.7813289900000001  0.3623625100000001  0.17177312999999986  1.0000
+  Se  Se4       1.0  0.9531021200000002  0.8623625100000001  0.8282268699999997  1.0000
+  Se  Se5       1.0  0.09850325999999998  0.3924864800000001  0.5144533399999999  1.0000
+  Se  Se6       1.0  0.6129566000000001  0.8924864799999999  0.4855466599999999  1.0000

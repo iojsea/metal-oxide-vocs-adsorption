@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       ZnNi4
+_chemical_formula_sum              "Zn1 Ni4"
+_cell_length_a       2.562011506890164
+_cell_length_b       2.562011506890164
+_cell_length_c       10.391197943679277
+_cell_angle_alpha    90.0
+_cell_angle_beta     97.08132134449825
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.0  0.0  0.0  1.0000
+  Ni  Ni1       1.0  0.80262793  0.4013139599999998  0.20394189  1.0000
+  Ni  Ni2       1.0  0.6011641499999999  0.8005820699999997  0.40174622  1.0000
+  Ni  Ni3       1.0  0.3988358499999995  0.19941792999999913  0.5982537799999998  1.0000
+  Ni  Ni4       1.0  0.19737206999999996  0.5986860399999997  0.7960581099999999  1.0000

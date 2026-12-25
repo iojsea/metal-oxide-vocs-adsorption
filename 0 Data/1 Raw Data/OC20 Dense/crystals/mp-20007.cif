@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Mn4Ni4Ge4
+_chemical_formula_sum              "Mn4 Ni4 Ge4"
+_cell_length_a       3.62476352
+_cell_length_b       5.9669708
+_cell_length_c       7.03200535
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.7499999999999999  0.46540299999999996  0.67774594  1.0000
+  Mn  Mn2       1.0  0.24999999999999997  0.034597  0.17774594  1.0000
+  Mn  Mn3       1.0  0.7499999999999999  0.965403  0.8222540599999999  1.0000
+  Mn  Mn4       1.0  0.24999999999999997  0.534597  0.32225405999999995  1.0000
+  Ni  Ni1       1.0  0.24999999999999997  0.14121473  0.55900686  1.0000
+  Ni  Ni2       1.0  0.7499999999999999  0.35878526999999993  0.059006859999999994  1.0000
+  Ni  Ni3       1.0  0.24999999999999997  0.64121473  0.9409931399999999  1.0000
+  Ni  Ni4       1.0  0.7499999999999999  0.85878527  0.44099313999999995  1.0000
+  Ge  Ge1       1.0  0.24999999999999997  0.25220318  0.8723836699999999  1.0000
+  Ge  Ge2       1.0  0.7499999999999999  0.7477968199999999  0.12761633  1.0000
+  Ge  Ge3       1.0  0.24999999999999997  0.75220318  0.62761633  1.0000
+  Ge  Ge4       1.0  0.7499999999999999  0.24779682  0.37238366999999994  1.0000

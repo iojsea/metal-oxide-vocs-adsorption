@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ca4Ag4Sb4
+_chemical_formula_sum              "Ca4 Ag4 Sb4"
+_cell_length_a       4.68162486
+_cell_length_b       7.84111161
+_cell_length_c       8.62838726
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.75  0.47883765000000006  0.19332314  1.0000
+  Ca  Ca2       1.0  0.25  0.5211623500000001  0.8066768599999999  1.0000
+  Ca  Ca3       1.0  0.25  0.02116235  0.69332314  1.0000
+  Ca  Ca4       1.0  0.75  0.9788376500000001  0.30667686  1.0000
+  Ag  Ag1       1.0  0.75  0.8584651900000001  0.9359006099999999  1.0000
+  Ag  Ag2       1.0  0.75  0.35846519  0.56409939  1.0000
+  Ag  Ag3       1.0  0.25  0.14153481000000004  0.06409939  1.0000
+  Ag  Ag4       1.0  0.25  0.64153481  0.43590060999999997  1.0000
+  Sb  Sb1       1.0  0.75  0.74238685  0.6148138599999999  1.0000
+  Sb  Sb2       1.0  0.25  0.25761315  0.38518614  1.0000
+  Sb  Sb3       1.0  0.75  0.24238685000000001  0.88518614  1.0000
+  Sb  Sb4       1.0  0.25  0.75761315  0.11481386  1.0000

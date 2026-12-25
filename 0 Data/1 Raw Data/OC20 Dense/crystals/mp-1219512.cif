@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ru2Rh2S8
+_chemical_formula_sum              "Ru2 Rh2 S8"
+_cell_length_a       5.72621086
+_cell_length_b       5.728340156414818
+_cell_length_c       5.716219781608453
+_cell_angle_alpha    89.94215707944653
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ru  Ru1       1.0  0.5  0.5  0.0  1.0000
+  Ru  Ru2       1.0  0.0  0.0  0.0  1.0000
+  Rh  Rh1       1.0  0.5  0.0  0.5  1.0000
+  Rh  Rh2       1.0  0.0  0.5  0.5  1.0000
+  S   S1        1.0  0.8829154399999999  0.38293183  0.11030272  1.0000
+  S   S2        1.0  0.38291544  0.11706817  0.8896972800000001  1.0000
+  S   S3        1.0  0.11311202  0.8875091400000001  0.3805818000000001  1.0000
+  S   S4        1.0  0.61311202  0.6124908600000001  0.6194182000000001  1.0000
+  S   S5        1.0  0.11708456  0.61706817  0.8896972799999999  1.0000
+  S   S6        1.0  0.61708456  0.88293183  0.11030272  1.0000
+  S   S7        1.0  0.88688798  0.11249086  0.6194182000000001  1.0000
+  S   S8        1.0  0.38688798  0.38750914000000003  0.3805818000000001  1.0000

@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Hf3N4
+_chemical_formula_sum              "Hf3 N4"
+_cell_length_a       3.4257989780971236
+_cell_length_b       8.68089924661824
+_cell_length_c       3.4257987935468828
+_cell_angle_alpha    90.00000175484313
+_cell_angle_beta     60.000001324847226
+_cell_angle_gamma    101.38018324213891
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.44398169000000015  0.6659715400000001  0.77800915  1.0000
+  Hf  Hf2       1.0  0.5560183099999999  0.33402846  0.22199085000000002  1.0000
+  Hf  Hf3       1.0  0.0  0.0  0.0  1.0000
+  N   N1        1.0  0.24376917000000003  0.86565276  0.37811541000000004  1.0000
+  N   N2        1.0  0.7354723399999997  0.6032090099999999  0.13226333  1.0000
+  N   N3        1.0  0.26452766  0.39679099  0.86773667  1.0000
+  N   N4        1.0  0.7562308300000001  0.13434724  0.62188459  1.0000

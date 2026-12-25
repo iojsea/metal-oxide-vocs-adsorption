@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Al8Mo3
+_chemical_formula_sum              "Al8 Mo3"
+_cell_length_a       3.66945723
+_cell_length_b       4.985341711026065
+_cell_length_c       10.12761468148663
+_cell_angle_alpha    99.98238815702594
+_cell_angle_beta     90.0
+_cell_angle_gamma    111.59384346008943
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.27231755  0.5446351  0.90981956  1.0000
+  Al  Al2       1.0  0.72768245  0.4553649000000001  0.09018044  1.0000
+  Al  Al3       1.0  0.46016313  0.92032625  0.17914711000000003  1.0000
+  Al  Al4       1.0  0.53983687  0.07967375  0.8208528900000001  1.0000
+  Al  Al5       1.0  0.18653989000000004  0.3730797800000001  0.27788136  1.0000
+  Al  Al6       1.0  0.8134601099999998  0.62692022  0.72211864  1.0000
+  Al  Al7       1.0  0.36819529999999995  0.7363906  0.54170304  1.0000
+  Al  Al8       1.0  0.6318047  0.2636094  0.45829696  1.0000
+  Mo  Mo1       1.0  0.0  0.0  0.0  1.0000
+  Mo  Mo2       1.0  0.09458902  0.18917805  0.65946099  1.0000
+  Mo  Mo3       1.0  0.90541098  0.81082195  0.34053901  1.0000

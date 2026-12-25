@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Te8Tl8
+_chemical_formula_sum              "Te8 Tl8"
+_cell_length_a       6.426575056934377
+_cell_length_b       9.986432859800178
+_cell_length_c       9.98643286194194
+_cell_angle_alpha    84.05735243960933
+_cell_angle_beta     71.230283877408
+_cell_angle_gamma    71.23028383173894
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.7499999999999999  0.0  0.0  1.0000
+  Te  Te2       1.0  0.25  0.0  0.0  1.0000
+  Te  Te3       1.0  0.4999999999999999  0.5  0.49999999999999994  1.0000
+  Te  Te4       1.0  0.0  0.5  0.5  1.0000
+  Te  Te5       1.0  0.83732303  0.5  0.82535393  1.0000
+  Te  Te6       1.0  0.6626769700000001  0.17464606999999996  0.5  1.0000
+  Te  Te7       1.0  0.33732303  0.82535393  0.5  1.0000
+  Te  Te8       1.0  0.16267697  0.5  0.17464607  1.0000
+  Tl  Tl1       1.0  0.57936097  0.69254728  0.14873078  1.0000
+  Tl  Tl2       1.0  0.42063903  0.30745272  0.85126922  1.0000
+  Tl  Tl3       1.0  0.7280917500000001  0.85126922  0.6925472799999999  1.0000
+  Tl  Tl4       1.0  0.2719082500000001  0.14873078  0.30745272  1.0000
+  Tl  Tl5       1.0  0.9206390299999999  0.85126922  0.3074527200000001  1.0000
+  Tl  Tl6       1.0  0.22809175  0.69254728  0.85126922  1.0000
+  Tl  Tl7       1.0  0.77190825  0.30745272  0.14873078  1.0000
+  Tl  Tl8       1.0  0.07936096999999999  0.14873078  0.69254728  1.0000

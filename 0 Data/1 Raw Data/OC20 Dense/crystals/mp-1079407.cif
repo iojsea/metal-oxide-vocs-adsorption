@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Ni3P3W3
+_chemical_formula_sum              "Ni3 P3 W3"
+_cell_length_a       3.80370228
+_cell_length_b       5.862216270413297
+_cell_length_c       5.862066227276937
+_cell_angle_alpha    120.00085241725841
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.0  0.25341232  0.0  1.0000
+  Ni  Ni2       1.0  0.0  0.74642962  0.74646584  1.0000
+  Ni  Ni3       1.0  0.0  0.99996378  0.25353416000000006  1.0000
+  P   P1        1.0  0.0  0.3333964200000001  0.66672141  1.0000
+  P   P2        1.0  0.0  0.666675  0.33327859  1.0000
+  P   P3        1.0  0.5  3.747e-05  0.0  1.0000
+  W   W1        1.0  0.5  0.58525883  0.0  1.0000
+  W   W2        1.0  0.5  0.4147280000000001  0.41472944000000006  1.0000
+  W   W3        1.0  0.5  0.99999855  0.58527056  1.0000

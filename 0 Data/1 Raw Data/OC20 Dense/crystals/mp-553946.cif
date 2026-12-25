@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Co2As2S2
+_chemical_formula_sum              "Co2 As2 S2"
+_cell_length_a       3.519635721043756
+_cell_length_b       4.628353483445923
+_cell_length_c       5.61283668
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    89.99870297931744
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.75002986  0.7364678500000001  0.49712235  1.0000
+  Co  Co2       1.0  0.24997014  0.2635321500000001  0.99712235  1.0000
+  As  As1       1.0  0.25004552  0.039270030000000004  0.37179793  1.0000
+  As  As2       1.0  0.74995448  0.9607299700000002  0.8717979300000002  1.0000
+  S   S1        1.0  0.74998508  0.54825906  0.12492972  1.0000
+  S   S2        1.0  0.25001492  0.45174094  0.62492972  1.0000

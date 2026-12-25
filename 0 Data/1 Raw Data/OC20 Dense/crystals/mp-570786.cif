@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       K4Na8
+_chemical_formula_sum              "K4 Na8"
+_cell_length_a       7.58817104
+_cell_length_b       7.588171028630922
+_cell_length_c       12.45372237
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000013674978
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.6666669999999999  0.333333  0.9373608799999998  1.0000
+  K   K2        1.0  0.333333  0.666667  0.43736087999999995  1.0000
+  K   K3        1.0  0.333333  0.666667  0.06263912  1.0000
+  K   K4        1.0  0.6666669999999999  0.333333  0.5626391199999999  1.0000
+  Na  Na1       1.0  0.33422468  0.16711234  0.24999999999999997  1.0000
+  Na  Na2       1.0  0.16711233999999994  0.8328876599999999  0.7499999999999999  1.0000
+  Na  Na3       1.0  0.16711234  0.33422468  0.7499999999999999  1.0000
+  Na  Na4       1.0  0.83288766  0.66577532  0.24999999999999997  1.0000
+  Na  Na5       1.0  0.83288766  0.16711234  0.24999999999999997  1.0000
+  Na  Na6       1.0  0.0  0.0  0.0  1.0000
+  Na  Na7       1.0  0.66577532  0.8328876599999999  0.7499999999999999  1.0000
+  Na  Na8       1.0  0.0  0.0  0.49999999999999994  1.0000

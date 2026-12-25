@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Au2Tl4
+_chemical_formula_sum              "Au2 Tl4"
+_cell_length_a       5.858574669664991
+_cell_length_b       6.114679874596045
+_cell_length_c       6.114679870612169
+_cell_angle_alpha    76.73255621695385
+_cell_angle_beta     61.37609237981952
+_cell_angle_gamma    61.37609250985222
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Au  Au1       1.0  0.25  0.0  0.0  1.0000
+  Au  Au2       1.0  0.75  0.0  0.9999999999999999  1.0000
+  Tl  Tl1       1.0  0.15486872000000002  0.5  0.19026255000000003  1.0000
+  Tl  Tl2       1.0  0.34513128  0.80973745  0.5000000000000001  1.0000
+  Tl  Tl3       1.0  0.6548687199999998  0.19026255000000003  0.4999999999999999  1.0000
+  Tl  Tl4       1.0  0.8451312799999999  0.5  0.8097374500000001  1.0000

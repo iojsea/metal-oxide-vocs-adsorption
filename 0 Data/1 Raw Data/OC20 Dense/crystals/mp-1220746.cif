@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Nb4Ni6Ge2
+_chemical_formula_sum              "Nb4 Ni6 Ge2"
+_cell_length_a       4.949910867364053
+_cell_length_b       4.95007062
+_cell_length_c       7.85847186
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    59.998932384193
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.33334663000000003  0.33332668  0.56093843  1.0000
+  Nb  Nb2       1.0  0.66665337  0.66667332  0.43906157000000007  1.0000
+  Nb  Nb3       1.0  0.66665337  0.66667332  0.06093843  1.0000
+  Nb  Nb4       1.0  0.33334663000000003  0.33332668  0.9390615700000001  1.0000
+  Ni  Ni1       1.0  0.82902212  0.3419583199999999  0.75  1.0000
+  Ni  Ni2       1.0  0.34189032  0.8290548399999997  0.75  1.0000
+  Ni  Ni3       1.0  0.82902212  0.82901956  0.75  1.0000
+  Ni  Ni4       1.0  0.17097788  0.6580416800000001  0.25  1.0000
+  Ni  Ni5       1.0  0.65810968  0.17094515999999998  0.25  1.0000
+  Ni  Ni6       1.0  0.17097788  0.17098044000000007  0.25  1.0000
+  Ge  Ge1       1.0  0.0  0.0  0.5  1.0000
+  Ge  Ge2       1.0  0.0  0.0  0.0  1.0000

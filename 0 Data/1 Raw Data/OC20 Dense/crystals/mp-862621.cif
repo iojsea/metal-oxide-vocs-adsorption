@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ga2Pt6
+_chemical_formula_sum              "Ga2 Pt6"
+_cell_length_a       5.606696373491075
+_cell_length_b       5.581296392553067
+_cell_length_c       7.987354536909729
+_cell_angle_alpha    90.10981624846862
+_cell_angle_beta     44.60555438005023
+_cell_angle_gamma    60.42934064485211
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.003292699999999925  0.49772806  0.75632611  1.0000
+  Ga  Ga2       1.0  0.99579584  0.50331653  0.25594189999999994  1.0000
+  Pt  Pt1       1.0  0.43238835000000003  0.4994683100000001  0.2890899  1.0000
+  Pt  Pt2       1.0  0.43459546000000016  0.06548831999999978  0.7924774999999997  1.0000
+  Pt  Pt3       1.0  0.5657187800000001  0.93402534  0.22158003  1.0000
+  Pt  Pt4       1.0  0.5682329199999997  0.4999174800000001  0.7249159700000002  1.0000
+  Pt  Pt5       1.0  0.9920421100000001  0.0037863500000001305  0.2608676600000001  1.0000
+  Pt  Pt6       1.0  0.0079418300000002  0.9962736099999999  0.7539229399999999  1.0000

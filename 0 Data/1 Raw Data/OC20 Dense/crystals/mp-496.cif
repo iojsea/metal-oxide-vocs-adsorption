@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sr4Si8
+_chemical_formula_sum              "Sr4 Si8"
+_cell_length_a       6.62015488
+_cell_length_b       6.62015488
+_cell_length_c       6.62015488
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.625  0.375  0.875  1.0000
+  Sr  Sr2       1.0  0.375  0.875  0.625  1.0000
+  Sr  Sr3       1.0  0.875  0.625  0.375  1.0000
+  Sr  Sr4       1.0  0.125  0.125  0.125  1.0000
+  Si  Si1       1.0  0.827907  0.827907  0.827907  1.0000
+  Si  Si2       1.0  0.577907  0.922093  0.077907  1.0000
+  Si  Si3       1.0  0.922093  0.077907  0.577907  1.0000
+  Si  Si4       1.0  0.077907  0.577907  0.922093  1.0000
+  Si  Si5       1.0  0.42209300000000005  0.42209300000000005  0.42209300000000005  1.0000
+  Si  Si6       1.0  0.172093  0.327907  0.6720930000000002  1.0000
+  Si  Si7       1.0  0.6720930000000002  0.172093  0.327907  1.0000
+  Si  Si8       1.0  0.327907  0.6720930000000002  0.172093  1.0000

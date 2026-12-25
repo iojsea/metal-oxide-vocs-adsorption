@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Zr2N2Cl2
+_chemical_formula_sum              "Zr2 N2 Cl2"
+_cell_length_a       9.816227535795266
+_cell_length_b       9.816227173038625
+_cell_length_c       9.816227350279629
+_cell_angle_alpha    21.458900244091573
+_cell_angle_beta     21.45890535819822
+_cell_angle_gamma    21.4589015966594
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.12067657000000002  0.12067657000000001  0.12067656999999994  1.0000
+  Zr  Zr2       1.0  0.8793234299999999  0.87932343  0.87932343  1.0000
+  N   N1        1.0  0.19690634999999998  0.19690635000000004  0.19690634999999998  1.0000
+  N   N2        1.0  0.80309365  0.80309365  0.8030936499999999  1.0000
+  Cl  Cl1       1.0  0.39072724999999986  0.39072724999999997  0.3907272500000003  1.0000
+  Cl  Cl2       1.0  0.6092727499999998  0.60927275  0.6092727500000004  1.0000

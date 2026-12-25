@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cr2Ni4N6
+_chemical_formula_sum              "Cr2 Ni4 N6"
+_cell_length_a       5.083831472515994
+_cell_length_b       5.1418488986911814
+_cell_length_c       5.36490283
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.37823697568842
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.0  0.66499036  0.45481574  1.0000
+  Cr  Cr2       1.0  2.1838781710984566e-17  0.33500964000000005  0.95481574  1.0000
+  Ni  Ni1       1.0  0.29518527999999994  0.33179125  0.5248065  1.0000
+  Ni  Ni2       1.0  0.70481472  0.03660698  0.5248065  1.0000
+  Ni  Ni3       1.0  0.70481472  0.66820875  0.0248065  1.0000
+  Ni  Ni4       1.0  0.29518527999999994  0.96339302  0.0248065  1.0000
+  N   N1        1.0  0.34251057  0.32934461  0.88167069  1.0000
+  N   N2        1.0  0.65748943  0.9868340400000001  0.88167069  1.0000
+  N   N3        1.0  0.65748943  0.67065539  0.38167069  1.0000
+  N   N4        1.0  0.34251057  0.01316596  0.38167069  1.0000
+  N   N5        1.0  0.0  0.66094429  0.80423188  1.0000
+  N   N6        1.0  0.0  0.33905571  0.30423188  1.0000

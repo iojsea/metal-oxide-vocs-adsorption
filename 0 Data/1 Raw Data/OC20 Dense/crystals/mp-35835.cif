@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ag2Au4S4
+_chemical_formula_sum              "Ag2 Au4 S4"
+_cell_length_a       4.49438566
+_cell_length_b       10.233886381824329
+_cell_length_c       7.354528964539958
+_cell_angle_alpha    45.0006780985684
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ag  Ag1       1.0  0.48690389  0.64600417  0.9518537199999999  1.0000
+  Ag  Ag2       1.0  0.013096109999999998  0.14600417000000002  0.45185371999999996  1.0000
+  Au  Au1       1.0  0.35404268  0.9999249199999999  0.24708821999999997  1.0000
+  Au  Au2       1.0  0.14595732  0.49992491999999994  0.74708822  1.0000
+  Au  Au3       1.0  0.7509915899999999  0.7444628399999998  0.26374924  1.0000
+  Au  Au4       1.0  0.74900841  0.24446284  0.76374924  1.0000
+  S   S1        1.0  0.07957748  0.9943877599999998  0.9781520800000001  1.0000
+  S   S2        1.0  0.98591752  0.49022031  0.05915674  1.0000
+  S   S3        1.0  0.51408248  0.9902203099999998  0.55915674  1.0000
+  S   S4        1.0  0.42042252  0.49438776  0.47815208000000003  1.0000

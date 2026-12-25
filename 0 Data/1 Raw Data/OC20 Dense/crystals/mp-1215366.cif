@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Zr4FeNi
+_chemical_formula_sum              "Zr4 Fe1 Ni1"
+_cell_length_a       5.313431502966305
+_cell_length_b       5.313431502966305
+_cell_length_c       5.313431502966305
+_cell_angle_alpha    62.753843925312815
+_cell_angle_beta     74.27069098990904
+_cell_angle_gamma    105.72930901009097
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.5  0.33002508  0.83002508  1.0000
+  Zr  Zr2       1.0  0.5  0.66997492  0.16997492000000006  1.0000
+  Zr  Zr3       1.0  0.16005015000000009  0.83002508  0.66997492  1.0000
+  Zr  Zr4       1.0  0.83994985  0.16997492  0.33002507999999997  1.0000
+  Fe  Fe1       1.0  0.0  0.24999999999999994  0.75  1.0000
+  Ni  Ni1       1.0  0.0  0.75  0.24999999999999994  1.0000

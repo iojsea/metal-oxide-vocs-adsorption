@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       In2ZnS4
+_chemical_formula_sum              "In2 Zn1 S4"
+_cell_length_a       13.001581019284886
+_cell_length_b       13.001581008994187
+_cell_length_c       13.001581099139557
+_cell_angle_alpha    17.600133668773253
+_cell_angle_beta     17.6001337728453
+_cell_angle_gamma    17.60013586122209
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.16272381999999994  0.16272381999999996  0.16272382000000002  1.0000
+  In  In2       1.0  0.9351778099999997  0.93517781  0.9351778100000001  1.0000
+  Zn  Zn1       1.0  0.39202913000000006  0.39202912999999995  0.39202912999999995  1.0000
+  S   S1        1.0  0.045250989999999984  0.04525098999999999  0.04525099  1.0000
+  S   S2        1.0  0.29701022  0.29701021999999994  0.29701022000000005  1.0000
+  S   S3        1.0  0.4629641499999999  0.46296414999999996  0.46296415  1.0000
+  S   S4        1.0  0.8702438900000002  0.87024389  0.8702438899999997  1.0000

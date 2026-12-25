@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Te6Pt4
+_chemical_formula_sum              "Te6 Pt4"
+_cell_length_a       4.0800683
+_cell_length_b       4.081848810320264
+_cell_length_c       17.827574797506333
+_cell_angle_alpha    96.35163553059292
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.9855716050964
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.23451563999999997  0.46903128999999993  0.72925593  1.0000
+  Te  Te2       1.0  0.9638379  0.92767581  0.8888082499999999  1.0000
+  Te  Te3       1.0  0.85119562  0.7023912399999999  0.5729126799999998  1.0000
+  Te  Te4       1.0  0.76548436  0.53096871  0.27074407  1.0000
+  Te  Te5       1.0  0.036162099999999996  0.07232418999999998  0.11119175  1.0000
+  Te  Te6       1.0  0.14880438  0.29760876  0.42708731999999994  1.0000
+  Pt  Pt1       1.0  0.54231675  0.08463348999999999  0.65011952  1.0000
+  Pt  Pt2       1.0  0.45768324999999993  0.9153665099999999  0.34988048  1.0000
+  Pt  Pt3       1.0  0.34704149999999995  0.6940830099999998  0.042064809999999994  1.0000
+  Pt  Pt4       1.0  0.6529585  0.30591698999999994  0.9579351899999999  1.0000

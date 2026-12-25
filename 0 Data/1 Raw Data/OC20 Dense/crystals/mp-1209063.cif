@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       Re4As5S4
+_chemical_formula_sum              "Re4 As5 S4"
+_cell_length_a       7.123420711010185
+_cell_length_b       7.123420711010185
+_cell_length_c       7.123420711010185
+_cell_angle_alpha    59.99999999999999
+_cell_angle_beta     59.99999999999999
+_cell_angle_gamma    59.99999999999999
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Re  Re1       1.0  0.59889518  0.59889518  0.59889518  1.0000
+  Re  Re2       1.0  0.2033144600000001  0.5988951799999997  0.59889518  1.0000
+  Re  Re3       1.0  0.59889518  0.20331445999999992  0.59889518  1.0000
+  Re  Re4       1.0  0.59889518  0.59889518  0.20331445999999992  1.0000
+  As  As1       1.0  0.0  0.0  0.0  1.0000
+  As  As2       1.0  0.85534342  0.85534342  0.85534342  1.0000
+  As  As3       1.0  0.43396974999999993  0.85534342  0.85534342  1.0000
+  As  As4       1.0  0.85534342  0.43396974999999993  0.85534342  1.0000
+  As  As5       1.0  0.85534342  0.85534342  0.43396974999999993  1.0000
+  S   S1        1.0  0.36912759  0.36912759  0.36912759  1.0000
+  S   S2        1.0  0.89261722  0.36912759  0.36912759  1.0000
+  S   S3        1.0  0.36912759000000006  0.89261722  0.36912759  1.0000
+  S   S4        1.0  0.3691275900000001  0.36912758999999995  0.89261722  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Zn4CoSe5
+_chemical_formula_sum              "Zn4 Co1 Se5"
+_cell_length_a       4.062420028244879
+_cell_length_b       9.054544523446367
+_cell_length_c       7.008240660325574
+_cell_angle_alpha    97.42029393232733
+_cell_angle_beta     73.15212194331417
+_cell_angle_gamma    77.03649086778614
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.20160988999999999  0.3976165  0.19916373  1.0000
+  Zn  Zn2       1.0  0.4005167999999999  0.8013456000000001  0.39762080999999994  1.0000
+  Zn  Zn3       1.0  0.60066179  0.19834856000000006  0.6003278600000002  1.0000
+  Zn  Zn4       1.0  0.7970123200000001  0.60358252  0.8023928400000001  1.0000
+  Co  Co1       1.0  0.99945476  0.0006219100000000121  0.000468580000000036  1.0000
+  Se  Se1       1.0  0.35018795999999996  0.45012772999999995  0.8494963399999998  1.0000
+  Se  Se2       1.0  0.5472463799999999  0.85717145  0.04833578999999994  1.0000
+  Se  Se3       1.0  0.7556151299999999  0.2430526  0.24571714000000003  1.0000
+  Se  Se4       1.0  0.9508823499999999  0.6498245800000001  0.4484107200000001  1.0000
+  Se  Se5       1.0  0.14681263  0.048308540000000004  0.65806619  1.0000

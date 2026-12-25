@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ca4Mn2N4
+_chemical_formula_sum              "Ca4 Mn2 N4"
+_cell_length_a       5.016959379445992
+_cell_length_b       6.029899460165053
+_cell_length_c       6.599435476096739
+_cell_angle_alpha    63.59502242094516
+_cell_angle_beta     67.65980433122225
+_cell_angle_gamma    65.41726260417258
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.68104029  0.25001712  0.38790331  1.0000
+  Ca  Ca2       1.0  0.31895971  0.74998288  0.61209669  1.0000
+  Ca  Ca3       1.0  0.033636359999999976  0.70530602  0.22742025000000002  1.0000
+  Ca  Ca4       1.0  0.96636364  0.29469398  0.7725797500000001  1.0000
+  Mn  Mn1       1.0  0.37117131  0.12787163  0.12978675  1.0000
+  Mn  Mn2       1.0  0.62882869  0.87212837  0.8702132500000002  1.0000
+  N   N1        1.0  0.19083923  0.24569817  0.37262437  1.0000
+  N   N2        1.0  0.80916077  0.75430183  0.6273756300000001  1.0000
+  N   N3        1.0  0.48584683000000006  0.22480395  0.80350239  1.0000
+  N   N4        1.0  0.51415317  0.7751960500000001  0.19649761000000002  1.0000

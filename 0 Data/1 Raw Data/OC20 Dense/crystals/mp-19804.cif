@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       S2Co3In2
+_chemical_formula_sum              "S2 Co3 In2"
+_cell_length_a       5.5274348485993565
+_cell_length_b       5.527434853355174
+_cell_length_c       5.52743485369303
+_cell_angle_alpha    58.09667148647864
+_cell_angle_beta     58.09667146600668
+_cell_angle_gamma    58.096671510871246
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.7229345400000001  0.72293454  0.72293454  1.0000
+  S   S2        1.0  0.27706546  0.27706546  0.27706546  1.0000
+  Co  Co1       1.0  0.0  0.0  0.5  1.0000
+  Co  Co2       1.0  0.5  0.0  0.0  1.0000
+  Co  Co3       1.0  0.0  0.5  0.0  1.0000
+  In  In1       1.0  0.5  0.4999999999999999  0.5  1.0000
+  In  In2       1.0  0.0  0.0  0.0  1.0000

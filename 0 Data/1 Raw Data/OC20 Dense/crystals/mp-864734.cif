@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       HfInPd2
+_chemical_formula_sum              "Hf1 In1 Pd2"
+_cell_length_a       4.691324828658335
+_cell_length_b       4.687648109444147
+_cell_length_c       4.686799974666198
+_cell_angle_alpha    60.08380238381359
+_cell_angle_beta     60.05203014687027
+_cell_angle_gamma    60.03550126287519
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.25001241  0.24997225  0.24993882  1.0000
+  In  In1       1.0  0.75001667  0.7500064399999999  0.7499857999999999  1.0000
+  Pd  Pd1       1.0  0.9998779200000001  9.593999999998122e-05  1.4290000000018816e-05  1.0000
+  Pd  Pd2       1.0  0.5000940100000001  0.49992636999999995  0.5000620899999999  1.0000

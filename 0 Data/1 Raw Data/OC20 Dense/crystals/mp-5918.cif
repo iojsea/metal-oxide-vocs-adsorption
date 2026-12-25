@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       P2Ni2Hf4
+_chemical_formula_sum              "P2 Ni2 Hf4"
+_cell_length_a       3.60907477
+_cell_length_b       5.20092330024776
+_cell_length_c       7.527193872180127
+_cell_angle_alpha    110.99432593321735
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.25  0.34926632  0.20969402000000004  1.0000
+  P   P2        1.0  0.75  0.65073368  0.79030598  1.0000
+  Ni  Ni1       1.0  0.75  0.64789934  0.29177409  1.0000
+  Ni  Ni2       1.0  0.25  0.35210066  0.70822591  1.0000
+  Hf  Hf1       1.0  0.75  0.20727664  0.42838876000000004  1.0000
+  Hf  Hf2       1.0  0.25  0.79272336  0.5716112400000001  1.0000
+  Hf  Hf3       1.0  0.25  0.79039153  0.07444400000000001  1.0000
+  Hf  Hf4       1.0  0.75  0.20960847000000002  0.925556  1.0000

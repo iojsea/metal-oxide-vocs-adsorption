@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Al4Ca
+_chemical_formula_sum              "Al4 Ca1"
+_cell_length_a       4.384924350304571
+_cell_length_b       4.384924348379629
+_cell_length_c       6.452416588454021
+_cell_angle_alpha    109.86403825893092
+_cell_angle_beta     109.86403818288223
+_cell_angle_gamma    89.99999997979452
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.25  0.75  0.5000000000000001  1.0000
+  Al  Al2       1.0  0.38647066  0.38647066  0.7729413100000001  1.0000
+  Al  Al3       1.0  0.6135293400000001  0.6135293400000001  0.22705869000000006  1.0000
+  Al  Al4       1.0  0.75  0.25  0.5000000000000001  1.0000
+  Ca  Ca1       1.0  0.0  0.0  0.0  1.0000

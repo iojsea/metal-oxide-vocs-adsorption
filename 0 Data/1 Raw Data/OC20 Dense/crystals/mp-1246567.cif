@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       In2Ga4N6
+_chemical_formula_sum              "In2 Ga4 N6"
+_cell_length_a       5.875265767971051
+_cell_length_b       5.871089750416752
+_cell_length_c       5.48185097
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.97649105241166
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.0  0.67473549  0.48969628  1.0000
+  In  In2       1.0  0.0  0.32526451  0.98969628  1.0000
+  Ga  Ga1       1.0  0.34094015999999994  0.33385195  0.49257487000000005  1.0000
+  Ga  Ga2       1.0  0.65905984  0.99291178  0.49257487000000005  1.0000
+  Ga  Ga3       1.0  0.65905984  0.66614805  0.9925748700000001  1.0000
+  Ga  Ga4       1.0  0.34094015999999994  0.007088219999999999  0.9925748700000001  1.0000
+  N   N1        1.0  0.36050448999999996  0.33367898  0.8588826700000001  1.0000
+  N   N2        1.0  0.6394955099999999  0.97317449  0.8588826700000001  1.0000
+  N   N3        1.0  0.6394955099999999  0.66632102  0.35888267000000007  1.0000
+  N   N4        1.0  0.36050448999999996  0.02682551  0.35888267000000007  1.0000
+  N   N5        1.0  0.0  0.6925547  0.89538863  1.0000
+  N   N6        1.0  0.0  0.3074453  0.39538863  1.0000

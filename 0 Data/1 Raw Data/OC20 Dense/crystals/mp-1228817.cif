@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       AlReGe
+_chemical_formula_sum              "Al1 Re1 Ge1"
+_cell_length_a       3.28379777
+_cell_length_b       3.28379777
+_cell_length_c       4.726028262380459
+_cell_angle_alpha    69.67063901668125
+_cell_angle_beta     69.67063901668125
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.33522582000000006  0.33522582000000006  0.32954837  1.0000
+  Re  Re1       1.0  0.0025782700000000227  0.0025782700000000227  0.9948434599999999  1.0000
+  Ge  Ge1       1.0  0.66219591  0.66219591  0.67560817  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Mn3Ni4Sn
+_chemical_formula_sum              "Mn3 Ni4 Sn1"
+_cell_length_a       4.09517421844107
+_cell_length_b       4.09517421844107
+_cell_length_c       7.205631282599818
+_cell_angle_alpha    73.491071751899
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999999999999
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.24777314  0.49554629  0.25668057  1.0000
+  Mn  Mn2       1.0  0.75222686  0.50445371  0.74331943  1.0000
+  Mn  Mn3       1.0  0.5  0.0  0.5  1.0000
+  Ni  Ni1       1.0  0.6189632700000001  0.23792655000000001  0.14311018000000003  1.0000
+  Ni  Ni2       1.0  0.1290247900000001  0.2580495700000002  0.6129256400000002  1.0000
+  Ni  Ni3       1.0  0.87097521  0.74195043  0.38707436  1.0000
+  Ni  Ni4       1.0  0.38103673  0.7620734499999999  0.85688982  1.0000
+  Sn  Sn1       1.0  0.0  0.0  0.0  1.0000

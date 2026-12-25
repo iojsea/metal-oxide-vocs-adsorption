@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Si4Y4Rh2
+_chemical_formula_sum              "Si4 Y4 Rh2"
+_cell_length_a       4.242403388443341
+_cell_length_b       5.731181468426028
+_cell_length_c       9.165807364796827
+_cell_angle_alpha    82.37337933563886
+_cell_angle_beta     76.61898769147871
+_cell_angle_gamma    68.27723137215264
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.64080259  0.28383815  0.4345566699999999  1.0000
+  Si  Si2       1.0  0.5114751099999999  0.8566392  0.12041058000000003  1.0000
+  Si  Si3       1.0  0.35919741000000005  0.71616185  0.56544333  1.0000
+  Si  Si4       1.0  0.48852489000000004  0.1433608  0.8795894199999998  1.0000
+  Y   Y1        1.0  0.9980407199999999  0.32827339  0.67564517  1.0000
+  Y   Y2        1.0  0.8150127  0.26111783  0.10885676999999999  1.0000
+  Y   Y3        1.0  0.0019592799999999765  0.67172661  0.32435483  1.0000
+  Y   Y4        1.0  0.1849873  0.73888217  0.8911432299999998  1.0000
+  Rh  Rh1       1.0  0.27410774  0.07889553999999999  0.37288898  1.0000
+  Rh  Rh2       1.0  0.72589226  0.9211044599999999  0.62711102  1.0000

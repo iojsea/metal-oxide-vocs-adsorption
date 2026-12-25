@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ca4Cl8
+_chemical_formula_sum              "Ca4 Cl8"
+_cell_length_a       6.45514243
+_cell_length_b       7.10454263
+_cell_length_c       7.85393507
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.0  0.25  0.15310234  1.0000
+  Ca  Ca2       1.0  0.49999999999999994  0.25  0.6531023400000001  1.0000
+  Ca  Ca3       1.0  0.0  0.75  0.84689766  1.0000
+  Ca  Ca4       1.0  0.49999999999999994  0.75  0.34689766  1.0000
+  Cl  Cl1       1.0  0.23659742999999997  0.42189084  0.89142435  1.0000
+  Cl  Cl2       1.0  0.7365974299999999  0.5781091600000001  0.6085756500000001  1.0000
+  Cl  Cl3       1.0  0.76340257  0.5781091600000001  0.10857565000000001  1.0000
+  Cl  Cl4       1.0  0.23659742999999997  0.92189084  0.10857565000000001  1.0000
+  Cl  Cl5       1.0  0.7365974299999999  0.07810916  0.39142435000000003  1.0000
+  Cl  Cl6       1.0  0.26340257  0.42189084  0.39142435000000003  1.0000
+  Cl  Cl7       1.0  0.26340257  0.92189084  0.6085756500000001  1.0000
+  Cl  Cl8       1.0  0.76340257  0.07810916  0.89142435  1.0000

@@ -1,0 +1,11 @@
+{
+  "surface": "TiO2_brookite_210",
+  "target_source": "Exp07_prediction",
+  "best_epoch": 185,
+  "train": 234,
+  "val": 34,
+  "test": 68,
+  "r2": 0.9023927038419509,
+  "mae": 0.10674028712160447,
+  "rmse": 0.1614136107407922
+}

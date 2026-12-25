@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si4Rh4Ta4
+_chemical_formula_sum              "Si4 Rh4 Ta4"
+_cell_length_a       3.77637265
+_cell_length_b       6.42863736
+_cell_length_c       7.36429974
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.25  0.26708293  0.8753690900000001  1.0000
+  Si  Si2       1.0  0.75  0.73291707  0.12463091000000001  1.0000
+  Si  Si3       1.0  0.25  0.7670829299999999  0.62463091  1.0000
+  Si  Si4       1.0  0.75  0.23291707  0.37536909  1.0000
+  Rh  Rh1       1.0  0.75  0.85500305  0.43628412  1.0000
+  Rh  Rh2       1.0  0.25  0.14499695  0.56371588  1.0000
+  Rh  Rh3       1.0  0.75  0.35500304999999993  0.06371588  1.0000
+  Rh  Rh4       1.0  0.25  0.6449969499999999  0.9362841200000002  1.0000
+  Ta  Ta1       1.0  0.25  0.52572998  0.32697102  1.0000
+  Ta  Ta2       1.0  0.75  0.47427001999999996  0.67302898  1.0000
+  Ta  Ta3       1.0  0.25  0.025729979999999996  0.17302898000000003  1.0000
+  Ta  Ta4       1.0  0.75  0.97427002  0.8269710200000001  1.0000

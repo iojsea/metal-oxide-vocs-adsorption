@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Si2S8
+_chemical_formula_sum              "Si2 S8"
+_cell_length_a       6.976477786469449
+_cell_length_b       7.762112492964357
+_cell_length_c       4.77546117
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    93.27693352612414
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.38203916  0.65165787  0.25  1.0000
+  Si  Si2       1.0  0.61796084  0.34834213  0.75  1.0000
+  S   S1        1.0  0.25312245  0.83494652  0.52568834  1.0000
+  S   S2        1.0  0.7468775499999999  0.16505348  0.02568834  1.0000
+  S   S3        1.0  0.7468775499999999  0.16505348  0.47431165999999997  1.0000
+  S   S4        1.0  0.25312245  0.83494652  0.9743116599999999  1.0000
+  S   S5        1.0  0.25972497  0.38737450000000007  0.25  1.0000
+  S   S6        1.0  0.7402750299999998  0.6126255  0.75  1.0000
+  S   S7        1.0  0.69693744  0.65828609  0.25  1.0000
+  S   S8        1.0  0.3030625599999999  0.34171391  0.75  1.0000

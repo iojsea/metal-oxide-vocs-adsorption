@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       K2In2Cl6
+_chemical_formula_sum              "K2 In2 Cl6"
+_cell_length_a       7.93277236
+_cell_length_b       7.9327727205160565
+_cell_length_c       7.932772702139021
+_cell_angle_alpha    59.99999891919568
+_cell_angle_beta     59.999998316676866
+_cell_angle_gamma    59.999998361681016
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.25000000000000006  0.24999999999999994  0.25  1.0000
+  K   K2        1.0  0.7499999999999998  0.7499999999999999  0.75  1.0000
+  In  In1       1.0  0.5000000000000001  0.4999999999999999  0.5  1.0000
+  In  In2       1.0  0.0  0.0  0.0  1.0000
+  Cl  Cl1       1.0  0.23153285999999998  0.76846714  0.23153286  1.0000
+  Cl  Cl2       1.0  0.76846714  0.76846714  0.23153286  1.0000
+  Cl  Cl3       1.0  0.7684671399999999  0.23153286  0.76846714  1.0000
+  Cl  Cl4       1.0  0.7684671399999999  0.23153286  0.23153286  1.0000
+  Cl  Cl5       1.0  0.23153285999999998  0.76846714  0.7684671399999999  1.0000
+  Cl  Cl6       1.0  0.2315328600000001  0.23153286000000006  0.7684671399999999  1.0000

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       ScZnPt2
+_chemical_formula_sum              "Sc1 Zn1 Pt2"
+_cell_length_a       4.5578298403737785
+_cell_length_b       4.5578298403737785
+_cell_length_c       4.5578298403737785
+_cell_angle_alpha    59.89953053010745
+_cell_angle_beta     59.89953053010745
+_cell_angle_gamma    59.89953053010745
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.24999977000000004  0.24999976999999998  0.24999976999999998  1.0000
+  Zn  Zn1       1.0  0.74999986  0.7499998599999999  0.74999986  1.0000
+  Pt  Pt1       1.0  7.652000000000002e-05  7.652e-05  7.651999999999998e-05  1.0000
+  Pt  Pt2       1.0  0.49992384999999995  0.49992384999999995  0.49992385  1.0000

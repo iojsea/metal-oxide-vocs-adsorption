@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ti4V4P4
+_chemical_formula_sum              "Ti4 V4 P4"
+_cell_length_a       3.36322819
+_cell_length_b       6.39392934
+_cell_length_c       7.68257637
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.75  0.95818886  0.33268260999999993  1.0000
+  Ti  Ti2       1.0  0.25  0.04181114  0.6673173899999999  1.0000
+  Ti  Ti3       1.0  0.25  0.54181114  0.83268261  1.0000
+  Ti  Ti4       1.0  0.75  0.45818886  0.16731738999999998  1.0000
+  V   V1        1.0  0.75  0.86669573  0.9406218599999999  1.0000
+  V   V2        1.0  0.25  0.13330427  0.05937814  1.0000
+  V   V3        1.0  0.25  0.63330427  0.4406218599999999  1.0000
+  V   V4        1.0  0.75  0.36669573  0.55937814  1.0000
+  P   P1        1.0  0.75  0.74519827  0.64081642  1.0000
+  P   P2        1.0  0.25  0.25480173  0.35918357999999995  1.0000
+  P   P3        1.0  0.25  0.7548017300000001  0.14081642  1.0000
+  P   P4        1.0  0.75  0.24519827000000002  0.8591835799999998  1.0000

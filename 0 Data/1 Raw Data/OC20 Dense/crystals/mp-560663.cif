@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       RbCo2S2
+_chemical_formula_sum              "Rb1 Co2 S2"
+_cell_length_a       3.788821850131802
+_cell_length_b       3.7888221676509284
+_cell_length_c       7.211039500177878
+_cell_angle_alpha    105.23090951819326
+_cell_angle_beta     105.2309105574558
+_cell_angle_gamma    90.00000461289362
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rb  Rb1       1.0  0.0  0.0  0.0  1.0000
+  Co  Co1       1.0  0.25000000000000006  0.75  0.5  1.0000
+  Co  Co2       1.0  0.7500000000000001  0.25  0.5  1.0000
+  S   S1        1.0  0.33953495  0.33953494999999995  0.6790699  1.0000
+  S   S2        1.0  0.6604650500000001  0.6604650499999999  0.32093010000000005  1.0000

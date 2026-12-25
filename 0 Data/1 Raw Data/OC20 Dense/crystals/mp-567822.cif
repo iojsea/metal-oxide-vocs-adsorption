@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Sr3In11
+_chemical_formula_sum              "Sr3 In11"
+_cell_length_a       5.184451204514593
+_cell_length_b       9.624951162862022
+_cell_length_c       9.62495084037984
+_cell_angle_alpha    73.34553751030079
+_cell_angle_beta     74.37598568477246
+_cell_angle_gamma    74.37598564586409
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.30874574  0.69125426  0.69125426  1.0000
+  Sr  Sr2       1.0  0.69125426  0.30874574  0.30874574  1.0000
+  Sr  Sr3       1.0  0.0  0.0  0.0  1.0000
+  In  In1       1.0  0.14631086  0.57967447  0.12770382000000002  1.0000
+  In  In2       1.0  0.14631086000000001  0.12770382  0.57967447  1.0000
+  In  In3       1.0  0.34288569  0.028885329999999997  0.28534329  1.0000
+  In  In4       1.0  0.8536891399999998  0.42032553  0.8722961800000001  1.0000
+  In  In5       1.0  0.6571143100000001  0.9711146699999998  0.7146567100000001  1.0000
+  In  In6       1.0  0.5  0.69072812  0.30927188000000005  1.0000
+  In  In7       1.0  0.5  0.30927188  0.69072812  1.0000
+  In  In8       1.0  0.8536891399999998  0.87229618  0.4203255300000001  1.0000
+  In  In9       1.0  0.6571143100000001  0.71465671  0.9711146700000001  1.0000
+  In  In10      1.0  0.0  0.5  0.5  1.0000
+  In  In11      1.0  0.34288568999999997  0.28534329  0.02888533  1.0000

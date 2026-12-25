@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ga3GePt8
+_chemical_formula_sum              "Ga3 Ge1 Pt8"
+_cell_length_a       4.14936288
+_cell_length_b       5.619417219570005
+_cell_length_c       8.047484644828234
+_cell_angle_alpha    90.14016511960264
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.75  0.30402869  0.3982328500000001  1.0000
+  Ga  Ga2       1.0  0.25  0.20018174  0.8921574800000001  1.0000
+  Ga  Ga3       1.0  0.25  0.6950963  0.60432162  1.0000
+  Ge  Ge1       1.0  0.75  0.80284732  0.10389121000000001  1.0000
+  Pt  Pt1       1.0  0.75  0.35254546  0.07313748000000002  1.0000
+  Pt  Pt2       1.0  0.75  0.84523404  0.4261623500000001  1.0000
+  Pt  Pt3       1.0  0.25  0.65525857  0.92894891  1.0000
+  Pt  Pt4       1.0  0.25  0.15320773  0.57185336  1.0000
+  Pt  Pt5       1.0  0.75  0.45314688999999997  0.70535212  1.0000
+  Pt  Pt6       1.0  0.75  0.95189976  0.79720106  1.0000
+  Pt  Pt7       1.0  0.25  0.5415856  0.29899211000000003  1.0000
+  Pt  Pt8       1.0  0.25  0.04496789000000001  0.19974946  1.0000

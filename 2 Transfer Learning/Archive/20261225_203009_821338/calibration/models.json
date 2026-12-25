@@ -1,0 +1,939 @@
+{
+  "01": {
+    "columns": [
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/1.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/10.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/11.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/12.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/13.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/14.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/15.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/16.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/17.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/18.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/19.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/2.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/20.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/3.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/4.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/5.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/6.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/7.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/8.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/9.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/10-c4h4s.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/11-CH2Cl2.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/12-C6H5Cl.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/6-CH3NH2.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/7-CH3CN.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/8-CH3SH.cif"
+      ]
+    ],
+    "beta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "tower_weight": 1.0,
+    "alpha": null,
+    "validation_mse": 0.3642309949578866,
+    "baseline_validation_mse": 0.3642309949578866
+  },
+  "02": {
+    "columns": [
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/1.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/10.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/11.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/12.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/13.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/14.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/15.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/16.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/17.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/18.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/19.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/2.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/20.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/21.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/22.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/23.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/24.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/25.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/26.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/27.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/28.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/3.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/4.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/5.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/6.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/7.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/8.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/merged/crystals/9.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/10-c4h4s.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/11-CH2Cl2.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/12-C6H5Cl.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/13-C3H6.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/14-C3H8.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/15-C7H8.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/16-CH3CN.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/17-CH3NH2.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/18-CH3OH.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/19-CH3SH.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/20-EA.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/21-H2S.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/6-CH3NH2.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/7-CH3CN.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/merged/molecules/8-CH3SH.cif"
+      ]
+    ],
+    "beta": [
+      -0.07677612985773591,
+      -0.08043086795948882,
+      0.04101438670970139,
+      -0.05972664876763662,
+      -0.01634261440866056,
+      0.0035126692577415438,
+      -0.05336443055612777,
+      0.2736818424874195,
+      -0.11190687874712409,
+      -0.06571775036580174,
+      -0.12453781388017059,
+      0.02050757196850642,
+      -0.030722251073873538,
+      -0.02063883850731316,
+      -0.07319669689533143,
+      -0.08328648528179726,
+      0.05877970467725277,
+      -0.06354727553864761,
+      -0.036244030468447645,
+      0.006241817536975009,
+      0.09102949730683692,
+      0.013391165161512949,
+      -0.03970835975373536,
+      -0.09106768199439495,
+      -0.018621996082572836,
+      0.015100741311019019,
+      0.45249218341532066,
+      -0.006227035415502496,
+      -0.0004639241356597766,
+      0.11954334207264135,
+      0.06387746738975737,
+      -0.0497159721319243,
+      -0.025629318337430717,
+      0.06879045674894546,
+      -0.016057462758084166,
+      0.03996782841206575,
+      -0.0042279311197754785,
+      -0.04818407725223596,
+      -0.08254526712575566,
+      0.014146757514302713,
+      -0.03309328958367824,
+      -0.10561710748420652,
+      0.03623003773088042,
+      0.02251453592449807
+    ],
+    "tower_weight": 1.0,
+    "alpha": 10.0,
+    "validation_mse": 0.08192865716228373,
+    "baseline_validation_mse": 0.09763971898668913
+  },
+  "03": {
+    "columns": [
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/21.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/22.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/23.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/24.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/25.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/26.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/27.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/28.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/13-C3H6.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/14-C3H8.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/15-C7H8.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/16-CH3CN.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/17-CH3NH2.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/18-CH3OH.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/19-CH3SH.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/20-EA.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/21-H2S.cif"
+      ]
+    ],
+    "beta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "tower_weight": 1.0,
+    "alpha": null,
+    "validation_mse": 0.0023946395079782945,
+    "baseline_validation_mse": 0.0023946395079782945
+  },
+  "04": {
+    "columns": [
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/21.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/22.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/23.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/24.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/25.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/26.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/27.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/28.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/13-C3H6.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/14-C3H8.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/15-C7H8.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/16-CH3CN.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/17-CH3NH2.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/18-CH3OH.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/19-CH3SH.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/20-EA.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/21-H2S.cif"
+      ]
+    ],
+    "beta": [
+      -0.017743466037922567,
+      0.021901654991227402,
+      -0.048551451300408395,
+      0.050623727027961106,
+      -0.028020194332752345,
+      0.0030855248019815763,
+      0.0011226490316011784,
+      -0.009386100061276862,
+      0.009224189841666291,
+      -0.035717408053121624,
+      0.04010062317936834,
+      -0.041677839249204256,
+      0.015898303002287315,
+      0.0006487452091469034,
+      0.014503933739849506,
+      0.0003164476414447686,
+      -0.02015211395496276,
+      0.02607930848519159
+    ],
+    "tower_weight": 1.0,
+    "alpha": 1.0,
+    "validation_mse": 0.003223363281821534,
+    "baseline_validation_mse": 0.00414862002734649
+  },
+  "05": {
+    "columns": [
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/1.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/10.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/11.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/12.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/13.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/14.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/15.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/16.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/17.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/18.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/19.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/2.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/20.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/3.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/4.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/5.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/6.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/7.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/8.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/9.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/10-c4h4s.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/11-CH2Cl2.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/12-C6H5Cl.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/6-CH3NH2.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/7-CH3CN.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/8-CH3SH.cif"
+      ]
+    ],
+    "beta": [
+      -1.0487967632952606,
+      0.6610991832900642,
+      0.40781758011486646,
+      -0.5915224726465294,
+      0.9475475664869236,
+      0.07805866502279832,
+      -1.9503492198977999,
+      -2.2923910339734133,
+      -2.204347797708417,
+      0.7446727498249673,
+      0.365066283449822,
+      0.8973141179179779,
+      0.6180756212483184,
+      0.3843075186252016,
+      1.3708187530322449,
+      0.13365438338340324,
+      0.15258038755177214,
+      1.2668745598794093,
+      -2.42269949418905,
+      0.8586344612547423,
+      0.5747881873325968,
+      -0.05376353905305097,
+      -0.08912668710933254,
+      0.8860438530696222,
+      -0.5452479606895757,
+      0.13317072015892256,
+      -0.33107638637666553
+    ],
+    "tower_weight": 0.25,
+    "alpha": 0.1,
+    "validation_mse": 0.533755630127921,
+    "baseline_validation_mse": 0.8032362925383465
+  },
+  "06": {
+    "columns": [
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/1.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/10.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/11.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/12.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/13.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/14.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/15.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/16.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/17.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/18.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/19.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/2.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/20.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/3.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/4.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/5.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/6.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/7.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/8.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/crystals/9.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/10-c4h4s.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/11-CH2Cl2.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/12-C6H5Cl.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/6-CH3NH2.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/7-CH3CN.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/alloy_vocs/molecules/8-CH3SH.cif"
+      ]
+    ],
+    "beta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "tower_weight": 1.0,
+    "alpha": null,
+    "validation_mse": 0.46618995780230393,
+    "baseline_validation_mse": 0.46618995780230393
+  },
+  "07": {
+    "columns": [
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/21.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/22.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/23.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/24.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/25.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/26.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/27.cif"
+      ],
+      [
+        "crystal",
+        "2 Transfer Learning/Data/Raw/ads0929/crystals/28.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/13-C3H6.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/14-C3H8.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/15-C7H8.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/16-CH3CN.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/17-CH3NH2.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/18-CH3OH.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/19-CH3SH.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/20-EA.cif"
+      ],
+      [
+        "molecule",
+        "2 Transfer Learning/Data/Raw/ads0929/molecules/21-H2S.cif"
+      ]
+    ],
+    "beta": [
+      -0.6681956101413692,
+      0.0014532734326114108,
+      -0.11200114424822842,
+      0.1438791340235739,
+      -0.22660039286378694,
+      -0.13092569771479245,
+      -0.11478303221131375,
+      0.3635268168505172,
+      0.0754510427314076,
+      -0.004394570170391742,
+      0.33025160441717943,
+      0.015056481657301356,
+      0.0018794498749899178,
+      -0.23920798806028856,
+      -0.03341769704562586,
+      -0.12375972464559479,
+      0.07074503564377307,
+      -0.01715259167139836
+    ],
+    "tower_weight": 0.25,
+    "alpha": 0.1,
+    "validation_mse": 0.0145811385852083,
+    "baseline_validation_mse": 0.02296268719284925
+  }
+}

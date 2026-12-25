@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Hf2ZnRe
+_chemical_formula_sum              "Hf2 Zn1 Re1"
+_cell_length_a       4.6833326027605615
+_cell_length_b       4.6833326027605615
+_cell_length_c       4.6833326027605615
+_cell_angle_alpha    59.98700010288671
+_cell_angle_beta     59.987000102886725
+_cell_angle_gamma    59.98700010288671
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  1.1249999999999999e-05  1.1249999999999999e-05  1.125e-05  1.0000
+  Hf  Hf2       1.0  0.4999880700000002  0.49998807000000006  0.4999880699999999  1.0000
+  Zn  Zn1       1.0  0.7499995399999999  0.7499995399999999  0.74999954  1.0000
+  Re  Re1       1.0  0.25000114000000007  0.25000114  0.25000114  1.0000

@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       CrTe4Rh2
+_chemical_formula_sum              "Cr1 Te4 Rh2"
+_cell_length_a       4.07911573
+_cell_length_b       6.851034950384676
+_cell_length_c       7.029439981281603
+_cell_angle_alpha    120.28425423454279
+_cell_angle_beta     90.0
+_cell_angle_gamma    107.31955369813492
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.0  0.0  0.0  1.0000
+  Te  Te1       1.0  0.36782259999999994  0.7356451899999998  0.03485131999999992  1.0000
+  Te  Te2       1.0  0.6321773999999999  0.26435481  0.96514868  1.0000
+  Te  Te3       1.0  0.12947739  0.25895478  0.46599864  1.0000
+  Te  Te4       1.0  0.87052261  0.74104522  0.53400136  1.0000
+  Rh  Rh1       1.0  0.25329522  0.50659044  0.26268431000000003  1.0000
+  Rh  Rh2       1.0  0.74670478  0.49340956  0.73731569  1.0000

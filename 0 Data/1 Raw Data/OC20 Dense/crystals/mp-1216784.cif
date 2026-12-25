@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ti2Mo2S6
+_chemical_formula_sum              "Ti2 Mo2 S6"
+_cell_length_a       3.29081665
+_cell_length_b       6.1833894544458525
+_cell_length_c       8.78550078696675
+_cell_angle_alpha    105.24168649372238
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.75  0.73653011  0.9943014999999998  1.0000
+  Ti  Ti2       1.0  0.25  0.26346989  0.0056985  1.0000
+  Mo  Mo1       1.0  0.75  0.88192805  0.37497604  1.0000
+  Mo  Mo2       1.0  0.25  0.11807194999999998  0.62502396  1.0000
+  S   S1        1.0  0.75  0.020869529999999997  0.8297687999999999  1.0000
+  S   S2        1.0  0.25  0.9791304699999999  0.17023119999999997  1.0000
+  S   S3        1.0  0.75  0.4961151  0.17752692  1.0000
+  S   S4        1.0  0.25  0.5038849  0.8224730799999999  1.0000
+  S   S5        1.0  0.75  0.2753848  0.48727742  1.0000
+  S   S6        1.0  0.25  0.7246152  0.51272258  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cs4Mn2Se4
+_chemical_formula_sum              "Cs4 Mn2 Se4"
+_cell_length_a       6.619618707129937
+_cell_length_b       7.391488411909866
+_cell_length_c       8.57761034212302
+_cell_angle_alpha    115.51513675701624
+_cell_angle_beta     112.66384033130353
+_cell_angle_gamma    89.99256520910976
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.85265164  0.51635237  0.7052045800000001  1.0000
+  Cs  Cs2       1.0  0.14734836  0.48364763  0.29479542000000003  1.0000
+  Cs  Cs3       1.0  0.64738323  0.8111189  0.29483852  1.0000
+  Cs  Cs4       1.0  0.35261676999999997  0.1888811  0.70516148  1.0000
+  Mn  Mn1       1.0  0.2500173  0.99996207  0.9999997600000002  1.0000
+  Mn  Mn2       1.0  0.7499827  3.792999999999997e-05  2.4000000000962746e-07  1.0000
+  Se  Se1       1.0  0.90411904  0.08074370999999998  0.8077069  1.0000
+  Se  Se2       1.0  0.40418422000000004  0.7269921000000001  0.8078102900000003  1.0000
+  Se  Se3       1.0  0.09588096000000004  0.9192562900000001  0.19229310000000005  1.0000
+  Se  Se4       1.0  0.59581578  0.2730079  0.19218970999999999  1.0000

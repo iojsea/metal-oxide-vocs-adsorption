@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Ca2CdIn
+_chemical_formula_sum              "Ca2 Cd1 In1"
+_cell_length_a       5.542836505468416
+_cell_length_b       5.542819485383227
+_cell_length_c       5.542812902212961
+_cell_angle_alpha    60.000148587657
+_cell_angle_beta     60.00026687459346
+_cell_angle_gamma    60.00005262345086
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.50000024  0.4999999399999999  0.49999919000000004  1.0000
+  Ca  Ca2       1.0  0.9999999000000002  0.9999998  9.999999988191912e-08  1.0000
+  Cd  Cd1       1.0  0.24999899  0.24999983  0.24999849  1.0000
+  In  In1       1.0  0.74999987  0.7499994299999999  0.7500012200000001  1.0000

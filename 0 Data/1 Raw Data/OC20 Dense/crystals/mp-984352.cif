@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Al2CoOs
+_chemical_formula_sum              "Al2 Co1 Os1"
+_cell_length_a       4.195579845835727
+_cell_length_b       4.195577646734282
+_cell_length_c       4.195578940739284
+_cell_angle_alpha    59.99995166359969
+_cell_angle_beta     59.99997323937111
+_cell_angle_gamma    59.99996760847955
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.50000096  0.5000008800000002  0.50000096  1.0000
+  Al  Al2       1.0  1.2999999999999997e-07  8.999999999999997e-08  1.4e-07  1.0000
+  Co  Co1       1.0  0.25000006  0.25000001  0.25000011  1.0000
+  Os  Os1       1.0  0.7500008500000004  0.7500010200000006  0.7500007899999995  1.0000

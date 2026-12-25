@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sr5Ca3Si4
+_chemical_formula_sum              "Sr5 Ca3 Si4"
+_cell_length_a       5.05751631
+_cell_length_b       8.195844282131713
+_cell_length_c       9.364962293178275
+_cell_angle_alpha    90.4631057548271
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.7499999999999999  0.47678484  0.8232934699999999  1.0000
+  Sr  Sr2       1.0  0.7499999999999999  0.9785735499999999  0.68283749  1.0000
+  Sr  Sr3       1.0  0.25  0.52420701  0.17367536  1.0000
+  Sr  Sr4       1.0  0.25  0.01706875  0.32060424  1.0000
+  Sr  Sr5       1.0  0.7499999999999999  0.34815137  0.42392382  1.0000
+  Ca  Ca1       1.0  0.7499999999999999  0.85388553  0.07236948  1.0000
+  Ca  Ca2       1.0  0.25  0.65017349  0.57570987  1.0000
+  Ca  Ca3       1.0  0.25  0.14664589  0.92656539  1.0000
+  Si  Si1       1.0  0.7499999999999999  0.23082213  0.09663903  1.0000
+  Si  Si2       1.0  0.7499999999999999  0.74257495  0.39434414  1.0000
+  Si  Si3       1.0  0.25  0.76639825  0.8959029500000001  1.0000
+  Si  Si4       1.0  0.25  0.26471423999999993  0.6141347599999999  1.0000

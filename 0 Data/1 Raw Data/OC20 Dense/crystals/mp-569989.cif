@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Nb8C4
+_chemical_formula_sum              "Nb8 C4"
+_cell_length_a       3.12011854
+_cell_length_b       5.02082745
+_cell_length_c       11.07013911
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.0  0.73408454  0.29663243  1.0000
+  Nb  Nb2       1.0  0.5  0.26591546  0.70336757  1.0000
+  Nb  Nb3       1.0  0.5  0.75395202  0.54557805  1.0000
+  Nb  Nb4       1.0  0.0  0.7659154600000001  0.79663243  1.0000
+  Nb  Nb5       1.0  0.5  0.7460479800000002  0.04557805  1.0000
+  Nb  Nb6       1.0  0.0  0.24604798000000003  0.45442194999999996  1.0000
+  Nb  Nb7       1.0  0.0  0.25395202  0.95442195  1.0000
+  Nb  Nb8       1.0  0.5  0.23408454000000004  0.20336757  1.0000
+  C   C1        1.0  0.5  0.9909323300000001  0.37513919  1.0000
+  C   C2        1.0  0.0  0.00906767  0.62486081  1.0000
+  C   C3        1.0  0.5  0.50906767  0.8751391900000001  1.0000
+  C   C4        1.0  0.0  0.49093233  0.12486080999999999  1.0000

@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       MnAl2Te4
+_chemical_formula_sum              "Mn1 Al2 Te4"
+_cell_length_a       5.93015467
+_cell_length_b       5.93015467
+_cell_length_c       7.5192513432931225
+_cell_angle_alpha    113.22428528949241
+_cell_angle_beta     113.22428528949241
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.0  0.0  0.0  1.0000
+  Al  Al1       1.0  0.25  0.75  0.5  1.0000
+  Al  Al2       1.0  0.75  0.25  0.5  1.0000
+  Te  Te1       1.0  0.3888307  0.3888307  0.24380562  1.0000
+  Te  Te2       1.0  0.8549749200000001  0.8549749200000001  0.24380562  1.0000
+  Te  Te3       1.0  0.14502508000000003  0.6111693000000001  0.75619438  1.0000
+  Te  Te4       1.0  0.6111693  0.14502507999999997  0.75619438  1.0000

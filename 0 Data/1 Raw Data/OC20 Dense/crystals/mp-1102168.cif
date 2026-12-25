@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       V3Co6Ni3
+_chemical_formula_sum              "V3 Co6 Ni3"
+_cell_length_a       5.043171822749341
+_cell_length_b       5.043171822749341
+_cell_length_c       6.739777142299502
+_cell_angle_alpha    68.02914197923327
+_cell_angle_beta     68.02914197923327
+_cell_angle_gamma    59.99999655309062
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.0  0.0  0.0  1.0000
+  V   V2        1.0  0.21621660999999998  0.21621661000000003  0.35135016  1.0000
+  V   V3        1.0  0.7837833899999997  0.78378339  0.64864984  1.0000
+  Co  Co1       1.0  0.77024515  0.28149388000000003  0.6667671  1.0000
+  Co  Co2       1.0  0.28149388000000003  0.28149388000000003  0.6667671  1.0000
+  Co  Co3       1.0  0.2814938799999998  0.7702451500000003  0.6667671  1.0000
+  Co  Co4       1.0  0.22975484999999993  0.7185061200000001  0.3332329  1.0000
+  Co  Co5       1.0  0.7185061199999999  0.7185061200000001  0.33323290000000005  1.0000
+  Co  Co6       1.0  0.71850612  0.22975485000000004  0.3332329  1.0000
+  Ni  Ni1       1.0  0.5  0.5  0.0  1.0000
+  Ni  Ni2       1.0  0.5  0.0  0.0  1.0000
+  Ni  Ni3       1.0  0.0  0.5  0.0  1.0000

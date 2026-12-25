@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       K2As2Sn2
+_chemical_formula_sum              "K2 As2 Sn2"
+_cell_length_a       4.24495406
+_cell_length_b       4.244954065319222
+_cell_length_c       13.16195316
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999995854881
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.3333333299999999  0.6666666699999999  0.99574625  1.0000
+  K   K2        1.0  0.66666667  0.33333333  0.49574625  1.0000
+  As  As1       1.0  0.3333333299999999  0.6666666699999999  0.67308793  1.0000
+  As  As2       1.0  0.66666667  0.33333333  0.17308792999999997  1.0000
+  Sn  Sn1       1.0  0.0  0.0  0.27626582  1.0000
+  Sn  Sn2       1.0  0.0  0.0  0.7762658199999999  1.0000

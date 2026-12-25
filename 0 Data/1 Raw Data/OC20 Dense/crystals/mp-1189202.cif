@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Na10Ga2Ge4
+_chemical_formula_sum              "Na10 Ga2 Ge4"
+_cell_length_a       5.734282575689067
+_cell_length_b       8.456673287107472
+_cell_length_c       9.43210278
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    97.51572192786017
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.59459302  0.68917672  0.07607772  1.0000
+  Na  Na2       1.0  0.40540698  0.31082328  0.57607772  1.0000
+  Na  Na3       1.0  0.40540698  0.31082328  0.92392228  1.0000
+  Na  Na4       1.0  0.59459302  0.68917672  0.42392228  1.0000
+  Na  Na5       1.0  0.17971259  0.8841294899999999  0.57245125  1.0000
+  Na  Na6       1.0  0.82028741  0.11587051  0.07245124999999998  1.0000
+  Na  Na7       1.0  0.82028741  0.11587051  0.42754875  1.0000
+  Na  Na8       1.0  0.17971259  0.8841294899999999  0.92754875  1.0000
+  Na  Na9       1.0  0.93316323  0.51782872  0.7499999999999999  1.0000
+  Na  Na10      1.0  0.06683677  0.48217127999999987  0.25  1.0000
+  Ga  Ga1       1.0  0.69028281  0.9064534099999999  0.7499999999999999  1.0000
+  Ga  Ga2       1.0  0.30971719  0.09354659  0.25  1.0000
+  Ge  Ge1       1.0  0.46180123  0.64513248  0.7499999999999999  1.0000
+  Ge  Ge2       1.0  0.53819877  0.35486751999999994  0.25  1.0000
+  Ge  Ge3       1.0  0.93166911  0.16147483  0.7499999999999999  1.0000
+  Ge  Ge4       1.0  0.06833089  0.83852517  0.25  1.0000

@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Bi2SnTe4
+_chemical_formula_sum              "Bi2 Sn1 Te4"
+_cell_length_a       14.46947825901911
+_cell_length_b       14.469478395680898
+_cell_length_c       14.469478336658403
+_cell_angle_alpha    17.96477591741812
+_cell_angle_beta     17.964776844039168
+_cell_angle_gamma    17.964777568713554
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Bi  Bi1       1.0  0.42676159999999996  0.4267616  0.42676159999999996  1.0000
+  Bi  Bi2       1.0  0.5732383999999998  0.5732384000000001  0.5732384  1.0000
+  Sn  Sn1       1.0  0.0  0.0  0.0  1.0000
+  Te  Te1       1.0  0.13371618999999998  0.13371619000000004  0.13371618999999998  1.0000
+  Te  Te2       1.0  0.28853382999999994  0.28853383  0.28853383  1.0000
+  Te  Te3       1.0  0.7114661699999999  0.71146617  0.71146617  1.0000
+  Te  Te4       1.0  0.8662838100000004  0.8662838099999999  0.8662838099999999  1.0000

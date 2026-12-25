@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       S4K4Cu4
+_chemical_formula_sum              "S4 K4 Cu4"
+_cell_length_a       5.42236866
+_cell_length_b       6.42613148
+_cell_length_c       10.93301539
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.24825839  0.22375417999999997  0.08893485  1.0000
+  S   S2        1.0  0.24825839  0.27624582  0.58893485  1.0000
+  S   S3        1.0  0.74825839  0.77624582  0.91106515  1.0000
+  S   S4        1.0  0.74825839  0.72375418  0.41106515000000005  1.0000
+  K   K1        1.0  0.24927233  0.52328257  0.8460045299999999  1.0000
+  K   K2        1.0  0.74927233  0.02328257  0.65399547  1.0000
+  K   K3        1.0  0.24927233  0.9767174299999999  0.34600453  1.0000
+  K   K4        1.0  0.74927233  0.47671742999999994  0.15399547  1.0000
+  Cu  Cu1       1.0  0.99846928  0.9997697299999999  0.9999733500000001  1.0000
+  Cu  Cu2       1.0  0.99846928  0.50023027  0.49997335  1.0000
+  Cu  Cu3       1.0  0.49846928  0.49976972999999997  0.50002665  1.0000
+  Cu  Cu4       1.0  0.49846928  0.00023027  2.665e-05  1.0000

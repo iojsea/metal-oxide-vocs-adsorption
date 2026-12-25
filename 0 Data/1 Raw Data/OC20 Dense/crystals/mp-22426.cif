@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si4Sc4Ni4
+_chemical_formula_sum              "Si4 Sc4 Ni4"
+_cell_length_a       4.0444582
+_cell_length_b       6.49406139
+_cell_length_c       7.01233109
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.25  0.2998417  0.9042002500000001  1.0000
+  Si  Si2       1.0  0.75  0.7001583  0.09579975000000002  1.0000
+  Si  Si3       1.0  0.25  0.7998417  0.59579975  1.0000
+  Si  Si4       1.0  0.75  0.2001583  0.40420025  1.0000
+  Sc  Sc1       1.0  0.75  0.007568699999999999  0.7984763300000001  1.0000
+  Sc  Sc2       1.0  0.25  0.9924313  0.20152367000000002  1.0000
+  Sc  Sc3       1.0  0.75  0.5075687  0.70152367  1.0000
+  Sc  Sc4       1.0  0.25  0.49243129999999996  0.29847633000000007  1.0000
+  Ni  Ni1       1.0  0.25  0.68139598  0.92276248  1.0000
+  Ni  Ni2       1.0  0.75  0.31860402  0.07723752000000002  1.0000
+  Ni  Ni3       1.0  0.25  0.18139597999999998  0.5772375200000001  1.0000
+  Ni  Ni4       1.0  0.75  0.81860402  0.42276248  1.0000

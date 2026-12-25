@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Mn4Ni4
+_chemical_formula_sum              "Zr4 Mn4 Ni4"
+_cell_length_a       5.02123664303641
+_cell_length_b       4.886134515971577
+_cell_length_c       8.08783975
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.03200040612268
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.67045335  0.33534115  0.56194709  1.0000
+  Zr  Zr2       1.0  0.32851278999999994  0.6642688799999998  0.43946842  1.0000
+  Zr  Zr3       1.0  0.32851278999999994  0.6642688799999998  0.06053158  1.0000
+  Zr  Zr4       1.0  0.67045335  0.33534115  0.93805291  1.0000
+  Mn  Mn1       1.0  0.009190410000000001  0.00420417  0.50555335  1.0000
+  Mn  Mn2       1.0  0.009190410000000001  0.00420417  0.9944466499999999  1.0000
+  Mn  Mn3       1.0  0.1614121  0.33364481  0.75  1.0000
+  Mn  Mn4       1.0  0.16142142000000004  0.82821527  0.75  1.0000
+  Ni  Ni1       1.0  0.6572752099999999  0.8288131499999999  0.75  1.0000
+  Ni  Ni2       1.0  0.8359709500000001  0.6683447500000002  0.25  1.0000
+  Ni  Ni3       1.0  0.8360749200000002  0.1675942800000001  0.25  1.0000
+  Ni  Ni4       1.0  0.33153231  0.16575933  0.25  1.0000

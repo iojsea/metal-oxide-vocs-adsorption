@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Nb6Sn2H4
+_chemical_formula_sum              "Nb6 Sn2 H4"
+_cell_length_a       5.486452552491944
+_cell_length_b       5.486452552491944
+_cell_length_c       5.49432703
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.20138515342524
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.49316938  0.7460410300000001  0.0  1.0000
+  Nb  Nb2       1.0  0.24604103  0.9931693800000001  0.5  1.0000
+  Nb  Nb3       1.0  0.006273240000000001  0.50627324  0.7499999999999999  1.0000
+  Nb  Nb4       1.0  0.49430773  0.25257499  0.0  1.0000
+  Nb  Nb5       1.0  0.75257499  0.99430773  0.5  1.0000
+  Nb  Nb6       1.0  0.006273240000000001  0.50627324  0.25  1.0000
+  Sn  Sn1       1.0  0.49913351  0.5012456800000001  0.5  1.0000
+  Sn  Sn2       1.0  0.0012456799999999999  0.9991335099999998  0.0  1.0000
+  H   H1        1.0  0.49969527  0.9996952700000001  0.7499999999999999  1.0000
+  H   H2        1.0  0.00028136  0.25130932  0.5  1.0000
+  H   H3        1.0  0.7513093199999998  0.5002813600000001  0.0  1.0000
+  H   H4        1.0  0.49969527  0.9996952700000001  0.25  1.0000

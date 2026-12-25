@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4Al6Co2
+_chemical_formula_sum              "Hf4 Al6 Co2"
+_cell_length_a       5.256337994491561
+_cell_length_b       5.25612501
+_cell_length_c       8.27475972
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.00133424585389
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.3333582600000001  0.33332087  0.5606912999999999  1.0000
+  Hf  Hf2       1.0  0.66664174  0.6666791300000001  0.4393087  1.0000
+  Hf  Hf3       1.0  0.66664174  0.6666791300000001  0.0606913  1.0000
+  Hf  Hf4       1.0  0.3333582600000001  0.33332087  0.9393087  1.0000
+  Al  Al1       1.0  0.83419266  0.33166484  0.75  1.0000
+  Al  Al2       1.0  0.33168653  0.8341567399999998  0.75  1.0000
+  Al  Al3       1.0  0.83419266  0.8341425000000001  0.75  1.0000
+  Al  Al4       1.0  0.16580734  0.66833516  0.25  1.0000
+  Al  Al5       1.0  0.66831347  0.16584325999999996  0.25  1.0000
+  Al  Al6       1.0  0.16580734  0.1658575  0.25  1.0000
+  Co  Co1       1.0  0.0  0.0  0.5  1.0000
+  Co  Co2       1.0  0.0  0.0  0.0  1.0000

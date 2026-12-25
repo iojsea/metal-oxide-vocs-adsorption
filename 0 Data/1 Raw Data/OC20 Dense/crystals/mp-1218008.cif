@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta4Cr6Si2
+_chemical_formula_sum              "Ta4 Cr6 Si2"
+_cell_length_a       4.871427785095788
+_cell_length_b       4.871427785095788
+_cell_length_c       8.11003422
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.01102790760709
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.66667286  0.33332714  0.5650116400000001  1.0000
+  Ta  Ta2       1.0  0.3333271399999999  0.6666728599999999  0.4349883600000001  1.0000
+  Ta  Ta3       1.0  0.3333271399999999  0.6666728599999999  0.06501164000000001  1.0000
+  Ta  Ta4       1.0  0.66667286  0.33332714  0.93498836  1.0000
+  Cr  Cr1       1.0  0.17189742999999993  0.34375902999999997  0.75  1.0000
+  Cr  Cr2       1.0  0.1719163799999999  0.8280836199999999  0.75  1.0000
+  Cr  Cr3       1.0  0.65624097  0.82810257  0.75  1.0000
+  Cr  Cr4       1.0  0.8281025700000001  0.6562409700000001  0.25  1.0000
+  Cr  Cr5       1.0  0.8280836199999999  0.17191637999999995  0.25  1.0000
+  Cr  Cr6       1.0  0.34375902999999997  0.17189742999999996  0.25  1.0000
+  Si  Si1       1.0  0.0  0.0  0.5  1.0000
+  Si  Si2       1.0  0.0  0.0  0.0  1.0000

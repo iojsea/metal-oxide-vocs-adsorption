@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       S4V4
+_chemical_formula_sum              "S4 V4"
+_cell_length_a       3.23652227
+_cell_length_b       5.83729021
+_cell_length_c       5.86126385
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.24999999999999997  0.42419253  0.21667896000000003  1.0000
+  S   S2        1.0  0.7499999999999999  0.57580747  0.78332104  1.0000
+  S   S3        1.0  0.7499999999999999  0.92419253  0.28332104  1.0000
+  S   S4        1.0  0.24999999999999997  0.07580747  0.7166789600000001  1.0000
+  V   V1        1.0  0.24999999999999997  0.8061197699999999  0.01292575  1.0000
+  V   V2        1.0  0.7499999999999999  0.19388023  0.98707425  1.0000
+  V   V3        1.0  0.7499999999999999  0.30611977  0.48707425  1.0000
+  V   V4        1.0  0.24999999999999997  0.69388023  0.51292575  1.0000

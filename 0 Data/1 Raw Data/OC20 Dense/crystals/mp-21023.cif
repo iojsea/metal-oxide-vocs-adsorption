@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       C4Ti6Sn2
+_chemical_formula_sum              "C4 Ti6 Sn2"
+_cell_length_a       3.16754955
+_cell_length_b       3.1675495405319882
+_cell_length_c       18.86408466
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999999444428
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  C   C1        1.0  0.33333333  0.66666667  0.56814696  1.0000
+  C   C2        1.0  0.66666667  0.33333333  0.06814696  1.0000
+  C   C3        1.0  0.66666667  0.33333333  0.43185303999999997  1.0000
+  C   C4        1.0  0.33333333  0.66666667  0.9318530399999999  1.0000
+  Ti  Ti1       1.0  0.66666667  0.33333333  0.8757505099999999  1.0000
+  Ti  Ti2       1.0  0.33333333  0.66666667  0.12424949000000002  1.0000
+  Ti  Ti3       1.0  0.0  0.0  0.0  1.0000
+  Ti  Ti4       1.0  0.0  0.0  0.5  1.0000
+  Ti  Ti5       1.0  0.66666667  0.33333333  0.62424949  1.0000
+  Ti  Ti6       1.0  0.33333333  0.66666667  0.37575051  1.0000
+  Sn  Sn1       1.0  0.0  0.0  0.7499999999999999  1.0000
+  Sn  Sn2       1.0  0.0  0.0  0.25  1.0000

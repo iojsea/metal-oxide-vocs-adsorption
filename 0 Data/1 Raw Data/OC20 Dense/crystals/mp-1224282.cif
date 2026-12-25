@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       HfSeS
+_chemical_formula_sum              "Hf1 Se1 S1"
+_cell_length_a       3.7304915928119953
+_cell_length_b       3.7304964603727946
+_cell_length_c       6.571677891047786
+_cell_angle_alpha    89.99848644588921
+_cell_angle_beta     89.99858640922952
+_cell_angle_gamma    60.00102833619966
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  5.33e-06  4.499999999999999e-06  0.01220265  1.0000
+  Se  Se1       1.0  0.33334183000000006  0.33334131  0.7634173200000001  1.0000
+  S   S1        1.0  0.66665284  0.66665419  0.22438003  1.0000

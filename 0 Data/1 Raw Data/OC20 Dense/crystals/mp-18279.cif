@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Cu2Ge8Zr4
+_chemical_formula_sum              "Cu2 Ge8 Zr4"
+_cell_length_a       3.8413846
+_cell_length_b       3.8664605211363643
+_cell_length_c       17.019045839694307
+_cell_angle_alpha    96.52242984391569
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.75  0.74990599  0.49981199  1.0000
+  Cu  Cu2       1.0  0.25  0.25009401  0.50018801  1.0000
+  Ge  Ge1       1.0  0.25  0.11319911999999999  0.22639825000000002  1.0000
+  Ge  Ge2       1.0  0.75  0.8868008799999999  0.7736017500000001  1.0000
+  Ge  Ge3       1.0  0.25  0.79755973  0.59511945  1.0000
+  Ge  Ge4       1.0  0.75  0.20244027  0.40488055000000006  1.0000
+  Ge  Ge5       1.0  0.75  0.47282357  0.9456471500000001  1.0000
+  Ge  Ge6       1.0  0.25  0.52717643  0.05435285  1.0000
+  Ge  Ge7       1.0  0.75  0.6128524  0.22570479  1.0000
+  Ge  Ge8       1.0  0.25  0.3871476  0.77429521  1.0000
+  Zr  Zr1       1.0  0.25  0.67761032  0.35522064  1.0000
+  Zr  Zr2       1.0  0.75  0.32238968  0.64477936  1.0000
+  Zr  Zr3       1.0  0.25  0.95279677  0.9055935400000001  1.0000
+  Zr  Zr4       1.0  0.75  0.04720323  0.09440646  1.0000

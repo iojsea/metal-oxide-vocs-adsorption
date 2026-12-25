@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Mn3CrTe4
+_chemical_formula_sum              "Mn3 Cr1 Te4"
+_cell_length_a       3.912938666842445
+_cell_length_b       3.913419120000001
+_cell_length_c       11.194182494730507
+_cell_angle_alpha    90.00000000019601
+_cell_angle_beta     89.98828945333081
+_cell_angle_gamma    59.99594919745845
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.0  0.0  0.75  1.0000
+  Mn  Mn2       1.0  0.00031082000000000006  0.99984459  0.9947438499999999  1.0000
+  Mn  Mn3       1.0  0.99968918  0.00015541000000002004  0.50525615  1.0000
+  Cr  Cr1       1.0  0.0  0.0  0.25  1.0000
+  Te  Te1       1.0  0.33260751999999993  0.33369624  0.37264808999999993  1.0000
+  Te  Te2       1.0  0.33340645  0.33329677  0.8759019199999999  1.0000
+  Te  Te3       1.0  0.66739248  0.66630376  0.12735191  1.0000
+  Te  Te4       1.0  0.66659355  0.66670323  0.6240980799999999  1.0000

@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Na2ZrN2
+_chemical_formula_sum              "Na2 Zr1 N2"
+_cell_length_a       3.3655686300003462
+_cell_length_b       3.3655706884817853
+_cell_length_c       8.907442120000837
+_cell_angle_alpha    90.00000182306316
+_cell_angle_beta     90.00004056603528
+_cell_angle_gamma    120.00001581394135
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.6666680000000001  0.333334  0.29326770999999996  1.0000
+  Na  Na2       1.0  0.3333320000000001  0.666666  0.70673229  1.0000
+  Zr  Zr1       1.0  0.0  0.0  0.0  1.0000
+  N   N1        1.0  0.666666  0.333333  0.8686258199999999  1.0000
+  N   N2        1.0  0.3333340000000001  0.666667  0.13137418  1.0000

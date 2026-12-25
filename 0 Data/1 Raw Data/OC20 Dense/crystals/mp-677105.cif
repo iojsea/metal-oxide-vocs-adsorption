@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cu4Ge2Se6
+_chemical_formula_sum              "Cu4 Ge2 Se6"
+_cell_length_a       8.083051277827563
+_cell_length_b       12.090035441059692
+_cell_length_c       6.975684447950612
+_cell_angle_alpha    30.06495030186274
+_cell_angle_beta     54.91816912994907
+_cell_angle_gamma    60.18240845636146
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.99615289  0.99786025  0.9971544499999999  1.0000
+  Cu  Cu2       1.0  0.99783577  0.6653199700000002  0.0035805299999997213  1.0000
+  Cu  Cu3       1.0  0.49451186  0.3372869099999997  0.9876057300000004  1.0000
+  Cu  Cu4       1.0  0.4945651  0.6697255199999997  0.9967349400000002  1.0000
+  Ge  Ge1       1.0  0.00658229  0.33996181999999986  0.9888320900000003  1.0000
+  Ge  Ge2       1.0  0.50959206  0.9901008600000001  0.0119935799999995  1.0000
+  Se  Se1       1.0  0.12246186  0.33422558  0.2547282799999999  1.0000
+  Se  Se2       1.0  0.12441862  0.6674059799999998  0.24496914999999997  1.0000
+  Se  Se3       1.0  0.61681051  0.33909926  0.23840155000000018  1.0000
+  Se  Se4       1.0  0.12006686  0.9927203599999999  0.2559046499999999  1.0000
+  Se  Se5       1.0  0.62673497  0.66473797  0.24459085000000017  1.0000
+  Se  Se6       1.0  0.62356921  6.250999999994553e-05  0.25587919000000003  1.0000

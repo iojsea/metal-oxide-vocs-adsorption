@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Na4Tl4
+_chemical_formula_sum              "Na4 Tl4"
+_cell_length_a       5.423921239207777
+_cell_length_b       5.423921239207777
+_cell_length_c       10.56493752
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.98613021121436
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.6667024899999999  0.33329750999999996  0.57818948  1.0000
+  Na  Na2       1.0  0.33329751  0.66670249  0.4218105200000001  1.0000
+  Na  Na3       1.0  0.33329751  0.66670249  0.07818948000000002  1.0000
+  Na  Na4       1.0  0.6667024899999999  0.33329750999999996  0.92181052  1.0000
+  Tl  Tl1       1.0  1.7069999999768324e-05  0.9999829299999999  0.75  1.0000
+  Tl  Tl2       1.0  0.99998293  1.7070000000000418e-05  0.25  1.0000
+  Tl  Tl3       1.0  0.6667196400000001  0.33328036  0.25  1.0000
+  Tl  Tl4       1.0  0.33328036  0.66671964  0.75  1.0000

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       KMnSe2
+_chemical_formula_sum              "K1 Mn1 Se2"
+_cell_length_a       3.8479382
+_cell_length_b       3.8479382
+_cell_length_c       7.202536114569616
+_cell_angle_alpha    105.49319004160967
+_cell_angle_beta     105.49319004160967
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.0  0.0  0.0  1.0000
+  Mn  Mn1       1.0  0.25  0.75  0.5  1.0000
+  Se  Se1       1.0  0.3536244800000001  0.3536244800000001  0.7072489500000001  1.0000
+  Se  Se2       1.0  0.64637552  0.64637552  0.29275105000000007  1.0000

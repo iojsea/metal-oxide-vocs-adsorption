@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Al5Cu5
+_chemical_formula_sum              "Al5 Cu5"
+_cell_length_a       4.140896629789797
+_cell_length_b       6.44797211082308
+_cell_length_c       6.447427017520726
+_cell_angle_alpha    65.71651146904827
+_cell_angle_beta     71.26885450157418
+_cell_angle_gamma    71.27049682428489
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.5  0.5  0.49999999999999994  1.0000
+  Al  Al2       1.0  0.8437802300000001  0.46143126999999995  0.85100827  1.0000
+  Al  Al3       1.0  0.15621977000000004  0.53856873  0.14899173  1.0000
+  Al  Al4       1.0  0.6217692  0.99572453  0.7607370799999998  1.0000
+  Al  Al5       1.0  0.37823080000000003  0.00427547  0.23926292000000002  1.0000
+  Cu  Cu1       1.0  0.0  0.0  0.0  1.0000
+  Cu  Cu2       1.0  0.74205322  0.24058401  0.27530954  1.0000
+  Cu  Cu3       1.0  0.25794678  0.75941599  0.72469046  1.0000
+  Cu  Cu4       1.0  0.89104824  0.7718620299999999  0.44604148000000005  1.0000
+  Cu  Cu5       1.0  0.10895176  0.22813797  0.55395852  1.0000

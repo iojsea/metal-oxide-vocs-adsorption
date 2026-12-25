@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       As2Nb2
+_chemical_formula_sum              "As2 Nb2"
+_cell_length_a       3.5021124238658063
+_cell_length_b       3.5021124278012414
+_cell_length_c       6.407999839035292
+_cell_angle_alpha    105.85840583149455
+_cell_angle_beta     105.85840577884943
+_cell_angle_gamma    89.99999989251376
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.16765711000000003  0.6676571100000002  0.33531421000000006  1.0000
+  As  As2       1.0  0.41765711000000005  0.41765711  0.83531421  1.0000
+  Nb  Nb1       1.0  0.7493428900000001  0.24934289  0.4986857900000001  1.0000
+  Nb  Nb2       1.0  0.9993428900000001  0.99934289  0.9986857900000001  1.0000

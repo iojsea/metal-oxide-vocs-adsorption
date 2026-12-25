@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       K4Hg4
+_chemical_formula_sum              "K4 Hg4"
+_cell_length_a       6.991570994094307
+_cell_length_b       7.391591117367323
+_cell_length_c       7.524753368626526
+_cell_angle_alpha    108.65198492841222
+_cell_angle_beta     101.90785891161495
+_cell_angle_gamma    90.36419246005474
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.31729708000000006  0.20358590000000001  0.86133042  1.0000
+  K   K2        1.0  0.6827029200000001  0.7964141000000001  0.13866958000000001  1.0000
+  K   K3        1.0  0.7609991300000001  0.34713865999999993  0.55706943  1.0000
+  K   K4        1.0  0.23900087000000006  0.6528613400000001  0.4429305700000001  1.0000
+  Hg  Hg1       1.0  0.13976557000000003  0.72288227  0.93704874  1.0000
+  Hg  Hg2       1.0  0.8602344300000001  0.27711773  0.06295126000000001  1.0000
+  Hg  Hg3       1.0  0.7964994200000001  0.8958197499999999  0.6960110299999999  1.0000
+  Hg  Hg4       1.0  0.20350058  0.10418025  0.30398896999999997  1.0000

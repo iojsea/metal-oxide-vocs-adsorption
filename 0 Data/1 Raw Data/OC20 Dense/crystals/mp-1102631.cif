@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ca4Al4Pt4
+_chemical_formula_sum              "Ca4 Al4 Pt4"
+_cell_length_a       4.32364626
+_cell_length_b       7.3178974
+_cell_length_c       7.90336122
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.75  0.47740576000000007  0.82250926  1.0000
+  Ca  Ca2       1.0  0.75  0.9774057600000001  0.67749074  1.0000
+  Ca  Ca3       1.0  0.24999999999999997  0.52259424  0.17749074  1.0000
+  Ca  Ca4       1.0  0.24999999999999997  0.02259424  0.32250926  1.0000
+  Al  Al1       1.0  0.75  0.35604609  0.43318014  1.0000
+  Al  Al2       1.0  0.75  0.8560460900000001  0.06681985999999998  1.0000
+  Al  Al3       1.0  0.24999999999999997  0.64395391  0.56681986  1.0000
+  Al  Al4       1.0  0.24999999999999997  0.14395391000000002  0.93318014  1.0000
+  Pt  Pt1       1.0  0.75  0.21096265000000003  0.11476828  1.0000
+  Pt  Pt2       1.0  0.75  0.7109626500000001  0.38523172  1.0000
+  Pt  Pt3       1.0  0.24999999999999997  0.78903735  0.88523172  1.0000
+  Pt  Pt4       1.0  0.24999999999999997  0.2890373500000001  0.61476828  1.0000

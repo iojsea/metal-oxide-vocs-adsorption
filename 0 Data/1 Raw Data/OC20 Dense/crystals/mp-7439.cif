@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       P2K3Cu3
+_chemical_formula_sum              "P2 K3 Cu3"
+_cell_length_a       7.578676184920735
+_cell_length_b       7.578676187189365
+_cell_length_c       7.5786761875844615
+_cell_angle_alpha    45.32239314947345
+_cell_angle_beta     45.3223931490632
+_cell_angle_gamma    45.32239313583619
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.25642802000000003  0.2564280199999999  0.25642802000000003  1.0000
+  P   P2        1.0  0.7435719800000001  0.74357198  0.74357198  1.0000
+  K   K1        1.0  0.9080843099999998  0.9080843100000003  0.9080843099999996  1.0000
+  K   K2        1.0  0.5000000000000001  0.49999999999999994  0.49999999999999994  1.0000
+  K   K3        1.0  0.09191569  0.09191569000000001  0.09191568999999997  1.0000
+  Cu  Cu1       1.0  0.5  0.0  0.5  1.0000
+  Cu  Cu2       1.0  0.5000000000000001  0.5  0.0  1.0000
+  Cu  Cu3       1.0  4.119353581916473e-17  0.49999999999999994  0.5  1.0000

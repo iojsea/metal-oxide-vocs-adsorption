@@ -1,0 +1,43 @@
+data_image0
+_chemical_formula_structural       Cr2Fe4As12
+_chemical_formula_sum              "Cr2 Fe4 As12"
+_cell_length_a       2.90865915
+_cell_length_b       5.409927394794526
+_cell_length_c       18.364185128079686
+_cell_angle_alpha    89.95305649002361
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.5  0.50008259  0.16637869000000002  1.0000
+  Cr  Cr2       1.0  0.5  0.49991741000000006  0.50028831  1.0000
+  Fe  Fe1       1.0  0.5  0.5  0.833333  1.0000
+  Fe  Fe2       1.0  0.0  0.9983795600000002  0.99728037  1.0000
+  Fe  Fe3       1.0  0.0  0.0  0.333333  1.0000
+  Fe  Fe4       1.0  0.0  0.00162044  0.66938663  1.0000
+  As  As1       1.0  0.5  0.6838840100000001  0.04179815  1.0000
+  As  As2       1.0  0.5  0.68346158  0.37637511  1.0000
+  As  As3       1.0  0.5  0.6793614700000001  0.71403787  1.0000
+  As  As4       1.0  0.5  0.31653842  0.29029189000000005  1.0000
+  As  As5       1.0  0.5  0.31611599000000007  0.62486785  1.0000
+  As  As6       1.0  0.5  0.32063853000000003  0.9526291299999999  1.0000
+  As  As7       1.0  0.0  0.16789814  0.11751777  1.0000
+  As  As8       1.0  0.0  0.16748244  0.45199734  1.0000
+  As  As9       1.0  0.0  0.18021433000000003  0.78784942  1.0000
+  As  As10      1.0  0.0  0.83251756  0.21466966  1.0000
+  As  As11      1.0  0.0  0.8321018600000001  0.54914823  1.0000
+  As  As12      1.0  0.0  0.81978567  0.87881758  1.0000

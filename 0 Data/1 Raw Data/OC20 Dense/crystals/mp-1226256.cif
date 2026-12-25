@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cr2Fe2Si4
+_chemical_formula_sum              "Cr2 Fe2 Si4"
+_cell_length_a       4.562781289662665
+_cell_length_b       4.552943523862995
+_cell_length_c       4.52032454
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.87819724764512
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.85561944  0.6300763899999999  0.36251274  1.0000
+  Cr  Cr2       1.0  0.64438056  0.36992361  0.8625127399999999  1.0000
+  Fe  Fe1       1.0  0.36424948  0.85878548  0.63786123  1.0000
+  Fe  Fe2       1.0  0.13575052  0.14121452  0.13786123  1.0000
+  Si  Si1       1.0  0.15901024  0.33607840999999994  0.65437515  1.0000
+  Si  Si2       1.0  0.34098976  0.6639215899999998  0.15437515  1.0000
+  Si  Si3       1.0  0.6517941  0.14500544999999998  0.34525088  1.0000
+  Si  Si4       1.0  0.8482059  0.8549945499999999  0.8452508799999999  1.0000

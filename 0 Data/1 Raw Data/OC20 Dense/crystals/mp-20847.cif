@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Ti10Sn6
+_chemical_formula_sum              "Ti10 Sn6"
+_cell_length_a       8.12688033
+_cell_length_b       8.126880328109628
+_cell_length_c       5.47440847
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999996699049
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.24284924  0.0  0.25  1.0000
+  Ti  Ti2       1.0  0.24284924000000002  0.24284924000000002  0.75  1.0000
+  Ti  Ti3       1.0  0.0  0.75715076  0.75  1.0000
+  Ti  Ti4       1.0  1.3661121851724823e-17  0.24284924000000002  0.25  1.0000
+  Ti  Ti5       1.0  0.75715076  0.75715076  0.25  1.0000
+  Ti  Ti6       1.0  0.75715076  0.0  0.75  1.0000
+  Ti  Ti7       1.0  0.33333333  0.66666667  0.0  1.0000
+  Ti  Ti8       1.0  0.6666666699999999  0.33333333  0.5  1.0000
+  Ti  Ti9       1.0  0.6666666699999999  0.33333333  0.0  1.0000
+  Ti  Ti10      1.0  0.33333333  0.66666667  0.5  1.0000
+  Sn  Sn1       1.0  0.60870701  0.0  0.25  1.0000
+  Sn  Sn2       1.0  0.6087070100000002  0.6087070100000002  0.75  1.0000
+  Sn  Sn3       1.0  2.7322243703449647e-17  0.39129299000000006  0.75  1.0000
+  Sn  Sn4       1.0  5.4644487406899294e-17  0.6087070100000002  0.25  1.0000
+  Sn  Sn5       1.0  0.39129299000000006  0.39129299000000006  0.25  1.0000
+  Sn  Sn6       1.0  0.39129299  0.0  0.75  1.0000

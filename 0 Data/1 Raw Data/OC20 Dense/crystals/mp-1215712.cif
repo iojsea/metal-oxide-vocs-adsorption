@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Cr2Fe6
+_chemical_formula_sum              "Zr4 Cr2 Fe6"
+_cell_length_a       4.946963674707853
+_cell_length_b       4.888521092390597
+_cell_length_c       8.19203944
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.58574362556274
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.66882935  0.33440423  0.56054856  1.0000
+  Zr  Zr2       1.0  0.3334619  0.66675864  0.43518363  1.0000
+  Zr  Zr3       1.0  0.3334619  0.66675864  0.06481636999999998  1.0000
+  Zr  Zr4       1.0  0.66882935  0.33440423  0.9394514399999999  1.0000
+  Cr  Cr1       1.0  0.16780468000000007  0.3385806800000001  0.7499999999999999  1.0000
+  Cr  Cr2       1.0  0.16784136999999996  0.8292375  0.7499999999999999  1.0000
+  Fe  Fe1       1.0  0.66131187  0.8306492200000001  0.7499999999999999  1.0000
+  Fe  Fe2       1.0  0.83381747  0.66671487  0.25  1.0000
+  Fe  Fe3       1.0  0.83380686  0.1671155900000001  0.25  1.0000
+  Fe  Fe4       1.0  0.33312446999999995  0.16657033  0.25  1.0000
+  Fe  Fe5       1.0  0.9988553899999999  0.9994030299999999  0.5015622699999999  1.0000
+  Fe  Fe6       1.0  0.9988553899999999  0.9994030299999999  0.9984377299999999  1.0000

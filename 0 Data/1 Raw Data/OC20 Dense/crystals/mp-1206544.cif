@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Sr2Tl4Pt2
+_chemical_formula_sum              "Sr2 Tl4 Pt2"
+_cell_length_a       4.45420832
+_cell_length_b       6.1216801112922425
+_cell_length_c       8.77254058
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    111.3341224292844
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.43484119  0.86968237  0.25  1.0000
+  Sr  Sr2       1.0  0.56515881  0.13031763  0.75  1.0000
+  Tl  Tl1       1.0  0.14556934  0.29113867  0.04942673  1.0000
+  Tl  Tl2       1.0  0.8544306599999999  0.70886133  0.95057327  1.0000
+  Tl  Tl3       1.0  0.8544306599999999  0.70886133  0.54942673  1.0000
+  Tl  Tl4       1.0  0.14556934  0.29113867  0.45057327  1.0000
+  Pt  Pt1       1.0  0.72157602  0.44315204  0.25  1.0000
+  Pt  Pt2       1.0  0.27842398  0.55684796  0.75  1.0000

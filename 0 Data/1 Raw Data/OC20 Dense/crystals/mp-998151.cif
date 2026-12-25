@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       CaTlCl3
+_chemical_formula_sum              "Ca1 Tl1 Cl3"
+_cell_length_a       5.516049602604824
+_cell_length_b       5.5181587949176825
+_cell_length_c       5.518833094689924
+_cell_angle_alpha    90.02387729631025
+_cell_angle_beta     90.04203704064035
+_cell_angle_gamma    89.9847967784229
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.48464797  0.49865057000000007  0.4945828400000001  1.0000
+  Tl  Tl1       1.0  0.0026958  0.9961306200000002  0.9923097500000001  1.0000
+  Cl  Cl1       1.0  0.48174280999999997  0.9993079900000003  0.4966869400000001  1.0000
+  Cl  Cl2       1.0  0.9846354499999999  0.5076633100000001  0.51044602  1.0000
+  Cl  Cl3       1.0  0.4862789699999999  0.49824251  0.9959724500000001  1.0000

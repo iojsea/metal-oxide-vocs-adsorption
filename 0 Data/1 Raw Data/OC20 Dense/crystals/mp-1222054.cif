@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Mn3Fe3Ge2
+_chemical_formula_sum              "Mn3 Fe3 Ge2"
+_cell_length_a       4.09419636
+_cell_length_b       5.121929122704323
+_cell_length_c       5.121929122704323
+_cell_angle_alpha    119.99839962405734
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.25  0.8399665099999999  0.6800040499999999  1.0000
+  Mn  Mn2       1.0  0.25  0.8399970099999999  0.1600029899999999  1.0000
+  Mn  Mn3       1.0  0.25  0.3199959499999999  0.16003348999999997  1.0000
+  Fe  Fe1       1.0  0.75  0.1604222399999999  0.3207868799999999  1.0000
+  Fe  Fe2       1.0  0.75  0.16042668999999996  0.8395733099999999  1.0000
+  Fe  Fe3       1.0  0.75  0.6792131199999999  0.8395777599999998  1.0000
+  Ge  Ge1       1.0  0.75  0.66666427  0.33333573  1.0000
+  Ge  Ge2       1.0  0.25  0.33331420999999994  0.6666857899999998  1.0000

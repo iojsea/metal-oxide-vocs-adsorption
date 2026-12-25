@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Mo2W2S8
+_chemical_formula_sum              "Mo2 W2 S8"
+_cell_length_a       3.20130291
+_cell_length_b       3.201316262058719
+_cell_length_c       35.95358016001354
+_cell_angle_alpha    90.00008493954795
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99986213438254
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mo  Mo1       1.0  0.33330876000000004  0.66661751  0.09389264  1.0000
+  Mo  Mo2       1.0  0.3333082399999999  0.66661648  0.46965532000000004  1.0000
+  W   W1        1.0  0.66669566  0.33339132  0.28178438999999994  1.0000
+  W   W2        1.0  0.6666924  0.3333848  0.6575524199999999  1.0000
+  S   S1        1.0  0.33335028  0.66670156  0.3256853599999999  1.0000
+  S   S2        1.0  0.33335140999999996  0.66670382  0.70143276  1.0000
+  S   S3        1.0  0.66664771  0.33329442  0.05025025  1.0000
+  S   S4        1.0  0.66664847  0.33329593  0.42601157  1.0000
+  S   S5        1.0  0.66664719  0.33329338  0.13759537  1.0000
+  S   S6        1.0  0.66664739  0.33329378  0.51330454  1.0000
+  S   S7        1.0  0.33335068  0.66670236  0.23793209  1.0000
+  S   S8        1.0  0.33335181999999997  0.66670463  0.61365129  1.0000

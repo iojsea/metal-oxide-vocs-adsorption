@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       In2Ni3Se2
+_chemical_formula_sum              "In2 Ni3 Se2"
+_cell_length_a       5.52890837521533
+_cell_length_b       5.528908073817323
+_cell_length_c       5.794993291987772
+_cell_angle_alpha    61.507620495001014
+_cell_angle_beta     61.507625049436015
+_cell_angle_gamma    59.9999968416287
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.0  0.0  0.0  1.0000
+  In  In2       1.0  0.5000000000000001  0.5  0.5000000000000001  1.0000
+  Ni  Ni1       1.0  0.5  2.3846300203595378e-20  0.5000000000000001  1.0000
+  Ni  Ni2       1.0  0.0  0.5  0.5  1.0000
+  Ni  Ni3       1.0  0.0  0.0  0.5  1.0000
+  Se  Se1       1.0  0.7182488499999997  0.7182488500000002  0.84525345  1.0000
+  Se  Se2       1.0  0.28175115  0.28175115  0.15474655000000007  1.0000

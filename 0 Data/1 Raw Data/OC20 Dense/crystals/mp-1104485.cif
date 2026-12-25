@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       YGa6Fe6
+_chemical_formula_sum              "Y1 Ga6 Fe6"
+_cell_length_a       5.01341197
+_cell_length_b       6.545069043929547
+_cell_length_c       6.545069043929547
+_cell_angle_alpha    80.69176393522005
+_cell_angle_beta     67.48088822548522
+_cell_angle_gamma    67.48088822548522
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000
+  Ga  Ga1       1.0  0.0  0.66593949  0.33406051000000003  1.0000
+  Ga  Ga2       1.0  0.0  0.3340605100000001  0.66593949  1.0000
+  Ga  Ga3       1.0  0.34357349999999987  0.6564264999999999  0.6564265000000001  1.0000
+  Ga  Ga4       1.0  0.6564264999999999  0.34357350000000003  0.34357350000000003  1.0000
+  Ga  Ga5       1.0  0.31852411  0.18147588999999997  0.18147589000000003  1.0000
+  Ga  Ga6       1.0  0.6814758899999999  0.81852411  0.8185241100000002  1.0000
+  Fe  Fe1       1.0  0.5  0.24502250000000006  0.7549775  1.0000
+  Fe  Fe2       1.0  0.5  0.7549775  0.24502250000000003  1.0000
+  Fe  Fe3       1.0  0.0  0.5  0.0  1.0000
+  Fe  Fe4       1.0  0.5  0.5  5.240263071445399e-17  1.0000
+  Fe  Fe5       1.0  0.0  0.0  0.5  1.0000
+  Fe  Fe6       1.0  0.5  0.0  0.5000000000000001  1.0000

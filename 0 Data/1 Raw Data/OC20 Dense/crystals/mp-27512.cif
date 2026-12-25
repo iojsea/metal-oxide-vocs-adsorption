@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       S4Cr2Ni
+_chemical_formula_sum              "S4 Cr2 Ni1"
+_cell_length_a       3.1567270643928405
+_cell_length_b       5.728516520028443
+_cell_length_c       6.351426086444318
+_cell_angle_alpha    113.75031088505581
+_cell_angle_beta     104.38908568718216
+_cell_angle_gamma    90.00000009082287
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.6083588  0.9430787599999999  0.21671758999999993  1.0000
+  S   S2        1.0  0.3916412  0.05692124  0.7832824099999999  1.0000
+  S   S3        1.0  0.14227888  0.48218432  0.28455776  1.0000
+  S   S4        1.0  0.8577211199999999  0.51781568  0.7154422400000001  1.0000
+  Cr  Cr1       1.0  0.75881505  0.8155600299999999  0.5176301099999999  1.0000
+  Cr  Cr2       1.0  0.24118495  0.18443997  0.48236988999999997  1.0000
+  Ni  Ni1       1.0  0.5  0.5  0.0  1.0000

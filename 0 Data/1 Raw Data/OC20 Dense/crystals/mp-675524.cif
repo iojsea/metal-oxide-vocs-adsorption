@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cs2Pb2Cl6
+_chemical_formula_sum              "Cs2 Pb2 Cl6"
+_cell_length_a       5.84072814
+_cell_length_b       11.5915559404565
+_cell_length_c       8.193714842630325
+_cell_angle_alpha    44.980746297469956
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.49999999999999994  0.50097857  0.4999999999999999  1.0000
+  Cs  Cs2       1.0  0.49999999999999994  0.00040896000000000004  0.5  1.0000
+  Pb  Pb1       1.0  0.0  0.9970443999999999  0.99840722  1.0000
+  Pb  Pb2       1.0  0.0  0.49545162  0.001592779999999978  1.0000
+  Cl  Cl1       1.0  0.0  0.20288515  0.08283160999999999  1.0000
+  Cl  Cl2       1.0  0.49999999999999994  0.47267212  0.00010320000000001445  1.0000
+  Cl  Cl3       1.0  0.49999999999999994  0.9727753199999999  0.9998967999999999  1.0000
+  Cl  Cl4       1.0  0.0  0.29101823  0.5  1.0000
+  Cl  Cl5       1.0  0.0  0.7090488599999999  0.5  1.0000
+  Cl  Cl6       1.0  0.0  0.7857167599999999  0.9171683899999998  1.0000

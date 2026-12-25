@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Na2Sb2S4
+_chemical_formula_sum              "Na2 Sb2 S4"
+_cell_length_a       7.957899388379353
+_cell_length_b       10.629724721537267
+_cell_length_c       7.047191234538615
+_cell_angle_alpha    29.035575409863085
+_cell_angle_beta     55.62444243972976
+_cell_angle_gamma    41.526794079792694
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.5  0.0  0.9999999999999999  1.0000
+  Na  Na2       1.0  0.2500000000000001  0.49999999999999994  0.9999999999999999  1.0000
+  Sb  Sb1       1.0  0.0  0.0  0.0  1.0000
+  Sb  Sb2       1.0  0.7500000000000001  0.49999999999999994  5.580483272893444e-17  1.0000
+  S   S1        1.0  0.23898461999999995  1.246803590422073e-16  0.5220307599999999  1.0000
+  S   S2        1.0  0.76101538  6.234017952110364e-17  0.4779692399999999  1.0000
+  S   S3        1.0  0.5110153799999999  0.5000000000000001  0.47796923999999985  1.0000
+  S   S4        1.0  0.9889846200000001  0.49999999999999994  0.5220307599999998  1.0000

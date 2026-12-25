@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Sr2Ga4S8
+_chemical_formula_sum              "Sr2 Ga4 S8"
+_cell_length_a       6.167487104773494
+_cell_length_b       6.167487104773494
+_cell_length_c       10.83447652
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.25295547147788
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.5  0.5  0.25  1.0000
+  Sr  Sr2       1.0  0.5  0.5  0.75  1.0000
+  Ga  Ga1       1.0  0.7606907  0.23732677000000005  0.5  1.0000
+  Ga  Ga2       1.0  0.2393093  0.76267323  0.5  1.0000
+  Ga  Ga3       1.0  0.7626732300000001  0.23930929999999997  0.0  1.0000
+  Ga  Ga4       1.0  0.23732676999999996  0.7606907  0.0  1.0000
+  S   S1        1.0  0.8186176800000001  0.6481584499999999  0.5  1.0000
+  S   S2        1.0  0.18138232  0.35184155  0.5  1.0000
+  S   S3        1.0  0.35184155000000006  0.18138232000000004  0.0  1.0000
+  S   S4        1.0  0.64815845  0.81861768  0.0  1.0000
+  S   S5        1.0  0.0  0.5  0.16344039  1.0000
+  S   S6        1.0  0.5  0.0  0.33655961  1.0000
+  S   S7        1.0  0.0  0.5  0.83655961  1.0000
+  S   S8        1.0  0.5  0.0  0.66344039  1.0000

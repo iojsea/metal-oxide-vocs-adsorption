@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cs6Bi4
+_chemical_formula_sum              "Cs6 Bi4"
+_cell_length_a       7.566208563849716
+_cell_length_b       7.566208633394593
+_cell_length_c       10.585155425199583
+_cell_angle_alpha    99.95222726817168
+_cell_angle_beta     99.95222729610568
+_cell_angle_gamma    91.87551236828041
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.83979707  0.16020292999999997  0.7500000000000001  1.0000
+  Cs  Cs2       1.0  0.33651921000000007  0.24090896  0.015389200000000004  1.0000
+  Cs  Cs3       1.0  0.16020293  0.8397970699999999  0.25  1.0000
+  Cs  Cs4       1.0  0.24090896000000003  0.33651920999999996  0.5153891999999999  1.0000
+  Cs  Cs5       1.0  0.75909104  0.66348079  0.4846108  1.0000
+  Cs  Cs6       1.0  0.66348079  0.7590910399999999  0.9846108  1.0000
+  Bi  Bi1       1.0  0.31207997  0.87761218  0.66084802  1.0000
+  Bi  Bi2       1.0  0.68792003  0.12238782  0.33915198  1.0000
+  Bi  Bi3       1.0  0.87761218  0.31207996999999993  0.16084802  1.0000
+  Bi  Bi4       1.0  0.12238782  0.6879200299999999  0.83915198  1.0000

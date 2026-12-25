@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Mn3Al2V3
+_chemical_formula_sum              "Mn3 Al2 V3"
+_cell_length_a       4.148586135439161
+_cell_length_b       4.148586135439161
+_cell_length_c       7.177671339445295
+_cell_angle_alpha    73.29687125542611
+_cell_angle_beta     106.70312874457389
+_cell_angle_gamma    119.91949421061481
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.24978425999999995  0.75021574  0.74922643  1.0000
+  Mn  Mn2       1.0  0.9987728700000003  0.001227129999999822  0.9956807799999998  1.0000
+  Mn  Mn3       1.0  0.5011832800000001  0.49881672  0.50401623  1.0000
+  Al  Al1       1.0  0.12579750000000006  0.8742025  0.37744188  1.0000
+  Al  Al2       1.0  0.6242859100000001  0.3757140899999996  0.8727749499999998  1.0000
+  V   V1        1.0  0.37454239  0.62545761  0.12387150999999999  1.0000
+  V   V2        1.0  0.8752248400000001  0.12477515999999982  0.6259230699999999  1.0000
+  V   V3        1.0  0.75040895  0.24959104999999995  0.25106515  1.0000

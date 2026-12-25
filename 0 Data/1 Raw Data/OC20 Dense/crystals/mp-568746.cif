@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Bi4Pd2
+_chemical_formula_sum              "Bi4 Pd2"
+_cell_length_a       4.375885506714198
+_cell_length_b       5.775488230230535
+_cell_length_c       6.87682819846199
+_cell_angle_alpha    101.98613204793006
+_cell_angle_beta     108.47843627332158
+_cell_angle_gamma    89.97133858382342
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Bi  Bi1       1.0  0.84373645  0.6842014800000001  0.6875449000000001  1.0000
+  Bi  Bi2       1.0  0.15626355  0.31579852  0.31245509999999993  1.0000
+  Bi  Bi3       1.0  0.42416716  0.20490605  0.84926058  1.0000
+  Bi  Bi4       1.0  0.57583284  0.7950939500000002  0.15073942  1.0000
+  Pd  Pd1       1.0  0.7743474599999999  0.16990516  0.54902903  1.0000
+  Pd  Pd2       1.0  0.22565253999999998  0.83009484  0.4509709700000001  1.0000

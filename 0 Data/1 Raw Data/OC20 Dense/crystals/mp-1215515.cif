@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Zn4FeS5
+_chemical_formula_sum              "Zn4 Fe1 S5"
+_cell_length_a       3.828015572779372
+_cell_length_b       3.828015572779372
+_cell_length_c       15.807320644780512
+_cell_angle_alpha    96.95464611454723
+_cell_angle_beta     83.04535388545278
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.99995859  4.140999999995233e-05  0.00012424000000001593  1.0000
+  Zn  Zn2       1.0  0.59996961  0.40003039000000007  0.20009116  1.0000
+  Zn  Zn3       1.0  0.19998015999999993  0.8000198399999998  0.40005950999999995  1.0000
+  Zn  Zn4       1.0  0.7999734999999997  0.20002649999999997  0.6000794999999999  1.0000
+  Fe  Fe1       1.0  0.3999427400000003  0.6000572600000011  0.8001717900000002  1.0000
+  S   S1        1.0  0.95000921  0.04999079000000005  0.14997236  1.0000
+  S   S2        1.0  0.5500204699999998  0.4499795299999997  0.34993858999999994  1.0000
+  S   S3        1.0  0.1500033300000002  0.8499966699999999  0.54999002  1.0000
+  S   S4        1.0  0.7498285199999998  0.25017148000000033  0.75051444  1.0000
+  S   S5        1.0  0.35031386999999975  0.6496861299999998  0.9490583799999999  1.0000

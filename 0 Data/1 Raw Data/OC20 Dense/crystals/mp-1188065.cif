@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Zr2Co2H6
+_chemical_formula_sum              "Zr2 Co2 H6"
+_cell_length_a       3.55727681
+_cell_length_b       4.33195
+_cell_length_c       5.512455930890487
+_cell_angle_alpha    90.0
+_cell_angle_beta     71.17624345607068
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.8668392999999998  0.25  0.26632241  1.0000
+  Zr  Zr2       1.0  0.1331596999999999  0.7500000000000001  0.7336775900000001  1.0000
+  Co  Co1       1.0  0.42698543  0.7500000000000001  0.14602614  1.0000
+  Co  Co2       1.0  0.5730135699999998  0.25  0.8539728600000001  1.0000
+  H   H1        1.0  0.92571589  0.7500000000000001  0.14856823  1.0000
+  H   H2        1.0  0.31380162  0.00516651  0.3723937600000001  1.0000
+  H   H3        1.0  0.31380162  0.49483349000000004  0.3723937600000001  1.0000
+  H   H4        1.0  0.68619738  0.50516651  0.62760524  1.0000
+  H   H5        1.0  0.68619738  0.99483349  0.62760524  1.0000
+  H   H6        1.0  0.07428310999999997  0.25  0.8514317700000001  1.0000

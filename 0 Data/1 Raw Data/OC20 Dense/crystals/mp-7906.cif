@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Al2S4Hg
+_chemical_formula_sum              "Al2 S4 Hg1"
+_cell_length_a       5.68478241812576
+_cell_length_b       5.684782411766752
+_cell_length_c       6.577815995117048
+_cell_angle_alpha    115.60203476992204
+_cell_angle_beta     115.60203462981389
+_cell_angle_gamma    90.00000006436109
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.24999999999999997  0.7499999999999999  0.49999999999999994  1.0000
+  Al  Al2       1.0  0.49999999999999994  0.4999999999999999  0.9999999999999999  1.0000
+  S   S1        1.0  0.8684538199999999  0.8539859499999998  0.27079771999999985  1.0000
+  S   S2        1.0  0.40234389  0.4168117699999999  0.2707977199999999  1.0000
+  S   S3        1.0  0.14601404999999998  0.5976561099999999  0.72920228  1.0000
+  S   S4        1.0  0.58318823  0.13154617999999998  0.72920228  1.0000
+  Hg  Hg1       1.0  0.0  0.0  0.0  1.0000

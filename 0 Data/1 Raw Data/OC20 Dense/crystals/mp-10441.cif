@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Cu4As2Sr
+_chemical_formula_sum              "Cu4 As2 Sr1"
+_cell_length_a       8.347521924046822
+_cell_length_b       8.34752192180398
+_cell_length_c       8.34752192074302
+_cell_angle_alpha    29.570404864699743
+_cell_angle_beta     29.570404919135814
+_cell_angle_gamma    29.57040485540693
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.44007443000000007  0.44007443  0.44007443000000007  1.0000
+  Cu  Cu2       1.0  0.14448405000000003  0.14448405000000003  0.14448405000000003  1.0000
+  Cu  Cu3       1.0  0.5599255700000002  0.55992557  0.5599255699999999  1.0000
+  Cu  Cu4       1.0  0.8555159500000001  0.85551595  0.8555159500000002  1.0000
+  As  As1       1.0  0.24853492000000008  0.24853492  0.2485349199999999  1.0000
+  As  As2       1.0  0.7514650799999997  0.7514650800000001  0.7514650800000001  1.0000
+  Sr  Sr1       1.0  0.0  0.0  0.0  1.0000

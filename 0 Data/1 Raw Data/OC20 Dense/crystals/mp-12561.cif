@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       As4Ta2
+_chemical_formula_sum              "As4 Ta2"
+_cell_length_a       3.4381688763257343
+_cell_length_b       5.039076784794691
+_cell_length_c       7.102923362906758
+_cell_angle_alpha    78.8721114425059
+_cell_angle_beta     75.99391659371904
+_cell_angle_gamma    70.05300515917159
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.8593779299999998  0.75358139  0.5276627600000001  1.0000
+  As  As2       1.0  0.14062207  0.24641861  0.47233724  1.0000
+  As  As3       1.0  0.40567731  0.2963003  0.89234508  1.0000
+  As  As4       1.0  0.59432269  0.7036997  0.10765491999999999  1.0000
+  Ta  Ta1       1.0  0.15691055000000007  0.8815586  0.8046203  1.0000
+  Ta  Ta2       1.0  0.84308945  0.1184414  0.1953797  1.0000

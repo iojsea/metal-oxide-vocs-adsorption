@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       In2Mo6Se6
+_chemical_formula_sum              "In2 Mo6 Se6"
+_cell_length_a       4.52238694
+_cell_length_b       9.761939298151896
+_cell_length_c       9.770682950604048
+_cell_angle_alpha    119.99690712731348
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.75  0.6665211400000001  0.33353735000000007  1.0000
+  In  In2       1.0  0.25  0.3334788600000001  0.6664626500000002  1.0000
+  Mo  Mo1       1.0  0.75  0.01945849000000018  0.8520988700000002  1.0000
+  Mo  Mo2       1.0  0.75  0.14802712000000004  0.16737222000000002  1.0000
+  Mo  Mo3       1.0  0.75  0.8325450900000001  0.9805535100000002  1.0000
+  Mo  Mo4       1.0  0.25  0.98054151  0.14790113000000002  1.0000
+  Mo  Mo5       1.0  0.25  0.85197288  0.8326277800000002  1.0000
+  Mo  Mo6       1.0  0.25  0.16745491  0.019446490000000018  1.0000
+  Se  Se1       1.0  0.75  0.7087466700000001  0.6693557000000001  1.0000
+  Se  Se2       1.0  0.75  0.33092596  0.03965783999999999  1.0000
+  Se  Se3       1.0  0.75  0.96024533  0.29095763000000013  1.0000
+  Se  Se4       1.0  0.25  0.29125333000000003  0.33064430000000006  1.0000
+  Se  Se5       1.0  0.25  0.6690740400000003  0.9603421600000001  1.0000
+  Se  Se6       1.0  0.25  0.039754670000000165  0.7090423700000003  1.0000

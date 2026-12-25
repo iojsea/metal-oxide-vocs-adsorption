@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Y4Tc8
+_chemical_formula_sum              "Y4 Tc8"
+_cell_length_a       5.395115932196783
+_cell_length_b       5.395115932196783
+_cell_length_c       8.90798744
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99859972779187
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.6666917  0.3333083  0.5636940499999998  1.0000
+  Y   Y2        1.0  0.3333083  0.6666917  0.43630594999999994  1.0000
+  Y   Y3        1.0  0.3333083  0.6666917  0.06369405  1.0000
+  Y   Y4        1.0  0.6666917  0.3333083  0.9363059499999999  1.0000
+  Tc  Tc1       1.0  0.0  0.0  0.5  1.0000
+  Tc  Tc2       1.0  0.0  0.0  0.0  1.0000
+  Tc  Tc3       1.0  0.17118151  0.34235881  0.75  1.0000
+  Tc  Tc4       1.0  0.17117303999999994  0.8288269599999999  0.75  1.0000
+  Tc  Tc5       1.0  0.65764119  0.82881849  0.75  1.0000
+  Tc  Tc6       1.0  0.82881849  0.65764119  0.25  1.0000
+  Tc  Tc7       1.0  0.82882696  0.17117304000000005  0.25  1.0000
+  Tc  Tc8       1.0  0.34235881  0.17118151  0.25  1.0000

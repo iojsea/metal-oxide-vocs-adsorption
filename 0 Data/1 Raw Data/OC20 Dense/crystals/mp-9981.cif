@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       N4Mn8
+_chemical_formula_sum              "N4 Mn8"
+_cell_length_a       4.33557494
+_cell_length_b       4.75913841
+_cell_length_c       5.46992518
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.5  0.75  0.13381041  1.0000
+  N   N2        1.0  0.0  0.25  0.36618959  1.0000
+  N   N3        1.0  0.5  0.25  0.86618959  1.0000
+  N   N4        1.0  0.0  0.75  0.6338104100000002  1.0000
+  Mn  Mn1       1.0  0.25008622  0.08290202  0.12099115000000002  1.0000
+  Mn  Mn2       1.0  0.75008622  0.91709798  0.37900885000000006  1.0000
+  Mn  Mn3       1.0  0.24991378000000003  0.58290202  0.37900885000000006  1.0000
+  Mn  Mn4       1.0  0.74991378  0.41709798  0.12099115000000002  1.0000
+  Mn  Mn5       1.0  0.25008622  0.58290202  0.8790088500000001  1.0000
+  Mn  Mn6       1.0  0.75008622  0.41709798  0.6209911500000002  1.0000
+  Mn  Mn7       1.0  0.24991378000000003  0.08290202  0.6209911500000002  1.0000
+  Mn  Mn8       1.0  0.74991378  0.91709798  0.8790088500000001  1.0000

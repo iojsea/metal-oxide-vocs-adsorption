@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       HfTeSe
+_chemical_formula_sum              "Hf1 Te1 Se1"
+_cell_length_a       3.9159982617786806
+_cell_length_b       3.9159980343306877
+_cell_length_c       6.762146428660644
+_cell_angle_alpha    90.00511042309684
+_cell_angle_beta     90.00511041668584
+_cell_angle_gamma    59.99857976473706
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  9.800000000000001e-07  9.799999999999997e-07  0.01823426  1.0000
+  Te  Te1       1.0  0.33330382  0.33330382  0.74465594  1.0000
+  Se  Se1       1.0  0.6666952000000002  0.6666952  0.23710979  1.0000

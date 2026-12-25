@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       NaSe2In
+_chemical_formula_sum              "Na1 Se2 In1"
+_cell_length_a       7.512943776317955
+_cell_length_b       7.512943777276653
+_cell_length_c       7.51294377470151
+_cell_angle_alpha    31.499759677603507
+_cell_angle_beta     31.49975968540487
+_cell_angle_gamma    31.499759663932007
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.5000000000000002  0.5  0.4999999999999998  1.0000
+  Se  Se1       1.0  0.7403197800000002  0.7403197800000001  0.7403197799999998  1.0000
+  Se  Se2       1.0  0.25968022000000013  0.25968022  0.25968021999999985  1.0000
+  In  In1       1.0  0.0  0.0  0.0  1.0000

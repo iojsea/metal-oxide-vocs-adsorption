@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ga4S6
+_chemical_formula_sum              "Ga4 S6"
+_cell_length_a       7.654821145826885
+_cell_length_b       11.419521238860543
+_cell_length_c       6.5646245466522934
+_cell_angle_alpha    30.425340124281604
+_cell_angle_beta     53.975300616336284
+_cell_angle_gamma    59.52635899242007
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.0029088800000002463  0.9995340099999998  0.016461609999999998  1.0000
+  Ga  Ga2       1.0  0.0024076300000000035  0.67353589  0.97617291  1.0000
+  Ga  Ga3       1.0  0.50290888  0.33379898999999996  0.01506363  1.0000
+  Ga  Ga4       1.0  0.5024076300000002  0.6597981099999998  0.99677958  1.0000
+  S   S1        1.0  0.13242012000000003  0.9969418900000001  0.25275440000000005  1.0000
+  S   S2        1.0  0.12003057  0.326744  0.25414807  1.0000
+  S   S3        1.0  0.6200305700000001  0.006588999999999998  0.23438107  1.0000
+  S   S4        1.0  0.11723279999999987  0.6647635600000001  0.2581845  1.0000
+  S   S5        1.0  0.63242012  0.33639111000000005  0.24358006000000001  1.0000
+  S   S6        1.0  0.6172327999999999  0.6685704399999999  0.25247419  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Fe4Si4
+_chemical_formula_sum              "Zr4 Fe4 Si4"
+_cell_length_a       4.00891068
+_cell_length_b       6.45396126
+_cell_length_c       7.03100362
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.75  0.50516094  0.19743984  1.0000
+  Zr  Zr2       1.0  0.75  0.00516094  0.30256016  1.0000
+  Zr  Zr3       1.0  0.25  0.49483906  0.80256016  1.0000
+  Zr  Zr4       1.0  0.25  0.99483906  0.69743984  1.0000
+  Fe  Fe1       1.0  0.75  0.34502419  0.56245081  1.0000
+  Fe  Fe2       1.0  0.75  0.84502419  0.93754919  1.0000
+  Fe  Fe3       1.0  0.25  0.6549758099999999  0.43754919  1.0000
+  Fe  Fe4       1.0  0.25  0.15497581  0.06245081  1.0000
+  Si  Si1       1.0  0.75  0.20877318  0.89340246  1.0000
+  Si  Si2       1.0  0.75  0.70877318  0.60659754  1.0000
+  Si  Si3       1.0  0.25  0.79122682  0.10659754  1.0000
+  Si  Si4       1.0  0.25  0.29122682  0.39340246  1.0000

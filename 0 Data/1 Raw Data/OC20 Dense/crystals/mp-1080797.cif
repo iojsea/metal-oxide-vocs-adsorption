@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cs4Hg4
+_chemical_formula_sum              "Cs4 Hg4"
+_cell_length_a       7.874756884758978
+_cell_length_b       8.167105725065781
+_cell_length_c       8.310515040248681
+_cell_angle_alpha    107.04641953866151
+_cell_angle_beta     104.44180337552427
+_cell_angle_gamma    92.98465209666765
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.26057064  0.8431902499999999  0.05366930999999994  1.0000
+  Cs  Cs2       1.0  0.73942936  0.15680974999999997  0.9463306899999999  1.0000
+  Cs  Cs3       1.0  0.81386646  0.7100440099999998  0.36334557999999995  1.0000
+  Cs  Cs4       1.0  0.18613354000000001  0.28995599  0.63665442  1.0000
+  Hg  Hg1       1.0  0.31304975  0.39680374000000007  0.21616507  1.0000
+  Hg  Hg2       1.0  0.68695025  0.6031962600000002  0.7838349299999999  1.0000
+  Hg  Hg3       1.0  0.6312846200000001  0.2488415  0.44564987  1.0000
+  Hg  Hg4       1.0  0.36871538000000004  0.7511585  0.55435013  1.0000

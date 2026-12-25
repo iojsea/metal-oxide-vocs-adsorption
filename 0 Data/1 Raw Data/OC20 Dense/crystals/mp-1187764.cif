@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Y2ZnPt
+_chemical_formula_sum              "Y2 Zn1 Pt1"
+_cell_length_a       5.037871860105773
+_cell_length_b       5.037828132906499
+_cell_length_c       5.037801283876665
+_cell_angle_alpha    60.00059045630505
+_cell_angle_beta     59.99989474051532
+_cell_angle_gamma    59.99954860240552
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.99999978  5.699999999146596e-07  6.100000000853409e-07  1.0000
+  Y   Y2        1.0  0.50000144  0.50000058  0.5000010500000001  1.0000
+  Zn  Zn1       1.0  0.7500016499999997  0.7500015700000002  0.7500017400000001  1.0000
+  Pt  Pt1       1.0  0.25000112999999996  0.2500012700000001  0.2500005900000001  1.0000

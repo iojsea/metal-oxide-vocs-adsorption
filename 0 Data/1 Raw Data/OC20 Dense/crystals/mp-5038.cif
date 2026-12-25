@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       S4Ga2Cs2
+_chemical_formula_sum              "S4 Ga2 Cs2"
+_cell_length_a       6.085167202287407
+_cell_length_b       7.443255865865935
+_cell_length_c       7.44325586129497
+_cell_angle_alpha    116.5863620890995
+_cell_angle_beta     101.58813429573841
+_cell_angle_gamma    101.58813443717834
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.4069596200000001  0.9209384100000002  0.7241513600000001  1.0000
+  S   S2        1.0  0.09304038  0.27584864000000003  0.07906159000000001  1.0000
+  S   S3        1.0  0.9069596199999999  0.7241513600000001  0.9209384100000001  1.0000
+  S   S4        1.0  0.5930403799999999  0.07906159  0.27584864000000003  1.0000
+  Ga  Ga1       1.0  0.7499999999999999  0.00351327  0.99648673  1.0000
+  Ga  Ga2       1.0  0.25000000000000006  0.9964867300000001  0.0035132700000000665  1.0000
+  Cs  Cs1       1.0  0.25  0.35566555000000005  0.6443344500000001  1.0000
+  Cs  Cs2       1.0  0.7499999999999999  0.6443344500000001  0.35566555000000005  1.0000

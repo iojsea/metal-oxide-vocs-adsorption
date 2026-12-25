@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       In2Te6Mo6
+_chemical_formula_sum              "In2 Te6 Mo6"
+_cell_length_a       4.63208092
+_cell_length_b       9.619748508789169
+_cell_length_c       9.627105157335595
+_cell_angle_alpha    119.9678992489517
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.75  0.6657018699999999  0.33395046999999994  1.0000
+  In  In2       1.0  0.25  0.33429812999999997  0.6660495299999999  1.0000
+  Te  Te1       1.0  0.75  0.6316429099999998  0.6938766299999999  1.0000
+  Te  Te2       1.0  0.75  0.3065176100000001  0.9375729000000002  1.0000
+  Te  Te3       1.0  0.75  0.06196215000000002  0.36835281  1.0000
+  Te  Te4       1.0  0.25  0.36835709  0.30612336999999995  1.0000
+  Te  Te5       1.0  0.25  0.69348239  0.06242709999999993  1.0000
+  Te  Te6       1.0  0.25  0.93803785  0.63164719  1.0000
+  Mo  Mo1       1.0  0.75  0.9718702899999999  0.8277572499999999  1.0000
+  Mo  Mo2       1.0  0.75  0.17229845999999996  0.14388480999999997  1.0000
+  Mo  Mo3       1.0  0.75  0.85578785  0.028434569999999933  1.0000
+  Mo  Mo4       1.0  0.25  0.028129710000000002  0.17224275  1.0000
+  Mo  Mo5       1.0  0.25  0.82770154  0.85611519  1.0000
+  Mo  Mo6       1.0  0.25  0.14421215  0.9715654299999998  1.0000

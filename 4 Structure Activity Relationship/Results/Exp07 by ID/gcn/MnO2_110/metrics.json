@@ -1,0 +1,11 @@
+{
+  "surface": "MnO2_110",
+  "target_source": "Exp07_prediction",
+  "best_epoch": 195,
+  "train": 571,
+  "val": 82,
+  "test": 163,
+  "r2": 0.8924477846050304,
+  "mae": 0.11184006490590383,
+  "rmse": 0.15372650445369773
+}

@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Al4In4N8
+_chemical_formula_sum              "Al4 In4 N8"
+_cell_length_a       5.8257011
+_cell_length_b       6.77322024
+_cell_length_c       5.46991566
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.576109  0.37440900000000005  0.004519  1.0000
+  Al  Al2       1.0  0.423891  0.6255910000000001  0.504519  1.0000
+  Al  Al3       1.0  0.923891  0.8744090000000001  0.504519  1.0000
+  Al  Al4       1.0  0.076109  0.125591  0.004519  1.0000
+  In  In1       1.0  0.590946  0.8764280000000001  0.001966  1.0000
+  In  In2       1.0  0.4090539999999999  0.12357200000000002  0.501966  1.0000
+  In  In3       1.0  0.909054  0.376428  0.501966  1.0000
+  In  In4       1.0  0.09094599999999999  0.623572  0.001966  1.0000
+  N   N1        1.0  0.559221  0.3972760000000001  0.355448  1.0000
+  N   N2        1.0  0.440779  0.6027240000000001  0.855448  1.0000
+  N   N3        1.0  0.940779  0.8972760000000001  0.855448  1.0000
+  N   N4        1.0  0.059220999999999996  0.102724  0.355448  1.0000
+  N   N5        1.0  0.604558  0.8524860000000001  0.408066  1.0000
+  N   N6        1.0  0.39544199999999996  0.147514  0.908066  1.0000
+  N   N7        1.0  0.895442  0.352486  0.908066  1.0000
+  N   N8        1.0  0.104558  0.647514  0.408066  1.0000

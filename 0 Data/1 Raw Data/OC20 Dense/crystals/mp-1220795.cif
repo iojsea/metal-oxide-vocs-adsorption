@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Nb12Sn3Sb
+_chemical_formula_sum              "Nb12 Sn3 Sb1"
+_cell_length_a       5.35469743
+_cell_length_b       5.36840315
+_cell_length_c       10.70839243
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.0  0.5  0.37745353  1.0000
+  Nb  Nb2       1.0  0.0  0.5  0.8785434100000001  1.0000
+  Nb  Nb3       1.0  0.5  0.24479659  0.0  1.0000
+  Nb  Nb4       1.0  0.5  0.24623295  0.5  1.0000
+  Nb  Nb5       1.0  0.75478756  0.0  0.2506887  1.0000
+  Nb  Nb6       1.0  0.75478756  0.0  0.7493113  1.0000
+  Nb  Nb7       1.0  0.0  0.5  0.12145659  1.0000
+  Nb  Nb8       1.0  0.0  0.5  0.62254647  1.0000
+  Nb  Nb9       1.0  0.5  0.75520341  0.0  1.0000
+  Nb  Nb10      1.0  0.5  0.75376705  0.5  1.0000
+  Nb  Nb11      1.0  0.24521244  0.0  0.2506887  1.0000
+  Nb  Nb12      1.0  0.24521244  0.0  0.7493113  1.0000
+  Sn  Sn1       1.0  0.5  0.5  0.2500557  1.0000
+  Sn  Sn2       1.0  0.5  0.5  0.7499443  1.0000
+  Sn  Sn3       1.0  0.0  0.0  0.0  1.0000
+  Sb  Sb1       1.0  0.0  0.0  0.5  1.0000

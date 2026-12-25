@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Sr6Fe2N6
+_chemical_formula_sum              "Sr6 Fe2 N6"
+_cell_length_a       7.683692850000001
+_cell_length_b       7.683692490473331
+_cell_length_c       5.35234084
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000144091713
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.7258040000000001  0.08613452000000002  0.25  1.0000
+  Sr  Sr2       1.0  0.63966948  0.725804  0.75  1.0000
+  Sr  Sr3       1.0  0.08613452000000005  0.36033052000000004  0.75  1.0000
+  Sr  Sr4       1.0  0.9138654800000001  0.63966948  0.25  1.0000
+  Sr  Sr5       1.0  0.36033052000000004  0.27419600000000005  0.25  1.0000
+  Sr  Sr6       1.0  0.27419600000000005  0.91386548  0.75  1.0000
+  Fe  Fe1       1.0  0.333333  0.666667  0.25  1.0000
+  Fe  Fe2       1.0  0.6666670000000002  0.33333300000000005  0.75  1.0000
+  N   N1        1.0  0.68700815  0.11564826  0.75  1.0000
+  N   N2        1.0  0.5713598900000001  0.68700815  0.25  1.0000
+  N   N3        1.0  0.11564826000000003  0.4286401100000001  0.25  1.0000
+  N   N4        1.0  0.88435174  0.57135989  0.75  1.0000
+  N   N5        1.0  0.42864011000000013  0.31299185  0.75  1.0000
+  N   N6        1.0  0.31299185000000007  0.8843517400000002  0.25  1.0000

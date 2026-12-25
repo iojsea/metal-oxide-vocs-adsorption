@@ -1,0 +1,18 @@
+{
+  "source": "merged_adsorption_molecular_data.xlsx",
+  "target": "\u5438\u9644\u80fd (eV)",
+  "source_type": "historical_unverified",
+  "fingerprint": "MACCS",
+  "model": "RF",
+  "dimensions": 167,
+  "train": 653,
+  "test": 163,
+  "best_params": {
+    "max_features": 0.3,
+    "min_samples_leaf": 3
+  },
+  "cv_rmse": 0.2556292143558886,
+  "r2": 0.6085152517969943,
+  "mae": 0.11207352371259878,
+  "rmse": 0.22961878714092204
+}

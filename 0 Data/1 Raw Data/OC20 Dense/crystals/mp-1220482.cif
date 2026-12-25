@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Nb4Al4Cr4
+_chemical_formula_sum              "Nb4 Al4 Cr4"
+_cell_length_a       4.990679161050336
+_cell_length_b       4.99108726914373
+_cell_length_c       8.38753575
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.32911618791461
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.33614007  0.33612627999999994  0.55858234  1.0000
+  Nb  Nb2       1.0  0.66832688  0.6683445099999998  0.43126956  1.0000
+  Nb  Nb3       1.0  0.66832688  0.6683445099999998  0.06873044  1.0000
+  Nb  Nb4       1.0  0.33614007  0.33612627999999994  0.9414176599999999  1.0000
+  Al  Al1       1.0  0.9952595699999999  0.9953384799999999  0.49452692000000004  1.0000
+  Al  Al2       1.0  0.9952595699999999  0.9953384799999999  0.00547308  1.0000
+  Al  Al3       1.0  0.83284635  0.34255802  0.75  1.0000
+  Al  Al4       1.0  0.34251822  0.8328424899999999  0.75  1.0000
+  Cr  Cr1       1.0  0.83360563  0.8336697799999999  0.75  1.0000
+  Cr  Cr2       1.0  0.17077214  0.64875574  0.25  1.0000
+  Cr  Cr3       1.0  0.64889413  0.17071527999999997  0.25  1.0000
+  Cr  Cr4       1.0  0.17191049  0.17184016999999996  0.25  1.0000

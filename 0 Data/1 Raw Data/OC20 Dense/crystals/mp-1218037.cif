@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta3Fe8Si
+_chemical_formula_sum              "Ta3 Fe8 Si1"
+_cell_length_a       4.732593963213509
+_cell_length_b       4.73097479
+_cell_length_c       7.720331426863876
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.00414333447803
+_cell_angle_gamma    60.01131692997678
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.66672398  0.6666380100000001  0.44226187999999994  1.0000
+  Ta  Ta2       1.0  0.66671173  0.6666441299999999  0.06631438  1.0000
+  Ta  Ta3       1.0  0.33326316000000006  0.3333684199999999  0.91740057  1.0000
+  Fe  Fe1       1.0  3.351e-05  0.9999832400000002  0.50206305  1.0000
+  Fe  Fe2       1.0  0.99992601  3.699999999999903e-05  0.00791204  1.0000
+  Fe  Fe3       1.0  0.83135666  0.33728971  0.74932603  1.0000
+  Fe  Fe4       1.0  0.33726458  0.83136771  0.74928574  1.0000
+  Fe  Fe5       1.0  0.83135666  0.83135363  0.74932603  1.0000
+  Fe  Fe6       1.0  0.16999598  0.66004558  0.2531701499999999  1.0000
+  Fe  Fe7       1.0  0.66005777  0.16997110999999995  0.25318884999999997  1.0000
+  Fe  Fe8       1.0  0.16999598  0.16995843999999993  0.2531701499999999  1.0000
+  Si  Si1       1.0  0.33331399  0.33334301  0.55658114  1.0000

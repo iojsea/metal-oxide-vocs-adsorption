@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       ZrMn6Al6
+_chemical_formula_sum              "Zr1 Mn6 Al6"
+_cell_length_a       5.040373970000001
+_cell_length_b       6.48056436333203
+_cell_length_c       6.48056436333203
+_cell_angle_alpha    97.7490192913474
+_cell_angle_beta     112.88506518259786
+_cell_angle_gamma    67.11493481740214
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.0  0.0  0.0  1.0000
+  Mn  Mn1       1.0  0.5  0.0  0.5  1.0000
+  Mn  Mn2       1.0  0.0  0.0  0.5  1.0000
+  Mn  Mn3       1.0  0.5  0.5  0.0  1.0000
+  Mn  Mn4       1.0  0.0  0.5  0.0  1.0000
+  Mn  Mn5       1.0  0.5  0.75998537  0.75998537  1.0000
+  Mn  Mn6       1.0  0.5  0.24001463000000006  0.24001462999999998  1.0000
+  Al  Al1       1.0  0.6561665100000001  0.34383349  0.65616651  1.0000
+  Al  Al2       1.0  0.34383349  0.65616651  0.34383348999999996  1.0000
+  Al  Al3       1.0  0.0  0.33820533  0.33820533  1.0000
+  Al  Al4       1.0  0.0  0.66179467  0.66179467  1.0000
+  Al  Al5       1.0  0.68825376  0.81174624  0.18825376000000002  1.0000
+  Al  Al6       1.0  0.31174623999999984  0.18825376000000013  0.8117462399999998  1.0000

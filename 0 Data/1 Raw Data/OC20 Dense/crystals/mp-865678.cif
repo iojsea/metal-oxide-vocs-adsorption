@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       TiMn2V
+_chemical_formula_sum              "Ti1 Mn2 V1"
+_cell_length_a       4.146172576771963
+_cell_length_b       4.14617249191813
+_cell_length_c       4.14616831999138
+_cell_angle_alpha    59.999855914254894
+_cell_angle_beta     59.999813828186944
+_cell_angle_gamma    59.99980671995579
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.2500009000000001  0.25000064999999994  0.25000021  1.0000
+  Mn  Mn1       1.0  1.0300000002187656e-06  0.9999990399999998  8.999999999541792e-07  1.0000
+  Mn  Mn2       1.0  0.4999994600000001  0.5000012799999999  0.50000048  1.0000
+  V   V1        1.0  0.7500006100000001  0.7500010299999997  0.7500004100000003  1.0000

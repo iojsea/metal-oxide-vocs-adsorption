@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Co4As4
+_chemical_formula_sum              "Co4 As4"
+_cell_length_a       3.49432827
+_cell_length_b       5.35458864
+_cell_length_c       5.86758091
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.76033723  0.49905660999999996  0.69761852  1.0000
+  Co  Co2       1.0  0.76033723  0.99905661  0.80238148  1.0000
+  Co  Co3       1.0  0.26033723  0.50094339  0.30238148  1.0000
+  Co  Co4       1.0  0.26033723  0.0009433900000000001  0.19761852000000002  1.0000
+  As  As1       1.0  0.76126277  0.79982345  0.41152691  1.0000
+  As  As2       1.0  0.26126277  0.70017655  0.91152691  1.0000
+  As  As3       1.0  0.26126277  0.20017655  0.58847309  1.0000
+  As  As4       1.0  0.76126277  0.29982345  0.08847309  1.0000

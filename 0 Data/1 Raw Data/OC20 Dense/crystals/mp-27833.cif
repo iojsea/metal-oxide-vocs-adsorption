@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Cl6TeTl2
+_chemical_formula_sum              "Cl6 Te1 Tl2"
+_cell_length_a       7.466367931303644
+_cell_length_b       7.466367935947481
+_cell_length_c       7.46636794
+_cell_angle_alpha    59.99999998204532
+_cell_angle_beta     59.999999961470806
+_cell_angle_gamma    59.99999996930889
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.24684061  0.75315939  0.75315939  1.0000
+  Cl  Cl2       1.0  0.24684061  0.75315939  0.24684061000000002  1.0000
+  Cl  Cl3       1.0  0.7531593899999999  0.24684061  0.7531593900000001  1.0000
+  Cl  Cl4       1.0  0.7531593899999999  0.24684061  0.24684061000000007  1.0000
+  Cl  Cl5       1.0  0.7531593899999999  0.75315939  0.24684061000000013  1.0000
+  Cl  Cl6       1.0  0.24684061  0.24684061  0.75315939  1.0000
+  Te  Te1       1.0  0.0  0.0  0.0  1.0000
+  Tl  Tl1       1.0  0.24999999999999997  0.25  0.25  1.0000
+  Tl  Tl2       1.0  0.75  0.75  0.7500000000000001  1.0000

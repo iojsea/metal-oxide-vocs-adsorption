@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Rb8Te4
+_chemical_formula_sum              "Rb8 Te4"
+_cell_length_a       6.30011051
+_cell_length_b       8.39320621
+_cell_length_c       10.97135989
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rb  Rb1       1.0  0.25  0.00244768  0.24236093  1.0000
+  Rb  Rb2       1.0  0.7500000000000001  0.99755232  0.7576390700000001  1.0000
+  Rb  Rb3       1.0  0.7500000000000001  0.25970816  0.08279299000000001  1.0000
+  Rb  Rb4       1.0  0.25  0.24029183999999998  0.58279299  1.0000
+  Rb  Rb5       1.0  0.25  0.74029184  0.9172070100000002  1.0000
+  Rb  Rb6       1.0  0.25  0.50244768  0.2576390700000001  1.0000
+  Rb  Rb7       1.0  0.7500000000000001  0.7597081600000001  0.41720701000000004  1.0000
+  Rb  Rb8       1.0  0.7500000000000001  0.49755232  0.7423609300000001  1.0000
+  Te  Te1       1.0  0.25  0.24673527000000003  0.91547872  1.0000
+  Te  Te2       1.0  0.7500000000000001  0.25326473  0.4154787200000001  1.0000
+  Te  Te3       1.0  0.25  0.74673527  0.5845212800000001  1.0000
+  Te  Te4       1.0  0.7500000000000001  0.75326473  0.08452128000000002  1.0000

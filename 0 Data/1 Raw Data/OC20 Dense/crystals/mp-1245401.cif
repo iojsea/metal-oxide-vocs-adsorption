@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       MnCrN2
+_chemical_formula_sum              "Mn1 Cr1 N2"
+_cell_length_a       2.7378661196403913
+_cell_length_b       5.29467635610223
+_cell_length_c       15.165305862777675
+_cell_angle_alpha    17.378817395855922
+_cell_angle_beta     90.0346883776024
+_cell_angle_gamma    75.03492044641288
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.9999755000000001  0.7500589499999998  0.08426070000000004  1.0000
+  Cr  Cr1       1.0  0.00011718000000004724  0.7498037599999999  0.2503239  1.0000
+  N   N1        1.0  8.278999999992986e-05  0.7496348200000001  0.50090471  1.0000
+  N   N2        1.0  0.99982453  0.75040147  0.66451069  1.0000

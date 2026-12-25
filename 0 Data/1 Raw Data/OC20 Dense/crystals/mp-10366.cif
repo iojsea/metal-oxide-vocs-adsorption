@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si2Co6Nb4
+_chemical_formula_sum              "Si2 Co6 Nb4"
+_cell_length_a       4.89376413
+_cell_length_b       4.8937641303500445
+_cell_length_c       7.59188712
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999993003817
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.0  0.0  0.5  1.0000
+  Si  Si2       1.0  0.0  0.0  0.0  1.0000
+  Co  Co1       1.0  0.16987583  0.83012417  0.75  1.0000
+  Co  Co2       1.0  0.66024834  0.83012417  0.75  1.0000
+  Co  Co3       1.0  0.8301241699999999  0.16987583  0.25  1.0000
+  Co  Co4       1.0  0.16987583  0.33975166  0.75  1.0000
+  Co  Co5       1.0  0.8301241699999999  0.66024834  0.25  1.0000
+  Co  Co6       1.0  0.33975166  0.16987583  0.25  1.0000
+  Nb  Nb1       1.0  0.66666667  0.33333333  0.93989477  1.0000
+  Nb  Nb2       1.0  0.33333332999999987  0.6666666699999999  0.43989477  1.0000
+  Nb  Nb3       1.0  0.66666667  0.33333333  0.5601052299999999  1.0000
+  Nb  Nb4       1.0  0.33333332999999987  0.6666666699999999  0.06010523  1.0000

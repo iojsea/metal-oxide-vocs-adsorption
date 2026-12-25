@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ti6Zn2N2
+_chemical_formula_sum              "Ti6 Zn2 N2"
+_cell_length_a       5.60923853180051
+_cell_length_b       5.60923853180051
+_cell_length_c       8.39684866
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    147.92445214156234
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.62443747  0.37556252999999995  0.04188845  1.0000
+  Ti  Ti2       1.0  0.37556253  0.62443747  0.54188845  1.0000
+  Ti  Ti3       1.0  0.37556253  0.62443747  0.95811155  1.0000
+  Ti  Ti4       1.0  0.62443747  0.37556252999999995  0.45811155  1.0000
+  Ti  Ti5       1.0  0.9621154200000002  0.037884580000000105  0.25  1.0000
+  Ti  Ti6       1.0  0.03788458000000019  0.9621154200000002  0.75  1.0000
+  Zn  Zn1       1.0  0.25440062999999996  0.7455993700000001  0.25  1.0000
+  Zn  Zn2       1.0  0.7455993700000001  0.25440062999999996  0.75  1.0000
+  N   N1        1.0  0.0  0.0  0.0  1.0000
+  N   N2        1.0  0.0  0.0  0.5  1.0000

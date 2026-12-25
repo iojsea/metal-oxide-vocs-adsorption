@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ge4Hf4Pt4
+_chemical_formula_sum              "Ge4 Hf4 Pt4"
+_cell_length_a       4.01132992
+_cell_length_b       6.68813847
+_cell_length_c       7.75899368
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.25  0.24960724000000004  0.87885913  1.0000
+  Ge  Ge2       1.0  0.25  0.7496072400000001  0.62114087  1.0000
+  Ge  Ge3       1.0  0.75  0.75039276  0.12114087  1.0000
+  Ge  Ge4       1.0  0.75  0.25039276  0.37885913  1.0000
+  Hf  Hf1       1.0  0.75  0.47036058000000003  0.68350628  1.0000
+  Hf  Hf2       1.0  0.25  0.029639420000000003  0.18350628  1.0000
+  Hf  Hf3       1.0  0.75  0.97036058  0.81649372  1.0000
+  Hf  Hf4       1.0  0.25  0.52963942  0.31649372  1.0000
+  Pt  Pt1       1.0  0.25  0.64437679  0.9353857499999999  1.0000
+  Pt  Pt2       1.0  0.25  0.14437679  0.56461425  1.0000
+  Pt  Pt3       1.0  0.75  0.8556232100000001  0.43538575  1.0000
+  Pt  Pt4       1.0  0.75  0.35562321  0.06461425  1.0000

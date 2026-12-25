@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Hf2H2Pd
+_chemical_formula_sum              "Hf2 H2 Pd1"
+_cell_length_a       3.25191734
+_cell_length_b       3.25191734
+_cell_length_c       6.473579667221605
+_cell_angle_alpha    104.54665768283404
+_cell_angle_beta     104.54665768283404
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.64136494  0.64136494  0.28272988  1.0000
+  Hf  Hf2       1.0  0.35863506  0.35863506  0.71727012  1.0000
+  H   H1        1.0  0.24999999999999992  0.7499999999999999  0.4999999999999999  1.0000
+  H   H2        1.0  0.7499999999999999  0.24999999999999992  0.4999999999999999  1.0000
+  Pd  Pd1       1.0  0.0  0.0  0.0  1.0000

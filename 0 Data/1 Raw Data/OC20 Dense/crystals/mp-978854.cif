@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       SrGa2H2
+_chemical_formula_sum              "Sr1 Ga2 H2"
+_cell_length_a       4.498727280809847
+_cell_length_b       4.497759070068077
+_cell_length_c       4.772149023225477
+_cell_angle_alpha    90.00559937393359
+_cell_angle_beta     89.98639209689334
+_cell_angle_gamma    120.0001413022481
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.9999585099999998  0.9999987699999999  1.9000000000002828e-07  1.0000
+  Ga  Ga1       1.0  0.33316107  0.66654907  0.46301708  1.0000
+  Ga  Ga2       1.0  0.6667606  0.33345126  0.53698271  1.0000
+  H   H1        1.0  0.3333008  0.66666038  0.09913842  1.0000
+  H   H2        1.0  0.66662102  0.33334152  0.9008606100000001  1.0000

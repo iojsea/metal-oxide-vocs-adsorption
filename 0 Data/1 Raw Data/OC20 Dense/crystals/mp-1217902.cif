@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       TaNbMo
+_chemical_formula_sum              "Ta1 Nb1 Mo1"
+_cell_length_a       2.863205858141861
+_cell_length_b       2.863205858141861
+_cell_length_c       7.039809299700559
+_cell_angle_alpha    97.56685705108565
+_cell_angle_beta     97.56685705108565
+_cell_angle_gamma    110.63772460972899
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.3381686600000002  0.3381686600000002  0.67633832  1.0000
+  Nb  Nb1       1.0  0.6624514400000002  0.6624514400000001  0.3249018799999999  1.0000
+  Mo  Mo1       1.0  0.9993799000000002  0.9993799000000002  0.9987598  1.0000

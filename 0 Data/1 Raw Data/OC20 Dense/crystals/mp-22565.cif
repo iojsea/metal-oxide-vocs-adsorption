@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si4Mn4Rh4
+_chemical_formula_sum              "Si4 Mn4 Rh4"
+_cell_length_a       3.75353138
+_cell_length_b       5.88537117
+_cell_length_c       7.1202233
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.25  0.26410832  0.8777224800000001  1.0000
+  Si  Si2       1.0  0.25  0.76410832  0.6222775200000001  1.0000
+  Si  Si3       1.0  0.75  0.73589168  0.12227752  1.0000
+  Si  Si4       1.0  0.75  0.23589167999999996  0.3777224800000001  1.0000
+  Mn  Mn1       1.0  0.75  0.46962584  0.6811806  1.0000
+  Mn  Mn2       1.0  0.25  0.03037416  0.18118060000000002  1.0000
+  Mn  Mn3       1.0  0.75  0.96962584  0.8188194  1.0000
+  Mn  Mn4       1.0  0.25  0.53037416  0.3188194  1.0000
+  Rh  Rh1       1.0  0.25  0.66175523  0.93610989  1.0000
+  Rh  Rh2       1.0  0.25  0.16175523  0.56389011  1.0000
+  Rh  Rh3       1.0  0.75  0.83824477  0.43610989  1.0000
+  Rh  Rh4       1.0  0.75  0.33824477  0.06389011  1.0000

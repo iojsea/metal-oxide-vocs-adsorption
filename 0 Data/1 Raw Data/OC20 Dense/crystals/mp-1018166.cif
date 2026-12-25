@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       AlTc2
+_chemical_formula_sum              "Al1 Tc2"
+_cell_length_a       2.99246865
+_cell_length_b       2.99246865
+_cell_length_c       5.223273386319638
+_cell_angle_alpha    106.64585822870528
+_cell_angle_beta     106.64585822870528
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.0  0.0  0.0  1.0000
+  Tc  Tc1       1.0  0.6688961399999999  0.6688961399999999  0.33779229000000005  1.0000
+  Tc  Tc2       1.0  0.33110386  0.33110386  0.66220771  1.0000

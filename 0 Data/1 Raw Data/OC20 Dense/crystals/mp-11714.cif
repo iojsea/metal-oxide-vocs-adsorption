@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       C4Si4
+_chemical_formula_sum              "C4 Si4"
+_cell_length_a       3.10749048
+_cell_length_b       3.1074904819933313
+_cell_length_c       10.1719544
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999997878068
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  C   C1        1.0  0.66666667  0.33333333  0.7498199700000001  1.0000
+  C   C2        1.0  0.33333333  0.66666667  0.24981997  1.0000
+  C   C3        1.0  0.0  0.0  0.50043443  1.0000
+  C   C4        1.0  0.0  0.0  0.0004344300000000001  1.0000
+  Si  Si1       1.0  0.66666667  0.33333333  0.9378486800000001  1.0000
+  Si  Si2       1.0  0.33333333  0.66666667  0.43784868000000005  1.0000
+  Si  Si3       1.0  0.0  0.0  0.68789692  1.0000
+  Si  Si4       1.0  0.0  0.0  0.18789692000000002  1.0000

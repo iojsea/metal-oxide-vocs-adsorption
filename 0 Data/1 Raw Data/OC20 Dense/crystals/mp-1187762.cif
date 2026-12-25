@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Y2RuPt
+_chemical_formula_sum              "Y2 Ru1 Pt1"
+_cell_length_a       4.914902172621021
+_cell_length_b       4.914872558830993
+_cell_length_c       4.914932196426781
+_cell_angle_alpha    60.000368167241106
+_cell_angle_beta     59.99928974107248
+_cell_angle_gamma    59.999851133469946
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  1.6400000001041253e-06  0.9999996999999999  0.9999992399999998  1.0000
+  Y   Y2        1.0  0.5000000800000001  0.49999956000000007  0.4999984899999999  1.0000
+  Ru  Ru1       1.0  0.7499985400000002  0.74999942  0.7500021299999999  1.0000
+  Pt  Pt1       1.0  0.24999774000000002  0.24999931999999997  0.24999814  1.0000

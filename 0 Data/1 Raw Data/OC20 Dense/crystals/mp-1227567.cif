@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Bi4PbS7
+_chemical_formula_sum              "Bi4 Pb1 S7"
+_cell_length_a       4.0920703
+_cell_length_b       7.039266677975472
+_cell_length_c       12.428253573276512
+_cell_angle_alpha    103.82337780540142
+_cell_angle_beta     90.0
+_cell_angle_gamma    73.10251047385027
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Bi  Bi1       1.0  0.87870505  0.24258990000000002  0.93225081  1.0000
+  Bi  Bi2       1.0  0.12023102000000001  0.75953796  0.06823447  1.0000
+  Bi  Bi3       1.0  0.99560714  0.00878572999999999  0.49863898999999995  1.0000
+  Bi  Bi4       1.0  0.68171316  0.63657368  0.66946339  1.0000
+  Pb  Pb1       1.0  0.31983039  0.36033922  0.31595734  1.0000
+  S   S1        1.0  0.26547913  0.46904175  0.86184756  1.0000
+  S   S2        1.0  0.7419169  0.51616619  0.13530962999999996  1.0000
+  S   S3        1.0  0.04026704000000001  0.9194659199999999  0.71416137  1.0000
+  S   S4        1.0  0.97235026  0.05529947000000001  0.28382563  1.0000
+  S   S5        1.0  0.3404583300000001  0.3190833399999999  0.5492840699999999  1.0000
+  S   S6        1.0  0.65010482  0.6997903599999998  0.4636212  1.0000
+  S   S7        1.0  0.5134367600000002  0.9731264799999999  0.98320554  1.0000

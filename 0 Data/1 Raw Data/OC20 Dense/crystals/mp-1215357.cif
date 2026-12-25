@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Al4Co4
+_chemical_formula_sum              "Zr4 Al4 Co4"
+_cell_length_a       5.163720969424569
+_cell_length_b       5.223034507285517
+_cell_length_c       8.17553348
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.37868427271306
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.6689325  0.33434305  0.53872835  1.0000
+  Zr  Zr2       1.0  0.33935873  0.66973232  0.42270603  1.0000
+  Zr  Zr3       1.0  0.33935873  0.66973232  0.07729397  1.0000
+  Zr  Zr4       1.0  0.6689325  0.33434305  0.96127165  1.0000
+  Al  Al1       1.0  0.98640787  0.99361581  0.48428513000000006  1.0000
+  Al  Al2       1.0  0.98640787  0.99361581  0.01571487  1.0000
+  Al  Al3       1.0  0.17697918999999993  0.34317141999999995  0.7500000000000001  1.0000
+  Al  Al4       1.0  0.1769590299999998  0.8337986499999998  0.7500000000000001  1.0000
+  Co  Co1       1.0  0.66653493  0.8332286  0.7500000000000001  1.0000
+  Co  Co2       1.0  0.8250346399999999  0.6508811399999999  0.25  1.0000
+  Co  Co3       1.0  0.82549953  0.17381240000000006  0.25  1.0000
+  Co  Co4       1.0  0.33959449  0.16972542999999998  0.25  1.0000

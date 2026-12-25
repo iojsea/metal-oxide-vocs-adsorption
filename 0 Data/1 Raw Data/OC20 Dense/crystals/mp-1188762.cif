@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Ta4Ni4P8
+_chemical_formula_sum              "Ta4 Ni4 P8"
+_cell_length_a       3.36823981
+_cell_length_b       5.45023907
+_cell_length_c       12.2246954
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.75  0.48470409  0.6704530000000001  1.0000
+  Ta  Ta2       1.0  0.75  0.9847040900000001  0.8295470000000001  1.0000
+  Ta  Ta3       1.0  0.25  0.51529591  0.32954700000000003  1.0000
+  Ta  Ta4       1.0  0.25  0.01529591  0.170453  1.0000
+  Ni  Ni1       1.0  0.75  0.4782722300000001  0.91478954  1.0000
+  Ni  Ni2       1.0  0.75  0.9782722300000001  0.58521046  1.0000
+  Ni  Ni3       1.0  0.25  0.52172777  0.08521046000000002  1.0000
+  Ni  Ni4       1.0  0.25  0.021727770000000004  0.41478954000000007  1.0000
+  P   P1        1.0  0.75  0.36159017000000004  0.19046783  1.0000
+  P   P2        1.0  0.75  0.86159017  0.30953217000000005  1.0000
+  P   P3        1.0  0.25  0.63840983  0.8095321700000001  1.0000
+  P   P4        1.0  0.25  0.13840983  0.69046783  1.0000
+  P   P5        1.0  0.75  0.31001373  0.46437445000000005  1.0000
+  P   P6        1.0  0.75  0.81001373  0.03562555  1.0000
+  P   P7        1.0  0.25  0.68998627  0.53562555  1.0000
+  P   P8        1.0  0.25  0.18998627000000004  0.9643744500000001  1.0000

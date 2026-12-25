@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Mn2Si4Ni2
+_chemical_formula_sum              "Mn2 Si4 Ni2"
+_cell_length_a       4.534675796998574
+_cell_length_b       4.52389103616295
+_cell_length_c       4.51742932
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    89.11972871416259
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.85939414  0.6376610000000001  0.35641922  1.0000
+  Mn  Mn2       1.0  0.64060586  0.3623390000000001  0.85641922  1.0000
+  Si  Si1       1.0  0.15532939  0.34598011000000006  0.66072733  1.0000
+  Si  Si2       1.0  0.34467061  0.6540198900000002  0.16072733  1.0000
+  Si  Si3       1.0  0.66345832  0.15178203000000004  0.34366501  1.0000
+  Si  Si4       1.0  0.83654168  0.8482179700000001  0.84366501  1.0000
+  Ni  Ni1       1.0  0.35553223  0.8583374200000001  0.63918844  1.0000
+  Ni  Ni2       1.0  0.14446777  0.14166258  0.13918844  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Al2In4N6
+_chemical_formula_sum              "Al2 In4 N6"
+_cell_length_a       6.015177043589803
+_cell_length_b       6.000915366707779
+_cell_length_c       5.56980723
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.9215942678372
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.0  0.6587569999999999  0.489218  1.0000
+  Al  Al2       1.0  0.0  0.341243  0.989218  1.0000
+  In  In1       1.0  0.32370799999999994  0.33541299999999996  0.487121  1.0000
+  In  In2       1.0  0.6762920000000001  0.011703999999999999  0.487121  1.0000
+  In  In3       1.0  0.6762919999999999  0.6645869999999999  0.9871209999999999  1.0000
+  In  In4       1.0  0.32370799999999994  0.988296  0.9871209999999999  1.0000
+  N   N1        1.0  0.301814  0.332959  0.8856369999999999  1.0000
+  N   N2        1.0  0.698186  0.031144999999999996  0.8856369999999999  1.0000
+  N   N3        1.0  0.698186  0.667041  0.385637  1.0000
+  N   N4        1.0  0.301814  0.968855  0.385637  1.0000
+  N   N5        1.0  0.0  0.631357  0.837266  1.0000
+  N   N6        1.0  0.0  0.368643  0.337266  1.0000

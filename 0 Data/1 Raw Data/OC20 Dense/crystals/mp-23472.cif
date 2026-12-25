@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Cl6Ag2Re
+_chemical_formula_sum              "Cl6 Ag2 Re1"
+_cell_length_a       7.202982325426233
+_cell_length_b       7.202982327263242
+_cell_length_c       7.202982332596621
+_cell_angle_alpha    56.06408536152287
+_cell_angle_beta     56.06408529303475
+_cell_angle_gamma    56.06408537350609
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.8475929899999999  0.27480902  0.60753857  1.0000
+  Cl  Cl2       1.0  0.27480902000000007  0.6075385699999999  0.84759299  1.0000
+  Cl  Cl3       1.0  0.6075385700000001  0.8475929899999998  0.2748090199999999  1.0000
+  Cl  Cl4       1.0  0.39246142999999994  0.15240700999999998  0.72519098  1.0000
+  Cl  Cl5       1.0  0.72519098  0.39246142999999994  0.15240701000000004  1.0000
+  Cl  Cl6       1.0  0.15240700999999993  0.7251909800000002  0.39246142999999983  1.0000
+  Ag  Ag1       1.0  0.23429433999999996  0.23429433999999996  0.23429434  1.0000
+  Ag  Ag2       1.0  0.76570566  0.76570566  0.7657056599999998  1.0000
+  Re  Re1       1.0  0.5  0.4999999999999999  0.5  1.0000

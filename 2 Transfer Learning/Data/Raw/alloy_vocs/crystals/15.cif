@@ -1,0 +1,60 @@
+data_14
+_audit_creation_date              2025-11-24
+_audit_creation_method            'Materials Studio'
+_symmetry_space_group_name_H-M    'P1'
+_symmetry_Int_Tables_number       1
+_symmetry_cell_setting            triclinic
+loop_
+_symmetry_equiv_pos_as_xyz
+  x,y,z
+_cell_length_a                    12.0450
+_cell_length_b                    12.0450
+_cell_length_c                    12.4587
+_cell_angle_alpha                 90.0000
+_cell_angle_beta                  90.0000
+_cell_angle_gamma                 120.0000
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_adp_type
+_atom_site_occupancy
+Au1    Pt    0.11099   0.22198   0.10591   0.00000  Uiso   1.00
+Au2    Pt   -0.00012  -0.00024   0.23748   0.00000  Uiso   1.00
+Cu3    Bi   -0.00012  -0.00024   0.04013   0.00000  Uiso   1.00
+Cu4    Bi    0.22211   0.11087   0.17170   0.00000  Uiso   1.00
+Au5    Pt    0.44433   0.22198   0.10591   0.00000  Uiso   1.00
+Au6    Pt    0.33322  -0.00024   0.23748   0.00000  Uiso   1.00
+Cu7    Bi    0.33322  -0.00024   0.04013   0.00000  Uiso   1.00
+Cu8    Bi    0.55544   0.11087   0.17170   0.00000  Uiso   1.00
+Au9    Pt    0.77766   0.22198   0.10591   0.00000  Uiso   1.00
+Au10   Pt    0.66655  -0.00024   0.23748   0.00000  Uiso   1.00
+Cu11   Bi    0.66655  -0.00024   0.04013   0.00000  Uiso   1.00
+Cu12   Bi    0.88877   0.11087   0.17170   0.00000  Uiso   1.00
+Au13   Pt    0.11099   0.55531   0.10591   0.00000  Uiso   1.00
+Au14   Pt   -0.00012   0.33309   0.23748   0.00000  Uiso   1.00
+Cu15   Bi   -0.00012   0.33309   0.04013   0.00000  Uiso   1.00
+Cu16   Bi    0.22211   0.44420   0.17170   0.00000  Uiso   1.00
+Au17   Pt    0.44433   0.55531   0.10591   0.00000  Uiso   1.00
+Au18   Pt    0.33322   0.33309   0.23748   0.00000  Uiso   1.00
+Cu19   Bi    0.33322   0.33309   0.04013   0.00000  Uiso   1.00
+Cu20   Bi    0.55544   0.44420   0.17170   0.00000  Uiso   1.00
+Au21   Pt    0.77766   0.55531   0.10591   0.00000  Uiso   1.00
+Au22   Pt    0.66655   0.33309   0.23748   0.00000  Uiso   1.00
+Cu23   Bi    0.66655   0.33309   0.04013   0.00000  Uiso   1.00
+Cu24   Bi    0.88877   0.44420   0.17170   0.00000  Uiso   1.00
+Au25   Pt    0.11099   0.88865   0.10591   0.00000  Uiso   1.00
+Au26   Pt   -0.00012   0.66642   0.23748   0.00000  Uiso   1.00
+Cu27   Bi   -0.00012   0.66642   0.04013   0.00000  Uiso   1.00
+Cu28   Bi    0.22211   0.77754   0.17170   0.00000  Uiso   1.00
+Au29   Pt    0.44433   0.88865   0.10591   0.00000  Uiso   1.00
+Au30   Pt    0.33322   0.66642   0.23748   0.00000  Uiso   1.00
+Cu31   Bi    0.33322   0.66642   0.04013   0.00000  Uiso   1.00
+Cu32   Bi    0.55544   0.77754   0.17170   0.00000  Uiso   1.00
+Au33   Pt    0.77766   0.88865   0.10591   0.00000  Uiso   1.00
+Au34   Pt    0.66655   0.66642   0.23748   0.00000  Uiso   1.00
+Cu35   Bi    0.66655   0.66642   0.04013   0.00000  Uiso   1.00
+Cu36   Bi    0.88877   0.77754   0.17170   0.00000  Uiso   1.00

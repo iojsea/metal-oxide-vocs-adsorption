@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4V6Ru2
+_chemical_formula_sum              "Hf4 V6 Ru2"
+_cell_length_a       5.245581163238759
+_cell_length_b       5.25111499
+_cell_length_c       8.2612592
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    59.96509632589727
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.33356122000000005  0.33321939  0.56045823  1.0000
+  Hf  Hf2       1.0  0.66643878  0.6667806099999999  0.43954177  1.0000
+  Hf  Hf3       1.0  0.66643878  0.6667806099999999  0.06045823  1.0000
+  Hf  Hf4       1.0  0.33356122000000005  0.33321939  0.93954177  1.0000
+  V   V1        1.0  0.8293167100000001  0.34142278999999986  0.7500000000000001  1.0000
+  V   V2        1.0  0.34147558  0.8292622100000001  0.7500000000000001  1.0000
+  V   V3        1.0  0.8293167100000001  0.8292604899999998  0.7500000000000001  1.0000
+  V   V4        1.0  0.17068329000000002  0.65857721  0.25  1.0000
+  V   V5        1.0  0.65852442  0.17073779  0.25  1.0000
+  V   V6        1.0  0.17068329000000002  0.17073950999999998  0.25  1.0000
+  Ru  Ru1       1.0  0.0  0.0  0.5  1.0000
+  Ru  Ru2       1.0  0.0  0.0  0.0  1.0000

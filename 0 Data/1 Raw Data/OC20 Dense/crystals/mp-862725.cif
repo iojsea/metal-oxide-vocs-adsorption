@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       ScTc2W
+_chemical_formula_sum              "Sc1 Tc2 W1"
+_cell_length_a       4.488769807403169
+_cell_length_b       4.488767325458713
+_cell_length_c       4.488765211209036
+_cell_angle_alpha    59.99999379891777
+_cell_angle_beta     59.999996977610685
+_cell_angle_gamma    59.99996440896706
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.25000124  0.25000097  0.2500007  1.0000
+  Tc  Tc1       1.0  1.5e-07  2.9999999999999984e-08  1.2000000000000002e-07  1.0000
+  Tc  Tc2       1.0  0.4999999299999998  0.5000001300000002  0.5000002499999999  1.0000
+  W   W1        1.0  0.7500006699999999  0.75000087  0.75000093  1.0000

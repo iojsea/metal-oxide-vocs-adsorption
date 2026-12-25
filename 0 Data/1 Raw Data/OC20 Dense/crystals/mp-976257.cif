@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       KTi5Se8
+_chemical_formula_sum              "K1 Ti5 Se8"
+_cell_length_a       3.64313917
+_cell_length_b       9.291365070950008
+_cell_length_c       9.684880924179318
+_cell_angle_alpha    104.62017385650033
+_cell_angle_beta     100.8409772687121
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.4999990000000001  0.5  0.0  1.0000
+  Ti  Ti1       1.0  0.0  0.0  0.0  1.0000
+  Ti  Ti2       1.0  0.6557339700000001  0.99902071  0.31146994  1.0000
+  Ti  Ti3       1.0  0.70847136  0.34813911  0.41694473  1.0000
+  Ti  Ti4       1.0  0.29152764  0.65186089  0.58305527  1.0000
+  Ti  Ti5       1.0  0.3442650300000001  0.0009792900000000003  0.68853006  1.0000
+  Se  Se1       1.0  0.5739164700000001  0.17477123  0.14783494  1.0000
+  Se  Se2       1.0  0.08666919  0.82083601  0.17333839000000004  1.0000
+  Se  Se3       1.0  0.16046343000000002  0.49774479999999993  0.32092587000000006  1.0000
+  Se  Se4       1.0  0.2434406600000001  0.1652935  0.4868813100000001  1.0000
+  Se  Se5       1.0  0.7565583400000001  0.8347065  0.5131186900000001  1.0000
+  Se  Se6       1.0  0.83953557  0.5022552  0.6790741300000002  1.0000
+  Se  Se7       1.0  0.9133298100000002  0.17916499  0.8266616100000002  1.0000
+  Se  Se8       1.0  0.4260825300000001  0.82522877  0.8521650600000001  1.0000

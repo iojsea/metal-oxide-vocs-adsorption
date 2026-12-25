@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Se4Sn4
+_chemical_formula_sum              "Se4 Sn4"
+_cell_length_a       4.26441432
+_cell_length_b       4.57227941
+_cell_length_c       11.91556996
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Se  Se1       1.0  0.25  0.014384260000000001  0.35514466  1.0000
+  Se  Se2       1.0  0.75  0.9856157400000001  0.64485534  1.0000
+  Se  Se3       1.0  0.75  0.51438426  0.14485534  1.0000
+  Se  Se4       1.0  0.25  0.48561574  0.8551446600000001  1.0000
+  Sn  Sn1       1.0  0.25  0.40028047000000005  0.62187764  1.0000
+  Sn  Sn2       1.0  0.75  0.59971953  0.37812236  1.0000
+  Sn  Sn3       1.0  0.75  0.9002804700000001  0.87812236  1.0000
+  Sn  Sn4       1.0  0.25  0.09971953  0.12187764  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ca4Pd4Pb4
+_chemical_formula_sum              "Ca4 Pd4 Pb4"
+_cell_length_a       4.84324551
+_cell_length_b       7.43959053
+_cell_length_c       8.42260013
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.7500000000000001  0.51910821  0.19514059  1.0000
+  Ca  Ca2       1.0  0.7500000000000001  0.019108209999999997  0.30485941  1.0000
+  Ca  Ca3       1.0  0.25  0.48089178999999993  0.80485941  1.0000
+  Ca  Ca4       1.0  0.25  0.98089179  0.69514059  1.0000
+  Pd  Pd1       1.0  0.7500000000000001  0.28273532999999995  0.59633002  1.0000
+  Pd  Pd2       1.0  0.7500000000000001  0.78273533  0.9036699799999999  1.0000
+  Pd  Pd3       1.0  0.25  0.7172646699999999  0.40366997999999993  1.0000
+  Pd  Pd4       1.0  0.25  0.21726466999999997  0.09633001999999999  1.0000
+  Pb  Pb1       1.0  0.7500000000000001  0.17803322999999996  0.92066364  1.0000
+  Pb  Pb2       1.0  0.7500000000000001  0.67803323  0.57933636  1.0000
+  Pb  Pb3       1.0  0.25  0.8219667699999998  0.07933636  1.0000
+  Pb  Pb4       1.0  0.25  0.32196676999999996  0.42066364  1.0000

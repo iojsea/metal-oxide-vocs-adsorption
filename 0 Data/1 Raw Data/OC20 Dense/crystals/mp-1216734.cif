@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ti2Mo2As4
+_chemical_formula_sum              "Ti2 Mo2 As4"
+_cell_length_a       3.43618748
+_cell_length_b       6.14173067
+_cell_length_c       6.47890085
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.25  0.50450238  0.31477105000000005  1.0000
+  Ti  Ti2       1.0  0.25  0.00450238  0.18522895  1.0000
+  Mo  Mo1       1.0  0.75  0.49215092  0.68916652  1.0000
+  Mo  Mo2       1.0  0.75  0.99215092  0.81083348  1.0000
+  As  As1       1.0  0.75  0.30391425  0.0696094  1.0000
+  As  As2       1.0  0.75  0.8039142500000002  0.43039060000000007  1.0000
+  As  As3       1.0  0.25  0.69943245  0.9247918000000002  1.0000
+  As  As4       1.0  0.25  0.19943245000000004  0.5752082000000001  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si2Ni6Mo4
+_chemical_formula_sum              "Si2 Ni6 Mo4"
+_cell_length_a       4.7506766284514415
+_cell_length_b       4.750652075317094
+_cell_length_c       7.62324571
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.79404822139275
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.17091146  0.66416527  0.75  1.0000
+  Si  Si2       1.0  0.66412706  0.1709332  0.75  1.0000
+  Ni  Ni1       1.0  0.18181418  0.1818168  0.75  1.0000
+  Ni  Ni2       1.0  0.83089005  0.33883005999999993  0.25  1.0000
+  Ni  Ni3       1.0  0.3388813  0.8308381400000001  0.25  1.0000
+  Ni  Ni4       1.0  0.83040878  0.83040087  0.25  1.0000
+  Ni  Ni5       1.0  0.99334525  0.99335068  0.50899318  1.0000
+  Ni  Ni6       1.0  0.99334525  0.99335068  0.99100682  1.0000
+  Mo  Mo1       1.0  0.33508911999999996  0.3350792  0.06710277  1.0000
+  Mo  Mo2       1.0  0.66304921  0.66307795  0.93908549  1.0000
+  Mo  Mo3       1.0  0.66304921  0.66307795  0.56091451  1.0000
+  Mo  Mo4       1.0  0.33508911999999996  0.3350792  0.43289722999999997  1.0000

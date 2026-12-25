@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ga2Ni4Ge6
+_chemical_formula_sum              "Ga2 Ni4 Ge6"
+_cell_length_a       5.818396571666794
+_cell_length_b       5.813905691656126
+_cell_length_c       6.229746387073673
+_cell_angle_alpha    89.99872087636967
+_cell_angle_beta     62.161240334950705
+_cell_angle_gamma    89.99726098763752
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.12452267999999996  0.74996686  0.25039769  1.0000
+  Ga  Ga2       1.0  0.6250796199999998  0.25003314  0.25039769  1.0000
+  Ni  Ni1       1.0  0.5090989699999999  0.5  0.98180205  1.0000
+  Ni  Ni2       1.0  0.008950169999999967  0.0  0.9820996700000001  1.0000
+  Ni  Ni3       1.0  0.73945117  0.5  0.52109766  1.0000
+  Ni  Ni4       1.0  0.23936158  0.0  0.52127683  1.0000
+  Ge  Ge1       1.0  0.6250496199999999  0.7499488400000001  0.25027598  1.0000
+  Ge  Ge2       1.0  0.12467438999999998  0.25005116  0.25027598  1.0000
+  Ge  Ge3       1.0  0.46775233  0.8431746700000001  0.75132723  1.0000
+  Ge  Ge4       1.0  0.7809204400000002  0.15682533  0.75132723  1.0000
+  Ge  Ge5       1.0  0.9690204099999999  0.65680726  0.74886099  1.0000
+  Ge  Ge6       1.0  0.28211861  0.34319274  0.74886099  1.0000

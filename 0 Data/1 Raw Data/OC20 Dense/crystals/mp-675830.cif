@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       FeCu5S4
+_chemical_formula_sum              "Fe1 Cu5 S4"
+_cell_length_a       6.771331972036582
+_cell_length_b       13.508147483301244
+_cell_length_c       12.958651308469085
+_cell_angle_alpha    16.398547865478115
+_cell_angle_beta     28.92076854086106
+_cell_angle_gamma    32.89328582364077
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.12171473  0.0  0.13175381  1.0000
+  Cu  Cu1       1.0  0.36884844000000006  0.0  0.38664330999999996  1.0000
+  Cu  Cu2       1.0  0.13843245999999976  0.5000000000000001  0.13306624000000006  1.0000
+  Cu  Cu3       1.0  0.6365170400000001  0.0  0.6111595399999998  1.0000
+  Cu  Cu4       1.0  0.3859051  0.49999999999999994  0.3732203599999999  1.0000
+  Cu  Cu5       1.0  0.6035902699999998  0.5000000000000001  0.6284748300000002  1.0000
+  S   S1        1.0  0.00043039999999999913  0.0  0.006405340000000001  1.0000
+  S   S2        1.0  0.5143912099999999  0.0  0.4967875300000001  1.0000
+  S   S3        1.0  0.0003664099999997074  0.5000000000000001  0.0018180799999999915  1.0000
+  S   S4        1.0  0.5018039299999996  0.5000000000000001  0.5026709600000001  1.0000

@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       TiCr2S4
+_chemical_formula_sum              "Ti1 Cr2 S4"
+_cell_length_a       3.35007776
+_cell_length_b       5.871968911427202
+_cell_length_c       6.4206432579136425
+_cell_angle_alpha    115.52313639181139
+_cell_angle_beta     74.87751222131239
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.24335922000000001  0.79110509  0.51328156  1.0000
+  Cr  Cr1       1.0  0.76003448  0.20841619  0.47993104  1.0000
+  Cr  Cr2       1.0  0.49540538  0.5014286200000001  0.009189229999999994  1.0000
+  S   S1        1.0  0.86689604  0.4688830500000001  0.26620792  1.0000
+  S   S2        1.0  0.13246182000000004  0.51940237  0.7350763499999999  1.0000
+  S   S3        1.0  0.38574238000000005  0.95270054  0.22851522999999999  1.0000
+  S   S4        1.0  0.6161006700000001  0.05806414000000002  0.7677986599999999  1.0000

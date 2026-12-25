@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Co2Y2
+_chemical_formula_sum              "Co2 Y2"
+_cell_length_a       3.91092316
+_cell_length_b       4.097118589346643
+_cell_length_c       5.564429112730632
+_cell_angle_alpha    111.60173121214883
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.24999999999999997  0.55589479  0.11178957999999997  1.0000
+  Co  Co2       1.0  0.75  0.44410521  0.88821042  1.0000
+  Y   Y1        1.0  0.24999999999999997  0.85579124  0.71158248  1.0000
+  Y   Y2        1.0  0.75  0.14420876000000002  0.28841752000000004  1.0000

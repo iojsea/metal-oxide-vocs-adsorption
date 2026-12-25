@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       K4Mn2Te4
+_chemical_formula_sum              "K4 Mn2 Te4"
+_cell_length_a       6.771845835620516
+_cell_length_b       7.248973138607395
+_cell_length_c       8.509495246042444
+_cell_angle_alpha    115.20982081828402
+_cell_angle_beta     113.44692433437028
+_cell_angle_gamma    90.00000005517289
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.14264587000000004  0.46532764000000004  0.28529175  1.0000
+  K   K2        1.0  0.85735413  0.53467236  0.7147082499999999  1.0000
+  K   K3        1.0  0.35735413  0.18003589000000003  0.7147082499999999  1.0000
+  K   K4        1.0  0.64264587  0.8199641100000001  0.28529174999999996  1.0000
+  Mn  Mn1       1.0  0.25  0.0  0.0  1.0000
+  Mn  Mn2       1.0  0.75  0.0  0.0  1.0000
+  Te  Te1       1.0  0.8924257900000002  0.08982339000000002  0.7848515699999999  1.0000
+  Te  Te2       1.0  0.10757421000000002  0.91017661  0.21514843  1.0000
+  Te  Te3       1.0  0.60757421  0.30497182  0.21514843  1.0000
+  Te  Te4       1.0  0.39242579  0.6950281800000001  0.7848515699999999  1.0000

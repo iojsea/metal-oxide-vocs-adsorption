@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr6Bi6
+_chemical_formula_sum              "Zr6 Bi6"
+_cell_length_a       3.9025775
+_cell_length_b       5.829063113851937
+_cell_length_c       14.63806856
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    109.55743927803209
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.07102605999999999  0.14205212999999997  0.88988987  1.0000
+  Zr  Zr2       1.0  0.92897394  0.8579478699999998  0.11011013  1.0000
+  Zr  Zr3       1.0  0.92897394  0.8579478699999998  0.38988987  1.0000
+  Zr  Zr4       1.0  0.07102605999999999  0.14205212999999997  0.61011013  1.0000
+  Zr  Zr5       1.0  0.39233001  0.78466003  0.75  1.0000
+  Zr  Zr6       1.0  0.60766999  0.21533996999999996  0.25  1.0000
+  Bi  Bi1       1.0  0.67788231  0.35576462  0.75  1.0000
+  Bi  Bi2       1.0  0.32211769  0.64423538  0.25  1.0000
+  Bi  Bi3       1.0  0.64130103  0.28260206  0.45040321  1.0000
+  Bi  Bi4       1.0  0.35869897  0.71739794  0.54959679  1.0000
+  Bi  Bi5       1.0  0.35869897  0.71739794  0.95040321  1.0000
+  Bi  Bi6       1.0  0.64130103  0.28260206  0.04959679  1.0000

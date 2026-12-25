@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       V2Ge2Zr2
+_chemical_formula_sum              "V2 Ge2 Zr2"
+_cell_length_a       3.7709521189290274
+_cell_length_b       3.7709521131288053
+_cell_length_c       7.796262685049128
+_cell_angle_alpha    103.99537536168695
+_cell_angle_beta     103.9953753351712
+_cell_angle_gamma    89.99999989915327
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.0  0.49999999999999994  0.0  1.0000
+  V   V2        1.0  0.5  0.0  0.0  1.0000
+  Ge  Ge1       1.0  0.12673921  0.12673921  0.25347842000000004  1.0000
+  Ge  Ge2       1.0  0.87326079  0.8732607899999999  0.7465215800000001  1.0000
+  Zr  Zr1       1.0  0.67631291  0.67631291  0.35262582  1.0000
+  Zr  Zr2       1.0  0.32368709  0.32368708999999996  0.64737418  1.0000

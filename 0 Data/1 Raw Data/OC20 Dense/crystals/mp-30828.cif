@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sr8Pb4
+_chemical_formula_sum              "Sr8 Pb4"
+_cell_length_a       5.58278222
+_cell_length_b       8.63849428
+_cell_length_c       10.44059075
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.25  0.4806831100000001  0.8182595600000001  1.0000
+  Sr  Sr2       1.0  0.7500000000000001  0.5193168900000001  0.18174044  1.0000
+  Sr  Sr3       1.0  0.25  0.98068311  0.6817404400000001  1.0000
+  Sr  Sr4       1.0  0.7500000000000001  0.01931689  0.31825956  1.0000
+  Sr  Sr5       1.0  0.7500000000000001  0.15703054000000002  0.92575304  1.0000
+  Sr  Sr6       1.0  0.25  0.8429694600000001  0.07424696  1.0000
+  Sr  Sr7       1.0  0.7500000000000001  0.65703054  0.57424696  1.0000
+  Sr  Sr8       1.0  0.25  0.34296946  0.4257530400000001  1.0000
+  Pb  Pb1       1.0  0.25  0.75075997  0.39471788  1.0000
+  Pb  Pb2       1.0  0.7500000000000001  0.24924003  0.60528212  1.0000
+  Pb  Pb3       1.0  0.25  0.25075997  0.10528212  1.0000
+  Pb  Pb4       1.0  0.7500000000000001  0.74924003  0.89471788  1.0000

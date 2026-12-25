@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Pd2Au6
+_chemical_formula_sum              "Pd2 Au6"
+_cell_length_a       5.814971434543067
+_cell_length_b       5.815112500456798
+_cell_length_c       4.85286919
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99465619944255
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Pd  Pd1       1.0  0.6666642  0.33333286  0.25  1.0000
+  Pd  Pd2       1.0  0.33333752  0.66666968  0.75  1.0000
+  Au  Au1       1.0  0.83200669  0.16799364  0.75  1.0000
+  Au  Au2       1.0  0.3360092  0.16800547  0.75  1.0000
+  Au  Au3       1.0  0.83199625  0.66399406  0.75  1.0000
+  Au  Au4       1.0  0.16799427  0.8320077  0.25  1.0000
+  Au  Au5       1.0  0.66399077  0.83199574  0.25  1.0000
+  Au  Au6       1.0  0.1680041  0.33600585  0.25  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Na6Al2P4
+_chemical_formula_sum              "Na6 Al2 P4"
+_cell_length_a       6.106154759446445
+_cell_length_b       6.883002371914806
+_cell_length_c       8.10793829493874
+_cell_angle_alpha    115.12236624928845
+_cell_angle_beta     112.12039809995582
+_cell_angle_gamma    90.00000002339272
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.74999923  0.5  0.0  1.0000
+  Na  Na2       1.0  0.25000077  0.5  5.475851028080994e-17  1.0000
+  Na  Na3       1.0  0.8075274400000002  0.9906900500000001  0.6150548700000001  1.0000
+  Na  Na4       1.0  0.30749685  0.6242506600000001  0.6149937100000001  1.0000
+  Na  Na5       1.0  0.69250315  0.37574934000000004  0.38500629000000003  1.0000
+  Na  Na6       1.0  0.19247256  0.00930995  0.3849451300000001  1.0000
+  Al  Al1       1.0  0.25000127  0.0  0.0  1.0000
+  Al  Al2       1.0  0.74999873  0.0  0.0  1.0000
+  P   P1        1.0  0.39911529999999995  0.09601999  0.79823059  1.0000
+  P   P2        1.0  0.6008847  0.90398001  0.20176941  1.0000
+  P   P3        1.0  0.8991105799999999  0.70217672  0.7982211500000002  1.0000
+  P   P4        1.0  0.10088942  0.29782328  0.20177885000000004  1.0000

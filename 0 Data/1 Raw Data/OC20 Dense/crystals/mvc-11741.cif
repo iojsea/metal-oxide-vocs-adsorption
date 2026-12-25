@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       CaMn4S8
+_chemical_formula_sum              "Ca1 Mn4 S8"
+_cell_length_a       6.8939845361578325
+_cell_length_b       6.987908285991169
+_cell_length_c       6.987909063266142
+_cell_angle_alpha    60.00000111789648
+_cell_angle_beta     59.54828503996621
+_cell_angle_gamma    59.54827943208077
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.5  0.0  0.0  1.0000
+  Mn  Mn1       1.0  0.0  0.5  0.5  1.0000
+  Mn  Mn2       1.0  0.5  0.5  6.094721585092593e-19  1.0000
+  Mn  Mn3       1.0  0.5  0.5  0.5  1.0000
+  Mn  Mn4       1.0  0.5  0.0  0.5  1.0000
+  S   S1        1.0  0.25314988999999993  0.26780179  0.26780179  1.0000
+  S   S2        1.0  0.25314988999999993  0.26780179  0.7112465199999999  1.0000
+  S   S3        1.0  0.25314989  0.71124652  0.26780179  1.0000
+  S   S4        1.0  0.71769494  0.26076802  0.26076802  1.0000
+  S   S5        1.0  0.28230506  0.73923198  0.7392319799999999  1.0000
+  S   S6        1.0  0.74685011  0.73219821  0.28875348  1.0000
+  S   S7        1.0  0.7468501100000001  0.28875348000000006  0.73219821  1.0000
+  S   S8        1.0  0.74685011  0.7321982100000002  0.73219821  1.0000

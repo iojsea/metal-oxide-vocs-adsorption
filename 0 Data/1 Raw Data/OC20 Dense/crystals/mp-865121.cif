@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       NaSrAu2
+_chemical_formula_sum              "Na1 Sr1 Au2"
+_cell_length_a       5.371374506115565
+_cell_length_b       5.371374506115565
+_cell_length_c       5.371374506115565
+_cell_angle_alpha    59.893983615168025
+_cell_angle_beta     59.893983615168025
+_cell_angle_gamma    59.893983615168025
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.24999335999999994  0.24999336  0.24999336000000003  1.0000
+  Sr  Sr1       1.0  0.7500109599999997  0.7500109599999999  0.7500109600000003  1.0000
+  Au  Au1       1.0  0.49999187999999983  0.49999187999999994  0.49999188000000017  1.0000
+  Au  Au2       1.0  3.7999999999999996e-06  3.8e-06  3.8000000000000005e-06  1.0000

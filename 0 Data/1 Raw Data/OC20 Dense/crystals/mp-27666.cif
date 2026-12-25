@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cl6Ir2
+_chemical_formula_sum              "Cl6 Ir2"
+_cell_length_a       6.193095818936564
+_cell_length_b       6.193095820172782
+_cell_length_c       6.568990851153533
+_cell_angle_alpha    98.76391468560789
+_cell_angle_beta     98.76391474127378
+_cell_angle_gamma    119.9799945919341
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.92136915  0.5673768200000001  0.20841874  1.0000
+  Cl  Cl2       1.0  0.43262317999999994  0.07863084999999999  0.79158126  1.0000
+  Cl  Cl3       1.0  0.7866650299999999  0.7866650300000001  0.7913088700000002  1.0000
+  Cl  Cl4       1.0  0.21333497  0.21333497  0.20869113  1.0000
+  Cl  Cl5       1.0  0.5673768199999999  0.9213691499999997  0.20841873999999994  1.0000
+  Cl  Cl6       1.0  0.07863085  0.43262318  0.79158126  1.0000
+  Ir  Ir1       1.0  0.16667824999999997  0.83332175  0.0  1.0000
+  Ir  Ir2       1.0  0.83332175  0.16667825  0.0  1.0000

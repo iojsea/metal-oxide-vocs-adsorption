@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ca2Rh4
+_chemical_formula_sum              "Ca2 Rh4"
+_cell_length_a       5.392719807201504
+_cell_length_b       5.392719567563683
+_cell_length_c       5.39272005
+_cell_angle_alpha    60.00000323615305
+_cell_angle_beta     60.00000470612637
+_cell_angle_gamma    60.000005279826375
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.375  0.375  0.37500000000000006  1.0000
+  Ca  Ca2       1.0  0.625  0.625  0.6249999999999999  1.0000
+  Rh  Rh1       1.0  0.0  0.5  0.0  1.0000
+  Rh  Rh2       1.0  0.49999999999999994  0.0  0.0  1.0000
+  Rh  Rh3       1.0  0.0  0.0  0.0  1.0000
+  Rh  Rh4       1.0  0.0  0.0  0.5  1.0000

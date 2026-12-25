@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cu6Se4
+_chemical_formula_sum              "Cu6 Se4"
+_cell_length_a       4.41620395
+_cell_length_b       6.49325994
+_cell_length_c       6.49325994
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.0  0.0  0.0  1.0000
+  Cu  Cu2       1.0  0.0  0.49999999999999994  0.49999999999999994  1.0000
+  Cu  Cu3       1.0  0.7549505499999999  0.14580929  0.35419070999999996  1.0000
+  Cu  Cu4       1.0  0.24504945  0.35419070999999996  0.8541907099999999  1.0000
+  Cu  Cu5       1.0  0.24504945  0.6458092899999999  0.14580929  1.0000
+  Cu  Cu6       1.0  0.7549505499999999  0.8541907099999999  0.6458092899999999  1.0000
+  Se  Se1       1.0  0.26168557  0.27092159  0.22907840999999998  1.0000
+  Se  Se2       1.0  0.73831443  0.22907840999999998  0.72907841  1.0000
+  Se  Se3       1.0  0.73831443  0.7709215899999999  0.27092159  1.0000
+  Se  Se4       1.0  0.26168557  0.72907841  0.7709215899999999  1.0000

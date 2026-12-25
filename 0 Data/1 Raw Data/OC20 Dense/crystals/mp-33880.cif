@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Ga2SrTe4
+_chemical_formula_sum              "Ga2 Sr1 Te4"
+_cell_length_a       6.914059708982057
+_cell_length_b       6.914059938058387
+_cell_length_c       6.914059995554484
+_cell_angle_alpha    104.1251845648156
+_cell_angle_beta     104.12517619213219
+_cell_angle_gamma    120.79163766357362
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.24999999999999997  0.75  0.5  1.0000
+  Ga  Ga2       1.0  0.75  0.25  0.5  1.0000
+  Sr  Sr1       1.0  0.75  0.75  6.87999535324127e-26  1.0000
+  Te  Te1       1.0  0.17447827000000005  0.32552173000000006  0.5000000000000001  1.0000
+  Te  Te2       1.0  0.32552173000000006  0.8255217300000001  0.15104346  1.0000
+  Te  Te3       1.0  0.6744782700000002  0.17447827  0.8489565400000001  1.0000
+  Te  Te4       1.0  0.82552173  0.6744782700000002  0.5  1.0000

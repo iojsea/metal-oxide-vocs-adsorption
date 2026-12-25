@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "OC20-Dense": 85658,
+    "Alloy+VOCs": 120,
+    "ads0929": 72
+  },
+  "params": {
+    "n_neighbors": 15,
+    "min_dist": 0.1,
+    "metric": "euclidean",
+    "random_state": 42,
+    "init": "random",
+    "n_jobs": 1,
+    "n_components": 2
+  },
+  "dimensions": 809,
+  "pca50_variance": 0.884831428527832,
+  "missing_energy": 20585,
+  "energy_in_features": false,
+  "umap_version": "0.5.7"
+}

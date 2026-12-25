@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ga2Ag2S4
+_chemical_formula_sum              "Ga2 Ag2 S4"
+_cell_length_a       5.864420756151247
+_cell_length_b       5.86442044267765
+_cell_length_c       6.730999195605136
+_cell_angle_alpha    64.7774052191378
+_cell_angle_beta     64.77740705225902
+_cell_angle_gamma    90.05704761190228
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.61271254  0.36778395999999997  0.9923065500000001  1.0000
+  Ga  Ga2       1.0  0.3677839600000001  0.6127125399999999  0.49230655  1.0000
+  Ag  Ag1       1.0  0.10598072999999998  0.8996114499999999  0.9947475400000002  1.0000
+  Ag  Ag2       1.0  0.8996114499999998  0.10598072999999998  0.49474754000000004  1.0000
+  S   S1        1.0  0.50663564  0.27788430999999997  0.73035183  1.0000
+  S   S2        1.0  0.6901312000000001  0.99526017  0.25759409000000005  1.0000
+  S   S3        1.0  0.27788431  0.50663564  0.23035182999999998  1.0000
+  S   S4        1.0  0.9952601700000001  0.6901312  0.75759409  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Co6Si2
+_chemical_formula_sum              "Co6 Si2"
+_cell_length_a       3.97472998
+_cell_length_b       4.979255828172751
+_cell_length_c       4.979255828172751
+_cell_angle_alpha    120.00957769238497
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.7500000000000001  0.16741323000000002  0.33485409000000005  1.0000
+  Co  Co2       1.0  0.7500000000000001  0.16738577999999996  0.83261422  1.0000
+  Co  Co3       1.0  0.7500000000000001  0.66514591  0.8325867700000001  1.0000
+  Co  Co4       1.0  0.25  0.8325867700000001  0.6651459100000001  1.0000
+  Co  Co5       1.0  0.25  0.83261422  0.1673857800000001  1.0000
+  Co  Co6       1.0  0.25  0.33485409000000005  0.16741323000000002  1.0000
+  Si  Si1       1.0  0.7500000000000001  0.6666368500000001  0.33336315000000005  1.0000
+  Si  Si2       1.0  0.25  0.33336315000000005  0.6666368500000001  1.0000

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       ScGaRu2
+_chemical_formula_sum              "Sc1 Ga1 Ru2"
+_cell_length_a       4.439165750514712
+_cell_length_b       4.439161041185007
+_cell_length_c       4.439161571515341
+_cell_angle_alpha    60.00003324873761
+_cell_angle_beta     59.999955053593894
+_cell_angle_gamma    59.99996069164936
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.7499994300000004  0.7500016799999999  0.7499994799999996  1.0000
+  Ga  Ga1       1.0  0.2500008500000001  0.25000010999999994  0.25000108999999987  1.0000
+  Ru  Ru1       1.0  4.6999999993936583e-07  0.9999996  2.0000000006063416e-07  1.0000
+  Ru  Ru2       1.0  0.49999925  0.4999985999999999  0.49999922999999996  1.0000

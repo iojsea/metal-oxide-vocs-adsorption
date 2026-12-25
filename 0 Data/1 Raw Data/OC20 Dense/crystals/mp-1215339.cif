@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Fe4Mo4
+_chemical_formula_sum              "Zr4 Fe4 Mo4"
+_cell_length_a       5.184612940000872
+_cell_length_b       5.174963482134141
+_cell_length_c       8.44109558
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.8837255822377
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.66307865  0.33141684000000005  0.56809147  1.0000
+  Zr  Zr2       1.0  0.32473648  0.66252454  0.44774875  1.0000
+  Zr  Zr3       1.0  0.32473648  0.66252454  0.05225125  1.0000
+  Zr  Zr4       1.0  0.66307865  0.33141684000000005  0.9319085300000001  1.0000
+  Fe  Fe1       1.0  0.0026384  0.00130482  0.51415403  1.0000
+  Fe  Fe2       1.0  0.0026384  0.00130482  0.98584597  1.0000
+  Fe  Fe3       1.0  0.17536474  0.34013067  0.75  1.0000
+  Fe  Fe4       1.0  0.17545908  0.83513862  0.75  1.0000
+  Mo  Mo1       1.0  0.6715625900000001  0.8357578200000001  0.75  1.0000
+  Mo  Mo2       1.0  0.83085505  0.66520512  0.25  1.0000
+  Mo  Mo3       1.0  0.8308682300000001  0.16574090000000005  0.25  1.0000
+  Mo  Mo4       1.0  0.33498321999999997  0.16753446999999996  0.25  1.0000

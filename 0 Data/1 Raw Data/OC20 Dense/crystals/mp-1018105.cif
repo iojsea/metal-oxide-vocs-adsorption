@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       Zr2Zn
+_chemical_formula_sum              "Zr2 Zn1"
+_cell_length_a       3.32628684
+_cell_length_b       3.32628684
+_cell_length_c       6.176093399749667
+_cell_angle_alpha    105.62186053360269
+_cell_angle_beta     105.62186053360269
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.6567359200000003  0.6567359200000003  0.31347184000000006  1.0000
+  Zr  Zr2       1.0  0.34326408000000014  0.34326408000000014  0.6865281600000002  1.0000
+  Zn  Zn1       1.0  0.0  0.0  0.0  1.0000

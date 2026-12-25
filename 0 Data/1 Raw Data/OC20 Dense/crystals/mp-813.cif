@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Al4Sc2
+_chemical_formula_sum              "Al4 Sc2"
+_cell_length_a       5.406885546066731
+_cell_length_b       5.406885542261292
+_cell_length_c       5.40688554
+_cell_angle_alpha    60.00000001383476
+_cell_angle_beta     60.00000003711673
+_cell_angle_gamma    60.00000003678524
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.5  0.5  0.5  1.0000
+  Al  Al2       1.0  0.5  0.5  0.0  1.0000
+  Al  Al3       1.0  0.0  0.5  0.4999999999999999  1.0000
+  Al  Al4       1.0  0.5  0.0  0.4999999999999999  1.0000
+  Sc  Sc1       1.0  0.8749999999999999  0.8750000000000001  0.8750000000000002  1.0000
+  Sc  Sc2       1.0  0.125  0.125  0.125  1.0000

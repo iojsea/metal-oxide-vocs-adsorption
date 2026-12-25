@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Nb3Au2
+_chemical_formula_sum              "Nb3 Au2"
+_cell_length_a       3.444597426242878
+_cell_length_b       3.44459743314091
+_cell_length_c       8.123407917715374
+_cell_angle_alpha    102.24056634025867
+_cell_angle_beta     102.240566360973
+_cell_angle_gamma    90.00000000918924
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.0  0.0  0.0  1.0000
+  Nb  Nb2       1.0  0.40088686  0.40088686  0.8017737100000001  1.0000
+  Nb  Nb3       1.0  0.59911314  0.5991131399999999  0.19822629000000003  1.0000
+  Au  Au1       1.0  0.19916762  0.19916762  0.39833524000000003  1.0000
+  Au  Au2       1.0  0.80083238  0.80083238  0.6016647600000001  1.0000

@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       ScCdNi4
+_chemical_formula_sum              "Sc1 Cd1 Ni4"
+_cell_length_a       4.92724628401044
+_cell_length_b       4.92724628401044
+_cell_length_c       4.92724628401044
+_cell_angle_alpha    59.99999999999999
+_cell_angle_beta     59.99999999999999
+_cell_angle_gamma    59.99999999999999
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.7499999999999999  0.7499999999999999  0.75  1.0000
+  Cd  Cd1       1.0  0.0  0.0  0.0  1.0000
+  Ni  Ni1       1.0  0.87740711  0.37419762999999995  0.3741976300000001  1.0000
+  Ni  Ni2       1.0  0.37419763000000017  0.8774071099999999  0.37419763000000006  1.0000
+  Ni  Ni3       1.0  0.37419763000000006  0.37419762999999995  0.8774071100000002  1.0000
+  Ni  Ni4       1.0  0.37419763000000006  0.37419762999999995  0.37419763000000006  1.0000

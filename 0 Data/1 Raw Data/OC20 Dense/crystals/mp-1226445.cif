@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Co3Ge2
+_chemical_formula_sum              "Co3 Ge2"
+_cell_length_a       3.9476347245355687
+_cell_length_b       3.94761993
+_cell_length_c       4.89328719
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.00012405651046
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  1.4309999999999999e-05  0.9999928400000001  0.50814788  1.0000
+  Co  Co2       1.0  1.4309999999999999e-05  0.9999928400000001  0.9918521200000001  1.0000
+  Co  Co3       1.0  0.33333981  0.3333300900000001  0.25  1.0000
+  Ge  Ge1       1.0  0.3333669  0.33331655000000004  0.7500000000000001  1.0000
+  Ge  Ge2       1.0  0.6666646599999999  0.6666676700000002  0.25  1.0000

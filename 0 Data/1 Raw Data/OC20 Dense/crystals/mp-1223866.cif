@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       In2Te3
+_chemical_formula_sum              "In2 Te3"
+_cell_length_a       4.54050662
+_cell_length_b       6.5443091540190155
+_cell_length_c       7.883340657314409
+_cell_angle_alpha    65.52297299933913
+_cell_angle_beta     73.26287255085091
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.5052970000000001  0.74535108  0.9894059899999997  1.0000
+  In  In2       1.0  0.8278736400000001  0.06789005000000002  0.34425272999999995  1.0000
+  Te  Te1       1.0  0.014154480000000112  0.03758766000000005  0.9716910399999998  1.0000
+  Te  Te2       1.0  0.6666527399999999  0.6398361600000001  0.6666945199999998  1.0000
+  Te  Te3       1.0  0.31902214000000007  0.34233506000000014  0.3619557199999999  1.0000

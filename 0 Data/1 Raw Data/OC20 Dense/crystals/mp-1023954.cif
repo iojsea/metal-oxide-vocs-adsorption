@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       MoWS4
+_chemical_formula_sum              "Mo1 W1 S4"
+_cell_length_a       3.19852361
+_cell_length_b       3.198431415130026
+_cell_length_c       22.44066497000004
+_cell_angle_alpha    89.9999931181866
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00095363220473
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mo  Mo1       1.0  0.33331220999999994  0.6666244100000001  0.15044467  1.0000
+  W   W1        1.0  0.66668683  0.33337366  0.45141798  1.0000
+  S   S1        1.0  0.3333560300000001  0.6667130700000001  0.5217723700000001  1.0000
+  S   S2        1.0  0.6666450899999999  0.33328919000000007  0.08040093  1.0000
+  S   S3        1.0  0.6666456299999999  0.33329025  0.22048078  1.0000
+  S   S4        1.0  0.33335421000000004  0.6667094100000001  0.38108728  1.0000

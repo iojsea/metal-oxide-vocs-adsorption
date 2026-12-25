@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Sb4Te3Se3
+_chemical_formula_sum              "Sb4 Te3 Se3"
+_cell_length_a       4.24848091
+_cell_length_b       7.352339302894267
+_cell_length_c       10.470598031355399
+_cell_angle_alpha    83.42441615459731
+_cell_angle_beta     78.29476507323545
+_cell_angle_gamma    90.0000000001756
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sb  Sb1       1.0  0.09098794000000002  0.7007678  0.81802412  1.0000
+  Sb  Sb2       1.0  0.5923333100000001  0.19222954000000006  0.8153333899999999  1.0000
+  Sb  Sb3       1.0  0.41126766  0.80319836  0.17746468  1.0000
+  Sb  Sb4       1.0  0.9103172300000001  0.30391432  0.17936553999999996  1.0000
+  Te  Te1       1.0  0.17913972999999997  0.39021123  0.64172054  1.0000
+  Te  Te2       1.0  0.8229454299999999  0.60979886  0.35410914  1.0000
+  Te  Te3       1.0  0.3236971799999999  0.10648039000000001  0.35260563  1.0000
+  Se  Se1       1.0  0.50326649  0.50200467  0.9934670199999999  1.0000
+  Se  Se2       1.0  0.00046911999999998196  0.00015788000000002144  0.99906176  1.0000
+  Se  Se3       1.0  0.6655759100000002  0.8912369500000001  0.6688481799999999  1.0000

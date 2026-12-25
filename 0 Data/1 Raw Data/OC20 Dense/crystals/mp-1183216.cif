@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Al2Cu6
+_chemical_formula_sum              "Al2 Cu6"
+_cell_length_a       5.27482441
+_cell_length_b       5.274824264122675
+_cell_length_c       4.29013443
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999398735481
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.33333300000000005  0.666666  0.749999  1.0000
+  Al  Al2       1.0  0.6666660000000001  0.333334  0.249999  1.0000
+  Cu  Cu1       1.0  0.16583362999999998  0.33166725999999996  0.249999  1.0000
+  Cu  Cu2       1.0  0.66833374  0.83416737  0.249999  1.0000
+  Cu  Cu3       1.0  0.16583263  0.83416737  0.249999  1.0000
+  Cu  Cu4       1.0  0.83416637  0.66833374  0.749999  1.0000
+  Cu  Cu5       1.0  0.33166426000000004  0.16583163  0.749999  1.0000
+  Cu  Cu6       1.0  0.83416537  0.16583163  0.749999  1.0000

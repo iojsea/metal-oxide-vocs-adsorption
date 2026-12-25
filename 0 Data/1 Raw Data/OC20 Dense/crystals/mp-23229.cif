@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       Cl2Fe
+_chemical_formula_sum              "Cl2 Fe1"
+_cell_length_a       6.638885498677998
+_cell_length_b       6.638885503221848
+_cell_length_c       6.638885511992558
+_cell_angle_alpha    29.27171404723622
+_cell_angle_beta     29.271713962947473
+_cell_angle_gamma    29.271713975373807
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.73671583  0.7367158299999998  0.7367158299999998  1.0000
+  Cl  Cl2       1.0  0.2632841700000001  0.26328416999999993  0.2632841699999999  1.0000
+  Fe  Fe1       1.0  0.0  0.0  0.0  1.0000

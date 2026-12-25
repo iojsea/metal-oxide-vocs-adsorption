@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       HfGaRh2
+_chemical_formula_sum              "Hf1 Ga1 Rh2"
+_cell_length_a       4.474925356666099
+_cell_length_b       4.474921559501966
+_cell_length_c       4.47491734514419
+_cell_angle_alpha    60.00008018389954
+_cell_angle_beta     60.000016778951654
+_cell_angle_gamma    60.00010396714389
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.7500011099999999  0.7500004900000002  0.75000073  1.0000
+  Ga  Ga1       1.0  0.25000017  0.25000011  0.2500001  1.0000
+  Rh  Rh1       1.0  5.000000003772251e-08  0.9999997899999999  2.299999999622772e-07  1.0000
+  Rh  Rh2       1.0  0.4999996700000002  0.5000006200000001  0.49999994999999997  1.0000

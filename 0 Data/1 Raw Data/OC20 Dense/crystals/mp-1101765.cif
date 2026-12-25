@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Bi4Rh4Se4
+_chemical_formula_sum              "Bi4 Rh4 Se4"
+_cell_length_a       6.42490115
+_cell_length_b       6.42490115
+_cell_length_c       6.42490115
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Bi  Bi1       1.0  0.13013706  0.63013706  0.86986294  1.0000
+  Bi  Bi2       1.0  0.63013706  0.86986294  0.13013706  1.0000
+  Bi  Bi3       1.0  0.86986294  0.13013706  0.63013706  1.0000
+  Bi  Bi4       1.0  0.3698629399999999  0.3698629399999999  0.3698629399999999  1.0000
+  Rh  Rh1       1.0  0.48551541  0.98551541  0.51448459  1.0000
+  Rh  Rh2       1.0  0.98551541  0.51448459  0.48551541  1.0000
+  Rh  Rh3       1.0  0.51448459  0.48551541  0.98551541  1.0000
+  Rh  Rh4       1.0  0.01448459  0.01448459  0.01448459  1.0000
+  Se  Se1       1.0  0.87974319  0.37974319000000006  0.12025681  1.0000
+  Se  Se2       1.0  0.37974319000000006  0.12025681  0.87974319  1.0000
+  Se  Se3       1.0  0.12025681  0.87974319  0.37974319000000006  1.0000
+  Se  Se4       1.0  0.62025681  0.62025681  0.62025681  1.0000

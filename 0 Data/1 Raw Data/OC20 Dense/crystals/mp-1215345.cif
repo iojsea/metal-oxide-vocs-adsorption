@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr8Co3Cu
+_chemical_formula_sum              "Zr8 Co3 Cu1"
+_cell_length_a       5.320860878046671
+_cell_length_b       5.320860878046671
+_cell_length_c       9.143751738811645
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    118.32712364707344
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.7499999999999999  0.24999999999999997  0.08333295999999996  1.0000
+  Zr  Zr2       1.0  0.2499999999999999  0.7499999999999999  0.5821027  1.0000
+  Zr  Zr3       1.0  0.75  0.24999999999999997  0.41789729999999986  1.0000
+  Zr  Zr4       1.0  0.25  0.7499999999999999  0.9166670399999999  1.0000
+  Zr  Zr5       1.0  0.41300327  0.5792358699999999  0.25799124999999995  1.0000
+  Zr  Zr6       1.0  0.92076413  0.08699672999999992  0.74200875  1.0000
+  Zr  Zr7       1.0  0.08699673000000001  0.9207641299999999  0.25799124999999995  1.0000
+  Zr  Zr8       1.0  0.5792358700000002  0.41300327  0.74200875  1.0000
+  Co  Co1       1.0  0.24999999999999994  0.24999999999999997  0.5  1.0000
+  Co  Co2       1.0  0.24999999999999994  0.24999999999999997  0.0  1.0000
+  Co  Co3       1.0  0.7499999999999998  0.7499999999999999  0.5  1.0000
+  Cu  Cu1       1.0  0.7499999999999998  0.7499999999999999  0.0  1.0000

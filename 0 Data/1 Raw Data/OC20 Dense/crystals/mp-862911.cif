@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Ti2CoTc
+_chemical_formula_sum              "Ti2 Co1 Tc1"
+_cell_length_a       4.31044664836262
+_cell_length_b       4.310447115053052
+_cell_length_c       4.310447192834804
+_cell_angle_alpha    60.00000048839036
+_cell_angle_beta     59.999988767018294
+_cell_angle_gamma    59.999990991908426
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  1.000000009621745e-08  0.99999999  9.999999903782565e-09  1.0000
+  Ti  Ti2       1.0  0.5000000099999999  0.50000004  0.50000002  1.0000
+  Co  Co1       1.0  0.25000002  0.25000002  0.25000001  1.0000
+  Tc  Tc1       1.0  0.7500009600000004  0.75000095  0.7500009499999998  1.0000

@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Te10Ta2Pt2
+_chemical_formula_sum              "Te10 Ta2 Pt2"
+_cell_length_a       3.8051551
+_cell_length_b       7.498737993914762
+_cell_length_c       15.76375596
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    104.69773457351583
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.8433314  0.6866628  0.7500000000000001  1.0000
+  Te  Te2       1.0  0.15666859999999996  0.3133372  0.25  1.0000
+  Te  Te3       1.0  0.6001227499999999  0.20024551  0.08362597  1.0000
+  Te  Te4       1.0  0.39987725  0.79975449  0.9163740300000001  1.0000
+  Te  Te5       1.0  0.09666825999999998  0.19333652999999998  0.8508351900000001  1.0000
+  Te  Te6       1.0  0.9033317399999999  0.80666347  0.14916481  1.0000
+  Te  Te7       1.0  0.9033317399999999  0.80666347  0.35083519  1.0000
+  Te  Te8       1.0  0.09666825999999998  0.19333652999999998  0.64916481  1.0000
+  Te  Te9       1.0  0.6001227499999999  0.20024551  0.41637403  1.0000
+  Te  Te10      1.0  0.39987725  0.79975449  0.58362597  1.0000
+  Ta  Ta1       1.0  0.4933816199999999  0.9867632299999999  0.7500000000000001  1.0000
+  Ta  Ta2       1.0  0.50661838  0.01323677  0.25  1.0000
+  Pt  Pt1       1.0  0.0  0.0  0.0  1.0000
+  Pt  Pt2       1.0  0.0  0.0  0.5  1.0000

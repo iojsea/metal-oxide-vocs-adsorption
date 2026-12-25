@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       S4Ta2Pb2
+_chemical_formula_sum              "S4 Ta2 Pb2"
+_cell_length_a       3.39493387
+_cell_length_b       3.3949338849809703
+_cell_length_c       18.14098091
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999995146618
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.0  0.0  0.16423105  1.0000
+  S   S2        1.0  0.0  0.0  0.66423105  1.0000
+  S   S3        1.0  0.0  0.0  0.33576895  1.0000
+  S   S4        1.0  0.0  0.0  0.83576895  1.0000
+  Ta  Ta1       1.0  0.66666667  0.3333333299999999  0.75  1.0000
+  Ta  Ta2       1.0  0.33333333  0.66666667  0.25  1.0000
+  Pb  Pb1       1.0  0.0  0.0  0.0  1.0000
+  Pb  Pb2       1.0  0.0  0.0  0.5  1.0000

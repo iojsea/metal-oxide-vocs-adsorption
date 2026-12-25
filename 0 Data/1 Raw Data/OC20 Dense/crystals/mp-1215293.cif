@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr3Mn9
+_chemical_formula_sum              "Zr3 Mn9"
+_cell_length_a       4.866466010509446
+_cell_length_b       4.87567956
+_cell_length_c       7.982882770084325
+_cell_angle_alpha    90.00000000004559
+_cell_angle_beta     89.98084697159706
+_cell_angle_gamma    59.93734508202477
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.66664611  0.6666769499999999  0.4465472  1.0000
+  Zr  Zr2       1.0  0.66666167  0.6666691599999999  0.06471947  1.0000
+  Zr  Zr3       1.0  0.33336115  0.3333194199999999  0.9262173  1.0000
+  Mn  Mn1       1.0  0.99987606  6.197000000000637e-05  0.49895768000000007  1.0000
+  Mn  Mn2       1.0  0.00021147999999999995  0.9998942599999999  0.99670463  1.0000
+  Mn  Mn3       1.0  0.82934681  0.3410753999999999  0.7419963400000001  1.0000
+  Mn  Mn4       1.0  0.34091358  0.8295432099999998  0.74205969  1.0000
+  Mn  Mn5       1.0  0.82934681  0.8295777899999998  0.7419963400000001  1.0000
+  Mn  Mn6       1.0  0.17201047  0.6562852299999999  0.25703261  1.0000
+  Mn  Mn7       1.0  0.65615652  0.17192173999999993  0.25701973  1.0000
+  Mn  Mn8       1.0  0.17201047  0.17170430999999997  0.25703261  1.0000
+  Mn  Mn9       1.0  0.33345889  0.3332705599999999  0.56971639  1.0000

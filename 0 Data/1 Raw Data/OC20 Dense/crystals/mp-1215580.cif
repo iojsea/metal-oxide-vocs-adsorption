@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Zn5SeS4
+_chemical_formula_sum              "Zn5 Se1 S4"
+_cell_length_a       3.9426569143091097
+_cell_length_b       3.9426569143091097
+_cell_length_c       14.208846359581841
+_cell_angle_alpha    97.9749140009358
+_cell_angle_beta     82.0250859990642
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.0034785399999998916  0.9965214599999997  0.99304291  1.0000
+  Zn  Zn2       1.0  0.3965214599999998  0.6034785399999999  0.20695709000000004  1.0000
+  Zn  Zn3       1.0  0.7991911399999999  0.20080886000000006  0.40161771000000007  1.0000
+  Zn  Zn4       1.0  0.2  0.7999999999999999  0.6  1.0000
+  Zn  Zn5       1.0  0.6008088599999998  0.39919114000000006  0.7983822900000002  1.0000
+  Se  Se1       1.0  0.45  0.049999999999999996  0.10000000000000002  1.0000
+  S   S1        1.0  0.84807999  0.65192001  0.30384002  1.0000
+  S   S2        1.0  0.24974743999999996  0.25025256  0.50050511  1.0000
+  S   S3        1.0  0.65025256  0.84974744  0.69949489  1.0000
+  S   S4        1.0  0.05192000999999998  0.44807999  0.8961599800000001  1.0000

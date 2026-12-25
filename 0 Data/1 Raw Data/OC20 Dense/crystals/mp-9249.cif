@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Na2Ge2Au2
+_chemical_formula_sum              "Na2 Ge2 Au2"
+_cell_length_a       4.557348333213752
+_cell_length_b       5.816988434005536
+_cell_length_c       5.816988434492143
+_cell_angle_alpha    79.55912796808964
+_cell_angle_beta     66.9379695411493
+_cell_angle_gamma    66.93796950650814
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.28095532  0.21904468  0.21904467999999996  1.0000
+  Na  Na2       1.0  0.40715617000000004  0.59284383  0.59284383  1.0000
+  Ge  Ge1       1.0  0.6765333299999999  0.99896044  0.6479729100000001  1.0000
+  Ge  Ge2       1.0  0.6765333300000002  0.64797291  0.9989604399999998  1.0000
+  Au  Au1       1.0  0.00048093000000001113  0.20209102  0.7969471299999998  1.0000
+  Au  Au2       1.0  0.00048093000000002436  0.79694713  0.20209102  1.0000

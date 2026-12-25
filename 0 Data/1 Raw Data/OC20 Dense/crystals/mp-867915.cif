@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       ScGaCo2
+_chemical_formula_sum              "Sc1 Ga1 Co2"
+_cell_length_a       4.258090793515847
+_cell_length_b       4.258061271824771
+_cell_length_c       4.258078235298144
+_cell_angle_alpha    59.99983338753556
+_cell_angle_beta     59.99996099749952
+_cell_angle_gamma    59.999934024691065
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.7500009099999999  0.7500004399999999  0.7499989700000002  1.0000
+  Ga  Ga1       1.0  0.24999906999999993  0.24999929999999995  0.24999957000000003  1.0000
+  Co  Co1       1.0  0.5000001999999999  0.5000006599999999  0.50000101  1.0000
+  Co  Co2       1.0  0.9999998199999998  0.9999995999999999  4.600000001645752e-07  1.0000

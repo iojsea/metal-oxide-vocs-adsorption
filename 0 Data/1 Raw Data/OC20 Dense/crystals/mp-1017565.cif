@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       In2Se3
+_chemical_formula_sum              "In2 Se3"
+_cell_length_a       4.063683510356023
+_cell_length_b       4.063578362802719
+_cell_length_c       9.89882130017737
+_cell_angle_alpha    90.0000537474694
+_cell_angle_beta     89.99944127807778
+_cell_angle_gamma    119.99942213512291
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.66667285  0.3333362700000001  0.19268932  1.0000
+  In  In2       1.0  0.33332714999999996  0.66666373  0.80731068  1.0000
+  Se  Se1       1.0  0.0  0.0  0.0  1.0000
+  Se  Se2       1.0  0.66662966  0.33331514000000007  0.67019278  1.0000
+  Se  Se3       1.0  0.33337034  0.6666848600000002  0.32980722  1.0000

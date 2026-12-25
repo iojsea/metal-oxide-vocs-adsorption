@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       P4Co4Mo4
+_chemical_formula_sum              "P4 Co4 Mo4"
+_cell_length_a       3.75472637
+_cell_length_b       5.82396948
+_cell_length_c       6.75723632
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.25  0.7338290100000001  0.38061297  1.0000
+  P   P2        1.0  0.25  0.23382901  0.11938702999999999  1.0000
+  P   P3        1.0  0.75  0.26617099  0.6193870299999998  1.0000
+  P   P4        1.0  0.75  0.76617099  0.8806129699999999  1.0000
+  Co  Co1       1.0  0.75  0.6402975  0.5671855499999999  1.0000
+  Co  Co2       1.0  0.25  0.8597025  0.06718554999999998  1.0000
+  Co  Co3       1.0  0.75  0.1402975  0.93281445  1.0000
+  Co  Co4       1.0  0.25  0.3597025  0.43281444999999996  1.0000
+  Mo  Mo1       1.0  0.25  0.46787509  0.8298934299999999  1.0000
+  Mo  Mo2       1.0  0.25  0.9678750899999999  0.6701065699999998  1.0000
+  Mo  Mo3       1.0  0.75  0.03212491  0.32989343  1.0000
+  Mo  Mo4       1.0  0.75  0.53212491  0.17010657  1.0000

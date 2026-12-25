@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Fe4P4S4
+_chemical_formula_sum              "Fe4 P4 S4"
+_cell_length_a       5.53484451
+_cell_length_b       5.567078568783606
+_cell_length_c       5.605574316565089
+_cell_angle_alpha    111.51219952354892
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.49976760000000003  0.72363681  0.20944806  1.0000
+  Fe  Fe2       1.0  0.9997676  0.27636319  0.29055194000000006  1.0000
+  Fe  Fe3       1.0  0.5002324  0.27636319  0.79055194  1.0000
+  Fe  Fe4       1.0  0.0002324  0.72363681  0.7094480600000002  1.0000
+  P   P1        1.0  0.12670227  0.85280651  0.13000860999999997  1.0000
+  P   P2        1.0  0.62670227  0.14719348999999998  0.36999139  1.0000
+  P   P3        1.0  0.87329773  0.14719348999999998  0.86999139  1.0000
+  P   P4        1.0  0.37329773  0.85280651  0.6300086100000001  1.0000
+  S   S1        1.0  0.87166616  0.66048578  0.31881631  1.0000
+  S   S2        1.0  0.3716661600000001  0.3395142199999999  0.18118369000000004  1.0000
+  S   S3        1.0  0.12833384  0.3395142199999999  0.68118369  1.0000
+  S   S4        1.0  0.62833384  0.66048578  0.81881631  1.0000

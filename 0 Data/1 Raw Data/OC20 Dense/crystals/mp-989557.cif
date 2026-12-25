@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       YTcN3
+_chemical_formula_sum              "Y1 Tc1 N3"
+_cell_length_a       4.004227440471282
+_cell_length_b       4.07517228
+_cell_length_c       4.207109263638973
+_cell_angle_alpha    90.0
+_cell_angle_beta     61.58280346862106
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.8308173400000001  0.5  0.33836533000000013  1.0000
+  Tc  Tc1       1.0  0.52531304  0.0  0.94937393  1.0000
+  N   N1        1.0  0.4111494700000001  0.0  0.51171274  1.0000
+  N   N2        1.0  0.07713778000000002  0.0  0.51171274  1.0000
+  N   N3        1.0  0.51016237  0.5  0.97967526  1.0000

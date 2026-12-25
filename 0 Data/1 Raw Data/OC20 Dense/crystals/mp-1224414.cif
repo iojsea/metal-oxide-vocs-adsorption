@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       GeBiPd6
+_chemical_formula_sum              "Ge1 Bi1 Pd6"
+_cell_length_a       4.59908767179826
+_cell_length_b       4.59908767179826
+_cell_length_c       7.923572629893888
+_cell_angle_alpha    73.12914003009033
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999999999999
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.5  0.0  0.5  1.0000
+  Bi  Bi1       1.0  0.0  0.0  0.0  1.0000
+  Pd  Pd1       1.0  0.61205202  0.22410405  0.16384393000000003  1.0000
+  Pd  Pd2       1.0  0.13339299999999998  0.2667859899999999  0.59982101  1.0000
+  Pd  Pd3       1.0  0.866607  0.7332140100000001  0.40017899000000007  1.0000
+  Pd  Pd4       1.0  0.38794798000000025  0.7758959500000004  0.8361560700000001  1.0000
+  Pd  Pd5       1.0  0.25488764  0.50977529  0.23533707  1.0000
+  Pd  Pd6       1.0  0.7451123599999999  0.4902247099999998  0.7646629299999999  1.0000

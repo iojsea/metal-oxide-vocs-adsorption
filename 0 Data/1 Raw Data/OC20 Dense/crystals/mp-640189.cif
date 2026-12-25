@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ti6Ni6
+_chemical_formula_sum              "Ti6 Ni6"
+_cell_length_a       2.749655739069622
+_cell_length_b       4.7071907211025215
+_cell_length_c       12.838809125655361
+_cell_angle_alpha    89.99409878082045
+_cell_angle_beta     90.09492309225597
+_cell_angle_gamma    94.96047780732118
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.07761264999999999  0.54733912  0.8324815900000001  1.0000
+  Ti  Ti2       1.0  0.92188475  0.9527970900000002  0.6676505000000001  1.0000
+  Ti  Ti3       1.0  0.9787682699999998  0.9742984699999999  0.0012502199999999944  1.0000
+  Ti  Ti4       1.0  0.9060061499999998  0.94496361  0.33515648  1.0000
+  Ti  Ti5       1.0  0.09388824  0.55461693  0.16463072  1.0000
+  Ti  Ti6       1.0  0.02199405  0.52586455  0.49877400000000005  1.0000
+  Ni  Ni1       1.0  0.49252764000000004  0.42290636000000004  0.6652390500000002  1.0000
+  Ni  Ni2       1.0  0.48817466  0.41613141  0.33236843  1.0000
+  Ni  Ni3       1.0  0.55351865  0.4394084800000001  0.9976653800000002  1.0000
+  Ni  Ni4       1.0  0.50730808  0.07713851  0.83495348  1.0000
+  Ni  Ni5       1.0  0.51170037  0.08372819000000001  0.16743856  1.0000
+  Ni  Ni6       1.0  0.44661649  0.060767290000000015  0.50235158  1.0000

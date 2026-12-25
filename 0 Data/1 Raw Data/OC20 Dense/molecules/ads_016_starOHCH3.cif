@@ -1,0 +1,17 @@
+data_image0
+_chemical_formula_structural       CH4O
+_chemical_formula_sum              "C1 H4 O1"
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_Cartn_x
+  _atom_site_Cartn_y
+  _atom_site_Cartn_z
+  _atom_site_occupancy
+  C   C1        1.0  0.23214999999999986  0.46225000000000005  0.35159999999999947  1.0000
+  H   H1        1.0  0.51525  0.5419499999999999  1.4125999999999994  1.0000
+  H   H2        1.0  -0.8462500000000004  0.6156500000000005  0.2298000000000009  1.0000
+  H   H3        1.0  0.5075500000000002  -0.5257499999999995  -0.054199999999999804  1.0000
+  H   H4        1.0  1.8462499999999995  1.35785  -0.4125999999999994  1.0000
+  O   O1        1.0  0.8792499999999999  1.5257500000000004  -0.3935999999999993  1.0000

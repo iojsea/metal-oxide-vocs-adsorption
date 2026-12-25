@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       YCuSi
+_chemical_formula_sum              "Y1 Cu1 Si1"
+_cell_length_a       4.01492814
+_cell_length_b       4.092361481237117
+_cell_length_c       4.092338859822741
+_cell_angle_alpha    59.99132522231242
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.99998571  8.659999999999987e-06  1.0000
+  Cu  Cu1       1.0  0.5  0.33330638000000007  0.33340092  1.0000
+  Si  Si1       1.0  0.5  0.66660791  0.66669041  1.0000

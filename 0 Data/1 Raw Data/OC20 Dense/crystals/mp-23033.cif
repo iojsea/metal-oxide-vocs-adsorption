@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       NClSr2
+_chemical_formula_sum              "N1 Cl1 Sr2"
+_cell_length_a       7.558650351306031
+_cell_length_b       7.558650353195024
+_cell_length_c       7.558650350067569
+_cell_angle_alpha    30.429541751801846
+_cell_angle_beta     30.429541724975547
+_cell_angle_gamma    30.42954169703104
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.49999999999999994  0.5  0.49999999999999994  1.0000
+  Cl  Cl1       1.0  0.0  0.0  0.0  1.0000
+  Sr  Sr1       1.0  0.7700645799999998  0.7700645800000001  0.7700645799999999  1.0000
+  Sr  Sr2       1.0  0.22993542000000006  0.22993542  0.22993542  1.0000

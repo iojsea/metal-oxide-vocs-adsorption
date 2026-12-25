@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ti4AlGe7
+_chemical_formula_sum              "Ti4 Al1 Ge7"
+_cell_length_a       3.73192954
+_cell_length_b       3.73192954
+_cell_length_c       14.540978001111826
+_cell_angle_alpha    82.62721564581443
+_cell_angle_beta     82.62721564581443
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.29973149999999993  0.5497315  0.40053699000000004  1.0000
+  Ti  Ti2       1.0  0.052069849999999904  0.8020698499999999  0.8958603000000002  1.0000
+  Ti  Ti3       1.0  0.69793015  0.44793015  0.6041397  1.0000
+  Ti  Ti4       1.0  0.9502685  0.20026849999999996  0.09946301  1.0000
+  Al  Al1       1.0  0.8749999999999999  0.625  0.25  1.0000
+  Ge  Ge1       1.0  0.46621362999999993  0.71621363  0.06757274  1.0000
+  Ge  Ge2       1.0  0.21863419999999992  0.9686341999999998  0.5627316100000002  1.0000
+  Ge  Ge3       1.0  0.5313658  0.2813657999999999  0.93726839  1.0000
+  Ge  Ge4       1.0  0.78378637  0.03378636999999997  0.43242726000000004  1.0000
+  Ge  Ge5       1.0  0.625  0.8749999999999999  0.7500000000000001  1.0000
+  Ge  Ge6       1.0  0.375  0.12499999999999999  0.25  1.0000
+  Ge  Ge7       1.0  0.12499999999999992  0.375  0.7500000000000001  1.0000

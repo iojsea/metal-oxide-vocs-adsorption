@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ca2Ag2Ge2
+_chemical_formula_sum              "Ca2 Ag2 Ge2"
+_cell_length_a       4.63586664
+_cell_length_b       5.916908741607182
+_cell_length_c       5.994266122139147
+_cell_angle_alpha    94.99601923207281
+_cell_angle_beta     112.74880695009584
+_cell_angle_gamma    66.93673170756112
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.7548467600000001  0.7026397899999999  0.2123333  1.0000
+  Ca  Ca2       1.0  0.24515324000000016  0.29736020999999996  0.7876667000000002  1.0000
+  Ag  Ag1       1.0  0.55673761  0.26866319  0.38213842000000003  1.0000
+  Ag  Ag2       1.0  0.4432623900000001  0.7313368099999997  0.6178615800000001  1.0000
+  Ge  Ge1       1.0  0.04858379000000002  0.10525131999999998  0.20241889000000002  1.0000
+  Ge  Ge2       1.0  0.9514162100000001  0.8947486799999997  0.79758111  1.0000

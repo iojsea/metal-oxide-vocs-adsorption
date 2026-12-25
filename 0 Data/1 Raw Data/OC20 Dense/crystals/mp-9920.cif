@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       S6Ti2
+_chemical_formula_sum              "S6 Ti2"
+_cell_length_a       3.44009353
+_cell_length_b       5.065773500499451
+_cell_length_c       9.58601905842255
+_cell_angle_alpha    84.23301161178264
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.25  0.10425165999999998  0.19956469999999998  1.0000
+  S   S2        1.0  0.75  0.8957483399999999  0.8004353  1.0000
+  S   S3        1.0  0.75  0.75884884  0.45332684  1.0000
+  S   S4        1.0  0.25  0.24115116  0.54667316  1.0000
+  S   S5        1.0  0.75  0.48981393  0.80064368  1.0000
+  S   S6        1.0  0.25  0.51018607  0.19935632  1.0000
+  Ti  Ti1       1.0  0.25  0.7229720100000001  0.6413552199999999  1.0000
+  Ti  Ti2       1.0  0.75  0.27702799  0.35864477999999994  1.0000

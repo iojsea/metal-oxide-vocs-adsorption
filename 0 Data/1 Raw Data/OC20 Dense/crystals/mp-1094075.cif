@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       P10
+_chemical_formula_sum              "P10"
+_cell_length_a       5.633659244248529
+_cell_length_b       6.384257411755665
+_cell_length_c       19.93493927042639
+_cell_angle_alpha    90.00064895015502
+_cell_angle_beta     89.99960080139942
+_cell_angle_gamma    103.92974579089099
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.14609663  0.6920058699999999  0.58723197  1.0000
+  P   P2        1.0  0.17183711000000002  0.36158473  0.5568615999999998  1.0000
+  P   P3        1.0  0.17184117  0.3615757700000001  0.44313677  1.0000
+  P   P4        1.0  0.14609221999999997  0.6919947999999999  0.41276458  1.0000
+  P   P5        1.0  0.22359747999999996  0.9169562399999999  0.49999975  1.0000
+  P   P6        1.0  0.54723946  0.3277810900000001  0.4132317  1.0000
+  P   P7        1.0  0.75134024  0.65866395  0.4422339599999999  1.0000
+  P   P8        1.0  0.75133522  0.6586702300000001  0.5577626  1.0000
+  P   P9        1.0  0.54723735  0.32778927  0.5867650899999999  1.0000
+  P   P10       1.0  0.61401512  0.12096204000000002  0.49999897  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Si5C5
+_chemical_formula_sum              "Si5 C5"
+_cell_length_a       3.10833955
+_cell_length_b       3.108339583774004
+_cell_length_c       12.71091744
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999974699107
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.666667  0.333333  0.3998492699999999  1.0000
+  Si  Si2       1.0  0.666667  0.333333  0.80007511  1.0000
+  Si  Si3       1.0  0.0  0.0  7.555e-05  1.0000
+  Si  Si4       1.0  0.33333299999999993  0.666667  0.19996007999999998  1.0000
+  Si  Si5       1.0  0.0  0.0  0.5998638899999998  1.0000
+  C   C1        1.0  0.666667  0.333333  0.9502756  1.0000
+  C   C2        1.0  0.33333299999999993  0.666667  0.34999523999999993  1.0000
+  C   C3        1.0  0.0  0.0  0.15004291999999997  1.0000
+  C   C4        1.0  0.666667  0.333333  0.54980296  1.0000
+  C   C5        1.0  0.0  0.0  0.7500593799999999  1.0000

@@ -1,0 +1,42 @@
+data_image0
+_chemical_formula_structural       Co4SnSb12
+_chemical_formula_sum              "Co4 Sn1 Sb12"
+_cell_length_a       8.020358675333823
+_cell_length_b       8.020358662593342
+_cell_length_c       8.02035866
+_cell_angle_alpha    109.47122057742642
+_cell_angle_beta     109.47122054524763
+_cell_angle_gamma    109.47122068447463
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.5  0.0  0.0  1.0000
+  Co  Co2       1.0  0.5  0.5  0.5  1.0000
+  Co  Co3       1.0  0.0  0.5  0.0  1.0000
+  Co  Co4       1.0  0.0  0.0  0.5  1.0000
+  Sn  Sn1       1.0  0.0  0.0  0.0  1.0000
+  Sb  Sb1       1.0  0.49122494999999994  0.15969772  0.33152723  1.0000
+  Sb  Sb2       1.0  0.15969772  0.66847277  0.8281704900000001  1.0000
+  Sb  Sb3       1.0  0.33152723  0.17182950999999996  0.84030228  1.0000
+  Sb  Sb4       1.0  0.84030228  0.66847277  0.50877505  1.0000
+  Sb  Sb5       1.0  0.66847277  0.8281704899999999  0.15969772  1.0000
+  Sb  Sb6       1.0  0.84030228  0.33152723  0.17182951000000005  1.0000
+  Sb  Sb7       1.0  0.66847277  0.50877505  0.8403022800000001  1.0000
+  Sb  Sb8       1.0  0.33152723  0.49122495  0.15969772  1.0000
+  Sb  Sb9       1.0  0.15969772  0.33152723  0.49122495000000005  1.0000
+  Sb  Sb10      1.0  0.82817049  0.15969772  0.6684727700000002  1.0000
+  Sb  Sb11      1.0  0.17182950999999994  0.8403022799999998  0.33152722999999995  1.0000
+  Sb  Sb12      1.0  0.50877505  0.8403022799999998  0.66847277  1.0000

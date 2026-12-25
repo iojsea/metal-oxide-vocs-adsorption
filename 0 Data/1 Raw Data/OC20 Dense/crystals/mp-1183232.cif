@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Al2Ni6
+_chemical_formula_sum              "Al2 Ni6"
+_cell_length_a       5.11993961
+_cell_length_b       5.119939052759252
+_cell_length_c       4.1087558
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00001086657541
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.33333299999999993  0.6666659999999999  0.7499999999999999  1.0000
+  Al  Al2       1.0  0.666666  0.33333199999999996  0.25  1.0000
+  Ni  Ni1       1.0  0.16512753999999996  0.3302550799999999  0.25  1.0000
+  Ni  Ni2       1.0  0.66974492  0.8348714599999999  0.25  1.0000
+  Ni  Ni3       1.0  0.16512654  0.8348714599999999  0.25  1.0000
+  Ni  Ni4       1.0  0.8348724599999999  0.6697449199999999  0.7499999999999999  1.0000
+  Ni  Ni5       1.0  0.33025408  0.16512653999999996  0.7499999999999999  1.0000
+  Ni  Ni6       1.0  0.8348744599999999  0.16512654  0.7499999999999999  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cs3In9
+_chemical_formula_sum              "Cs3 In9"
+_cell_length_a       7.394900999372688
+_cell_length_b       7.394901243616052
+_cell_length_c       10.199415402341646
+_cell_angle_alpha    111.25478972085016
+_cell_angle_beta     111.25479039851973
+_cell_angle_gamma    89.99999464925425
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.0  0.0  0.0  1.0000
+  Cs  Cs2       1.0  0.6276207199999999  0.12762072000000002  0.25524143  1.0000
+  Cs  Cs3       1.0  0.87237928  0.37237928000000003  0.74475857  1.0000
+  In  In1       1.0  0.5  0.5  0.0  1.0000
+  In  In2       1.0  0.30565326  0.60876506  0.21753012999999993  1.0000
+  In  In3       1.0  0.39123494  0.6943467400000002  0.78246987  1.0000
+  In  In4       1.0  0.39123494  0.08812313  0.78246987  1.0000
+  In  In5       1.0  0.91187687  0.60876506  0.21753013  1.0000
+  In  In6       1.0  0.57245868  0.77916005  0.5583200999999999  1.0000
+  In  In7       1.0  0.22083995  0.42754132  0.4416799  1.0000
+  In  In8       1.0  0.22083995  0.014138570000000001  0.4416799  1.0000
+  In  In9       1.0  0.98586143  0.7791600500000001  0.5583201  1.0000

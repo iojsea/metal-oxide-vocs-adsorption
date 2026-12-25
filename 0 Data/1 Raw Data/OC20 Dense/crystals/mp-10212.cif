@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Sc2Ge4
+_chemical_formula_sum              "Sc2 Ge4"
+_cell_length_a       3.88383009
+_cell_length_b       3.95659756
+_cell_length_c       7.74925415033725
+_cell_angle_alpha    104.79070214750118
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.7499999999999999  0.10052434  0.20104867  1.0000
+  Sc  Sc2       1.0  0.24999999999999997  0.89947566  0.79895133  1.0000
+  Ge  Ge1       1.0  0.7499999999999999  0.44030755000000005  0.8806151100000001  1.0000
+  Ge  Ge2       1.0  0.24999999999999997  0.55969245  0.11938489  1.0000
+  Ge  Ge3       1.0  0.7499999999999999  0.74873937  0.49747874  1.0000
+  Ge  Ge4       1.0  0.24999999999999997  0.25126063  0.50252126  1.0000

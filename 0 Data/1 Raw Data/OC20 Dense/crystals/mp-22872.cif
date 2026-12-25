@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Cl12Sb4
+_chemical_formula_sum              "Cl12 Sb4"
+_cell_length_a       7.02684542
+_cell_length_b       8.97020796
+_cell_length_c       9.46027717
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.12591894  0.16763395  0.43292762  1.0000
+  Cl  Cl2       1.0  0.62591894  0.33236605  0.56707238  1.0000
+  Cl  Cl3       1.0  0.37408106  0.6676339500000001  0.06707237999999999  1.0000
+  Cl  Cl4       1.0  0.87408106  0.83236605  0.93292762  1.0000
+  Cl  Cl5       1.0  0.68749173  0.08306308000000001  0.25  1.0000
+  Cl  Cl6       1.0  0.18749173  0.41693692000000004  0.75  1.0000
+  Cl  Cl7       1.0  0.81250827  0.58306308  0.25  1.0000
+  Cl  Cl8       1.0  0.3125082699999999  0.91693692  0.75  1.0000
+  Cl  Cl9       1.0  0.12591894  0.16763395  0.06707237999999999  1.0000
+  Cl  Cl10      1.0  0.62591894  0.33236605  0.93292762  1.0000
+  Cl  Cl11      1.0  0.37408106  0.6676339500000001  0.43292762  1.0000
+  Cl  Cl12      1.0  0.87408106  0.83236605  0.56707238  1.0000
+  Sb  Sb1       1.0  0.98835627  0.00143513  0.75  1.0000
+  Sb  Sb2       1.0  0.4883562699999999  0.49856487000000005  0.25  1.0000
+  Sb  Sb3       1.0  0.51164373  0.50143513  0.75  1.0000
+  Sb  Sb4       1.0  0.01164373  0.99856487  0.25  1.0000

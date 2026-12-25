@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Tc2Cl6
+_chemical_formula_sum              "Tc2 Cl6"
+_cell_length_a       5.772344453763906
+_cell_length_b       5.772344453763906
+_cell_length_c       6.716283644578624
+_cell_angle_alpha    99.31829140973265
+_cell_angle_beta     99.31829140973265
+_cell_angle_gamma    114.96419734311257
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Tc  Tc1       1.0  0.85830287  0.14169712999999998  0.0  1.0000
+  Tc  Tc2       1.0  0.14169712999999998  0.8583028699999999  0.0  1.0000
+  Cl  Cl1       1.0  0.24083770000000002  0.24083770000000002  0.25273912  1.0000
+  Cl  Cl2       1.0  0.7591623  0.7591623  0.7472608800000001  1.0000
+  Cl  Cl3       1.0  0.56409297  0.9047475799999999  0.20244108999999993  1.0000
+  Cl  Cl4       1.0  0.90474758  0.56409297  0.20244109  1.0000
+  Cl  Cl5       1.0  0.43590703  0.09525242000000002  0.79755891  1.0000
+  Cl  Cl6       1.0  0.09525241999999999  0.43590703  0.79755891  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cr6As2C2
+_chemical_formula_sum              "Cr6 As2 C2"
+_cell_length_a       2.9870167
+_cell_length_b       5.353084578902881
+_cell_length_c       7.48724583
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    106.20051043080925
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.37701061  0.75402121  0.4480878  1.0000
+  Cr  Cr2       1.0  0.62298939  0.24597879000000003  0.5519122  1.0000
+  Cr  Cr3       1.0  0.37701061  0.75402121  0.0519122  1.0000
+  Cr  Cr4       1.0  0.62298939  0.24597879000000003  0.9480878  1.0000
+  Cr  Cr5       1.0  0.03900531  0.07801061  0.25  1.0000
+  Cr  Cr6       1.0  0.96099469  0.92198939  0.75  1.0000
+  As  As1       1.0  0.73768021  0.4753604200000001  0.25  1.0000
+  As  As2       1.0  0.26231979000000005  0.5246395800000001  0.75  1.0000
+  C   C1        1.0  0.0  0.0  0.5  1.0000
+  C   C2        1.0  0.0  0.0  0.0  1.0000

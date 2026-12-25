@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Sc10Sn6
+_chemical_formula_sum              "Sc10 Sn6"
+_cell_length_a       8.5430942
+_cell_length_b       8.543094196428948
+_cell_length_c       6.16245819
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000001382749
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.33333333000000004  0.6666666700000001  0.5  1.0000
+  Sc  Sc2       1.0  0.6666666700000001  0.33333333000000004  0.0  1.0000
+  Sc  Sc3       1.0  0.6666666700000001  0.33333333000000004  0.5  1.0000
+  Sc  Sc4       1.0  0.33333333000000004  0.6666666700000001  0.0  1.0000
+  Sc  Sc5       1.0  0.76407596  0.0  0.75  1.0000
+  Sc  Sc6       1.0  0.76407596  0.7640759600000001  0.25  1.0000
+  Sc  Sc7       1.0  0.23592404000000003  0.0  0.25  1.0000
+  Sc  Sc8       1.0  0.23592404000000003  0.23592404  0.75  1.0000
+  Sc  Sc9       1.0  5.198224430793033e-17  0.7640759600000001  0.75  1.0000
+  Sc  Sc10      1.0  0.0  0.23592404  0.25  1.0000
+  Sn  Sn1       1.0  0.39469288  0.0  0.75  1.0000
+  Sn  Sn2       1.0  0.3946928800000001  0.3946928800000001  0.25  1.0000
+  Sn  Sn3       1.0  5.198224430793033e-17  0.6053071200000001  0.25  1.0000
+  Sn  Sn4       1.0  5.198224430793033e-17  0.3946928800000001  0.75  1.0000
+  Sn  Sn5       1.0  0.6053071200000001  0.6053071200000001  0.75  1.0000
+  Sn  Sn6       1.0  0.60530712  0.0  0.25  1.0000

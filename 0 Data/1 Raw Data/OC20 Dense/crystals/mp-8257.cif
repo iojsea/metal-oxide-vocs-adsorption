@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Na4S4Zn2
+_chemical_formula_sum              "Na4 S4 Zn2"
+_cell_length_a       6.040532630295181
+_cell_length_b       6.5314919953118595
+_cell_length_c       7.192645311364834
+_cell_angle_alpha    117.0031592545633
+_cell_angle_beta     114.82892858626276
+_cell_angle_gamma    89.99999996266432
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.14238310999999998  0.49141145999999997  0.28476621999999996  1.0000
+  Na  Na2       1.0  0.85761689  0.50858854  0.71523378  1.0000
+  Na  Na3       1.0  0.35761689  0.20664522999999999  0.71523378  1.0000
+  Na  Na4       1.0  0.64238311  0.7933547699999999  0.28476621999999996  1.0000
+  S   S1        1.0  0.61090644  0.32440292  0.22181288000000002  1.0000
+  S   S2        1.0  0.38909356  0.67559708  0.7781871199999998  1.0000
+  S   S3        1.0  0.88909356  0.10259003999999998  0.7781871200000001  1.0000
+  S   S4        1.0  0.11090643999999995  0.8974099599999998  0.2218128799999999  1.0000
+  Zn  Zn1       1.0  0.25  0.0  0.0  1.0000
+  Zn  Zn2       1.0  0.75  0.0  0.0  1.0000

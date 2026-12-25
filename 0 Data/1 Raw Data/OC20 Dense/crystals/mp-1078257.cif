@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Sr2Sn4Hg4
+_chemical_formula_sum              "Sr2 Sn4 Hg4"
+_cell_length_a       5.17126828
+_cell_length_b       7.000103966611801
+_cell_length_c       9.597825777791721
+_cell_angle_alpha    75.0841685804404
+_cell_angle_beta     74.37155826450451
+_cell_angle_gamma    68.32318065780576
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.17096371000000007  0.37422468000000003  0.2838479099999999  1.0000
+  Sr  Sr2       1.0  0.8290362899999999  0.6257753199999999  0.71615209  1.0000
+  Sn  Sn1       1.0  0.12817588999999993  0.8035384000000001  0.94010982  1.0000
+  Sn  Sn2       1.0  0.87182411  0.1964616  0.059890179999999994  1.0000
+  Sn  Sn3       1.0  0.43777512999999996  0.71494631  0.40950344  1.0000
+  Sn  Sn4       1.0  0.5622248700000001  0.28505369  0.59049656  1.0000
+  Hg  Hg1       1.0  0.15938041  0.04424628000000003  0.6369929  1.0000
+  Hg  Hg2       1.0  0.8406195900000001  0.95575372  0.36300709999999997  1.0000
+  Hg  Hg3       1.0  0.39215945  0.30364997000000016  0.9120311399999999  1.0000
+  Hg  Hg4       1.0  0.60784055  0.6963500300000001  0.08796886000000001  1.0000

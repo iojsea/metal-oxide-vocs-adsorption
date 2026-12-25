@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Sc2Zn2Pd2
+_chemical_formula_sum              "Sc2 Zn2 Pd2"
+_cell_length_a       4.36559604
+_cell_length_b       5.113006033687629
+_cell_length_c       5.36908313
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    115.2716715641863
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.29385136999999995  0.5877027499999999  0.25  1.0000
+  Sc  Sc2       1.0  0.70614863  0.41229724999999995  0.75  1.0000
+  Zn  Zn1       1.0  0.0  0.0  0.5  1.0000
+  Zn  Zn2       1.0  0.0  0.0  0.0  1.0000
+  Pd  Pd1       1.0  0.5976690699999999  0.19533813999999997  0.25  1.0000
+  Pd  Pd2       1.0  0.4023309299999999  0.8046618599999998  0.75  1.0000

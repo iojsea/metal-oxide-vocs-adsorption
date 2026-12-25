@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Sc6Hg2
+_chemical_formula_sum              "Sc6 Hg2"
+_cell_length_a       6.39929845
+_cell_length_b       6.399299315168481
+_cell_length_c       5.27342563
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.0000010449793
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.16986033  0.33972066  0.25  1.0000
+  Sc  Sc2       1.0  0.66027934  0.83013867  0.25  1.0000
+  Sc  Sc3       1.0  0.16985933  0.83013867  0.25  1.0000
+  Sc  Sc4       1.0  0.83014067  0.66027834  0.75  1.0000
+  Sc  Sc5       1.0  0.33972166  0.16986032999999998  0.75  1.0000
+  Sc  Sc6       1.0  0.83013967  0.16986033  0.75  1.0000
+  Hg  Hg1       1.0  0.33333299999999993  0.6666659999999999  0.75  1.0000
+  Hg  Hg2       1.0  0.6666679999999999  0.3333329999999999  0.25  1.0000

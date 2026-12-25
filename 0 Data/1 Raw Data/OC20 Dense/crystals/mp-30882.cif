@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ti4Zn8
+_chemical_formula_sum              "Ti4 Zn8"
+_cell_length_a       5.11726986
+_cell_length_b       5.117269849127968
+_cell_length_c       8.22625543
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999994099377
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.33333333  0.66666667  0.06708473  1.0000
+  Ti  Ti2       1.0  0.66666667  0.33333333  0.56708473  1.0000
+  Ti  Ti3       1.0  0.66666667  0.33333333  0.93291527  1.0000
+  Ti  Ti4       1.0  0.33333333  0.66666667  0.43291527  1.0000
+  Zn  Zn1       1.0  0.0  0.0  0.0  1.0000
+  Zn  Zn2       1.0  0.0  0.0  0.5  1.0000
+  Zn  Zn3       1.0  0.8281513800000001  0.65630276  0.25  1.0000
+  Zn  Zn4       1.0  0.17184862000000004  0.82815138  0.7499999999999999  1.0000
+  Zn  Zn5       1.0  0.65630276  0.82815138  0.7499999999999999  1.0000
+  Zn  Zn6       1.0  0.34369724  0.17184862  0.25  1.0000
+  Zn  Zn7       1.0  0.8281513800000001  0.17184862  0.25  1.0000
+  Zn  Zn8       1.0  0.17184862  0.34369724  0.7499999999999999  1.0000

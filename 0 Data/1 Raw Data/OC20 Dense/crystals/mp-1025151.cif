@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Cr2NiSe4
+_chemical_formula_sum              "Cr2 Ni1 Se4"
+_cell_length_a       3.55799453
+_cell_length_b       6.208264451722837
+_cell_length_c       6.496989395628239
+_cell_angle_alpha    116.3302618007194
+_cell_angle_beta     105.89162940686843
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.2599633  0.28097791000000005  0.5199266  1.0000
+  Cr  Cr2       1.0  0.7400367  0.71902209  0.4800734  1.0000
+  Ni  Ni1       1.0  0.0  0.0  0.0  1.0000
+  Se  Se1       1.0  0.1163716  0.44834541  0.2327432  1.0000
+  Se  Se2       1.0  0.8836284  0.55165459  0.7672568  1.0000
+  Se  Se3       1.0  0.36787018  0.025209199999999963  0.73574037  1.0000
+  Se  Se4       1.0  0.6321298200000001  0.9747908000000002  0.26425963  1.0000

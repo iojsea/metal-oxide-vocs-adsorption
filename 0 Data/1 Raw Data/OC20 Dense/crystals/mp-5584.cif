@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       GaSe8Mo4
+_chemical_formula_sum              "Ga1 Se8 Mo4"
+_cell_length_a       7.316114066110234
+_cell_length_b       7.316114063254329
+_cell_length_c       7.31611407
+_cell_angle_alpha    60.00000001471441
+_cell_angle_beta     60.000000027627365
+_cell_angle_gamma    60.00000003161013
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.0  0.0  0.0  1.0000
+  Se  Se1       1.0  0.13727153  0.58818542  0.13727153000000003  1.0000
+  Se  Se2       1.0  0.5881854199999998  0.13727153  0.13727153000000003  1.0000
+  Se  Se3       1.0  0.13727153  0.13727153  0.5881854199999998  1.0000
+  Se  Se4       1.0  0.63552297  0.63552297  0.63552297  1.0000
+  Se  Se5       1.0  0.63552297  0.63552297  0.09343108000000001  1.0000
+  Se  Se6       1.0  0.09343107999999999  0.63552297  0.63552297  1.0000
+  Se  Se7       1.0  0.63552297  0.09343108000000001  0.63552297  1.0000
+  Se  Se8       1.0  0.13727153  0.13727153  0.13727152999999997  1.0000
+  Mo  Mo1       1.0  0.3999600399999999  0.80011988  0.39996004  1.0000
+  Mo  Mo2       1.0  0.8001198799999998  0.39996004000000007  0.39996004  1.0000
+  Mo  Mo3       1.0  0.39996003999999996  0.39996004000000007  0.80011988  1.0000
+  Mo  Mo4       1.0  0.39996003999999996  0.39996004000000007  0.39996004  1.0000

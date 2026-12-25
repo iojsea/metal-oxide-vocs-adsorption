@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ca2Sn2S6
+_chemical_formula_sum              "Ca2 Sn2 S6"
+_cell_length_a       6.810985817845697
+_cell_length_b       6.810987227619237
+_cell_length_c       7.398268922001431
+_cell_angle_alpha    62.59292639305592
+_cell_angle_beta     62.59292698021084
+_cell_angle_gamma    60.00000252110662
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.63973494  0.6397349400000001  0.08079518000000001  1.0000
+  Ca  Ca2       1.0  0.36026505999999986  0.3602650600000001  0.91920482  1.0000
+  Sn  Sn1       1.0  0.8443372000000001  0.8443372000000002  0.46698839999999986  1.0000
+  Sn  Sn2       1.0  0.15566280000000007  0.1556628  0.5330115999999999  1.0000
+  S   S1        1.0  0.033711129999999964  0.44133833999999994  0.7388392100000001  1.0000
+  S   S2        1.0  0.4413383399999999  0.78611132  0.7388392100000001  1.0000
+  S   S3        1.0  0.7861113200000001  0.03371114  0.73883921  1.0000
+  S   S4        1.0  0.9662888700000002  0.55866166  0.2611607900000001  1.0000
+  S   S5        1.0  0.55866166  0.21388868  0.26116079  1.0000
+  S   S6        1.0  0.2138886800000001  0.9662888599999999  0.26116079000000003  1.0000

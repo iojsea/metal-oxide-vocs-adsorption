@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ag8Se4
+_chemical_formula_sum              "Ag8 Se4"
+_cell_length_a       4.74116533
+_cell_length_b       7.89921158
+_cell_length_c       7.48600722
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ag  Ag1       1.0  0.75553254  0.29083767  0.38376665  1.0000
+  Ag  Ag2       1.0  0.23942192  0.46207274  0.91754458  1.0000
+  Ag  Ag3       1.0  0.26057808  0.53792726  0.41754458000000005  1.0000
+  Ag  Ag4       1.0  0.74446746  0.70916233  0.88376665  1.0000
+  Ag  Ag5       1.0  0.25553254  0.20916232999999998  0.61623335  1.0000
+  Ag  Ag6       1.0  0.73942192  0.03792726  0.08245542  1.0000
+  Ag  Ag7       1.0  0.76057808  0.96207274  0.58245542  1.0000
+  Ag  Ag8       1.0  0.24446745999999997  0.79083767  0.11623335  1.0000
+  Se  Se1       1.0  0.24679716999999998  0.73409303  0.7050768  1.0000
+  Se  Se2       1.0  0.25320283  0.26590697  0.2050768  1.0000
+  Se  Se3       1.0  0.74679717  0.76590697  0.2949232  1.0000
+  Se  Se4       1.0  0.75320283  0.23409303  0.7949232  1.0000

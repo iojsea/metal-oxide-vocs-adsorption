@@ -1,0 +1,32 @@
+{
+  "dataset": "ads0929",
+  "data_dir": "2 Transfer Learning/Data/Processed/ads0929",
+  "source": "2 Transfer Learning/Results/20261225_203009_821338/exp06_alloy_vocs_freezecryst_from_oc22/best_model.pt",
+  "source_epoch": 23,
+  "frozen": "molecule_net",
+  "update_bn_stats": true,
+  "seed": 33,
+  "split_seed": 42,
+  "epochs": 200,
+  "batch_size": 8,
+  "train_batch_sizes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    7,
+    2
+  ],
+  "device": "cuda",
+  "dropout": 0.2,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "selection": "mean_batch_mse",
+  "neighbor_indices": "offset",
+  "scheduler": null,
+  "per_graph_mean": false,
+  "refresh_train_bn": true
+}

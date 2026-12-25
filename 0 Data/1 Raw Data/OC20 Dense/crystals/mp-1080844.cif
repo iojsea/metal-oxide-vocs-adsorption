@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Ca6Mo2N6
+_chemical_formula_sum              "Ca6 Mo2 N6"
+_cell_length_a       7.561046061591607
+_cell_length_b       7.5612128370471305
+_cell_length_c       5.13505191
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00168513133173
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.89765221  0.64923987  0.25  1.0000
+  Ca  Ca2       1.0  0.75163968  0.10245254000000001  0.25  1.0000
+  Ca  Ca3       1.0  0.35074572  0.24833078000000003  0.25  1.0000
+  Ca  Ca4       1.0  0.10234779  0.35076013  0.75  1.0000
+  Ca  Ca5       1.0  0.24836032000000005  0.8975474600000001  0.75  1.0000
+  Ca  Ca6       1.0  0.64925428  0.7516692200000001  0.75  1.0000
+  Mo  Mo1       1.0  0.6666102700000002  0.3332033100000001  0.75  1.0000
+  Mo  Mo2       1.0  0.3333897300000001  0.6667966900000001  0.25  1.0000
+  N   N1        1.0  0.8867654899999999  0.60664184  0.75  1.0000
+  N   N2        1.0  0.71991917  0.11327131000000001  0.75  1.0000
+  N   N3        1.0  0.39343556  0.28012080000000006  0.75  1.0000
+  N   N4        1.0  0.11323451  0.39335816  0.25  1.0000
+  N   N5        1.0  0.2800808300000001  0.8867286900000002  0.25  1.0000
+  N   N6        1.0  0.6065644400000001  0.7198792000000003  0.25  1.0000

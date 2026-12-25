@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Cu5Sn2Te7
+_chemical_formula_sum              "Cu5 Sn2 Te7"
+_cell_length_a       6.21146154
+_cell_length_b       7.600052096119137
+_cell_length_c       9.848047877353585
+_cell_angle_alpha    97.47346108433644
+_cell_angle_beta     90.00000000004756
+_cell_angle_gamma    114.11980953082703
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.73231928  0.0  0.5  1.0000
+  Cu  Cu2       1.0  0.88524859  0.29093807  0.92695962  1.0000
+  Cu  Cu3       1.0  0.59431052  0.70906193  0.07304038  1.0000
+  Cu  Cu4       1.0  0.4483798600000001  0.4282221500000001  0.64184835  1.0000
+  Cu  Cu5       1.0  0.02015770999999999  0.57177785  0.35815165  1.0000
+  Sn  Sn1       1.0  0.14891762000000006  0.8518698100000001  0.77629703  1.0000
+  Sn  Sn2       1.0  0.29704780999999997  0.14813019  0.22370297000000003  1.0000
+  Te  Te1       1.0  0.51864474  0.0  0.0  1.0000
+  Te  Te2       1.0  0.35435383000000004  0.7026281600000001  0.5542983100000001  1.0000
+  Te  Te3       1.0  0.6517256599999999  0.29737184  0.44570169  1.0000
+  Te  Te4       1.0  0.04707792999999999  0.166512  0.70736076  1.0000
+  Te  Te5       1.0  0.88056592  0.833488  0.29263924  1.0000
+  Te  Te6       1.0  0.73804225  0.54883397  0.8617627  1.0000
+  Te  Te7       1.0  0.18920827999999998  0.45116603  0.1382373  1.0000

@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Ge6Zr10
+_chemical_formula_sum              "Ge6 Zr10"
+_cell_length_a       8.14931354
+_cell_length_b       8.149313540827494
+_cell_length_c       5.67830287
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999999664105
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.38850319  0.0  0.75  1.0000
+  Ge  Ge2       1.0  0.38850319  0.38850319  0.25  1.0000
+  Ge  Ge3       1.0  0.0  0.61149681  0.25  1.0000
+  Ge  Ge4       1.0  0.0  0.38850319  0.75  1.0000
+  Ge  Ge5       1.0  0.61149681  0.61149681  0.75  1.0000
+  Ge  Ge6       1.0  0.61149681  0.0  0.25  1.0000
+  Zr  Zr1       1.0  0.0  0.7462301  0.75  1.0000
+  Zr  Zr2       1.0  0.0  0.2537699  0.25  1.0000
+  Zr  Zr3       1.0  0.7462301  0.7462301  0.25  1.0000
+  Zr  Zr4       1.0  0.7462301  0.0  0.75  1.0000
+  Zr  Zr5       1.0  0.25376989999999994  0.2537699  0.75  1.0000
+  Zr  Zr6       1.0  0.25376989999999994  0.0  0.25  1.0000
+  Zr  Zr7       1.0  0.33333333  0.66666667  0.5  1.0000
+  Zr  Zr8       1.0  0.66666667  0.33333333  0.0  1.0000
+  Zr  Zr9       1.0  0.66666667  0.33333333  0.5  1.0000
+  Zr  Zr10      1.0  0.33333333  0.66666667  0.0  1.0000

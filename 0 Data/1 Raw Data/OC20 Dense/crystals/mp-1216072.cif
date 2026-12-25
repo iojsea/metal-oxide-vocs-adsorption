@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Y2Ga3Ag
+_chemical_formula_sum              "Y2 Ga3 Ag1"
+_cell_length_a       4.558727539848453
+_cell_length_b       4.55577336
+_cell_length_c       7.300761895238038
+_cell_angle_alpha    89.99999999996876
+_cell_angle_beta     89.97538460734424
+_cell_angle_gamma    60.021441239840954
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.9998989499999998  5.052000000013103e-05  0.7596880299999998  1.0000
+  Y   Y2        1.0  0.99994999  2.5010000000108345e-05  0.2422615  1.0000
+  Ga  Ga1       1.0  0.6668812899999998  0.6665593600000002  0.029722890000000002  1.0000
+  Ga  Ga2       1.0  0.6665625499999999  0.6667187200000001  0.45226639  1.0000
+  Ga  Ga3       1.0  0.33350014999999994  0.3332499200000001  0.54554959  1.0000
+  Ag  Ag1       1.0  0.33320706  0.33339647  0.9705116000000001  1.0000

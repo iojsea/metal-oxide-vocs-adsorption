@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4Cr4P4
+_chemical_formula_sum              "Hf4 Cr4 P4"
+_cell_length_a       3.62368603
+_cell_length_b       6.37641169
+_cell_length_c       7.57772931
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.75  0.96254717  0.32858161  1.0000
+  Hf  Hf2       1.0  0.25  0.03745283  0.67141839  1.0000
+  Hf  Hf3       1.0  0.25  0.53745283  0.82858161  1.0000
+  Hf  Hf4       1.0  0.75  0.46254717  0.17141839  1.0000
+  Cr  Cr1       1.0  0.75  0.87239393  0.94826181  1.0000
+  Cr  Cr2       1.0  0.25  0.12760607  0.05173819  1.0000
+  Cr  Cr3       1.0  0.25  0.62760607  0.44826181  1.0000
+  Cr  Cr4       1.0  0.75  0.37239393  0.55173819  1.0000
+  P   P1        1.0  0.75  0.73742271  0.63935663  1.0000
+  P   P2        1.0  0.25  0.26257729  0.36064337  1.0000
+  P   P3        1.0  0.25  0.76257729  0.13935663  1.0000
+  P   P4        1.0  0.75  0.23742271  0.86064337  1.0000

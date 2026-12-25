@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Na2Bi6
+_chemical_formula_sum              "Na2 Bi6"
+_cell_length_a       7.0882075773871565
+_cell_length_b       7.088228087262567
+_cell_length_c       5.821416350684138
+_cell_angle_alpha    89.99837249411475
+_cell_angle_beta     90.00138619454214
+_cell_angle_gamma    120.01784266575166
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.33333758999999996  0.6666682399999999  0.7499918  1.0000
+  Na  Na2       1.0  0.6666654399999999  0.3333330699999999  0.250008  1.0000
+  Bi  Bi1       1.0  0.33246355999999994  0.16620690000000002  0.7500349400000001  1.0000
+  Bi  Bi2       1.0  0.83379432  0.66753542  0.7500357800000002  1.0000
+  Bi  Bi3       1.0  0.166254  0.83374972  0.25004674  1.0000
+  Bi  Bi4       1.0  0.6675324499999999  0.83378863  0.24996392  1.0000
+  Bi  Bi5       1.0  0.16620816000000002  0.33246353000000006  0.24996267  1.0000
+  Bi  Bi6       1.0  0.8337474899999999  0.16625448000000004  0.7499521500000002  1.0000

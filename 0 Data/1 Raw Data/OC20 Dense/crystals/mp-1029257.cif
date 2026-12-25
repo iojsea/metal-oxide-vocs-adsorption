@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zn4Re2N6
+_chemical_formula_sum              "Zn4 Re2 N6"
+_cell_length_a       5.791243630763519
+_cell_length_b       5.6441460377476025
+_cell_length_c       5.33861066
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.16327030967953
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.33300605000000005  0.8061401600000001  0.4793752  1.0000
+  Zn  Zn2       1.0  0.66699395  0.4731341100000001  0.4793752  1.0000
+  Zn  Zn3       1.0  0.66699395  0.19385984000000003  0.9793751999999999  1.0000
+  Zn  Zn4       1.0  0.33300605  0.52686589  0.9793751999999999  1.0000
+  Re  Re1       1.0  7.669756320551103e-17  0.8701127400000002  0.94434211  1.0000
+  Re  Re2       1.0  0.0  0.12988726  0.44434211000000007  1.0000
+  N   N1        1.0  0.31871476  0.86930935  0.8626425  1.0000
+  N   N2        1.0  0.6812852400000001  0.5505945900000001  0.8626425  1.0000
+  N   N3        1.0  0.68128524  0.13069065  0.3626425  1.0000
+  N   N4        1.0  0.31871476  0.44940541  0.3626425  1.0000
+  N   N5        1.0  0.0  0.80193923  0.31600249  1.0000
+  N   N6        1.0  1.917439080137776e-17  0.19806077000000002  0.8160024899999999  1.0000

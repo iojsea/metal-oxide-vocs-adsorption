@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       YFeNi4
+_chemical_formula_sum              "Y1 Fe1 Ni4"
+_cell_length_a       3.93358967
+_cell_length_b       4.960871694669955
+_cell_length_c       4.960028434570834
+_cell_angle_alpha    60.014265787656136
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.9999738900000001  1.2990000000000052e-05  1.0000
+  Fe  Fe1       1.0  0.0  0.33333161999999994  0.33342362  1.0000
+  Ni  Ni1       1.0  0.0  0.6666084999999999  0.6666389700000002  1.0000
+  Ni  Ni2       1.0  0.5  0.50036258  0.50037421  1.0000
+  Ni  Ni3       1.0  0.5  0.50035637  0.99929109  1.0000
+  Ni  Ni4       1.0  0.5  0.9992670500000002  0.50035912  1.0000

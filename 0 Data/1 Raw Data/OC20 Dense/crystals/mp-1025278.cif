@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       V2CrTe4
+_chemical_formula_sum              "V2 Cr1 Te4"
+_cell_length_a       3.83316179
+_cell_length_b       6.63065412119362
+_cell_length_c       7.122263997569767
+_cell_angle_alpha    115.46443189633894
+_cell_angle_beta     105.61054872624271
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.25728067  0.29965514  0.51456134  1.0000
+  V   V2        1.0  0.74271933  0.70034486  0.48543866  1.0000
+  Cr  Cr1       1.0  0.0  0.0  0.0  1.0000
+  Te  Te1       1.0  0.11115181000000002  0.45233435  0.22230361000000004  1.0000
+  Te  Te2       1.0  0.8888481900000001  0.5476656500000001  0.7776963900000001  1.0000
+  Te  Te3       1.0  0.36032071000000004  0.018714310000000046  0.7206414100000001  1.0000
+  Te  Te4       1.0  0.6396792899999999  0.98128569  0.27935859  1.0000

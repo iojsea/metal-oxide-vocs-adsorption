@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       ZrV2Ga4
+_chemical_formula_sum              "Zr1 V2 Ga4"
+_cell_length_a       5.24104643
+_cell_length_b       5.310303384942927
+_cell_length_c       5.310303384942927
+_cell_angle_alpha    75.90552274922645
+_cell_angle_beta     60.43049613016128
+_cell_angle_gamma    60.43049613016128
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.0  0.0  0.0  1.0000
+  V   V1        1.0  0.25000000000000006  0.5  0.5  1.0000
+  V   V2        1.0  0.75  0.5  0.5  1.0000
+  Ga  Ga1       1.0  0.30275995  0.0  0.3944801  1.0000
+  Ga  Ga2       1.0  0.69724005  0.0  0.6055199  1.0000
+  Ga  Ga3       1.0  0.69724005  0.6055199  0.0  1.0000
+  Ga  Ga4       1.0  0.30275995  0.3944801  0.0  1.0000

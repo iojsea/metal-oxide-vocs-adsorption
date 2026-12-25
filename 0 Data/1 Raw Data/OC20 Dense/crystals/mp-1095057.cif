@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       V2Co6
+_chemical_formula_sum              "V2 Co6"
+_cell_length_a       4.032441
+_cell_length_b       5.020370047946931
+_cell_length_c       5.020549772568379
+_cell_angle_alpha    119.99908836703759
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.75  0.66668924  0.33333  1.0000
+  V   V2        1.0  0.25  0.33331076000000004  0.66667  1.0000
+  Co  Co1       1.0  0.75  0.16321138999999993  0.32635363999999994  1.0000
+  Co  Co2       1.0  0.75  0.16313967000000001  0.8367855  1.0000
+  Co  Co3       1.0  0.75  0.6736430399999999  0.8368358399999999  1.0000
+  Co  Co4       1.0  0.25  0.8367886099999999  0.6736463599999999  1.0000
+  Co  Co5       1.0  0.25  0.83686033  0.16321449999999996  1.0000
+  Co  Co6       1.0  0.25  0.32635696  0.16316415999999997  1.0000

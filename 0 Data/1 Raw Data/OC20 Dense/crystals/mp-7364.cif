@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Si2CaAu2
+_chemical_formula_sum              "Si2 Ca1 Au2"
+_cell_length_a       4.404646305932551
+_cell_length_b       4.404646310156234
+_cell_length_c       5.95916875482007
+_cell_angle_alpha    111.68902975702524
+_cell_angle_beta     111.68902978606656
+_cell_angle_gamma    89.9999999669235
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.6149759  0.6149759  0.2299517900000001  1.0000
+  Si  Si2       1.0  0.3850241  0.3850241  0.77004821  1.0000
+  Ca  Ca1       1.0  0.0  0.0  0.0  1.0000
+  Au  Au1       1.0  0.25  0.75  0.5  1.0000
+  Au  Au2       1.0  0.7500000000000001  0.25  0.5  1.0000

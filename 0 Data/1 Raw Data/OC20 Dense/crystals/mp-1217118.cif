@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Ti3Te2Se2
+_chemical_formula_sum              "Ti3 Te2 Se2"
+_cell_length_a       3.71567818
+_cell_length_b       6.884117478675658
+_cell_length_c       7.43828038072083
+_cell_angle_alpha    119.59847317567078
+_cell_angle_beta     75.53625830254833
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.2528104199999999  0.6815410200000002  0.49437917  1.0000
+  Ti  Ti2       1.0  0.7471895799999999  0.31845898000000006  0.50562083  1.0000
+  Ti  Ti3       1.0  0.0  0.0  0.0  1.0000
+  Te  Te1       1.0  0.36541105999999995  0.95182803  0.26917786999999993  1.0000
+  Te  Te2       1.0  0.63458894  0.04817197000000002  0.73082213  1.0000
+  Se  Se1       1.0  0.11229944  0.56031555  0.77540112  1.0000
+  Se  Se2       1.0  0.88770056  0.43968445000000006  0.22459887999999997  1.0000

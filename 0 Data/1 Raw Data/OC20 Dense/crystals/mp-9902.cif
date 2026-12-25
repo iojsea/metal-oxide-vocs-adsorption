@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Si4Sc4Co2
+_chemical_formula_sum              "Si4 Sc4 Co2"
+_cell_length_a       3.9855648624918865
+_cell_length_b       5.358724964633789
+_cell_length_c       8.58182683521933
+_cell_angle_alpha    82.54141033258551
+_cell_angle_beta     76.57280583477048
+_cell_angle_gamma    68.16862423966083
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.012193299999999987  0.85064962  0.12496378999999999  1.0000
+  Si  Si2       1.0  0.8549946899999998  0.72071291  0.56929772  1.0000
+  Si  Si3       1.0  0.9878067  0.14935038  0.8750362099999999  1.0000
+  Si  Si4       1.0  0.14500531  0.27928709  0.43070227999999994  1.0000
+  Sc  Sc1       1.0  0.6840047200000001  0.73747764  0.8945129199999998  1.0000
+  Sc  Sc2       1.0  0.49966424000000004  0.67239843  0.32827309999999993  1.0000
+  Sc  Sc3       1.0  0.31599528  0.26252236  0.10548708  1.0000
+  Sc  Sc4       1.0  0.50033576  0.32760157  0.6717268999999999  1.0000
+  Co  Co1       1.0  0.22545917000000001  0.9235410599999999  0.6255406  1.0000
+  Co  Co2       1.0  0.77454083  0.07645894  0.3744594  1.0000

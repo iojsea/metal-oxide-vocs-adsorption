@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Sn2Pd2Au
+_chemical_formula_sum              "Sn2 Pd2 Au1"
+_cell_length_a       4.562541976977501
+_cell_length_b       4.56049985
+_cell_length_c       5.729120269566965
+_cell_angle_alpha    90.00000000002179
+_cell_angle_beta     90.0055647816526
+_cell_angle_gamma    60.01481112012286
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sn  Sn1       1.0  0.33295713  0.3335214399999999  0.73615544  1.0000
+  Sn  Sn2       1.0  0.66668827  0.66665587  0.3125435  1.0000
+  Pd  Pd1       1.0  0.33354667  0.33322665999999995  0.22768364999999996  1.0000
+  Pd  Pd2       1.0  7.799e-05  0.9999610099999999  0.49220569  1.0000
+  Au  Au1       1.0  0.00012994999999999996  0.9999350299999998  0.9814117199999998  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       K2Al2H8
+_chemical_formula_sum              "K2 Al2 H8"
+_cell_length_a       7.4972943177283184
+_cell_length_b       7.497294317728319
+_cell_length_c       7.4972943177283184
+_cell_angle_alpha    137.01688716816759
+_cell_angle_beta     137.0168871681676
+_cell_angle_gamma    62.412068482291
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.375  0.125  0.25  1.0000
+  K   K2        1.0  0.6249999999999999  0.875  0.75  1.0000
+  Al  Al1       1.0  0.875  0.625  0.25  1.0000
+  Al  Al2       1.0  0.12500000000000003  0.37499999999999994  0.75  1.0000
+  H   H1        1.0  0.17843848999999978  0.6019424900000002  0.38443772000000004  1.0000
+  H   H2        1.0  0.7175047599999999  0.7940007700000001  0.11556228000000004  1.0000
+  H   H3        1.0  0.2940007700000001  0.6784384899999999  0.076496  1.0000
+  H   H4        1.0  0.10194249000000001  0.21750476  0.423504  1.0000
+  H   H5        1.0  0.82156151  0.39805751000000006  0.61556228  1.0000
+  H   H6        1.0  0.28249524  0.20599922999999998  0.8844377199999999  1.0000
+  H   H7        1.0  0.7059992300000001  0.32156150999999994  0.923504  1.0000
+  H   H8        1.0  0.8980575099999999  0.7824952399999999  0.576496  1.0000

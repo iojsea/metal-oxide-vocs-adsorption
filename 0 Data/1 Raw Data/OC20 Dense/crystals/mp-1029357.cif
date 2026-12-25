@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Na2Zn2N2
+_chemical_formula_sum              "Na2 Zn2 N2"
+_cell_length_a       3.48452654
+_cell_length_b       3.484127038164135
+_cell_length_c       8.77271979
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00379310707724
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.666658  0.333316  0.761086  1.0000
+  Na  Na2       1.0  0.33334199999999997  0.666684  0.261086  1.0000
+  Zn  Zn1       1.0  0.9999729999999999  0.999945  0.530924  1.0000
+  Zn  Zn2       1.0  2.6999999999999992e-05  5.4999999999999995e-05  0.030924  1.0000
+  N   N1        1.0  0.333361  0.666722  0.55263  1.0000
+  N   N2        1.0  0.666639  0.333278  0.05263  1.0000

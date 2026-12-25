@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Se6PdTa2
+_chemical_formula_sum              "Se6 Pd1 Ta2"
+_cell_length_a       3.4241650744504177
+_cell_length_b       7.327488306390034
+_cell_length_c       9.792793036938253
+_cell_angle_alpha    80.5868227526605
+_cell_angle_beta     79.93118410714112
+_cell_angle_gamma    76.48782198019593
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Se  Se1       1.0  0.20606225999999997  0.7218656700000001  0.8660098  1.0000
+  Se  Se2       1.0  0.79393774  0.27813433  0.13399019999999998  1.0000
+  Se  Se3       1.0  0.66937713  0.19436882000000003  0.4668769300000001  1.0000
+  Se  Se4       1.0  0.017607279999999996  0.19820456  0.76658087  1.0000
+  Se  Se5       1.0  0.98239272  0.8017954400000001  0.23341912999999997  1.0000
+  Se  Se6       1.0  0.33062286999999996  0.80563118  0.53312307  1.0000
+  Pd  Pd1       1.0  0.0  0.0  0.0  1.0000
+  Ta  Ta1       1.0  0.6774008  0.93610371  0.7090946900000001  1.0000
+  Ta  Ta2       1.0  0.3225991999999999  0.06389629  0.29090531  1.0000

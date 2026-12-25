@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       CaN2
+_chemical_formula_sum              "Ca1 N2"
+_cell_length_a       3.65825823
+_cell_length_b       3.65825823
+_cell_length_c       3.971016219153934
+_cell_angle_alpha    117.42711601670831
+_cell_angle_beta     117.42711601670831
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.0  0.0  0.0  1.0000
+  N   N1        1.0  0.60529112  0.60529112  0.21058222999999998  1.0000
+  N   N2        1.0  0.39470887999999993  0.39470887999999993  0.78941777  1.0000

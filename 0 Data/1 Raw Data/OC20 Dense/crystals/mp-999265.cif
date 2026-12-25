@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       RbYS2
+_chemical_formula_sum              "Rb1 Y1 S2"
+_cell_length_a       4.1310610394949805
+_cell_length_b       4.13106117
+_cell_length_c       8.127091867891222
+_cell_angle_alpha    75.27655548935125
+_cell_angle_beta     75.27655348941903
+_cell_angle_gamma    59.999999035048404
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rb  Rb1       1.0  0.0  0.0  0.0  1.0000
+  Y   Y1        1.0  0.5  0.5000000000000001  0.5  1.0000
+  S   S1        1.0  0.7690307599999999  0.76903076  0.6929077200000001  1.0000
+  S   S2        1.0  0.23096924  0.23096924000000002  0.30709228  1.0000

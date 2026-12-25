@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       W4N6
+_chemical_formula_sum              "W4 N6"
+_cell_length_a       5.019796486193979
+_cell_length_b       5.019797129677758
+_cell_length_c       5.386026408802026
+_cell_angle_alpha    80.88419993929527
+_cell_angle_beta     99.11580852718677
+_cell_angle_gamma    60.28112546746552
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  W   W1        1.0  0.6605873199999999  0.6689507600000002  0.9916257099999999  1.0000
+  W   W2        1.0  0.3437188  0.3229472  0.0157206  1.0000
+  W   W3        1.0  0.9977162400000001  0.006079679999999986  0.9916257099999999  1.0000
+  W   W4        1.0  0.15783197  0.5088340300000002  0.4769774399999999  1.0000
+  N   N1        1.0  0.75917338  0.9074926200000001  0.25016322  1.0000
+  N   N2        1.0  0.41288535  0.58768674  0.25238933999999996  1.0000
+  N   N3        1.0  0.07898026  0.25378165  0.25238934  1.0000
+  N   N4        1.0  0.24703673  0.73571952  0.74951863  1.0000
+  N   N5        1.0  0.57045546  0.09621054000000001  0.7480713599999999  1.0000
+  N   N6        1.0  0.93094748  0.41963026999999997  0.7495186299999999  1.0000

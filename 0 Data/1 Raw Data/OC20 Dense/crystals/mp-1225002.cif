@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Fe2Mo2As4
+_chemical_formula_sum              "Fe2 Mo2 As4"
+_cell_length_a       3.35264846
+_cell_length_b       5.79736234
+_cell_length_c       6.26474682
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.24999999999999997  0.50855574  0.31236109  1.0000
+  Fe  Fe2       1.0  0.24999999999999997  0.00855574  0.18763891000000002  1.0000
+  Mo  Mo1       1.0  0.7499999999999999  0.49591380000000007  0.69092051  1.0000
+  Mo  Mo2       1.0  0.7499999999999999  0.9959138000000001  0.80907949  1.0000
+  As  As1       1.0  0.7499999999999999  0.3060109100000001  0.08633978  1.0000
+  As  As2       1.0  0.7499999999999999  0.8060109100000001  0.4136602200000001  1.0000
+  As  As3       1.0  0.24999999999999997  0.6895195500000001  0.9445714500000001  1.0000
+  As  As4       1.0  0.24999999999999997  0.18951955  0.55542855  1.0000

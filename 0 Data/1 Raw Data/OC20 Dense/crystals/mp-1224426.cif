@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4Al4Ir4
+_chemical_formula_sum              "Hf4 Al4 Ir4"
+_cell_length_a       5.336881589807003
+_cell_length_b       5.3368877127265
+_cell_length_c       8.24367077
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.46762419525244
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.33469165000000006  0.33469090000000007  0.5400106999999998  1.0000
+  Hf  Hf2       1.0  0.67106856  0.67106827  0.42854517999999997  1.0000
+  Hf  Hf3       1.0  0.67106856  0.67106827  0.07145482  1.0000
+  Hf  Hf4       1.0  0.33469165000000006  0.33469090000000007  0.9599893  1.0000
+  Al  Al1       1.0  0.99452865  0.9945274400000003  0.49550285  1.0000
+  Al  Al2       1.0  0.99452865  0.9945274400000003  0.00449715  1.0000
+  Al  Al3       1.0  0.8274067900000001  0.34435903  0.7499999999999999  1.0000
+  Al  Al4       1.0  0.34435274  0.82738628  0.7499999999999999  1.0000
+  Ir  Ir1       1.0  0.82896904  0.82898298  0.7499999999999999  1.0000
+  Ir  Ir2       1.0  0.16936383  0.66259169  0.25  1.0000
+  Ir  Ir3       1.0  0.66259074  0.16936767  0.25  1.0000
+  Ir  Ir4       1.0  0.16673913  0.16673912  0.25  1.0000

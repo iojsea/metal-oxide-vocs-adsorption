@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       As4Rh8
+_chemical_formula_sum              "As4 Rh8"
+_cell_length_a       4.02121564
+_cell_length_b       5.87246366
+_cell_length_c       7.55689414
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.7499999999999999  0.2665572  0.88839621  1.0000
+  As  As2       1.0  0.7499999999999999  0.7665571999999999  0.61160379  1.0000
+  As  As3       1.0  0.25  0.7334427999999998  0.11160379  1.0000
+  As  As4       1.0  0.25  0.2334428  0.38839621  1.0000
+  Rh  Rh1       1.0  0.7499999999999999  0.4680179  0.17837221  1.0000
+  Rh  Rh2       1.0  0.7499999999999999  0.9680179  0.32162779  1.0000
+  Rh  Rh3       1.0  0.25  0.5319821  0.82162779  1.0000
+  Rh  Rh4       1.0  0.25  0.0319821  0.67837221  1.0000
+  Rh  Rh5       1.0  0.7499999999999999  0.3527898  0.5733147400000002  1.0000
+  Rh  Rh6       1.0  0.7499999999999999  0.8527898  0.9266852600000001  1.0000
+  Rh  Rh7       1.0  0.25  0.6472102  0.42668526  1.0000
+  Rh  Rh8       1.0  0.25  0.1472102  0.07331474  1.0000

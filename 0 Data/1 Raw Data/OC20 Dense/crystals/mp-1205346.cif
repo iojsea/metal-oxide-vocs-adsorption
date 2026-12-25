@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Ca4Si12
+_chemical_formula_sum              "Ca4 Si12"
+_cell_length_a       7.30997674
+_cell_length_b       7.30997674
+_cell_length_c       7.702185196721959
+_cell_angle_alpha    118.32935274278654
+_cell_angle_beta     118.32935274278654
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.17309966  0.17309966  0.34619932  1.0000
+  Ca  Ca2       1.0  0.8269003399999999  0.8269003399999999  0.65380068  1.0000
+  Ca  Ca3       1.0  0.24999999999999997  0.7499999999999999  0.5  1.0000
+  Ca  Ca4       1.0  0.7499999999999999  0.24999999999999997  0.5  1.0000
+  Si  Si1       1.0  0.0  0.33546432  0.0  1.0000
+  Si  Si2       1.0  0.0  0.66453568  0.0  1.0000
+  Si  Si3       1.0  0.33546432  0.0  0.0  1.0000
+  Si  Si4       1.0  0.66453568  0.0  0.0  1.0000
+  Si  Si5       1.0  0.79005215  0.41915281  0.20920495  1.0000
+  Si  Si6       1.0  0.41915281  0.79005215  0.20920495  1.0000
+  Si  Si7       1.0  0.41915281  0.41915281  0.20920495  1.0000
+  Si  Si8       1.0  0.79005215  0.79005215  0.20920495  1.0000
+  Si  Si9       1.0  0.20994785  0.5808471899999998  0.79079505  1.0000
+  Si  Si10      1.0  0.5808471899999998  0.20994785  0.79079505  1.0000
+  Si  Si11      1.0  0.5808471899999998  0.5808471899999998  0.79079505  1.0000
+  Si  Si12      1.0  0.20994785  0.20994785  0.79079505  1.0000

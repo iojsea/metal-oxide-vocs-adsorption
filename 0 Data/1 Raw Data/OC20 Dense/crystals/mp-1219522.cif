@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       RuRh4
+_chemical_formula_sum              "Ru1 Rh4"
+_cell_length_a       2.721258459395761
+_cell_length_b       2.721258459395761
+_cell_length_c       11.153494147087832
+_cell_angle_alpha    90.0
+_cell_angle_beta     97.00704005563247
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ru  Ru1       1.0  0.0  0.0  0.0  1.0000
+  Rh  Rh1       1.0  0.7978663100000002  0.3989331500000001  0.19679946000000006  1.0000
+  Rh  Rh2       1.0  0.6003816800000004  0.80019084  0.40057252000000004  1.0000
+  Rh  Rh3       1.0  0.39961832000000014  0.19980915999999996  0.59942748  1.0000
+  Rh  Rh4       1.0  0.20213369000000042  0.6010668500000003  0.8032005400000001  1.0000

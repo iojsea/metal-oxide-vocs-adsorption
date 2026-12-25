@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ge2Pt6
+_chemical_formula_sum              "Ge2 Pt6"
+_cell_length_a       5.618239304373738
+_cell_length_b       5.618239306695378
+_cell_length_c       5.662021048687163
+_cell_angle_alpha    60.241275310435654
+_cell_angle_beta     60.24127537417285
+_cell_angle_gamma    89.97959150873598
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.7496430099999999  0.74964301  0.50007983  1.0000
+  Ge  Ge2       1.0  0.25035699  0.25035699  0.49992017  1.0000
+  Pt  Pt1       1.0  0.74981156  0.25018844  0.5  1.0000
+  Pt  Pt2       1.0  0.2501884399999999  0.7498115599999998  0.5000000000000001  1.0000
+  Pt  Pt3       1.0  0.30431859  0.30431858999999994  0.0006447900000000205  1.0000
+  Pt  Pt4       1.0  0.69568141  0.6956814099999998  0.9993552099999998  1.0000
+  Pt  Pt5       1.0  0.19532453  0.80467547  0.9999999999999999  1.0000
+  Pt  Pt6       1.0  0.8046754699999998  0.19532452999999997  0.0  1.0000

@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       SrGe2Pd2
+_chemical_formula_sum              "Sr1 Ge2 Pd2"
+_cell_length_a       6.1071659659874395
+_cell_length_b       6.10716596598744
+_cell_length_c       6.1071659659874395
+_cell_angle_alpha    136.81341857345566
+_cell_angle_beta     136.81341857345566
+_cell_angle_gamma    62.725252955338576
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.0  0.0  0.0  1.0000
+  Ge  Ge1       1.0  0.62942951  0.6294295100000001  9.879482289425602e-17  1.0000
+  Ge  Ge2       1.0  0.37056949  0.37056949000000006  4.939741144712801e-17  1.0000
+  Pd  Pd1       1.0  0.2500009999999999  0.750003  0.5000020000000001  1.0000
+  Pd  Pd2       1.0  0.7500029999999999  0.2500010000000001  0.500002  1.0000

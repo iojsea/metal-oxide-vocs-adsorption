@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       CoNiAs2
+_chemical_formula_sum              "Co1 Ni1 As2"
+_cell_length_a       3.6395653223933033
+_cell_length_b       3.63971529
+_cell_length_c       5.047745763395627
+_cell_angle_alpha    90.0
+_cell_angle_beta     89.99644343814961
+_cell_angle_gamma    59.99863685552283
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.0  0.0  0.5  1.0000
+  Ni  Ni1       1.0  0.0  0.0  0.0  1.0000
+  As  As1       1.0  0.33332344  0.33333828  0.7402537600000001  1.0000
+  As  As2       1.0  0.66667656  0.6666617199999999  0.25974624  1.0000

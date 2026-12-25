@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ni4Ge8
+_chemical_formula_sum              "Ni4 Ge8"
+_cell_length_a       5.86470354
+_cell_length_b       5.868114316843797
+_cell_length_c       6.247394625900211
+_cell_angle_alpha    118.01125013179697
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.0  0.11550905  0.23101810999999997  1.0000
+  Ni  Ni2       1.0  0.49999999999999994  0.38449095  0.7689818899999998  1.0000
+  Ni  Ni3       1.0  0.0  0.88449095  0.7689818899999998  1.0000
+  Ni  Ni4       1.0  0.49999999999999994  0.61550905  0.23101810999999997  1.0000
+  Ge  Ge1       1.0  0.34333065999999995  0.8456699199999999  0.9999999999999999  1.0000
+  Ge  Ge2       1.0  0.84333066  0.65433008  0.0  1.0000
+  Ge  Ge3       1.0  0.15666933999999996  0.34566992  0.0  1.0000
+  Ge  Ge4       1.0  0.65666934  0.15433008  0.0  1.0000
+  Ge  Ge5       1.0  0.24999999999999997  0.00231244  0.5  1.0000
+  Ge  Ge6       1.0  0.7499999999999999  0.49768756  0.5  1.0000
+  Ge  Ge7       1.0  0.7499999999999999  0.99768756  0.49999999999999994  1.0000
+  Ge  Ge8       1.0  0.24999999999999997  0.50231244  0.5  1.0000

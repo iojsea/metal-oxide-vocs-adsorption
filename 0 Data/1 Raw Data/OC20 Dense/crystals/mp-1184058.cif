@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ga2Ni6
+_chemical_formula_sum              "Ga2 Ni6"
+_cell_length_a       5.139844774556018
+_cell_length_b       5.139815411153916
+_cell_length_c       4.13248119
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.98068733901468
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.33332178  0.6666674300000001  0.750002  1.0000
+  Ga  Ga2       1.0  0.6667149  0.33333854000000007  0.250002  1.0000
+  Ni  Ni1       1.0  0.16460973000000004  0.32926235000000004  0.250002  1.0000
+  Ni  Ni2       1.0  0.67074864  0.83536817  0.250002  1.0000
+  Ni  Ni3       1.0  0.16460539999999999  0.83533703  0.250002  1.0000
+  Ni  Ni4       1.0  0.83537572  0.67069708  0.750002  1.0000
+  Ni  Ni5       1.0  0.32930807  0.16463059000000002  0.750002  1.0000
+  Ni  Ni6       1.0  0.83531477  0.16469681  0.750002  1.0000

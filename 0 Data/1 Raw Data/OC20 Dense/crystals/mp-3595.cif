@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Si2Zn2As4
+_chemical_formula_sum              "Si2 Zn2 As4"
+_cell_length_a       5.728379175163277
+_cell_length_b       5.728379172658078
+_cell_length_c       6.8933726824786925
+_cell_angle_alpha    114.55074603353934
+_cell_angle_beta     114.55074593154232
+_cell_angle_gamma    89.99999994596168
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.49999999999999994  0.5  0.9999999999999999  1.0000
+  Si  Si2       1.0  0.75  0.25  0.5  1.0000
+  Zn  Zn1       1.0  0.0  0.0  0.0  1.0000
+  Zn  Zn2       1.0  0.24999999999999997  0.75  0.49999999999999994  1.0000
+  As  As1       1.0  0.8619202499999999  0.875  0.24999999999999983  1.0000
+  As  As2       1.0  0.625  0.13807975  0.75  1.0000
+  As  As3       1.0  0.12499999999999997  0.6119202499999999  0.75  1.0000
+  As  As4       1.0  0.38807974999999995  0.375  0.24999999999999997  1.0000

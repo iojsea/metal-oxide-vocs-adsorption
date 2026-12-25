@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       K4Mn2Se4
+_chemical_formula_sum              "K4 Mn2 Se4"
+_cell_length_a       6.344695044564881
+_cell_length_b       6.902332449604093
+_cell_length_c       7.961318423408141
+_cell_angle_alpha    115.68936331949823
+_cell_angle_beta     113.48257321003659
+_cell_angle_gamma    90.00000001174955
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.14540519999999998  0.47889269999999995  0.29081040999999996  1.0000
+  K   K2        1.0  0.8545948  0.5211073  0.70918959  1.0000
+  K   K3        1.0  0.3545948  0.18808229  0.70918959  1.0000
+  K   K4        1.0  0.6454052  0.81191771  0.29081041  1.0000
+  Mn  Mn1       1.0  0.25  0.0  0.0  1.0000
+  Mn  Mn2       1.0  0.7499999999999999  1.7792721612611955e-19  0.0  1.0000
+  Se  Se1       1.0  0.89530228  0.09042277999999998  0.7906045599999999  1.0000
+  Se  Se2       1.0  0.10469772  0.90957722  0.20939543999999996  1.0000
+  Se  Se3       1.0  0.60469772  0.29981822999999996  0.20939544000000002  1.0000
+  Se  Se4       1.0  0.39530228  0.70018177  0.7906045599999999  1.0000

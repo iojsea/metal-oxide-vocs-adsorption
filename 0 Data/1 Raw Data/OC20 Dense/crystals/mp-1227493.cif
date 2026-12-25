@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Bi3Pt2Pb
+_chemical_formula_sum              "Bi3 Pt2 Pb1"
+_cell_length_a       4.18202899
+_cell_length_b       5.776136742807913
+_cell_length_c       6.97580908257963
+_cell_angle_alpha    90.51772289365451
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Bi  Bi1       1.0  0.5  0.28598858  0.86188974  1.0000
+  Bi  Bi2       1.0  0.0  0.21393565000000003  0.36232797  1.0000
+  Bi  Bi3       1.0  0.0  0.7851090500000001  0.63714987  1.0000
+  Pt  Pt1       1.0  0.5  0.49812365000000003  0.50062384  1.0000
+  Pt  Pt2       1.0  0.0  0.0025236900000000003  0.9982714700000002  1.0000
+  Pb  Pb1       1.0  0.5  0.71431938  0.13973712  1.0000

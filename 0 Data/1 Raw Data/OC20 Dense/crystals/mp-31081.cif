@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       ScMn4Al8
+_chemical_formula_sum              "Sc1 Mn4 Al8"
+_cell_length_a       5.125870326561907
+_cell_length_b       6.611057620650052
+_cell_length_c       6.611057287887409
+_cell_angle_alpha    81.35619640523537
+_cell_angle_beta     67.19015130298615
+_cell_angle_gamma    67.1901477271167
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.0  0.0  0.0  1.0000
+  Mn  Mn1       1.0  0.5  1.3573578168522785e-25  0.5000000000000001  1.0000
+  Mn  Mn2       1.0  0.0  0.5  0.0  1.0000
+  Mn  Mn3       1.0  0.5  0.5  3.37357630974195e-17  1.0000
+  Mn  Mn4       1.0  0.0  0.0  0.5  1.0000
+  Al  Al1       1.0  0.33145331000000017  0.6685466899999998  0.6685466899999999  1.0000
+  Al  Al2       1.0  0.0  0.33145331000000006  0.6685466900000001  1.0000
+  Al  Al3       1.0  1.4035812695241264e-16  0.6685466899999998  0.33145331  1.0000
+  Al  Al4       1.0  0.66854669  0.33145330999999995  0.3314533100000001  1.0000
+  Al  Al5       1.0  0.27715331  0.22284669000000001  0.22284669  1.0000
+  Al  Al6       1.0  0.5  0.7771533099999998  0.22284669000000004  1.0000
+  Al  Al7       1.0  0.5  0.22284668999999996  0.7771533100000001  1.0000
+  Al  Al8       1.0  0.7228466900000001  0.7771533099999999  0.77715331  1.0000

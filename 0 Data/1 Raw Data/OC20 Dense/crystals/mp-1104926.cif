@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Sr4Si2S8
+_chemical_formula_sum              "Sr4 Si2 S8"
+_cell_length_a       6.749490100344816
+_cell_length_b       6.7565588
+_cell_length_c       8.370706247162543
+_cell_angle_alpha    90.0
+_cell_angle_beta     108.07034820082252
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.27817573999999995  0.75  0.9491924699999998  1.0000
+  Sr  Sr2       1.0  0.72182426  0.25  0.05080753  1.0000
+  Sr  Sr3       1.0  0.23268187  0.75  0.43174597  1.0000
+  Sr  Sr4       1.0  0.7673181299999999  0.25  0.5682540299999999  1.0000
+  Si  Si1       1.0  0.72273702  0.75  0.79924243  1.0000
+  Si  Si2       1.0  0.27726297999999994  0.25  0.20075757  1.0000
+  S   S1        1.0  0.8904807800000001  0.75  0.06404659  1.0000
+  S   S2        1.0  0.10951922  0.25  0.93595341  1.0000
+  S   S3        1.0  0.9135703799999999  0.75  0.6335386400000002  1.0000
+  S   S4        1.0  0.08642961999999998  0.25  0.36646136  1.0000
+  S   S5        1.0  0.51230268  0.50225322  0.74016303  1.0000
+  S   S6        1.0  0.48769732  0.00225322  0.25983697  1.0000
+  S   S7        1.0  0.48769732000000005  0.49774678  0.25983697000000006  1.0000
+  S   S8        1.0  0.51230268  0.99774678  0.74016303  1.0000

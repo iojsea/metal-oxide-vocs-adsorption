@@ -1,0 +1,5 @@
+﻿source,target,source_type,fingerprint,model,dimensions,train,test,best_params,cv_rmse,r2,mae,rmse
+merged_adsorption_molecular_data.xlsx,吸附能 (eV),historical_unverified,MACCS,RF,167,653,163,"{'max_features': 0.3, 'min_samples_leaf': 3}",0.2556292143558886,0.6085152517969943,0.11207352371259878,0.22961878714092204
+merged_adsorption_molecular_data.xlsx,吸附能 (eV),historical_unverified,MACCS,XGB,167,653,163,"{'learning_rate': 0.04, 'max_depth': 3}",0.2815589295800276,0.4987986159008376,0.12513013526888717,0.2598101573430733
+merged_adsorption_molecular_data.xlsx,吸附能 (eV),historical_unverified,Morgan,RF,2048,653,163,"{'max_features': 1.0, 'min_samples_leaf': 1}",0.2407451146851457,0.5704882796829847,0.10989202842526585,0.24051241807573842
+merged_adsorption_molecular_data.xlsx,吸附能 (eV),historical_unverified,Morgan,XGB,2048,653,163,"{'learning_rate': 0.1, 'max_depth': 3}",0.248319473693224,0.5213822642051408,0.12523341366301288,0.2538892946511236

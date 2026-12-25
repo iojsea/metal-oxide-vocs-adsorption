@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Fe4Rb2Te6
+_chemical_formula_sum              "Fe4 Rb2 Te6"
+_cell_length_a       5.49754232
+_cell_length_b       8.260047146911512
+_cell_length_c       8.260047152358759
+_cell_angle_alpha    105.10062167424222
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.5  0.8760802599999999  0.87608026  1.0000
+  Fe  Fe2       1.0  0.0  0.12391974  0.12391974  1.0000
+  Fe  Fe3       1.0  0.0  0.8760802599999999  0.87608026  1.0000
+  Fe  Fe4       1.0  0.5  0.12391974  0.12391974  1.0000
+  Rb  Rb1       1.0  0.25  0.34780423  0.65219577  1.0000
+  Rb  Rb2       1.0  0.75  0.65219577  0.34780423  1.0000
+  Te  Te1       1.0  0.75  0.13372796  0.86627204  1.0000
+  Te  Te2       1.0  0.25  0.8662720399999999  0.13372795999999998  1.0000
+  Te  Te3       1.0  0.75  0.6194306999999999  0.86314783  1.0000
+  Te  Te4       1.0  0.25  0.3805693  0.13685217000000002  1.0000
+  Te  Te5       1.0  0.25  0.86314783  0.6194307  1.0000
+  Te  Te6       1.0  0.75  0.13685216999999997  0.3805693  1.0000

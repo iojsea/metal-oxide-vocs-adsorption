@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       ZrTiS6
+_chemical_formula_sum              "Zr1 Ti1 S6"
+_cell_length_a       3.57143149
+_cell_length_b       5.164824466038777
+_cell_length_c       9.237467025550469
+_cell_angle_alpha    83.63159594575411
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.24999999999999997  0.72277578  0.6476072599999999  1.0000
+  Ti  Ti1       1.0  0.7499999999999999  0.27893315  0.34792322999999997  1.0000
+  S   S1        1.0  0.7499999999999999  0.48120780999999996  0.8229017599999999  1.0000
+  S   S2        1.0  0.24999999999999997  0.5098419599999999  0.18734901999999998  1.0000
+  S   S3        1.0  0.7499999999999999  0.88406736  0.8271754399999999  1.0000
+  S   S4        1.0  0.24999999999999997  0.11511247  0.18440153999999997  1.0000
+  S   S5        1.0  0.7499999999999999  0.76484357  0.44014177999999987  1.0000
+  S   S6        1.0  0.24999999999999997  0.2432179  0.54249997  1.0000

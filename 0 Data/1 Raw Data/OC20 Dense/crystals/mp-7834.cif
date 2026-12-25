@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       TaSe2
+_chemical_formula_sum              "Ta1 Se2"
+_cell_length_a       3.4909366569296547
+_cell_length_b       3.4909366569296547
+_cell_length_c       7.227114252628045
+_cell_angle_alpha    76.02393036660303
+_cell_angle_beta     76.02393036660303
+_cell_angle_gamma    60.0000083969724
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.9997532600000001  0.9997532599999999  0.00074023  1.0000
+  Se  Se1       1.0  0.7476299800000001  0.74762998  0.7571100599999999  1.0000
+  Se  Se2       1.0  0.58561676  0.58561676  0.24314971999999999  1.0000

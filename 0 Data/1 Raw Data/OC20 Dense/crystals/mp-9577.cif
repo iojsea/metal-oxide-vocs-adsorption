@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Al2Si2Ca3
+_chemical_formula_sum              "Al2 Si2 Ca3"
+_cell_length_a       4.123449911326338
+_cell_length_b       4.5725519287331196
+_cell_length_c       9.851046396044836
+_cell_angle_alpha    103.41983079899762
+_cell_angle_beta     102.0807445402059
+_cell_angle_gamma    89.99999999814497
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.06862389  0.56862389  0.13724779  1.0000
+  Al  Al2       1.0  0.9313761100000001  0.43137611  0.86275221  1.0000
+  Si  Si1       1.0  0.6442891  0.6442891  0.28857819  1.0000
+  Si  Si2       1.0  0.3557109  0.3557109  0.71142181  1.0000
+  Ca  Ca1       1.0  0.5  0.0  0.0  1.0000
+  Ca  Ca2       1.0  0.8134451200000001  0.81344512  0.62689024  1.0000
+  Ca  Ca3       1.0  0.18655488  0.18655488  0.37310976  1.0000

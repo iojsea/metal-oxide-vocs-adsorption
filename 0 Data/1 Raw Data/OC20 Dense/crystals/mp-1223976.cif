@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       In3SbTe2
+_chemical_formula_sum              "In3 Sb1 Te2"
+_cell_length_a       4.517677909465895
+_cell_length_b       6.31343331
+_cell_length_c       7.636803261559503
+_cell_angle_alpha    65.58419091380908
+_cell_angle_beta     72.79547938552113
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.0  0.0  0.0  1.0000
+  In  In2       1.0  0.33903763  0.33903763  0.32192375  1.0000
+  In  In3       1.0  0.6609623699999998  0.6609623700000001  0.6780762500000002  1.0000
+  Sb  Sb1       1.0  0.0  0.5  0.0  1.0000
+  Te  Te1       1.0  0.32872967  0.82872967  0.34253967  1.0000
+  Te  Te2       1.0  0.67127033  0.17127033  0.65746033  1.0000

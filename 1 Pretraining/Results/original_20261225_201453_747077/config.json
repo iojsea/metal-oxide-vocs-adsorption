@@ -1,0 +1,17 @@
+{
+  "smoke": false,
+  "device": "cuda",
+  "seed": 42,
+  "batch_size": 256,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "step_size": 15,
+  "gamma": 0.5,
+  "loss": "MSE",
+  "split": "seed42.json",
+  "dropout": 0.2,
+  "mode": "original",
+  "selection": "mean_batch_mse",
+  "epochs": 200
+}

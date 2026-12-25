@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Te2Pt2
+_chemical_formula_sum              "Te2 Pt2"
+_cell_length_a       7.287542611203582
+_cell_length_b       7.287542611920505
+_cell_length_c       7.287542616336637
+_cell_angle_alpha    32.18744040244152
+_cell_angle_beta     32.18744040093738
+_cell_angle_gamma    32.18744038245665
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.90410819  0.9041081900000002  0.9041081899999999  1.0000
+  Te  Te2       1.0  0.09589180999999997  0.09589181000000001  0.09589181  1.0000
+  Pt  Pt1       1.0  0.6305726399999999  0.63057264  0.6305726400000002  1.0000
+  Pt  Pt2       1.0  0.3694273599999999  0.3694273599999999  0.3694273600000001  1.0000

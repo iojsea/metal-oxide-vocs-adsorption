@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       As8Zr4
+_chemical_formula_sum              "As8 Zr4"
+_cell_length_a       3.74400045
+_cell_length_b       6.89382089
+_cell_length_c       9.18656689
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.25  0.41699287000000007  0.35262546  1.0000
+  As  As2       1.0  0.75  0.58300713  0.64737454  1.0000
+  As  As3       1.0  0.25  0.9169928700000001  0.14737454  1.0000
+  As  As4       1.0  0.75  0.08300713000000001  0.85262546  1.0000
+  As  As5       1.0  0.75  0.12032562  0.45774497  1.0000
+  As  As6       1.0  0.25  0.8796743800000001  0.54225503  1.0000
+  As  As7       1.0  0.75  0.6203256200000001  0.04225503  1.0000
+  As  As8       1.0  0.25  0.37967438  0.95774497  1.0000
+  Zr  Zr1       1.0  0.25  0.27267660000000005  0.66186892  1.0000
+  Zr  Zr2       1.0  0.75  0.7273234000000001  0.33813108  1.0000
+  Zr  Zr3       1.0  0.25  0.7726766000000002  0.83813108  1.0000
+  Zr  Zr4       1.0  0.75  0.2273234  0.16186892  1.0000

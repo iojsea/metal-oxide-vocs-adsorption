@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cu4As4Se4
+_chemical_formula_sum              "Cu4 As4 Se4"
+_cell_length_a       4.06989391
+_cell_length_b       5.62499328
+_cell_length_c       12.06248965
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.75181723  0.92840139  0.16968782999999998  1.0000
+  Cu  Cu2       1.0  0.25181723  0.07159861  0.83031217  1.0000
+  Cu  Cu3       1.0  0.25181723  0.42840139  0.33031217  1.0000
+  Cu  Cu4       1.0  0.75181723  0.57159861  0.66968783  1.0000
+  As  As1       1.0  0.75340126  0.6362499  0.018812  1.0000
+  As  As2       1.0  0.25340126  0.3637501  0.9811879999999998  1.0000
+  As  As3       1.0  0.25340126  0.1362499  0.48118799999999995  1.0000
+  As  As4       1.0  0.75340126  0.8637501  0.518812  1.0000
+  Se  Se1       1.0  0.75178151  0.66590488  0.33530784999999996  1.0000
+  Se  Se2       1.0  0.25178150999999993  0.33409512  0.66469215  1.0000
+  Se  Se3       1.0  0.25178150999999993  0.16590488  0.16469215  1.0000
+  Se  Se4       1.0  0.75178151  0.8340951199999999  0.8353078499999999  1.0000

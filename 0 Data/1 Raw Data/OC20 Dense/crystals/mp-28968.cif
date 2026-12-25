@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       As2Nb6Te6
+_chemical_formula_sum              "As2 Nb6 Te6"
+_cell_length_a       10.593823390000116
+_cell_length_b       10.593823393912912
+_cell_length_c       3.60459923
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000002525036
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.3333333299999999  0.66666667  0.75  1.0000
+  As  As2       1.0  0.66666667  0.33333333  0.25  1.0000
+  Nb  Nb1       1.0  0.6216881399999998  0.12574854  0.75  1.0000
+  Nb  Nb2       1.0  0.5040604  0.37831186000000006  0.75  1.0000
+  Nb  Nb3       1.0  0.3783118599999999  0.8742514599999998  0.25  1.0000
+  Nb  Nb4       1.0  0.87425146  0.4959396  0.75  1.0000
+  Nb  Nb5       1.0  0.4959395999999999  0.62168814  0.25  1.0000
+  Nb  Nb6       1.0  0.12574854  0.5040604  0.25  1.0000
+  Te  Te1       1.0  0.7226650400000001  0.66980933  0.75  1.0000
+  Te  Te2       1.0  0.27733495999999996  0.33019066999999996  0.25  1.0000
+  Te  Te3       1.0  0.6698093299999998  0.9471442799999997  0.25  1.0000
+  Te  Te4       1.0  0.94714428  0.27733496  0.75  1.0000
+  Te  Te5       1.0  0.052855720000000044  0.7226650400000001  0.25  1.0000
+  Te  Te6       1.0  0.33019067  0.05285572000000001  0.75  1.0000

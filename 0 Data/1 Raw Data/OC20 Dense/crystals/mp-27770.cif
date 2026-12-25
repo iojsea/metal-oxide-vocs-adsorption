@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cl6Rh2
+_chemical_formula_sum              "Cl6 Rh2"
+_cell_length_a       6.133473904130567
+_cell_length_b       6.133473902024646
+_cell_length_c       6.5664628995169085
+_cell_angle_alpha    98.9575798312888
+_cell_angle_beta     98.95757981951006
+_cell_angle_gamma    119.97722093156173
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.9243789300000002  0.57060367  0.21186033000000007  1.0000
+  Cl  Cl2       1.0  0.42939633000000005  0.07562106999999998  0.7881396700000001  1.0000
+  Cl  Cl3       1.0  0.78316287  0.78316287  0.7876974100000002  1.0000
+  Cl  Cl4       1.0  0.21683713  0.21683712999999996  0.21230259  1.0000
+  Cl  Cl5       1.0  0.5706036699999999  0.9243789299999999  0.21186033000000007  1.0000
+  Cl  Cl6       1.0  0.07562107  0.42939633  0.7881396700000001  1.0000
+  Rh  Rh1       1.0  0.16668281999999995  0.8333171799999999  0.0  1.0000
+  Rh  Rh2       1.0  0.8333171800000001  0.16668282  3.3603193399546883e-17  1.0000

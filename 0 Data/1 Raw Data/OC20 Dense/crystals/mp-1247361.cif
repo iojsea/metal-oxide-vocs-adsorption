@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Mn4Fe2N4
+_chemical_formula_sum              "Mn4 Fe2 N4"
+_cell_length_a       2.8162508
+_cell_length_b       2.81705535
+_cell_length_c       11.26950287
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.25616595  0.25  0.9015384499999999  1.0000
+  Mn  Mn2       1.0  0.25616595  0.25  0.59846155  1.0000
+  Mn  Mn3       1.0  0.74383405  0.75  0.09846154999999998  1.0000
+  Mn  Mn4       1.0  0.74383405  0.75  0.40153845  1.0000
+  Fe  Fe1       1.0  0.23847491  0.25  0.24999999999999997  1.0000
+  Fe  Fe2       1.0  0.76152509  0.75  0.75  1.0000
+  N   N1        1.0  0.24391608  0.25  0.41249625  1.0000
+  N   N2        1.0  0.24391608  0.25  0.08750374999999999  1.0000
+  N   N3        1.0  0.7560839199999999  0.75  0.5875037499999999  1.0000
+  N   N4        1.0  0.7560839199999999  0.75  0.91249625  1.0000

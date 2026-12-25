@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       K3As2Ag3
+_chemical_formula_sum              "K3 As2 Ag3"
+_cell_length_a       8.124956381875768
+_cell_length_b       8.124956369706576
+_cell_length_c       8.12495637934188
+_cell_angle_alpha    44.87361176058175
+_cell_angle_beta     44.87361190037491
+_cell_angle_gamma    44.873611809912944
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.09119997  0.09119997  0.09119997000000002  1.0000
+  K   K2        1.0  0.9088000300000002  0.9088000300000002  0.90880003  1.0000
+  K   K3        1.0  0.5000000000000001  0.5000000000000001  0.4999999999999998  1.0000
+  As  As1       1.0  0.7543478900000002  0.75434789  0.7543478899999998  1.0000
+  As  As2       1.0  0.2456521099999999  0.24565210999999998  0.24565211  1.0000
+  Ag  Ag1       1.0  0.5000000000000001  0.0  0.4999999999999999  1.0000
+  Ag  Ag2       1.0  0.4999999999999999  0.5000000000000001  0.0  1.0000
+  Ag  Ag3       1.0  0.9999999999999999  0.5000000000000001  0.5  1.0000

@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Ga6Ta10
+_chemical_formula_sum              "Ga6 Ta10"
+_cell_length_a       7.76670574
+_cell_length_b       7.766705736052295
+_cell_length_c       5.30136916
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000001681396
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.6056843200000002  0.0  0.25  1.0000
+  Ga  Ga2       1.0  0.60568432  0.6056843199999999  0.75  1.0000
+  Ga  Ga3       1.0  0.0  0.39431567999999995  0.75  1.0000
+  Ga  Ga4       1.0  0.9999999999999999  0.6056843199999999  0.25  1.0000
+  Ga  Ga5       1.0  0.39431568000000006  0.39431567999999995  0.25  1.0000
+  Ga  Ga6       1.0  0.39431568000000006  0.0  0.75  1.0000
+  Ta  Ta1       1.0  0.33333333  0.66666667  0.0  1.0000
+  Ta  Ta2       1.0  0.66666667  0.33333333  0.5  1.0000
+  Ta  Ta3       1.0  0.66666667  0.33333333  0.0  1.0000
+  Ta  Ta4       1.0  0.33333333  0.66666667  0.5  1.0000
+  Ta  Ta5       1.0  0.24694444  0.0  0.25  1.0000
+  Ta  Ta6       1.0  0.24694444  0.24694443999999996  0.75  1.0000
+  Ta  Ta7       1.0  0.9999999999999999  0.7530555599999998  0.75  1.0000
+  Ta  Ta8       1.0  0.0  0.24694443999999996  0.25  1.0000
+  Ta  Ta9       1.0  0.75305556  0.7530555599999998  0.25  1.0000
+  Ta  Ta10      1.0  0.75305556  0.0  0.75  1.0000

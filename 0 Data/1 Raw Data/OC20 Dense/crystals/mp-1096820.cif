@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       AlAgS2
+_chemical_formula_sum              "Al1 Ag1 S2"
+_cell_length_a       3.5761580959267656
+_cell_length_b       3.57615881
+_cell_length_c       7.291564438908331
+_cell_angle_alpha    75.80482434053268
+_cell_angle_beta     75.8048228618818
+_cell_angle_gamma    59.99999330226742
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.0009945400000000149  0.0009945399999999785  0.99701638  1.0000
+  Ag  Ag1       1.0  0.84466588  0.8446658800000001  0.46600236999999994  1.0000
+  S   S1        1.0  0.72771518  0.7277151799999999  0.81685446  1.0000
+  S   S2        1.0  0.26762441  0.26762441000000003  0.19712677999999997  1.0000

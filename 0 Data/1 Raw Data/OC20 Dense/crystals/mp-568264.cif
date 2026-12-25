@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Si2Se4
+_chemical_formula_sum              "Si2 Se4"
+_cell_length_a       5.974043564791703
+_cell_length_b       6.656624136160935
+_cell_length_c       7.083097011709548
+_cell_angle_alpha    118.02748086554793
+_cell_angle_beta     114.94266899693795
+_cell_angle_gamma    90.00000133706425
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.75  7.253292888812911e-19  0.9999999999999999  1.0000
+  Si  Si2       1.0  0.25  0.0  0.0  1.0000
+  Se  Se1       1.0  0.11176462  0.30442807  0.22352924  1.0000
+  Se  Se2       1.0  0.88823538  0.69557193  0.7764707599999999  1.0000
+  Se  Se3       1.0  0.38823538  0.08089882000000001  0.7764707599999999  1.0000
+  Se  Se4       1.0  0.6117646200000001  0.9191011800000003  0.22352924000000018  1.0000

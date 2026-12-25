@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Y4Ga4Pt4
+_chemical_formula_sum              "Y4 Ga4 Pt4"
+_cell_length_a       4.4791975
+_cell_length_b       6.97926379
+_cell_length_c       7.75749342
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.75  0.5124964  0.19813521  1.0000
+  Y   Y2        1.0  0.75  0.012496400000000001  0.30186479  1.0000
+  Y   Y3        1.0  0.25  0.4875036  0.80186479  1.0000
+  Y   Y4        1.0  0.25  0.9875036  0.69813521  1.0000
+  Ga  Ga1       1.0  0.75  0.17230576  0.9262802499999999  1.0000
+  Ga  Ga2       1.0  0.75  0.67230576  0.57371975  1.0000
+  Ga  Ga3       1.0  0.25  0.82769424  0.07371974999999999  1.0000
+  Ga  Ga4       1.0  0.25  0.32769424  0.42628025  1.0000
+  Pt  Pt1       1.0  0.75  0.27552214  0.5996138499999999  1.0000
+  Pt  Pt2       1.0  0.75  0.77552214  0.9003861499999999  1.0000
+  Pt  Pt3       1.0  0.25  0.7244778600000001  0.40038615  1.0000
+  Pt  Pt4       1.0  0.25  0.22447786  0.09961385  1.0000

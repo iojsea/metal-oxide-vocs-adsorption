@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sr4In4Pt4
+_chemical_formula_sum              "Sr4 In4 Pt4"
+_cell_length_a       4.62119157
+_cell_length_b       7.74982336
+_cell_length_c       8.72488773
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.7499999999999999  0.96965197  0.32137162  1.0000
+  Sr  Sr2       1.0  0.25  0.03034803  0.67862838  1.0000
+  Sr  Sr3       1.0  0.7499999999999999  0.46965197  0.17862838  1.0000
+  Sr  Sr4       1.0  0.25  0.5303480300000001  0.82137162  1.0000
+  In  In1       1.0  0.7499999999999999  0.35258619  0.56470856  1.0000
+  In  In2       1.0  0.25  0.14741381  0.06470856  1.0000
+  In  In3       1.0  0.25  0.64741381  0.43529144  1.0000
+  In  In4       1.0  0.7499999999999999  0.85258619  0.93529144  1.0000
+  Pt  Pt1       1.0  0.25  0.7776935000000001  0.12053534000000002  1.0000
+  Pt  Pt2       1.0  0.25  0.2776935  0.37946466  1.0000
+  Pt  Pt3       1.0  0.7499999999999999  0.7223065  0.62053534  1.0000
+  Pt  Pt4       1.0  0.7499999999999999  0.2223065  0.87946466  1.0000

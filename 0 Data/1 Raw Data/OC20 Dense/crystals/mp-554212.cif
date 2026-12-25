@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Tl2Ni3S2
+_chemical_formula_sum              "Tl2 Ni3 S2"
+_cell_length_a       5.626185375253656
+_cell_length_b       5.626185375253656
+_cell_length_c       5.697850979917189
+_cell_angle_alpha    60.415200573394706
+_cell_angle_beta     60.415200573394706
+_cell_angle_gamma    60.00000005581323
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Tl  Tl1       1.0  0.0  0.0  0.0  1.0000
+  Tl  Tl2       1.0  0.5  0.5  0.49999999999999994  1.0000
+  Ni  Ni1       1.0  0.5  0.5  0.0  1.0000
+  Ni  Ni2       1.0  0.5  0.0  0.0  1.0000
+  Ni  Ni3       1.0  0.0  0.5  0.0  1.0000
+  S   S1        1.0  0.22776047999999996  0.22776048  0.3167185699999999  1.0000
+  S   S2        1.0  0.77223952  0.77223952  0.6832814299999999  1.0000

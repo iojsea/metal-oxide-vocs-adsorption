@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Zr2Se3S3
+_chemical_formula_sum              "Zr2 Se3 S3"
+_cell_length_a       3.75616959
+_cell_length_b       5.458242667841966
+_cell_length_c       9.672522972759781
+_cell_angle_alpha    83.78711882810288
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.7500000000000001  0.27742564000000003  0.34427938  1.0000
+  Zr  Zr2       1.0  0.25  0.7205203299999999  0.6583249  1.0000
+  Se  Se1       1.0  0.25  0.5221929499999999  0.16818358  1.0000
+  Se  Se2       1.0  0.7500000000000001  0.7588892099999999  0.44597047000000006  1.0000
+  Se  Se3       1.0  0.25  0.23901452  0.55713465  1.0000
+  S   S1        1.0  0.7500000000000001  0.8780211399999999  0.8217307200000001  1.0000
+  S   S2        1.0  0.25  0.10843122  0.18708354000000002  1.0000
+  S   S3        1.0  0.7500000000000001  0.4955049899999999  0.8172927600000001  1.0000

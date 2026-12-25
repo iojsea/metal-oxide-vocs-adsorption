@@ -1,0 +1,20 @@
+index,split,pair_id,crystal,molecule,miller,actual_eV,predicted_eV,residual_eV,absolute_error_eV
+17,val,3-12,data/06_transfer_learning/merged/crystals/3.cif,data/06_transfer_learning/merged/molecules/12-C6H5Cl.cif,"[1, 1, 1]",1.3399280309677124,0.41871702671051025,-0.9212110042572021,0.9212110042572021
+19,val,4-7,data/06_transfer_learning/merged/crystals/4.cif,data/06_transfer_learning/merged/molecules/7-CH3CN.cif,"[1, 0, 0]",-1.4762729406356812,-1.4338544607162476,0.042418479919433594,0.042418479919433594
+176,val,27-15,data/06_transfer_learning/merged/crystals/27.cif,data/06_transfer_learning/merged/molecules/15-C7H8.cif,"[1, 0, 0]",-0.4099999964237213,-0.20790162682533264,0.20209836959838867,0.20209836959838867
+38,val,7-8,data/06_transfer_learning/merged/crystals/7.cif,data/06_transfer_learning/merged/molecules/8-CH3SH.cif,"[1, 1, 1]",-7.589470863342285,-8.391630172729492,-0.802159309387207,0.802159309387207
+170,val,26-18,data/06_transfer_learning/merged/crystals/26.cif,data/06_transfer_learning/merged/molecules/18-CH3OH.cif,"[1, 1, 0]",-1.0299999713897705,-1.0725820064544678,-0.042582035064697266,0.042582035064697266
+98,val,17-8,data/06_transfer_learning/merged/crystals/17.cif,data/06_transfer_learning/merged/molecules/8-CH3SH.cif,"[1, 0, 1]",-0.7971410155296326,-1.9504061937332153,-1.1532651782035828,1.1532651782035828
+104,val,18-8,data/06_transfer_learning/merged/crystals/18.cif,data/06_transfer_learning/merged/molecules/8-CH3SH.cif,"[1, 1, 0]",-1.1636309623718262,-1.4005708694458008,-0.2369399070739746,0.2369399070739746
+99,val,17-10,data/06_transfer_learning/merged/crystals/17.cif,data/06_transfer_learning/merged/molecules/10-c4h4s.cif,"[1, 0, 1]",-0.47885701060295105,-0.3099082410335541,0.16894876956939697,0.16894876956939697
+185,val,28-15,data/06_transfer_learning/merged/crystals/28.cif,data/06_transfer_learning/merged/molecules/15-C7H8.cif,"[1, 1, 0]",-0.7900000214576721,-0.7430981397628784,0.0469018816947937,0.0469018816947937
+82,val,14-11,data/06_transfer_learning/merged/crystals/14.cif,data/06_transfer_learning/merged/molecules/11-CH2Cl2.cif,"[1, 1, 1]",-4.592310905456543,-5.222021102905273,-0.6297101974487305,0.6297101974487305
+87,val,15-10,data/06_transfer_learning/merged/crystals/15.cif,data/06_transfer_learning/merged/molecules/10-c4h4s.cif,"[1, 1, 1]",-5.005557060241699,-5.169676780700684,-0.16411972045898438,0.16411972045898438
+47,val,8-12,data/06_transfer_learning/merged/crystals/8.cif,data/06_transfer_learning/merged/molecules/12-C6H5Cl.cif,"[1, 1, 1]",0.05165800079703331,0.25647974014282227,0.20482173934578896,0.20482173934578896
+173,val,26-21,data/06_transfer_learning/merged/crystals/26.cif,data/06_transfer_learning/merged/molecules/21-H2S.cif,"[1, 1, 0]",-1.190000057220459,-1.2443277835845947,-0.05432772636413574,0.05432772636413574
+161,val,25-18,data/06_transfer_learning/merged/crystals/25.cif,data/06_transfer_learning/merged/molecules/18-CH3OH.cif,"[1, 1, 1]",-1.1200000047683716,-1.0476869344711304,0.07231307029724121,0.07231307029724121
+89,val,15-12,data/06_transfer_learning/merged/crystals/15.cif,data/06_transfer_learning/merged/molecules/12-C6H5Cl.cif,"[1, 1, 1]",-4.8750319480896,-4.399248123168945,0.4757838249206543,0.4757838249206543
+127,val,21-20,data/06_transfer_learning/merged/crystals/21.cif,data/06_transfer_learning/merged/molecules/20-EA.cif,"[1, 0, 0]",-0.7599999904632568,-0.5989475250244141,0.16105246543884277,0.16105246543884277
+160,val,25-17,data/06_transfer_learning/merged/crystals/25.cif,data/06_transfer_learning/merged/molecules/17-CH3NH2.cif,"[1, 1, 1]",-1.3799999952316284,-1.4101489782333374,-0.030148983001708984,0.030148983001708984
+130,val,22-14,data/06_transfer_learning/merged/crystals/22.cif,data/06_transfer_learning/merged/molecules/14-C3H8.cif,"[1, 1, 0]",-0.5400000214576721,-0.4304376542568207,0.10956236720085144,0.10956236720085144
+142,val,23-17,data/06_transfer_learning/merged/crystals/23.cif,data/06_transfer_learning/merged/molecules/17-CH3NH2.cif,"[1, 1, 1]",-1.0199999809265137,-1.090047001838684,-0.07004702091217041,0.07004702091217041

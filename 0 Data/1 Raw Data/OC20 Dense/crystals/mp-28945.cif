@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Si2P3Ni
+_chemical_formula_sum              "Si2 P3 Ni1"
+_cell_length_a       3.541997823055372
+_cell_length_b       5.36507916010614
+_cell_length_c       6.471137031354694
+_cell_angle_alpha    114.49029736029249
+_cell_angle_beta     105.88316497038393
+_cell_angle_gamma    89.99999988206775
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.83479344  0.07721907  0.66958689  1.0000
+  Si  Si2       1.0  0.16520656  0.40763219  0.33041311000000007  1.0000
+  P   P1        1.0  0.0  0.99618032  0.0  1.0000
+  P   P2        1.0  0.3379046  0.34951305  0.6758092  1.0000
+  P   P3        1.0  0.6620954  0.67370385  0.32419080000000006  1.0000
+  Ni  Ni1       1.0  0.5  0.75235152  0.0  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Co6Pt2
+_chemical_formula_sum              "Co6 Pt2"
+_cell_length_a       5.182554934948161
+_cell_length_b       5.180808691145878
+_cell_length_c       4.115935109958427
+_cell_angle_alpha    90.02078029267416
+_cell_angle_beta     89.98645731587473
+_cell_angle_gamma    119.98189334985271
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.15834466000000003  0.31654702  0.25002989000000003  1.0000
+  Co  Co2       1.0  0.68346194  0.84166193  0.25002298000000006  1.0000
+  Co  Co3       1.0  0.15825743000000003  0.84174711  0.24999350000000004  1.0000
+  Co  Co4       1.0  0.8417175500000003  0.6835027300000001  0.7499728200000001  1.0000
+  Co  Co5       1.0  0.316498  0.15823514000000002  0.74997911  1.0000
+  Co  Co6       1.0  0.84171358  0.15818873  0.75001094  1.0000
+  Pt  Pt1       1.0  0.33339347  0.66674141  0.7499834700000001  1.0000
+  Pt  Pt2       1.0  0.66661737  0.33338192999999994  0.25001928000000007  1.0000

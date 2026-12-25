@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       YAl3Ag
+_chemical_formula_sum              "Y1 Al3 Ag1"
+_cell_length_a       4.23261853
+_cell_length_b       4.21465464
+_cell_length_c       6.436348469584175
+_cell_angle_alpha    70.88833278008107
+_cell_angle_beta     70.80368625918769
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.00013935999999993508  0.00013935999999991892  0.9997212800000002  1.0000
+  Al  Al1       1.0  0.24985193999999988  0.7498519399999999  0.5002961200000001  1.0000
+  Al  Al2       1.0  0.60966354  0.60966354  0.7806729200000001  1.0000
+  Al  Al3       1.0  0.3901416  0.3901416  0.21971679  1.0000
+  Ag  Ag1       1.0  0.75020355  0.25020355  0.49959289  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Mn2Cr2Si4
+_chemical_formula_sum              "Mn2 Cr2 Si4"
+_cell_length_a       4.569622882354198
+_cell_length_b       4.558524504689835
+_cell_length_c       4.57582963
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.77434340450205
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.36526796  0.85943418  0.63783896  1.0000
+  Mn  Mn2       1.0  0.13473204  0.14056582  0.13783895999999998  1.0000
+  Cr  Cr1       1.0  0.85984874  0.63495367  0.36277847  1.0000
+  Cr  Cr2       1.0  0.64015126  0.3650463299999999  0.86277847  1.0000
+  Si  Si1       1.0  0.1543192  0.34073693  0.65241936  1.0000
+  Si  Si2       1.0  0.3456808  0.6592630699999998  0.15241935999999998  1.0000
+  Si  Si3       1.0  0.64972483  0.14925696  0.34696319999999997  1.0000
+  Si  Si4       1.0  0.85027517  0.85074304  0.8469632  1.0000

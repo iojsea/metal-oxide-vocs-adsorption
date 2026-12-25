@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Sn2Rh6
+_chemical_formula_sum              "Sn2 Rh6"
+_cell_length_a       5.6795429
+_cell_length_b       5.679543738733138
+_cell_length_c       4.51206759
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000160698815
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sn  Sn1       1.0  0.333333  0.666666  0.75  1.0000
+  Sn  Sn2       1.0  0.666667  0.333332  0.25  1.0000
+  Rh  Rh1       1.0  0.16298529999999997  0.32597059  0.25  1.0000
+  Rh  Rh2       1.0  0.67403041  0.8370157  0.25  1.0000
+  Rh  Rh3       1.0  0.16298529999999997  0.8370157  0.25  1.0000
+  Rh  Rh4       1.0  0.8370147  0.67403041  0.75  1.0000
+  Rh  Rh5       1.0  0.32596959  0.1629853  0.75  1.0000
+  Rh  Rh6       1.0  0.8370166999999998  0.1629853  0.75  1.0000

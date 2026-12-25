@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Co7Ge4
+_chemical_formula_sum              "Co7 Ge4"
+_cell_length_a       4.000557449701019
+_cell_length_b       4.000557449701019
+_cell_length_c       9.94152145
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99911142985236
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.99998768  1.2319999999985149e-05  0.24496951999999997  1.0000
+  Co  Co2       1.0  7.3000000000577215e-06  0.9999927  0.7506997  1.0000
+  Co  Co3       1.0  0.99998768  1.2319999999985149e-05  0.0050304799999999995  1.0000
+  Co  Co4       1.0  7.3000000000577215e-06  0.9999927  0.4993003  1.0000
+  Co  Co5       1.0  0.6666408  0.3333592  0.6249999999999999  1.0000
+  Co  Co6       1.0  0.33334681  0.66665319  0.3686214199999999  1.0000
+  Co  Co7       1.0  0.33334681  0.66665319  0.8813785799999999  1.0000
+  Ge  Ge1       1.0  0.6666686900000001  0.33333131000000005  0.37433368  1.0000
+  Ge  Ge2       1.0  0.6666686900000001  0.33333131000000005  0.8756663199999999  1.0000
+  Ge  Ge3       1.0  0.33332214  0.66667786  0.125  1.0000
+  Ge  Ge4       1.0  0.33331612  0.66668388  0.6249999999999999  1.0000

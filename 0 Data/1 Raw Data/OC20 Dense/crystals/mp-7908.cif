@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Al2ZnTe4
+_chemical_formula_sum              "Al2 Zn1 Te4"
+_cell_length_a       6.155297551355803
+_cell_length_b       6.155297559403613
+_cell_length_c       7.453403833251879
+_cell_angle_alpha    114.38830650978625
+_cell_angle_beta     114.3883065974111
+_cell_angle_gamma    89.99999989878394
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.24999999999999997  0.75  0.5000000000000001  1.0000
+  Al  Al2       1.0  0.49999999999999994  0.5  6.028916958167071e-17  1.0000
+  Zn  Zn1       1.0  0.0  0.0  0.0  1.0000
+  Te  Te1       1.0  0.3977004499999999  0.3731883399999999  0.26567102  1.0000
+  Te  Te2       1.0  0.10751731999999999  0.60229955  0.7343289800000001  1.0000
+  Te  Te3       1.0  0.62681166  0.13202943000000003  0.7343289800000001  1.0000
+  Te  Te4       1.0  0.8679705699999999  0.89248268  0.26567102000000004  1.0000

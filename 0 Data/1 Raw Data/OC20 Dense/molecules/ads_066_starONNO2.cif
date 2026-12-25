@@ -1,0 +1,16 @@
+data_image0
+_chemical_formula_structural       N2O3
+_chemical_formula_sum              "N2 O3"
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_Cartn_x
+  _atom_site_Cartn_y
+  _atom_site_Cartn_z
+  _atom_site_occupancy
+  N   N1        1.0  0.829  0.15999999999999992  0.47750000000000004  1.0000
+  N   N2        1.0  -0.5710000000000002  0.15999999999999992  0.47750000000000004  1.0000
+  O   O1        1.0  -1.025  0.762  1.6095  1.0000
+  O   O2        1.0  -1.025  0.8399999999999999  -0.6094999999999999  1.0000
+  O   O3        1.0  2.025  0.15999999999999992  0.47750000000000004  1.0000

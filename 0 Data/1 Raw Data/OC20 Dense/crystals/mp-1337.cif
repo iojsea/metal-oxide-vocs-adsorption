@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       As4Mo2
+_chemical_formula_sum              "As4 Mo2"
+_cell_length_a       3.340133989831638
+_cell_length_b       4.885291957867467
+_cell_length_c       7.057998349055153
+_cell_angle_alpha    79.30067134382806
+_cell_angle_beta     76.31283589610749
+_cell_angle_gamma    70.01000013585788
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.12630483000000003  0.73983262  0.9675405500000002  1.0000
+  As  As2       1.0  0.833678  0.26016738  0.03245944999999998  1.0000
+  As  As3       1.0  0.38249288000000004  0.8013603  0.39370764  1.0000
+  As  As4       1.0  0.57756082  0.1986397  0.60629236  1.0000
+  Mo  Mo1       1.0  0.826629  0.605232  0.7014734600000001  1.0000
+  Mo  Mo2       1.0  0.13333447000000007  0.394768  0.29852654  1.0000

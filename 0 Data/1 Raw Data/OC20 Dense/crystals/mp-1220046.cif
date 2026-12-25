@@ -1,0 +1,42 @@
+data_image0
+_chemical_formula_structural       Ni11Ge2Se4
+_chemical_formula_sum              "Ni11 Ge2 Se4"
+_cell_length_a       3.65909648
+_cell_length_b       3.65909648
+_cell_length_c       18.62438224
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.0  0.5  0.4058533  1.0000
+  Ni  Ni2       1.0  0.5  0.0  0.9038485399999999  1.0000
+  Ni  Ni3       1.0  0.5  0.0  0.4058533  1.0000
+  Ni  Ni4       1.0  0.0  0.5  0.9038485399999999  1.0000
+  Ni  Ni5       1.0  0.5  0.0  0.0963212  1.0000
+  Ni  Ni6       1.0  0.0  0.5  0.5965813  1.0000
+  Ni  Ni7       1.0  0.0  0.5  0.0963212  1.0000
+  Ni  Ni8       1.0  0.5  0.0  0.5965813  1.0000
+  Ni  Ni9       1.0  0.0  0.0  0.50108561  1.0000
+  Ni  Ni10      1.0  0.5  0.5  0.99988816  1.0000
+  Ni  Ni11      1.0  0.5  0.5  0.30083603  1.0000
+  Ge  Ge1       1.0  0.0  0.0  0.9997729199999998  1.0000
+  Ge  Ge2       1.0  0.5  0.5  0.50023643  1.0000
+  Se  Se1       1.0  0.0  0.0  0.31749674  1.0000
+  Se  Se2       1.0  0.5  0.5  0.82328127  1.0000
+  Se  Se3       1.0  0.5  0.5  0.17653582  1.0000
+  Se  Se4       1.0  0.0  0.0  0.67715832  1.0000

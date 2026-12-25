@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       CaAl3Au
+_chemical_formula_sum              "Ca1 Al3 Au1"
+_cell_length_a       4.18870946
+_cell_length_b       4.18870946
+_cell_length_c       6.65044612825291
+_cell_angle_alpha    71.6440497461735
+_cell_angle_beta     71.6440497461735
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.99939543  0.99939543  0.00120914  1.0000
+  Al  Al1       1.0  0.7484346900000001  0.24843468999999999  0.50313062  1.0000
+  Al  Al2       1.0  0.24843468999999999  0.7484346900000001  0.50313062  1.0000
+  Al  Al3       1.0  0.39375724000000006  0.39375724000000006  0.21248552  1.0000
+  Au  Au1       1.0  0.6099779500000001  0.6099779500000001  0.7800441  1.0000

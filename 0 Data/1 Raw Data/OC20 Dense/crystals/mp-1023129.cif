@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       KCuCl3
+_chemical_formula_sum              "K1 Cu1 Cl3"
+_cell_length_a       4.966739299212447
+_cell_length_b       4.96662893328482
+_cell_length_c       4.972793669398615
+_cell_angle_alpha    90.05336382529201
+_cell_angle_beta     90.05174613370028
+_cell_angle_gamma    89.9525335970914
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.00034594  0.00556142  0.00159043  1.0000
+  Cu  Cu1       1.0  0.50008043  0.51370711  0.50226262  1.0000
+  Cl  Cl1       1.0  4.959999999999983e-06  0.51455831  0.50402528  1.0000
+  Cl  Cl2       1.0  0.49885542000000005  0.013779510000000002  0.49976303  1.0000
+  Cl  Cl3       1.0  0.50071625  0.51239765  0.00235965  1.0000

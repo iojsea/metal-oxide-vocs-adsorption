@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       In2Rh6
+_chemical_formula_sum              "In2 Rh6"
+_cell_length_a       5.66320153
+_cell_length_b       5.663201312962541
+_cell_length_c       4.55471288
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999481535495
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.666666  0.333334  0.25  1.0000
+  In  In2       1.0  0.333334  0.666668  0.75  1.0000
+  Rh  Rh1       1.0  0.83746138  0.16253762  0.75  1.0000
+  Rh  Rh2       1.0  0.32507723000000005  0.16253762000000002  0.75  1.0000
+  Rh  Rh3       1.0  0.8374603800000002  0.6749217700000001  0.75  1.0000
+  Rh  Rh4       1.0  0.1625376199999999  0.8374613799999999  0.25  1.0000
+  Rh  Rh5       1.0  0.67492177  0.8374613799999999  0.25  1.0000
+  Rh  Rh6       1.0  0.16253762  0.32507623  0.25  1.0000

@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Fe2Sb2As2
+_chemical_formula_sum              "Fe2 Sb2 As2"
+_cell_length_a       3.06986893
+_cell_length_b       5.59781639
+_cell_length_c       6.30614222
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.0  0.27337877  0.69205012  1.0000
+  Fe  Fe2       1.0  0.5  0.72662123  0.19205012  1.0000
+  Sb  Sb1       1.0  0.0  0.07066119  0.05740812  1.0000
+  Sb  Sb2       1.0  0.5  0.9293388100000001  0.55740812  1.0000
+  As  As1       1.0  0.0  0.44183101  0.34294176  1.0000
+  As  As2       1.0  0.5  0.55816899  0.8429417600000001  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Nb4Al6Ir2
+_chemical_formula_sum              "Nb4 Al6 Ir2"
+_cell_length_a       5.241682184648518
+_cell_length_b       5.2418292
+_cell_length_c       8.04675132
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    59.99907219643559
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.33332579  0.33333711  0.57359369  1.0000
+  Nb  Nb2       1.0  0.66667421  0.66666289  0.42640631  1.0000
+  Nb  Nb3       1.0  0.66667421  0.66666289  0.07359369  1.0000
+  Nb  Nb4       1.0  0.33332579  0.33333711  0.92640631  1.0000
+  Al  Al1       1.0  0.8303096000000001  0.33940218  0.7500000000000001  1.0000
+  Al  Al2       1.0  0.3394095200000001  0.8302952400000001  0.7500000000000001  1.0000
+  Al  Al3       1.0  0.8303096000000001  0.8302882199999999  0.7500000000000001  1.0000
+  Al  Al4       1.0  0.1696904  0.66059782  0.25  1.0000
+  Al  Al5       1.0  0.66059048  0.16970476000000007  0.25  1.0000
+  Al  Al6       1.0  0.1696904  0.16971178000000003  0.25  1.0000
+  Ir  Ir1       1.0  0.0  0.0  0.5  1.0000
+  Ir  Ir2       1.0  0.0  0.0  0.0  1.0000

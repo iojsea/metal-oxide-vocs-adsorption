@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Si2Cr2Te6
+_chemical_formula_sum              "Si2 Cr2 Te6"
+_cell_length_a       8.496998372132547
+_cell_length_b       8.496998365780033
+_cell_length_c       8.496998366972456
+_cell_angle_alpha    47.05596893905842
+_cell_angle_beta     47.05596889101874
+_cell_angle_gamma    47.05596897328047
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.5903275299999999  0.5903275300000002  0.5903275300000002  1.0000
+  Si  Si2       1.0  0.6905205999999999  0.6905206  0.6905206000000003  1.0000
+  Cr  Cr1       1.0  0.9741246399999998  0.9741246400000001  0.97412464  1.0000
+  Cr  Cr2       1.0  0.30693929  0.3069392899999999  0.30693929  1.0000
+  Te  Te1       1.0  0.92735938  0.56561822  0.20161397999999983  1.0000
+  Te  Te2       1.0  0.20161397999999994  0.92735938  0.56561822  1.0000
+  Te  Te3       1.0  0.56561822  0.20161398  0.9273593800000001  1.0000
+  Te  Te4       1.0  0.71535689  0.07924704999999999  0.35382238999999993  1.0000
+  Te  Te5       1.0  0.07924705000000003  0.3538223899999999  0.7153568899999999  1.0000
+  Te  Te6       1.0  0.3538223899999999  0.7153568900000001  0.07924705000000007  1.0000

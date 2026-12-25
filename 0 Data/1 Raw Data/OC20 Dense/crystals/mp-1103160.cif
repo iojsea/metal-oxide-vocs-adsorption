@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sc4Co4P4
+_chemical_formula_sum              "Sc4 Co4 P4"
+_cell_length_a       3.77660383
+_cell_length_b       6.30699282
+_cell_length_c       7.05898769
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.7500000000000001  0.48144853  0.68370472  1.0000
+  Sc  Sc2       1.0  0.7500000000000001  0.98144853  0.81629528  1.0000
+  Sc  Sc3       1.0  0.25  0.51855147  0.31629528  1.0000
+  Sc  Sc4       1.0  0.25  0.01855147  0.18370472  1.0000
+  Co  Co1       1.0  0.7500000000000001  0.35305715  0.0602927  1.0000
+  Co  Co2       1.0  0.7500000000000001  0.8530571499999999  0.4397073  1.0000
+  Co  Co3       1.0  0.25  0.64694285  0.9397073  1.0000
+  Co  Co4       1.0  0.25  0.14694285  0.5602927  1.0000
+  P   P1        1.0  0.7500000000000001  0.22083449  0.38384569  1.0000
+  P   P2        1.0  0.7500000000000001  0.7208344899999999  0.11615430999999998  1.0000
+  P   P3        1.0  0.25  0.77916551  0.61615431  1.0000
+  P   P4        1.0  0.25  0.27916551  0.8838456899999999  1.0000

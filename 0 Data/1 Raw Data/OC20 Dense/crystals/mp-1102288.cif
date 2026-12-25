@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Fe4Te4As4
+_chemical_formula_sum              "Fe4 Te4 As4"
+_cell_length_a       6.16409551
+_cell_length_b       6.283500251093103
+_cell_length_c       6.311589821367146
+_cell_angle_alpha    114.38630026216798
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.5085716  0.71567515  0.20695616  1.0000
+  Fe  Fe2       1.0  0.0085716  0.28432485  0.29304384  1.0000
+  Fe  Fe3       1.0  0.4914284  0.28432485  0.7930438399999999  1.0000
+  Fe  Fe4       1.0  0.9914283999999999  0.71567515  0.7069561599999998  1.0000
+  Te  Te1       1.0  0.12992239  0.84715548  0.13216971999999996  1.0000
+  Te  Te2       1.0  0.62992239  0.15284452  0.36783028  1.0000
+  Te  Te3       1.0  0.8700776100000001  0.15284452  0.86783028  1.0000
+  Te  Te4       1.0  0.37007761  0.84715548  0.63216972  1.0000
+  As  As1       1.0  0.85049467  0.64296385  0.33789021  1.0000
+  As  As2       1.0  0.35049467  0.35703615000000005  0.16210979000000003  1.0000
+  As  As3       1.0  0.14950533  0.35703615000000005  0.6621097900000001  1.0000
+  As  As4       1.0  0.64950533  0.64296385  0.8378902099999999  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta4V6Ge2
+_chemical_formula_sum              "Ta4 V6 Ge2"
+_cell_length_a       5.008410985025775
+_cell_length_b       5.008410985025775
+_cell_length_c       8.4274903
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99802204021486
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.66667396  0.33332604000000005  0.56217954  1.0000
+  Ta  Ta2       1.0  0.33332604  0.66667396  0.43782046  1.0000
+  Ta  Ta3       1.0  0.33332604  0.66667396  0.06217954  1.0000
+  Ta  Ta4       1.0  0.66667396  0.33332604000000005  0.93782046  1.0000
+  V   V1        1.0  0.17292170000000007  0.34580930000000004  0.75  1.0000
+  V   V2        1.0  0.17291025999999998  0.82708974  0.75  1.0000
+  V   V3        1.0  0.6541907  0.8270783  0.75  1.0000
+  V   V4        1.0  0.8270783  0.6541907  0.25  1.0000
+  V   V5        1.0  0.82708974  0.17291025999999998  0.25  1.0000
+  V   V6        1.0  0.3458093  0.17292170000000004  0.25  1.0000
+  Ge  Ge1       1.0  0.0  0.0  0.5  1.0000
+  Ge  Ge2       1.0  0.0  0.0  0.0  1.0000

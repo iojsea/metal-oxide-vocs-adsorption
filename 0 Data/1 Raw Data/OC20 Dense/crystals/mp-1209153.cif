@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Rb2Al2H8
+_chemical_formula_sum              "Rb2 Al2 H8"
+_cell_length_a       3.87105413
+_cell_length_b       6.6094998
+_cell_length_c       7.855786118058248
+_cell_angle_alpha    90.0
+_cell_angle_beta     104.263537165012
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rb  Rb1       1.0  0.6204434  0.33359239  0.24088679  1.0000
+  Rb  Rb2       1.0  0.3795566000000001  0.83359239  0.7591132100000001  1.0000
+  Al  Al1       1.0  0.8842148800000001  0.35556703  0.7684297600000001  1.0000
+  Al  Al2       1.0  0.11578512000000002  0.85556703  0.23157024000000004  1.0000
+  H   H1        1.0  0.8084425800000001  0.53502939  0.6168851600000002  1.0000
+  H   H2        1.0  0.19155742000000006  0.03502939  0.38311484000000007  1.0000
+  H   H3        1.0  0.39061426  0.34698227000000004  0.7812285300000001  1.0000
+  H   H4        1.0  0.6093857400000001  0.84698227  0.21877147  1.0000
+  H   H5        1.0  0.014816720000000002  0.95374912  0.02963343  1.0000
+  H   H6        1.0  0.9851832800000001  0.45374912  0.97036657  1.0000
+  H   H7        1.0  0.8476907800000002  0.12067981000000001  0.6953815500000001  1.0000
+  H   H8        1.0  0.15230922000000002  0.62067981  0.30461845  1.0000

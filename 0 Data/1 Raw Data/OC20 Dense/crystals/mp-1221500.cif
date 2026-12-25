@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       MnZnSe2
+_chemical_formula_sum              "Mn1 Zn1 Se2"
+_cell_length_a       3.9680273399326573
+_cell_length_b       3.9680273399326573
+_cell_length_c       6.854900986996499
+_cell_angle_alpha    73.17617483229894
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.9996714200000001  0.9993428300000001  0.0009857500000000088  1.0000
+  Zn  Zn1       1.0  0.4999009200000002  0.9998018300000003  0.5002972500000001  1.0000
+  Se  Se1       1.0  0.87364249  0.7472849900000003  0.3790725200000001  1.0000
+  Se  Se2       1.0  0.3767851700000001  0.7535703500000002  0.8696444800000002  1.0000

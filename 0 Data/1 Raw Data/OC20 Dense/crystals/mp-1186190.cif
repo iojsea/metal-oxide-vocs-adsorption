@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Na2Sn6
+_chemical_formula_sum              "Na2 Sn6"
+_cell_length_a       7.0030619300000065
+_cell_length_b       7.003059588730712
+_cell_length_c       5.33070397
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99998475054916
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.3333340000000001  0.6666670000000001  0.75  1.0000
+  Na  Na2       1.0  0.666666  0.33333300000000005  0.249999  1.0000
+  Sn  Sn1       1.0  0.15997503000000002  0.31995105000000007  0.249999  1.0000
+  Sn  Sn2       1.0  0.68004895  0.84002497  0.249999  1.0000
+  Sn  Sn3       1.0  0.15997503  0.84002497  0.249999  1.0000
+  Sn  Sn4       1.0  0.8400249700000001  0.6800509500000003  0.75  1.0000
+  Sn  Sn5       1.0  0.31995105  0.15997603000000002  0.75  1.0000
+  Sn  Sn6       1.0  0.84002397  0.15997603000000002  0.75  1.0000

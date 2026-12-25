@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Mn2Au5
+_chemical_formula_sum              "Mn2 Au5"
+_cell_length_a       3.87245432
+_cell_length_b       4.96523671110782
+_cell_length_c       6.524378831681262
+_cell_angle_alpha    96.47138161209216
+_cell_angle_beta     90.0
+_cell_angle_gamma    112.95180313884255
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.57578858  0.15157716  0.71872311  1.0000
+  Mn  Mn2       1.0  0.42421142  0.84842284  0.28127689  1.0000
+  Au  Au1       1.0  0.8628968199999998  0.7257936399999999  0.5669333499999999  1.0000
+  Au  Au2       1.0  0.7137321199999999  0.42746424  0.14528211  1.0000
+  Au  Au3       1.0  0.28626788  0.57253576  0.8547178899999999  1.0000
+  Au  Au4       1.0  0.13710317999999996  0.27420636  0.43306664999999994  1.0000
+  Au  Au5       1.0  0.0  0.0  0.0  1.0000

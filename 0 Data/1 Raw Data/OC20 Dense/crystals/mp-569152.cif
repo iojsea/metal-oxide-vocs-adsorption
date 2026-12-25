@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sn4Cl8
+_chemical_formula_sum              "Sn4 Cl8"
+_cell_length_a       4.42144625
+_cell_length_b       8.17100424
+_cell_length_c       10.21231251
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sn  Sn1       1.0  0.7500000000000001  0.77148726  0.55123407  1.0000
+  Sn  Sn2       1.0  0.25  0.22851274  0.44876593  1.0000
+  Sn  Sn3       1.0  0.25  0.7285127400000001  0.05123406999999999  1.0000
+  Sn  Sn4       1.0  0.7500000000000001  0.27148726  0.94876593  1.0000
+  Cl  Cl1       1.0  0.25  0.50922661  0.8573377699999999  1.0000
+  Cl  Cl2       1.0  0.25  0.14712935  0.08856901  1.0000
+  Cl  Cl3       1.0  0.25  0.00922661  0.64266223  1.0000
+  Cl  Cl4       1.0  0.7500000000000001  0.49077339  0.14266222999999997  1.0000
+  Cl  Cl5       1.0  0.7500000000000001  0.85287065  0.91143099  1.0000
+  Cl  Cl6       1.0  0.7500000000000001  0.35287065  0.5885690099999998  1.0000
+  Cl  Cl7       1.0  0.25  0.6471293500000002  0.41143099  1.0000
+  Cl  Cl8       1.0  0.7500000000000001  0.9907733900000001  0.35733777  1.0000

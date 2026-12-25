@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Cd2Te2
+_chemical_formula_sum              "Cd2 Te2"
+_cell_length_a       4.742797771946163
+_cell_length_b       4.742797771946163
+_cell_length_c       7.74640883
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.6424330038218
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  0.8484727999999999  0.8484728  0.00017348  1.0000
+  Cd  Cd2       1.0  0.1515272  0.1515272  0.5001734799999998  1.0000
+  Te  Te1       1.0  0.18219025999999997  0.18219026  0.12482651999999998  1.0000
+  Te  Te2       1.0  0.8178097400000001  0.81780974  0.6248265199999999  1.0000

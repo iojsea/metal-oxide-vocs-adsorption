@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hg4Cl8
+_chemical_formula_sum              "Hg4 Cl8"
+_cell_length_a       6.11875958
+_cell_length_b       8.34525497
+_cell_length_c       16.73341357
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hg  Hg1       1.0  0.8981115100000001  0.25  0.6244019  1.0000
+  Hg  Hg2       1.0  0.60188849  0.25  0.1244019  1.0000
+  Hg  Hg3       1.0  0.10188849000000001  0.75  0.37559809999999993  1.0000
+  Hg  Hg4       1.0  0.39811151  0.75  0.8755980999999999  1.0000
+  Cl  Cl1       1.0  0.7401537  0.25  0.7486840299999998  1.0000
+  Cl  Cl2       1.0  0.7598463  0.25  0.24868403  1.0000
+  Cl  Cl3       1.0  0.2598463  0.75  0.25131597  1.0000
+  Cl  Cl4       1.0  0.24015370000000003  0.75  0.75131597  1.0000
+  Cl  Cl5       1.0  0.06072794  0.25  0.5008737199999999  1.0000
+  Cl  Cl6       1.0  0.43927206  0.25  0.00087372  1.0000
+  Cl  Cl7       1.0  0.93927206  0.75  0.4991262799999999  1.0000
+  Cl  Cl8       1.0  0.56072794  0.75  0.9991262799999999  1.0000

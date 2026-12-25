@@ -1,0 +1,43 @@
+data_image0
+_chemical_formula_structural       Ti8Ni4Ga6
+_chemical_formula_sum              "Ti8 Ni4 Ga6"
+_cell_length_a       7.39934449
+_cell_length_b       7.399344492766379
+_cell_length_c       5.66698743
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000003233885
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.0  0.63330579  0.5  1.0000
+  Ti  Ti2       1.0  0.36669421000000013  0.3666942100000001  0.5  1.0000
+  Ti  Ti3       1.0  0.6333057900000001  0.0  0.5  1.0000
+  Ti  Ti4       1.0  0.0  0.63351063  0.0  1.0000
+  Ti  Ti5       1.0  0.36648937  0.36648937000000004  0.0  1.0000
+  Ti  Ti6       1.0  0.63351063  0.0  0.0  1.0000
+  Ti  Ti7       1.0  0.0  0.0  0.0  1.0000
+  Ti  Ti8       1.0  0.0  0.0  0.5  1.0000
+  Ni  Ni1       1.0  0.6666666700000001  0.33333333  0.75062147  1.0000
+  Ni  Ni2       1.0  0.6666666700000001  0.33333333  0.24937853  1.0000
+  Ni  Ni3       1.0  0.33333333000000004  0.66666667  0.24937853  1.0000
+  Ni  Ni4       1.0  0.33333333000000004  0.66666667  0.75062147  1.0000
+  Ga  Ga1       1.0  0.31351195  0.0  0.74998688  1.0000
+  Ga  Ga2       1.0  0.68648805  0.68648805  0.25001312  1.0000
+  Ga  Ga3       1.0  0.0  0.31351195000000004  0.25001312  1.0000
+  Ga  Ga4       1.0  0.0  0.31351195000000004  0.74998688  1.0000
+  Ga  Ga5       1.0  0.68648805  0.68648805  0.74998688  1.0000
+  Ga  Ga6       1.0  0.31351195  0.0  0.25001312  1.0000

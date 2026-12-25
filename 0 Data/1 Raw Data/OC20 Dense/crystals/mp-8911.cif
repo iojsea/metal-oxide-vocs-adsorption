@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       S2Cu2Ag2
+_chemical_formula_sum              "S2 Cu2 Ag2"
+_cell_length_a       3.997487643878859
+_cell_length_b       3.9974876535672896
+_cell_length_c       8.58197302
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.51807811769856
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.1836146  0.8163854000000001  0.25093925  1.0000
+  S   S2        1.0  0.8163853999999999  0.18361459999999996  0.75093925  1.0000
+  Cu  Cu1       1.0  0.47770355999999997  0.52229644  0.75098498  1.0000
+  Cu  Cu2       1.0  0.52229644  0.47770356  0.25098498  1.0000
+  Ag  Ag1       1.0  0.9997533399999999  0.0002466599999999975  0.00107577  1.0000
+  Ag  Ag2       1.0  0.00024665999999994904  0.9997533399999999  0.50107577  1.0000

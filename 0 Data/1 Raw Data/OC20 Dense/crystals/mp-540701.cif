@@ -1,0 +1,45 @@
+data_image0
+_chemical_formula_structural       V12As8
+_chemical_formula_sum              "V12 As8"
+_cell_length_a       3.30582121
+_cell_length_b       9.46537897
+_cell_length_c       9.46537897
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.5  0.13234797  0.17844025  1.0000
+  V   V2        1.0  0.5  0.82155975  0.13234797  1.0000
+  V   V3        1.0  0.5  0.17844025000000002  0.8676520299999999  1.0000
+  V   V4        1.0  0.5  0.8676520300000001  0.82155975  1.0000
+  V   V5        1.0  0.0  0.39763396  0.28478422  1.0000
+  V   V6        1.0  0.0  0.71521578  0.39763396  1.0000
+  V   V7        1.0  0.0  0.28478422  0.6023660399999999  1.0000
+  V   V8        1.0  0.0  0.60236604  0.71521578  1.0000
+  V   V9        1.0  0.5  0.0  0.5  1.0000
+  V   V10       1.0  0.5  0.5  0.0  1.0000
+  V   V11       1.0  0.5  0.5  0.5  1.0000
+  V   V12       1.0  0.0  0.0  0.0  1.0000
+  As  As1       1.0  0.5  0.24541285  0.41056111999999995  1.0000
+  As  As2       1.0  0.5  0.58943888  0.24541285  1.0000
+  As  As3       1.0  0.5  0.41056112  0.7545871499999999  1.0000
+  As  As4       1.0  0.5  0.75458715  0.58943888  1.0000
+  As  As5       1.0  0.0  0.28552616000000003  0.03955133  1.0000
+  As  As6       1.0  0.0  0.9604486700000001  0.28552616  1.0000
+  As  As7       1.0  0.0  0.03955133  0.71447384  1.0000
+  As  As8       1.0  0.0  0.7144738400000001  0.96044867  1.0000

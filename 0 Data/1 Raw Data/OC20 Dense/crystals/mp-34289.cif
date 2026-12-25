@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       NbS4Ti
+_chemical_formula_sum              "Nb1 S4 Ti1"
+_cell_length_a       3.41207839
+_cell_length_b       6.840169303596298
+_cell_length_c       7.056112591040839
+_cell_angle_alpha    61.21741219797414
+_cell_angle_beta     103.99172415550952
+_cell_angle_gamma    119.92259202191208
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.0  0.5  0.0  1.0000
+  S   S1        1.0  0.67230486  0.79527417  0.75406139  1.0000
+  S   S2        1.0  0.33818299000000007  0.71820208  0.23996182  1.0000
+  S   S3        1.0  0.66181701  0.28179792  0.76003818  1.0000
+  S   S4        1.0  0.32769514000000005  0.20472583  0.24593861  1.0000
+  Ti  Ti1       1.0  0.0  0.0  0.0  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       S8Fe4
+_chemical_formula_sum              "S8 Fe4"
+_cell_length_a       5.44190093
+_cell_length_b       5.44190093
+_cell_length_c       5.44190093
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.38288827  0.11711173  0.88288827  1.0000
+  S   S2        1.0  0.11711173  0.88288827  0.38288827  1.0000
+  S   S3        1.0  0.88288827  0.38288827  0.11711173  1.0000
+  S   S4        1.0  0.61711173  0.61711173  0.61711173  1.0000
+  S   S5        1.0  0.38288827  0.38288827  0.38288827  1.0000
+  S   S6        1.0  0.11711173  0.61711173  0.88288827  1.0000
+  S   S7        1.0  0.88288827  0.11711173  0.61711173  1.0000
+  S   S8        1.0  0.61711173  0.88288827  0.11711173  1.0000
+  Fe  Fe1       1.0  0.0  0.5  0.5  1.0000
+  Fe  Fe2       1.0  0.5  0.5  0.0  1.0000
+  Fe  Fe3       1.0  0.5  0.0  0.5  1.0000
+  Fe  Fe4       1.0  0.0  0.0  0.0  1.0000

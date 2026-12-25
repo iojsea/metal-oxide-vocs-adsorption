@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Sn2Se2
+_chemical_formula_sum              "Sn2 Se2"
+_cell_length_a       6.20141575
+_cell_length_b       4.055940030932099
+_cell_length_c       6.033756077471121
+_cell_angle_alpha    109.63969261869464
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sn  Sn1       1.0  0.25  0.83880348  0.67760697  1.0000
+  Sn  Sn2       1.0  0.75  0.16119652  0.32239303  1.0000
+  Se  Se1       1.0  0.25  0.16914650000000003  0.33829299999999995  1.0000
+  Se  Se2       1.0  0.75  0.8308535  0.661707  1.0000

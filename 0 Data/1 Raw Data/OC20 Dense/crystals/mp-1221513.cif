@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Mo2As3P
+_chemical_formula_sum              "Mo2 As3 P1"
+_cell_length_a       3.2890005
+_cell_length_b       4.8019344859148605
+_cell_length_c       6.974810105734057
+_cell_angle_alpha    89.68335445786212
+_cell_angle_beta     76.36256753592868
+_cell_angle_gamma    110.02719964094703
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mo  Mo1       1.0  0.05333286000000007  0.8996655700000001  0.79299986  1.0000
+  Mo  Mo2       1.0  0.95208915  0.11519991  0.21102162  1.0000
+  As  As1       1.0  0.7093548300000001  0.30899854  0.8902888800000001  1.0000
+  As  As2       1.0  0.29804620000000004  0.7047905100000001  0.10869810000000003  1.0000
+  As  As3       1.0  0.60857703  0.7428265100000001  0.5256724599999999  1.0000
+  P   P1        1.0  0.3785999400000001  0.22851895999999994  0.47131909  1.0000

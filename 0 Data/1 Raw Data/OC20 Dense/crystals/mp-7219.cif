@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Na4Se6Zr2
+_chemical_formula_sum              "Na4 Se6 Zr2"
+_cell_length_a       7.055908874445674
+_cell_length_b       7.064647585743341
+_cell_length_c       7.389462996762449
+_cell_angle_alpha    80.7052381699322
+_cell_angle_beta     71.12968146622448
+_cell_angle_gamma    60.04091003913117
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.0  0.0  0.0  1.0000
+  Na  Na2       1.0  0.5  0.0  0.5  1.0000
+  Na  Na3       1.0  0.15763337000000002  0.68473326  0.5  1.0000
+  Na  Na4       1.0  0.84236663  0.31526674  0.5000000000000001  1.0000
+  Se  Se1       1.0  0.43716881  0.63859685  0.77580079  1.0000
+  Se  Se2       1.0  0.2859528  0.0  0.22279343  1.0000
+  Se  Se3       1.0  0.56283119  0.36140314999999995  0.22419921  1.0000
+  Se  Se4       1.0  0.92423434  0.63859685  0.22419920999999993  1.0000
+  Se  Se5       1.0  0.07576566000000004  0.36140314999999995  0.7758007899999999  1.0000
+  Se  Se6       1.0  0.7140472  0.0  0.77720657  1.0000
+  Zr  Zr1       1.0  0.66877305  0.6624538999999999  0.0  1.0000
+  Zr  Zr2       1.0  0.33122695  0.3375461  0.0  1.0000

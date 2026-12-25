@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ag2Bi2S4
+_chemical_formula_sum              "Ag2 Bi2 S4"
+_cell_length_a       8.048520019866173
+_cell_length_b       10.729167916307278
+_cell_length_c       7.093176254733308
+_cell_angle_alpha    29.072035930195835
+_cell_angle_beta     55.462836936783326
+_cell_angle_gamma    41.35505231521223
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ag  Ag1       1.0  0.24179859000000017  0.5061352899999997  0.9965978300000006  1.0000
+  Ag  Ag2       1.0  0.49524770999999995  0.9940291100000003  0.009708819999999702  1.0000
+  Bi  Bi1       1.0  0.9977876499999998  0.99436587  0.008257600000000333  1.0000
+  Bi  Bi2       1.0  0.7516531800000001  0.49856999999999996  0.0008761500000000695  1.0000
+  S   S1        1.0  0.00018245999999994355  0.5010963900000001  0.5062995999999997  1.0000
+  S   S2        1.0  0.5175689700000001  0.48540579999999994  0.5056368300000001  1.0000
+  S   S3        1.0  0.2581175499999998  0.9894281500000001  0.5170231500000002  1.0000
+  S   S4        1.0  0.75479389  0.0018423899999998744  0.48903701000000027  1.0000

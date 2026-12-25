@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Y2Si4Rh6
+_chemical_formula_sum              "Y2 Si4 Rh6"
+_cell_length_a       5.57849958
+_cell_length_b       6.651564180816828
+_cell_length_c       6.651564180816828
+_cell_angle_alpha    65.79071140003224
+_cell_angle_beta     65.20723672087384
+_cell_angle_gamma    65.20723672087384
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.96048917  0.7499999999999999  0.7500000000000001  1.0000
+  Y   Y2        1.0  0.039510830000000004  0.25  0.25  1.0000
+  Si  Si1       1.0  0.6166902299999999  0.57895277  0.57895277  1.0000
+  Si  Si2       1.0  0.38330977000000005  0.42104723  0.42104723000000005  1.0000
+  Si  Si3       1.0  0.7254042199999999  0.07895276999999999  0.07895277000000002  1.0000
+  Si  Si4       1.0  0.2745957800000001  0.9210472299999999  0.92104723  1.0000
+  Rh  Rh1       1.0  0.5  0.78524621  0.21475379000000006  1.0000
+  Rh  Rh2       1.0  0.0  0.28524620999999994  0.71475379  1.0000
+  Rh  Rh3       1.0  0.5  0.21475378999999997  0.7852462100000001  1.0000
+  Rh  Rh4       1.0  3.9803642850687695e-17  0.7147537899999999  0.28524621  1.0000
+  Rh  Rh5       1.0  0.4999999999999999  0.0  0.5  1.0000
+  Rh  Rh6       1.0  0.4999999999999999  0.5  0.0  1.0000

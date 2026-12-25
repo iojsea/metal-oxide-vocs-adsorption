@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       MnCoSn4
+_chemical_formula_sum              "Mn1 Co1 Sn4"
+_cell_length_a       5.349732094724234
+_cell_length_b       5.349732094724234
+_cell_length_c       5.349732094724234
+_cell_angle_alpha    60.601242894603566
+_cell_angle_beta     75.25262915528833
+_cell_angle_gamma    104.74737084471167
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.0  0.7500000000000001  0.24999999999999997  1.0000
+  Co  Co1       1.0  0.0  0.24999999999999994  0.7500000000000001  1.0000
+  Sn  Sn1       1.0  0.5  0.33600739999999996  0.8360074000000001  1.0000
+  Sn  Sn2       1.0  0.5  0.6639926  0.16399260000000002  1.0000
+  Sn  Sn3       1.0  0.1720147900000002  0.8360074  0.6639926000000002  1.0000
+  Sn  Sn4       1.0  0.8279852100000001  0.1639926  0.3360073999999999  1.0000

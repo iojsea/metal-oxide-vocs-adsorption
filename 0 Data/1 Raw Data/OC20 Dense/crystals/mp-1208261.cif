@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Ti10Mn2Sb4
+_chemical_formula_sum              "Ti10 Mn2 Sb4"
+_cell_length_a       5.1582239
+_cell_length_b       7.87667201628705
+_cell_length_c       7.87667201628705
+_cell_angle_alpha    83.84521250597813
+_cell_angle_beta     70.88672921946109
+_cell_angle_gamma    70.88672921946109
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.06979088999999997  0.13104510000000003  0.72937311  1.0000
+  Ti  Ti2       1.0  0.9302091100000002  0.8689549  0.27062689  1.0000
+  Ti  Ti3       1.0  0.79916401  0.27062689  0.13104509999999997  1.0000
+  Ti  Ti4       1.0  0.43020911000000006  0.27062689  0.8689549  1.0000
+  Ti  Ti5       1.0  0.20083599000000005  0.7293731099999999  0.8689549  1.0000
+  Ti  Ti6       1.0  0.5697908899999999  0.72937311  0.13104509999999997  1.0000
+  Ti  Ti7       1.0  0.7008359899999999  0.8689549  0.72937311  1.0000
+  Ti  Ti8       1.0  0.29916401  0.1310451  0.27062689  1.0000
+  Ti  Ti9       1.0  0.25000000000000006  0.5  0.5  1.0000
+  Ti  Ti10      1.0  0.75  0.5  0.5  1.0000
+  Mn  Mn1       1.0  0.25  0.0  0.0  1.0000
+  Mn  Mn2       1.0  0.75  0.0  0.0  1.0000
+  Sb  Sb1       1.0  0.16390952000000003  0.5  0.17218096  1.0000
+  Sb  Sb2       1.0  0.8360904799999999  0.5  0.82781904  1.0000
+  Sb  Sb3       1.0  0.3360904799999998  0.8278190400000002  0.5000000000000001  1.0000
+  Sb  Sb4       1.0  0.66390952  0.17218096000000002  0.5  1.0000

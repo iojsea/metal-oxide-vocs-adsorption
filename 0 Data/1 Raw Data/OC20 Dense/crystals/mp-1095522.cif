@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Y4Zn4Pd4
+_chemical_formula_sum              "Y4 Zn4 Pd4"
+_cell_length_a       4.16532017
+_cell_length_b       7.15321375
+_cell_length_c       8.25030724
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.7499999999999999  0.45347321999999995  0.18951750000000003  1.0000
+  Y   Y2        1.0  0.7499999999999999  0.95347322  0.3104825  1.0000
+  Y   Y3        1.0  0.25  0.54652678  0.8104825  1.0000
+  Y   Y4        1.0  0.25  0.04652678  0.6895175  1.0000
+  Zn  Zn1       1.0  0.7499999999999999  0.86555099  0.9353158600000001  1.0000
+  Zn  Zn2       1.0  0.7499999999999999  0.36555099  0.56468414  1.0000
+  Zn  Zn3       1.0  0.25  0.13444901  0.06468414  1.0000
+  Zn  Zn4       1.0  0.25  0.63444901  0.43531586  1.0000
+  Pd  Pd1       1.0  0.7499999999999999  0.24922525  0.88019964  1.0000
+  Pd  Pd2       1.0  0.7499999999999999  0.74922525  0.61980036  1.0000
+  Pd  Pd3       1.0  0.25  0.75077475  0.11980036000000001  1.0000
+  Pd  Pd4       1.0  0.25  0.25077475  0.38019964  1.0000

@@ -1,0 +1,18 @@
+{
+  "source": "merged_adsorption_molecular_data.xlsx",
+  "target": "\u5438\u9644\u80fd (eV)",
+  "source_type": "Exp07_epoch154_by_id",
+  "fingerprint": "Morgan",
+  "model": "RF",
+  "dimensions": 2048,
+  "train": 653,
+  "test": 163,
+  "best_params": {
+    "max_features": 1.0,
+    "min_samples_leaf": 1
+  },
+  "cv_rmse": 0.1687472543685635,
+  "r2": 0.8343075597065297,
+  "mae": 0.09158289817720482,
+  "rmse": 0.13639202584392493
+}

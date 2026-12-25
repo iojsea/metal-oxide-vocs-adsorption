@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cl8Hf2
+_chemical_formula_sum              "Cl8 Hf2"
+_cell_length_a       6.369897948870302
+_cell_length_b       6.966551294499179
+_cell_length_c       8.00115749
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    107.92936824503805
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.5049799100000001  0.29445259000000007  0.39977435  1.0000
+  Cl  Cl2       1.0  0.99502009  0.70554741  0.39977435  1.0000
+  Cl  Cl3       1.0  0.036107040000000014  0.26416913000000003  0.15946713  1.0000
+  Cl  Cl4       1.0  0.4638929600000001  0.7358308700000001  0.15946713  1.0000
+  Cl  Cl5       1.0  0.96389296  0.7358308700000001  0.84053287  1.0000
+  Cl  Cl6       1.0  0.53610704  0.26416913000000003  0.84053287  1.0000
+  Cl  Cl7       1.0  0.00497991000000001  0.29445259000000007  0.6002256500000002  1.0000
+  Cl  Cl8       1.0  0.49502009000000013  0.7055474100000002  0.6002256500000002  1.0000
+  Hf  Hf1       1.0  0.75  0.5  0.65261259  1.0000
+  Hf  Hf2       1.0  0.25000000000000006  0.5000000000000001  0.34738741000000006  1.0000

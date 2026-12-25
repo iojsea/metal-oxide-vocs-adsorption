@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Co2Rh2S8
+_chemical_formula_sum              "Co2 Rh2 S8"
+_cell_length_a       5.66443405
+_cell_length_b       5.660652860221832
+_cell_length_c       5.671353499846282
+_cell_angle_alpha    89.93469726952418
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.5  0.0  0.5  1.0000
+  Co  Co2       1.0  0.0  0.5  0.5  1.0000
+  Rh  Rh1       1.0  0.5  0.5  0.0  1.0000
+  Rh  Rh2       1.0  0.0  0.0  0.0  1.0000
+  S   S1        1.0  0.8926759200000001  0.39221793000000005  0.11862057  1.0000
+  S   S2        1.0  0.39267592  0.10778207000000001  0.88137943  1.0000
+  S   S3        1.0  0.11376835000000002  0.88676014  0.39649052000000007  1.0000
+  S   S4        1.0  0.61376835  0.61323986  0.6035094800000002  1.0000
+  S   S5        1.0  0.10732408  0.60778207  0.88137943  1.0000
+  S   S6        1.0  0.6073240800000002  0.89221793  0.11862057  1.0000
+  S   S7        1.0  0.8862316500000001  0.11323986  0.6035094800000002  1.0000
+  S   S8        1.0  0.38623165000000004  0.38676014  0.39649052000000007  1.0000

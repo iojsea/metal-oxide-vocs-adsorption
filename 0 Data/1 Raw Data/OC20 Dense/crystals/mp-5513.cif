@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       S4VTl3
+_chemical_formula_sum              "S4 V1 Tl3"
+_cell_length_a       6.731110744184061
+_cell_length_b       6.731110734560871
+_cell_length_c       6.73111074
+_cell_angle_alpha    109.47122065085962
+_cell_angle_beta     109.47122062189887
+_cell_angle_gamma    109.47122063348286
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.32615278000000003  0.32615278  0.32615278  1.0000
+  S   S2        1.0  0.67384722  0.0  0.0  1.0000
+  S   S3        1.0  0.0  0.67384722  6.597562081560147e-17  1.0000
+  S   S4        1.0  0.0  0.0  0.67384722  1.0000
+  V   V1        1.0  0.0  0.0  0.0  1.0000
+  Tl  Tl1       1.0  0.5  0.0  0.5  1.0000
+  Tl  Tl2       1.0  0.5  0.5  6.597562081560147e-17  1.0000
+  Tl  Tl3       1.0  0.0  0.5  0.5  1.0000

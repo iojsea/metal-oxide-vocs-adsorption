@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       YFe10Mo2
+_chemical_formula_sum              "Y1 Fe10 Mo2"
+_cell_length_a       4.66569096
+_cell_length_b       6.387120910665809
+_cell_length_c       6.38712091066581
+_cell_angle_alpha    97.09214375055355
+_cell_angle_beta     111.42248619476712
+_cell_angle_gamma    68.57751380523288
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000
+  Fe  Fe1       1.0  0.5  0.0  0.5  1.0000
+  Fe  Fe2       1.0  0.0  0.0  0.5  1.0000
+  Fe  Fe3       1.0  0.5  0.5  0.0  1.0000
+  Fe  Fe4       1.0  0.0  0.5  0.0  1.0000
+  Fe  Fe5       1.0  0.71906188  0.78093812  0.21906188  1.0000
+  Fe  Fe6       1.0  0.28093812000000007  0.21906187999999993  0.7809381200000001  1.0000
+  Fe  Fe7       1.0  0.5  0.77522604  0.77522604  1.0000
+  Fe  Fe8       1.0  0.5000000000000001  0.22477395999999997  0.22477396  1.0000
+  Fe  Fe9       1.0  0.64055145  0.35944855  0.64055145  1.0000
+  Fe  Fe10      1.0  0.35944855  0.64055145  0.35944855  1.0000
+  Mo  Mo1       1.0  0.0  0.35807572  0.35807572  1.0000
+  Mo  Mo2       1.0  0.0  0.64192428  0.64192428  1.0000

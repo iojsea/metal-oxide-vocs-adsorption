@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       S4Ga4Te2
+_chemical_formula_sum              "S4 Ga4 Te2"
+_cell_length_a       7.316886252219386
+_cell_length_b       7.316886257246966
+_cell_length_c       7.3635858867912924
+_cell_angle_alpha    119.79043020185391
+_cell_angle_beta     119.79043015771373
+_cell_angle_gamma    89.99999994609561
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.6337923  0.3730065699999999  0.2675846  1.0000
+  S   S2        1.0  0.14457802  0.3837923  0.7675846  1.0000
+  S   S3        1.0  0.62300657  0.3837923  0.7675846  1.0000
+  S   S4        1.0  0.6337922999999999  0.8945780199999999  0.2675846  1.0000
+  Ga  Ga1       1.0  0.8828265  0.16072806  0.32145612  1.0000
+  Ga  Ga2       1.0  0.41072806  0.18862962  0.82145612  1.0000
+  Ga  Ga3       1.0  0.43862962  0.16072806  0.32145611999999996  1.0000
+  Ga  Ga4       1.0  0.41072806  0.6328264999999998  0.8214561199999999  1.0000
+  Te  Te1       1.0  0.25255928  0.7525592799999999  0.50511856  1.0000
+  Te  Te2       1.0  0.00255928  0.00255928  0.00511856  1.0000

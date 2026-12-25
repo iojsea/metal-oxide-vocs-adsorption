@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Al2Cl6
+_chemical_formula_sum              "Al2 Cl6"
+_cell_length_a       6.084955154158369
+_cell_length_b       6.084955161175373
+_cell_length_c       6.720368670106361
+_cell_angle_alpha    98.46500857919332
+_cell_angle_beta     98.46500856138186
+_cell_angle_gamma    119.970238123456
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.8333825999999999  0.1666174  0.0  1.0000
+  Al  Al2       1.0  0.1666174  0.8333826  0.0  1.0000
+  Cl  Cl1       1.0  0.7954734300000001  0.7954734300000003  0.7887326100000002  1.0000
+  Cl  Cl2       1.0  0.20452656999999996  0.20452657000000002  0.21126739  1.0000
+  Cl  Cl3       1.0  0.5683200300000001  0.9315033500000002  0.21036776000000001  1.0000
+  Cl  Cl4       1.0  0.06849664999999998  0.43167996999999997  0.7896322400000001  1.0000
+  Cl  Cl5       1.0  0.43167996999999997  0.06849665  0.78963224  1.0000
+  Cl  Cl6       1.0  0.9315033499999998  0.56832003  0.21036776  1.0000

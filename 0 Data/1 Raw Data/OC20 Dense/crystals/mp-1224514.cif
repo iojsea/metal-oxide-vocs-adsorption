@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       GeTe5Pb4
+_chemical_formula_sum              "Ge1 Te5 Pb4"
+_cell_length_a       4.6306274485241685
+_cell_length_b       4.6306274485241685
+_cell_length_c       18.924657440673634
+_cell_angle_alpha    97.0273869335
+_cell_angle_beta     82.9726130665
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.0  0.0  0.0  1.0000
+  Te  Te1       1.0  0.6948139799999998  0.3051860199999998  0.9155580599999998  1.0000
+  Te  Te2       1.0  0.5000000000000001  0.5000000000000003  0.5  1.0000
+  Te  Te3       1.0  0.09773767000000012  0.9022623300000009  0.70678699  1.0000
+  Te  Te4       1.0  0.30518602  0.6948139800000002  0.08444194  1.0000
+  Te  Te5       1.0  0.90226233  0.09773767000000012  0.29321301  1.0000
+  Pb  Pb1       1.0  0.6035484200000001  0.3964515800000003  0.18935474000000002  1.0000
+  Pb  Pb2       1.0  0.20109061  0.7989093900000004  0.39672817  1.0000
+  Pb  Pb3       1.0  0.7989093899999998  0.20109061000000028  0.60327183  1.0000
+  Pb  Pb4       1.0  0.3964515800000001  0.6035484200000004  0.81064526  1.0000

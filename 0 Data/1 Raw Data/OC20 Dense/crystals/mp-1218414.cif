@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Sr2Zn3Cd
+_chemical_formula_sum              "Sr2 Zn3 Cd1"
+_cell_length_a       4.99569009
+_cell_length_b       6.201650891890891
+_cell_length_c       6.250726071892115
+_cell_angle_alpha    98.5407617369566
+_cell_angle_beta     113.5537240099767
+_cell_angle_gamma    66.24847906988701
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.7500141999999999  0.69825027  0.19827866999999996  1.0000
+  Sr  Sr2       1.0  0.25080482  0.29892441000000003  0.80053405  1.0000
+  Zn  Zn1       1.0  0.4308629  0.7436075300000001  0.60533333  1.0000
+  Zn  Zn2       1.0  0.062483439999999994  0.0921514  0.21711827999999997  1.0000
+  Zn  Zn3       1.0  0.94356232  0.89246119  0.7795858199999999  1.0000
+  Cd  Cd1       1.0  0.56227233  0.27460520000000005  0.39914986  1.0000

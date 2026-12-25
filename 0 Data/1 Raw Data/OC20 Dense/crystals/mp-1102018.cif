@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4P8
+_chemical_formula_sum              "Hf4 P8"
+_cell_length_a       3.52563758
+_cell_length_b       6.49016554
+_cell_length_c       8.72768671
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.75  0.22291997000000002  0.6642121200000001  1.0000
+  Hf  Hf2       1.0  0.75  0.7229199700000001  0.83578788  1.0000
+  Hf  Hf3       1.0  0.25  0.77708003  0.33578788  1.0000
+  Hf  Hf4       1.0  0.25  0.27708003  0.16421212  1.0000
+  P   P1        1.0  0.75  0.61069967  0.5393793000000001  1.0000
+  P   P2        1.0  0.75  0.11069967000000001  0.9606207  1.0000
+  P   P3        1.0  0.25  0.38930033  0.4606207  1.0000
+  P   P4        1.0  0.25  0.8893003300000001  0.0393793  1.0000
+  P   P5        1.0  0.75  0.59279069  0.14245787000000001  1.0000
+  P   P6        1.0  0.75  0.09279069000000001  0.35754213  1.0000
+  P   P7        1.0  0.25  0.40720931  0.8575421300000001  1.0000
+  P   P8        1.0  0.25  0.9072093100000002  0.64245787  1.0000

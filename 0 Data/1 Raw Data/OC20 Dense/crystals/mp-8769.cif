@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Co2Se4Rb4
+_chemical_formula_sum              "Co2 Se4 Rb4"
+_cell_length_a       6.521497750743094
+_cell_length_b       7.197699987951432
+_cell_length_c       8.405700849800258
+_cell_angle_alpha    115.34982830491418
+_cell_angle_beta     112.82520705994283
+_cell_angle_gamma    89.99999998191898
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.7499999999999999  3.818166231868234e-20  0.0  1.0000
+  Co  Co2       1.0  0.24999999999999997  0.0  0.0  1.0000
+  Se  Se1       1.0  0.5964747099999999  0.26977686  0.19294942000000004  1.0000
+  Se  Se2       1.0  0.9035252899999999  0.07682744  0.8070505799999999  1.0000
+  Se  Se3       1.0  0.09647471  0.92317256  0.19294941999999993  1.0000
+  Se  Se4       1.0  0.4035252899999999  0.73022314  0.80705058  1.0000
+  Rb  Rb1       1.0  0.64525147  0.81776159  0.29050293  1.0000
+  Rb  Rb2       1.0  0.35474853  0.18223841  0.7094970699999998  1.0000
+  Rb  Rb3       1.0  0.8547485299999998  0.52725866  0.7094970699999998  1.0000
+  Rb  Rb4       1.0  0.14525147  0.47274134  0.29050293  1.0000

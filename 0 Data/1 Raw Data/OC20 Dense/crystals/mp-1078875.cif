@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       V4Zn5
+_chemical_formula_sum              "V4 Zn5"
+_cell_length_a       3.20400513
+_cell_length_b       6.5426015889693145
+_cell_length_c       6.5426015889693145
+_cell_angle_alpha    86.5627680327133
+_cell_angle_beta     75.82660644623486
+_cell_angle_gamma    75.82660644623486
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  3.4651100094373333e-17  0.34436756  0.65563244  1.0000
+  V   V2        1.0  6.930220018874667e-17  0.65563244  0.34436756  1.0000
+  V   V3        1.0  0.65563244  0.34436756  0.34436756  1.0000
+  V   V4        1.0  0.34436756  0.65563244  0.65563244  1.0000
+  Zn  Zn1       1.0  0.0  0.0  0.0  1.0000
+  Zn  Zn2       1.0  0.32971519  0.0  0.3405696200000001  1.0000
+  Zn  Zn3       1.0  0.6702848100000001  0.9999999999999999  0.65943038  1.0000
+  Zn  Zn4       1.0  0.6702848100000001  0.65943038  0.0  1.0000
+  Zn  Zn5       1.0  0.32971519  0.34056962  0.0  1.0000

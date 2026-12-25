@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cs2Au2Cl8
+_chemical_formula_sum              "Cs2 Au2 Cl8"
+_cell_length_a       6.47129541
+_cell_length_b       7.486477924806584
+_cell_length_c       10.343139163470633
+_cell_angle_alpha    103.34543843210065
+_cell_angle_beta     90.0
+_cell_angle_gamma    115.60719050159707
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.2975642  0.0  0.25  1.0000
+  Cs  Cs2       1.0  0.7024358  1.0647591022969175e-18  0.7499999999999999  1.0000
+  Au  Au1       1.0  0.0  0.5  0.4999999999999999  1.0000
+  Au  Au2       1.0  0.5  0.5  0.0  1.0000
+  Cl  Cl1       1.0  0.13214093  0.85681019  0.56919235  1.0000
+  Cl  Cl2       1.0  0.27533074  0.14318981  0.9308076499999999  1.0000
+  Cl  Cl3       1.0  0.8678590699999998  0.14318981  0.43080764999999993  1.0000
+  Cl  Cl4       1.0  0.72466926  0.85681019  0.06919235  1.0000
+  Cl  Cl5       1.0  0.30640433  0.54640524  0.3670201799999999  1.0000
+  Cl  Cl6       1.0  0.75999909  0.45359476000000004  0.13297982  1.0000
+  Cl  Cl7       1.0  0.69359567  0.45359476000000004  0.6329798199999999  1.0000
+  Cl  Cl8       1.0  0.24000091  0.54640524  0.8670201799999999  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Se6Pd4Tl2
+_chemical_formula_sum              "Se6 Pd4 Tl2"
+_cell_length_a       7.59033501
+_cell_length_b       7.590335005859393
+_cell_length_c       6.08661118
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999997446395
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Se  Se1       1.0  0.83020892  0.16979108  0.20940922  1.0000
+  Se  Se2       1.0  0.83020892  0.66041783  0.20940922  1.0000
+  Se  Se3       1.0  0.33958217  0.16979108  0.20940922  1.0000
+  Se  Se4       1.0  0.66041783  0.83020892  0.79059078  1.0000
+  Se  Se5       1.0  0.16979108  0.83020892  0.79059078  1.0000
+  Se  Se6       1.0  0.16979108000000004  0.33958217000000007  0.79059078  1.0000
+  Pd  Pd1       1.0  0.0  0.0  0.0  1.0000
+  Pd  Pd2       1.0  0.0  0.5  0.0  1.0000
+  Pd  Pd3       1.0  0.49999999999999994  0.0  0.0  1.0000
+  Pd  Pd4       1.0  0.49999999999999994  0.5  0.0  1.0000
+  Tl  Tl1       1.0  0.66666667  0.33333333  0.64387185  1.0000
+  Tl  Tl2       1.0  0.3333333299999999  0.6666666699999999  0.35612815000000003  1.0000

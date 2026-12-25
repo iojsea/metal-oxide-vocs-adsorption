@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Fe4Te3Se
+_chemical_formula_sum              "Fe4 Te3 Se1"
+_cell_length_a       3.6049031
+_cell_length_b       7.312862176147382
+_cell_length_c       7.312862176147382
+_cell_angle_alpha    59.256423278270084
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.5  0.25338604  0.75338604  1.0000
+  Fe  Fe2       1.0  0.5  0.75129411  0.25129411  1.0000
+  Fe  Fe3       1.0  0.0  0.0061386300000000355  0.99882738  1.0000
+  Fe  Fe4       1.0  0.0  0.49882738  0.50613863  1.0000
+  Te  Te1       1.0  0.0  0.89279819  0.39279819000000005  1.0000
+  Te  Te2       1.0  0.5  0.35902207999999997  0.36100408  1.0000
+  Te  Te3       1.0  0.5  0.8610040799999998  0.85902208  1.0000
+  Se  Se1       1.0  0.0  0.3775294900000001  0.87752949  1.0000

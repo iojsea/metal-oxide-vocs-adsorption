@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       In3Sn3Au4
+_chemical_formula_sum              "In3 Sn3 Au4"
+_cell_length_a       4.813137426375634
+_cell_length_b       4.813137426375634
+_cell_length_c       12.794953658471771
+_cell_angle_alpha    89.6216952097084
+_cell_angle_beta     90.37830479029161
+_cell_angle_gamma    119.77364603902718
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.6679338300000001  0.33206617000000005  0.41636514999999996  1.0000
+  In  In2       1.0  0.33247309  0.66752691  0.58660092  1.0000
+  In  In3       1.0  0.33288072  0.66711928  0.90885447  1.0000
+  Sn  Sn1       1.0  0.6669502400000001  0.33304976000000003  0.08736379  1.0000
+  Sn  Sn2       1.0  0.00037367999999996686  0.99962632  0.74837448  1.0000
+  Sn  Sn3       1.0  0.99944821  0.0005517900000000348  0.2525885  1.0000
+  Au  Au1       1.0  0.66712094  0.33287906  0.6401031199999999  1.0000
+  Au  Au2       1.0  0.33312802  0.66687198  0.36050805  1.0000
+  Au  Au3       1.0  0.33294551  0.66705449  0.13541083  1.0000
+  Au  Au4       1.0  0.6667457600000001  0.3332542400000001  0.86383069  1.0000

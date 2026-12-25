@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Al12Mn2
+_chemical_formula_sum              "Al12 Mn2"
+_cell_length_a       4.992786243430824
+_cell_length_b       4.99278624818644
+_cell_length_c       8.86970407
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    98.81538999323975
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.031281860000000015  0.3961988900000001  0.75  1.0000
+  Al  Al2       1.0  0.96871814  0.60380111  0.25  1.0000
+  Al  Al3       1.0  0.32666360000000005  0.6733364  0.0  1.0000
+  Al  Al4       1.0  0.6733364  0.32666360000000005  0.5  1.0000
+  Al  Al5       1.0  0.6733364  0.32666360000000005  0.0  1.0000
+  Al  Al6       1.0  0.32666360000000005  0.6733364  0.5  1.0000
+  Al  Al7       1.0  0.14022822  0.14022822  0.10042284  1.0000
+  Al  Al8       1.0  0.85977178  0.8597717799999999  0.60042284  1.0000
+  Al  Al9       1.0  0.14022822  0.14022822  0.39957716  1.0000
+  Al  Al10      1.0  0.85977178  0.8597717799999999  0.8995771599999999  1.0000
+  Al  Al11      1.0  0.6038011100000001  0.9687181400000001  0.25  1.0000
+  Al  Al12      1.0  0.39619889  0.03128186000000001  0.75  1.0000
+  Mn  Mn1       1.0  0.54314138  0.5431413800000001  0.75  1.0000
+  Mn  Mn2       1.0  0.45685862  0.45685862000000005  0.25  1.0000

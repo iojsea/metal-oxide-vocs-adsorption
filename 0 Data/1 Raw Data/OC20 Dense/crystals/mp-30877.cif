@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Sr2Tl4
+_chemical_formula_sum              "Sr2 Tl4"
+_cell_length_a       5.3037747
+_cell_length_b       5.303774708334899
+_cell_length_c       8.57899013
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000007275544
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.0  0.0  0.25  1.0000
+  Sr  Sr2       1.0  0.0  0.0  0.75  1.0000
+  Tl  Tl1       1.0  0.33333333  0.66666667  0.45114679  1.0000
+  Tl  Tl2       1.0  0.6666666699999999  0.3333333299999999  0.9511467900000001  1.0000
+  Tl  Tl3       1.0  0.6666666699999999  0.3333333299999999  0.54885321  1.0000
+  Tl  Tl4       1.0  0.33333333  0.66666667  0.04885321  1.0000

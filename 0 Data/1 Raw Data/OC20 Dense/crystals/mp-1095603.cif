@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Y4As4Se4
+_chemical_formula_sum              "Y4 As4 Se4"
+_cell_length_a       3.9708925072258023
+_cell_length_b       3.9430867641549776
+_cell_length_c       17.79559112
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    89.96328832113385
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.75943193  0.24959141999999995  0.13911356  1.0000
+  Y   Y2        1.0  0.74056807  0.25040858000000005  0.63911356  1.0000
+  Y   Y3        1.0  0.24056807000000002  0.75040858  0.86088644  1.0000
+  Y   Y4        1.0  0.25943193  0.74959142  0.36088644  1.0000
+  As  As1       1.0  0.78435818  0.7538979200000001  0.49879714999999997  1.0000
+  As  As2       1.0  0.71564182  0.7461020799999999  0.99879715  1.0000
+  As  As3       1.0  0.21564181999999993  0.24610208000000003  0.50120285  1.0000
+  As  As4       1.0  0.28435818  0.25389792  0.00120285  1.0000
+  Se  Se1       1.0  0.7573176900000002  0.24995978000000005  0.31219234  1.0000
+  Se  Se2       1.0  0.7426823099999998  0.25004021999999987  0.81219234  1.0000
+  Se  Se3       1.0  0.24268231000000004  0.7500402200000001  0.68780766  1.0000
+  Se  Se4       1.0  0.25731768999999993  0.74995978  0.18780766  1.0000

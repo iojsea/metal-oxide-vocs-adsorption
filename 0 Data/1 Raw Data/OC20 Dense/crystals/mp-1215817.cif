@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Ga2Co6
+_chemical_formula_sum              "Zr4 Ga2 Co6"
+_cell_length_a       5.109628231482261
+_cell_length_b       5.109628231482261
+_cell_length_c       7.8218533
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00641914546003
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.6666516  0.33334840000000004  0.5613959500000001  1.0000
+  Zr  Zr2       1.0  0.3333484  0.6666516  0.4386040500000001  1.0000
+  Zr  Zr3       1.0  0.3333484  0.6666516  0.061395950000000005  1.0000
+  Zr  Zr4       1.0  0.6666516  0.33334840000000004  0.9386040500000001  1.0000
+  Ga  Ga1       1.0  0.0  0.0  0.5  1.0000
+  Ga  Ga2       1.0  0.0  0.0  0.0  1.0000
+  Co  Co1       1.0  0.17190787  0.34375797  0.75  1.0000
+  Co  Co2       1.0  0.1719045000000001  0.8280955000000001  0.75  1.0000
+  Co  Co3       1.0  0.65624203  0.82809213  0.75  1.0000
+  Co  Co4       1.0  0.8280921299999999  0.6562420299999999  0.25  1.0000
+  Co  Co5       1.0  0.8280955  0.17190450000000004  0.25  1.0000
+  Co  Co6       1.0  0.34375797  0.17190787  0.25  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Zr6Sn2
+_chemical_formula_sum              "Zr6 Sn2"
+_cell_length_a       6.35505908
+_cell_length_b       6.355060257937166
+_cell_length_c       5.2393716
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999956642202
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.167635  0.33526999  0.25  1.0000
+  Zr  Zr2       1.0  0.66472901  0.832364  0.25  1.0000
+  Zr  Zr3       1.0  0.16763499999999998  0.832364  0.25  1.0000
+  Zr  Zr4       1.0  0.832366  0.66473101  0.749999  1.0000
+  Zr  Zr5       1.0  0.33527099000000005  0.167636  0.749999  1.0000
+  Zr  Zr6       1.0  0.8323670000000001  0.167636  0.749999  1.0000
+  Sn  Sn1       1.0  0.333333  0.666666  0.749999  1.0000
+  Sn  Sn2       1.0  0.666666  0.333333  0.25  1.0000

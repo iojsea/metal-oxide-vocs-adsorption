@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ga2Ge2Te2
+_chemical_formula_sum              "Ga2 Ge2 Te2"
+_cell_length_a       12.57557580818833
+_cell_length_b       12.575575804486663
+_cell_length_c       12.57557580467736
+_cell_angle_alpha    19.128578753923364
+_cell_angle_beta     19.128578797929677
+_cell_angle_gamma    19.128578767798007
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.2547185100000001  0.25471851  0.25471850999999984  1.0000
+  Ga  Ga2       1.0  0.7452814900000001  0.7452814899999998  0.7452814900000002  1.0000
+  Ge  Ge1       1.0  0.32234464  0.32234464  0.32234463999999996  1.0000
+  Ge  Ge2       1.0  0.6776553600000002  0.6776553599999999  0.67765536  1.0000
+  Te  Te1       1.0  0.11336339  0.11336339  0.11336339000000002  1.0000
+  Te  Te2       1.0  0.88663661  0.8866366099999999  0.88663661  1.0000

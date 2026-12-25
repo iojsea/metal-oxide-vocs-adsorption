@@ -1,0 +1,40 @@
+data_image0
+_chemical_formula_structural       P3Pd12
+_chemical_formula_sum              "P3 Pd12"
+_cell_length_a       5.2322861176462006
+_cell_length_b       5.77893428584568
+_cell_length_c       7.6951185
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.29602927943012
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.45350648  0.8807108399999999  0.25  1.0000
+  P   P2        1.0  0.95516971  0.6097361699999999  0.75  1.0000
+  P   P3        1.0  0.5448457400000001  0.11490611999999999  0.75  1.0000
+  Pd  Pd1       1.0  0.64465269  0.52000008  0.25  1.0000
+  Pd  Pd2       1.0  0.86962045  0.033523159999999996  0.25  1.0000
+  Pd  Pd3       1.0  0.37215483  0.48265517999999996  0.75  1.0000
+  Pd  Pd4       1.0  0.12697543  0.9832217999999998  0.75  1.0000
+  Pd  Pd5       1.0  0.16822017000000003  0.6746846199999998  0.06485559  1.0000
+  Pd  Pd6       1.0  0.32790508  0.1826297  0.43611031  1.0000
+  Pd  Pd7       1.0  0.82906195  0.31758236  0.55672462  1.0000
+  Pd  Pd8       1.0  0.67155013  0.8200266299999999  0.94030186  1.0000
+  Pd  Pd9       1.0  0.82906195  0.31758236  0.94327538  1.0000
+  Pd  Pd10      1.0  0.67155013  0.8200266299999999  0.55969814  1.0000
+  Pd  Pd11      1.0  0.16822017000000003  0.6746846199999998  0.43514441  1.0000
+  Pd  Pd12      1.0  0.32790508  0.1826297  0.06388969  1.0000

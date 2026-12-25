@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Si2Co2Y
+_chemical_formula_sum              "Si2 Co2 Y1"
+_cell_length_a       3.903472031793377
+_cell_length_b       3.903472024171705
+_cell_length_c       5.635062405258704
+_cell_angle_alpha    110.26457499698823
+_cell_angle_beta     110.26457497671514
+_cell_angle_gamma    90.0000000359002
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.6285274300000001  0.62852743  0.2570548700000001  1.0000
+  Si  Si2       1.0  0.37147257  0.37147257  0.7429451300000001  1.0000
+  Co  Co1       1.0  0.25  0.75  0.5000000000000001  1.0000
+  Co  Co2       1.0  0.7500000000000001  0.25  0.5  1.0000
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Nb4P4Ru4
+_chemical_formula_sum              "Nb4 P4 Ru4"
+_cell_length_a       3.77076502
+_cell_length_b       6.38354376
+_cell_length_c       7.23228016
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.7500000000000001  0.47614848000000004  0.6731072599999999  1.0000
+  Nb  Nb2       1.0  0.7500000000000001  0.97614848  0.82689274  1.0000
+  Nb  Nb3       1.0  0.25  0.52385152  0.32689273999999996  1.0000
+  Nb  Nb4       1.0  0.25  0.02385152  0.17310726  1.0000
+  P   P1        1.0  0.7500000000000001  0.23175127  0.37747368  1.0000
+  P   P2        1.0  0.7500000000000001  0.73175127  0.12252631999999998  1.0000
+  P   P3        1.0  0.25  0.7682487300000002  0.6225263199999999  1.0000
+  P   P4        1.0  0.25  0.26824873000000005  0.87747368  1.0000
+  Ru  Ru1       1.0  0.7500000000000001  0.35543332  0.06312531999999998  1.0000
+  Ru  Ru2       1.0  0.7500000000000001  0.8554333200000002  0.43687467999999996  1.0000
+  Ru  Ru3       1.0  0.25  0.64456668  0.93687468  1.0000
+  Ru  Ru4       1.0  0.25  0.14456668  0.5631253199999999  1.0000

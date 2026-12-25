@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Si4Ti4
+_chemical_formula_sum              "Si4 Ti4"
+_cell_length_a       3.66000216
+_cell_length_b       5.03593417
+_cell_length_c       6.57738397
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.25  0.8542533999999999  0.54481182  1.0000
+  Si  Si2       1.0  0.7500000000000001  0.1457466  0.45518818000000005  1.0000
+  Si  Si3       1.0  0.7500000000000001  0.3542534  0.9551881800000002  1.0000
+  Si  Si4       1.0  0.25  0.6457466  0.04481182000000001  1.0000
+  Ti  Ti1       1.0  0.25  0.37193871999999994  0.67553895  1.0000
+  Ti  Ti2       1.0  0.7500000000000001  0.62806128  0.32446105  1.0000
+  Ti  Ti3       1.0  0.7500000000000001  0.87193872  0.8244610500000001  1.0000
+  Ti  Ti4       1.0  0.25  0.12806128  0.17553895  1.0000

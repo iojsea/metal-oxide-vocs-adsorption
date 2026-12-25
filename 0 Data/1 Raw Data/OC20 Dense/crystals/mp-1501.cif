@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Al6Pt10
+_chemical_formula_sum              "Al6 Pt10"
+_cell_length_a       4.02274015
+_cell_length_b       5.49173744
+_cell_length_c       10.94051757
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.5  0.18142544  0.63991755  1.0000
+  Al  Al2       1.0  0.5  0.8185745599999998  0.36008245  1.0000
+  Al  Al3       1.0  0.5  0.68142544  0.86008245  1.0000
+  Al  Al4       1.0  0.5  0.31857456  0.13991755  1.0000
+  Al  Al5       1.0  0.0  0.5  0.5  1.0000
+  Al  Al6       1.0  0.0  0.0  0.0  1.0000
+  Pt  Pt1       1.0  0.5  0.29292203  0.39275278  1.0000
+  Pt  Pt2       1.0  0.5  0.70707797  0.60724722  1.0000
+  Pt  Pt3       1.0  0.5  0.79292203  0.10724722000000002  1.0000
+  Pt  Pt4       1.0  0.5  0.20707797  0.8927527799999999  1.0000
+  Pt  Pt5       1.0  0.0  0.42860914  0.73091804  1.0000
+  Pt  Pt6       1.0  0.0  0.57139086  0.26908196  1.0000
+  Pt  Pt7       1.0  0.0  0.92860914  0.76908196  1.0000
+  Pt  Pt8       1.0  0.0  0.07139086  0.23091804  1.0000
+  Pt  Pt9       1.0  0.0  0.5  0.0  1.0000
+  Pt  Pt10      1.0  0.0  0.0  0.5  1.0000

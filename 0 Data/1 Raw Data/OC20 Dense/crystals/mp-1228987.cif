@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Al2Zn3S6
+_chemical_formula_sum              "Al2 Zn3 S6"
+_cell_length_a       6.675978265730272
+_cell_length_b       6.675273955871103
+_cell_length_c       7.331756478160109
+_cell_angle_alpha    62.91507464000137
+_cell_angle_beta     89.99998519652043
+_cell_angle_gamma    119.9994526617448
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.66744725  0.66821414  0.99763037  1.0000
+  Al  Al2       1.0  0.33056594999999994  0.99447005  0.00828557  1.0000
+  Zn  Zn1       1.0  0.84768565  0.35257020999999994  0.49872024000000004  1.0000
+  Zn  Zn2       1.0  0.4820527600000001  0.6630920800000001  0.49873706  1.0000
+  Zn  Zn3       1.0  0.17158950000000003  0.98694305  0.4987608  1.0000
+  S   S1        1.0  0.9589476699999999  0.59853982  0.11582677000000001  1.0000
+  S   S2        1.0  0.61890154  0.9112094599999999  0.11583098000000001  1.0000
+  S   S3        1.0  0.30621477  0.2585228  0.11585874999999998  1.0000
+  S   S4        1.0  0.45515202999999993  0.24362788999999996  0.63461724  1.0000
+  S   S5        1.0  0.11933345000000005  0.5719358400000001  0.64206182  1.0000
+  S   S6        1.0  0.7921424399999999  0.91754167  0.62367041  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       H2N4P2
+_chemical_formula_sum              "H2 N4 P2"
+_cell_length_a       4.774532388175529
+_cell_length_b       4.805992730587091
+_cell_length_c       4.895608454563601
+_cell_angle_alpha    119.31631453334622
+_cell_angle_beta     119.10527927544291
+_cell_angle_gamma    90.00560518392143
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  H   H1        1.0  0.48423381000000004  0.3741654  0.24839756  1.0000
+  H   H2        1.0  0.76489337  0.8757553  0.25169801  1.0000
+  N   N1        1.0  0.12666108  0.72971718  0.75172878  1.0000
+  N   N2        1.0  0.26941858  0.37486169  0.24903646  1.0000
+  N   N3        1.0  0.62493921  0.019831679999999983  0.7482267  1.0000
+  N   N4        1.0  0.9796980500000001  0.8757824100000002  0.25093987  1.0000
+  P   P1        1.0  0.9898536100000002  0.9898283200000001  0.97968979  1.0000
+  P   P2        1.0  0.26030230000000004  0.76005803  0.52028282  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       ZnHg4Te5
+_chemical_formula_sum              "Zn1 Hg4 Te5"
+_cell_length_a       4.714818028481702
+_cell_length_b       4.714818028481702
+_cell_length_c       19.40642493132822
+_cell_angle_alpha    83.02272304587102
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.40026072999999973  0.8005214599999995  0.7992178099999999  1.0000
+  Hg  Hg1       1.0  0.0014083899999996804  0.0028167899999989444  0.99577482  1.0000
+  Hg  Hg2       1.0  0.60021037  0.20042074000000001  0.1993689  1.0000
+  Hg  Hg3       1.0  0.19964261999999985  0.3992852399999997  0.40107213999999997  1.0000
+  Hg  Hg4       1.0  0.7979170699999998  0.5958341399999998  0.6062487899999999  1.0000
+  Te  Te1       1.0  0.9510638900000001  0.90212778  0.14680833  1.0000
+  Te  Te2       1.0  0.5501364199999998  0.10027283999999964  0.34959073999999996  1.0000
+  Te  Te3       1.0  0.14933865999999996  0.2986773099999998  0.55198403  1.0000
+  Te  Te4       1.0  0.7471123999999998  0.4942247999999996  0.7586627999999999  1.0000
+  Te  Te5       1.0  0.35290945999999995  0.7058189099999993  0.9412716299999999  1.0000

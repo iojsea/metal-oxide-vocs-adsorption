@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Zn2TeSe
+_chemical_formula_sum              "Zn2 Te1 Se1"
+_cell_length_a       4.280901273384067
+_cell_length_b       4.280901280455135
+_cell_length_c       7.39685079971315
+_cell_angle_alpha    73.17956871571403
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999994535987
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.9950523200000001  0.9901046399999999  0.014843039999999964  1.0000
+  Zn  Zn2       1.0  0.50478066  0.009561319999999892  0.48565802  1.0000
+  Te  Te1       1.0  0.3753061400000002  0.7506122799999998  0.8740815800000001  1.0000
+  Se  Se1       1.0  0.8748608800000001  0.7497217600000001  0.37541736  1.0000

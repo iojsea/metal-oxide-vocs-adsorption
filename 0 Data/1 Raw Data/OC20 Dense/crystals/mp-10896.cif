@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       Al8Mn4Y
+_chemical_formula_sum              "Al8 Mn4 Y1"
+_cell_length_a       4.966400838128115
+_cell_length_b       6.72730960646814
+_cell_length_c       6.72730961194308
+_cell_angle_alpha    82.16901615151588
+_cell_angle_beta     68.33849871264314
+_cell_angle_gamma    68.3384987000662
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.34165274000000007  0.65834726  0.65834726  1.0000
+  Al  Al2       1.0  0.0  0.34165274  0.65834726  1.0000
+  Al  Al3       1.0  0.0  0.65834726  0.34165274000000007  1.0000
+  Al  Al4       1.0  0.6583472600000001  0.34165274  0.34165274000000007  1.0000
+  Al  Al5       1.0  0.28147869999999997  0.2185213  0.2185213  1.0000
+  Al  Al6       1.0  0.5000000000000001  0.7814787  0.2185213  1.0000
+  Al  Al7       1.0  0.5  0.2185213  0.7814787000000001  1.0000
+  Al  Al8       1.0  0.7185212999999999  0.7814787  0.7814787000000001  1.0000
+  Mn  Mn1       1.0  0.5  0.0  0.5  1.0000
+  Mn  Mn2       1.0  0.0  0.5  0.0  1.0000
+  Mn  Mn3       1.0  0.5  0.5  0.0  1.0000
+  Mn  Mn4       1.0  0.0  0.0  0.5  1.0000
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000

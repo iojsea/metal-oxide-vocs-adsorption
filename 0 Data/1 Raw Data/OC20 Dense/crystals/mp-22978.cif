@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Rb2MnCl4
+_chemical_formula_sum              "Rb2 Mn1 Cl4"
+_cell_length_a       4.997023223354787
+_cell_length_b       4.997022953209775
+_cell_length_c       8.76925469318988
+_cell_angle_alpha    106.5665015756202
+_cell_angle_beta     106.56649901964508
+_cell_angle_gamma    89.97209110092066
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rb  Rb1       1.0  0.64548547  0.6454854699999999  0.28605306999999996  1.0000
+  Rb  Rb2       1.0  0.35451453  0.35451452999999994  0.71394693  1.0000
+  Mn  Mn1       1.0  0.0  0.0  0.0  1.0000
+  Cl  Cl1       1.0  0.5  0.0  0.0  1.0000
+  Cl  Cl2       1.0  0.8453232500000001  0.8453232499999999  0.6900581499999998  1.0000
+  Cl  Cl3       1.0  0.0  0.5  0.0  1.0000
+  Cl  Cl4       1.0  0.15467675  0.15467675  0.3099418500000001  1.0000

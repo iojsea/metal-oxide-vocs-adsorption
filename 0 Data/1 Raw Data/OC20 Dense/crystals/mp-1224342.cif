@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       HfSc3Si8
+_chemical_formula_sum              "Hf1 Sc3 Si8"
+_cell_length_a       3.69614276
+_cell_length_b       3.75628719
+_cell_length_c       14.68842552
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.24999999999999997  0.0  0.10424042  1.0000
+  Sc  Sc1       1.0  0.24999999999999997  0.5  0.60278051  1.0000
+  Sc  Sc2       1.0  0.7499999999999999  0.5  0.39631913  1.0000
+  Sc  Sc3       1.0  0.7499999999999999  0.0  0.89810045  1.0000
+  Si  Si1       1.0  0.24999999999999997  0.0  0.44869586  1.0000
+  Si  Si2       1.0  0.24999999999999997  0.5  0.94513123  1.0000
+  Si  Si3       1.0  0.7499999999999999  0.5  0.0528056  1.0000
+  Si  Si4       1.0  0.7499999999999999  0.0  0.55275468  1.0000
+  Si  Si5       1.0  0.24999999999999997  0.5  0.24894793  1.0000
+  Si  Si6       1.0  0.24999999999999997  0.0  0.7495282  1.0000
+  Si  Si7       1.0  0.7499999999999999  0.0  0.24996554  1.0000
+  Si  Si8       1.0  0.7499999999999999  0.5  0.75073045  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       K8
+_chemical_formula_sum              "K8"
+_cell_length_a       8.121817553491201
+_cell_length_b       8.121817553491201
+_cell_length_c       10.44574427
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    70.4425318104784
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.24571020999999998  0.24571020999999998  0.0  1.0000
+  K   K2        1.0  0.7542897900000001  0.7542897899999998  0.0  1.0000
+  K   K3        1.0  0.7365371599999998  0.26346184000000006  0.2363421  1.0000
+  K   K4        1.0  0.2365371599999999  0.76346084  0.2636579  1.0000
+  K   K5        1.0  0.25428978999999996  0.25428979  0.5  1.0000
+  K   K6        1.0  0.74571021  0.74571021  0.5  1.0000
+  K   K7        1.0  0.76346084  0.23653715999999997  0.7363431  1.0000
+  K   K8        1.0  0.26346184  0.73653716  0.7636579  1.0000

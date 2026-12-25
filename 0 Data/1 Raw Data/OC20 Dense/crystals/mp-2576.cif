@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ge4Sr8
+_chemical_formula_sum              "Ge4 Sr8"
+_cell_length_a       5.27085021
+_cell_length_b       8.30677607
+_cell_length_c       9.81703507
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.25  0.75220694  0.39802971  1.0000
+  Ge  Ge2       1.0  0.75  0.24779306  0.60197029  1.0000
+  Ge  Ge3       1.0  0.25  0.25220694  0.10197029  1.0000
+  Ge  Ge4       1.0  0.75  0.74779306  0.89802971  1.0000
+  Sr  Sr1       1.0  0.75  0.3492352  0.92190235  1.0000
+  Sr  Sr2       1.0  0.25  0.6507648  0.07809765  1.0000
+  Sr  Sr3       1.0  0.75  0.8492352  0.57809765  1.0000
+  Sr  Sr4       1.0  0.25  0.1507648  0.42190235000000004  1.0000
+  Sr  Sr5       1.0  0.25  0.01836153  0.8264191499999999  1.0000
+  Sr  Sr6       1.0  0.75  0.98163847  0.17358085  1.0000
+  Sr  Sr7       1.0  0.25  0.51836153  0.67358085  1.0000
+  Sr  Sr8       1.0  0.75  0.48163847  0.32641915  1.0000

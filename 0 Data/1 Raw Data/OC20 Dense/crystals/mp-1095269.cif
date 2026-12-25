@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si12
+_chemical_formula_sum              "Si12"
+_cell_length_a       3.87400575
+_cell_length_b       5.7414116942952855
+_cell_length_c       12.79436916
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    109.71696279979845
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.24272666000000004  0.48545331  0.94529567  1.0000
+  Si  Si2       1.0  0.75727334  0.51454669  0.05470433000000001  1.0000
+  Si  Si3       1.0  0.24272666000000004  0.48545331  0.55470433  1.0000
+  Si  Si4       1.0  0.75727334  0.51454669  0.44529567000000003  1.0000
+  Si  Si5       1.0  0.5712367000000002  0.1424734  0.15702700000000003  1.0000
+  Si  Si6       1.0  0.42876330000000007  0.8575266  0.842973  1.0000
+  Si  Si7       1.0  0.5712367000000002  0.1424734  0.34297300000000003  1.0000
+  Si  Si8       1.0  0.42876330000000007  0.8575266  0.657027  1.0000
+  Si  Si9       1.0  0.02865897  0.05731794  0.90946269  1.0000
+  Si  Si10      1.0  0.9713410300000003  0.9426820600000001  0.09053731000000001  1.0000
+  Si  Si11      1.0  0.02865897  0.05731794  0.59053731  1.0000
+  Si  Si12      1.0  0.9713410300000003  0.9426820600000001  0.40946269  1.0000

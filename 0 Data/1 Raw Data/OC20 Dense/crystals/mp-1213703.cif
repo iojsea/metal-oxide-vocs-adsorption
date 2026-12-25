@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cs3Ca2Cl7
+_chemical_formula_sum              "Cs3 Ca2 Cl7"
+_cell_length_a       5.58921466
+_cell_length_b       5.58921466
+_cell_length_c       15.083168899403557
+_cell_angle_alpha    100.67744892231259
+_cell_angle_beta     100.67744892231259
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.31618108999999994  0.31618108999999994  0.6323621799999999  1.0000
+  Cs  Cs2       1.0  0.68381891  0.68381891  0.36763782  1.0000
+  Cs  Cs3       1.0  0.5  0.5  0.0  1.0000
+  Ca  Ca1       1.0  0.09699926  0.09699926  0.19399852  1.0000
+  Ca  Ca2       1.0  0.90300074  0.90300074  0.80600148  1.0000
+  Cl  Cl1       1.0  0.09581187000000001  0.59581187  0.19162373  1.0000
+  Cl  Cl2       1.0  0.90418813  0.4041881299999999  0.8083762699999999  1.0000
+  Cl  Cl3       1.0  0.59581187  0.09581187000000001  0.19162373  1.0000
+  Cl  Cl4       1.0  0.4041881299999999  0.90418813  0.8083762699999999  1.0000
+  Cl  Cl5       1.0  0.19244327  0.19244327  0.38488653  1.0000
+  Cl  Cl6       1.0  0.80755673  0.80755673  0.61511347  1.0000
+  Cl  Cl7       1.0  0.0  0.0  0.0  1.0000

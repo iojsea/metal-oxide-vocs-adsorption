@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Fe2Co2Si4
+_chemical_formula_sum              "Fe2 Co2 Si4"
+_cell_length_a       4.474567074102186
+_cell_length_b       4.467148963933922
+_cell_length_c       4.46089836
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.14057241811518
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.36368153  0.8582956299999999  0.64091408  1.0000
+  Fe  Fe2       1.0  0.13631847  0.14170436999999997  0.14091408  1.0000
+  Co  Co1       1.0  0.85614289  0.6372865899999999  0.36140074  1.0000
+  Co  Co2       1.0  0.64385711  0.36271340999999996  0.86140074  1.0000
+  Si  Si1       1.0  0.16206415  0.34159232999999994  0.6566045  1.0000
+  Si  Si2       1.0  0.33793585  0.65840767  0.1566045  1.0000
+  Si  Si3       1.0  0.655256  0.15629703999999997  0.34108068  1.0000
+  Si  Si4       1.0  0.844744  0.8437029599999999  0.84108068  1.0000

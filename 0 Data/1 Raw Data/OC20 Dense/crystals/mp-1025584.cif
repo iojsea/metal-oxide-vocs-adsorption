@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       W3Se2S4
+_chemical_formula_sum              "W3 Se2 S4"
+_cell_length_a       3.2433128
+_cell_length_b       3.2433034110371284
+_cell_length_c       29.79693555
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00009596577854
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  W   W1        1.0  0.33330598  0.66661196  0.11562053  1.0000
+  W   W2        1.0  0.33330598  0.66661196  0.57834447  1.0000
+  W   W3        1.0  0.6666938500000001  0.33338771  0.346982  1.0000
+  Se  Se1       1.0  0.33335917  0.66671934  0.40474601  1.0000
+  Se  Se2       1.0  0.33335917  0.66671934  0.28921899  1.0000
+  S   S1        1.0  0.66664405  0.3332871  0.06321073  1.0000
+  S   S2        1.0  0.6666443700000001  0.33328775  0.52593096  1.0000
+  S   S3        1.0  0.6666443700000001  0.33328775  0.16803404  1.0000
+  S   S4        1.0  0.66664405  0.3332871  0.6307532700000001  1.0000

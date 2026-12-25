@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       Ca2Sn3S8
+_chemical_formula_sum              "Ca2 Sn3 S8"
+_cell_length_a       6.5858395216158305
+_cell_length_b       7.6593917
+_cell_length_c       8.002678023014164
+_cell_angle_alpha    61.40914056291063
+_cell_angle_beta     73.07089367334234
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.65869984  0.7293273300000002  0.54134535  1.0000
+  Ca  Ca2       1.0  0.34130015999999996  0.27067267  0.45865465  1.0000
+  Sn  Sn1       1.0  0.5  0.0  0.0  1.0000
+  Sn  Sn2       1.0  0.0  0.73939049  0.0  1.0000
+  Sn  Sn3       1.0  0.0  0.26060950999999993  0.0  1.0000
+  S   S1        1.0  0.40181402  0.88513498  0.77376152  1.0000
+  S   S2        1.0  0.40181402  0.34110351  0.77376152  1.0000
+  S   S3        1.0  0.5981859799999999  0.11486501999999997  0.22623848  1.0000
+  S   S4        1.0  0.5981859799999999  0.6588964899999998  0.22623848  1.0000
+  S   S5        1.0  0.9138394399999997  0.10868268999999994  0.7826346100000001  1.0000
+  S   S6        1.0  0.08616056  0.8913173099999999  0.21736539  1.0000
+  S   S7        1.0  0.9576296099999999  0.6192863999999999  0.76142719  1.0000
+  S   S8        1.0  0.042370389999999994  0.3807135999999999  0.23857281  1.0000

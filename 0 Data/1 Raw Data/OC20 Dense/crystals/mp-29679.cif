@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       P2Cl4Hg4
+_chemical_formula_sum              "P2 Cl4 Hg4"
+_cell_length_a       6.1273593318061605
+_cell_length_b       6.127359329142058
+_cell_length_c       7.8648748911725015
+_cell_angle_alpha    70.76380493704379
+_cell_angle_beta     70.76380493787849
+_cell_angle_gamma    85.15094366931174
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.36185915  0.3618591499999999  0.08425481999999998  1.0000
+  P   P2        1.0  0.63814085  0.63814085  0.91574518  1.0000
+  Cl  Cl1       1.0  0.27738361  0.72261639  0.5  1.0000
+  Cl  Cl2       1.0  0.72261639  0.27738361  0.5  1.0000
+  Cl  Cl3       1.0  0.89244983  0.8924498300000001  0.22116943  1.0000
+  Cl  Cl4       1.0  0.10755017000000001  0.10755017000000001  0.77883057  1.0000
+  Hg  Hg1       1.0  0.5  0.0  0.0  1.0000
+  Hg  Hg2       1.0  0.0  0.5  0.0  1.0000
+  Hg  Hg3       1.0  0.29334318  0.29334318  0.4283740499999999  1.0000
+  Hg  Hg4       1.0  0.7066568199999999  0.70665682  0.57162595  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       In2Sn2Cl6
+_chemical_formula_sum              "In2 Sn2 Cl6"
+_cell_length_a       8.09800605623608
+_cell_length_b       8.098007067898994
+_cell_length_c       8.25995743954971
+_cell_angle_alpha    60.64649539716823
+_cell_angle_beta     60.646498527970564
+_cell_angle_gamma    59.99999954353616
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.8612923400000002  0.8612913399999997  0.41612598999999995  1.0000
+  In  In2       1.0  0.13870865999999996  0.13870966  0.58387401  1.0000
+  Sn  Sn1       1.0  0.6637860399999999  0.6637840400000001  0.00864586999999988  1.0000
+  Sn  Sn2       1.0  0.3362149600000002  0.33621596  0.9913541299999998  1.0000
+  Cl  Cl1       1.0  0.48315163000000005  0.7350023800000001  0.7695413599999998  1.0000
+  Cl  Cl2       1.0  0.012303630000000062  0.48315262999999997  0.76954136  1.0000
+  Cl  Cl3       1.0  0.73500238  0.012304630000000002  0.76954036  1.0000
+  Cl  Cl4       1.0  0.51684837  0.26499762000000004  0.23045963999999997  1.0000
+  Cl  Cl5       1.0  0.26499762000000016  0.98769537  0.23045864000000002  1.0000
+  Cl  Cl6       1.0  0.98769437  0.51684837  0.23045963999999985  1.0000

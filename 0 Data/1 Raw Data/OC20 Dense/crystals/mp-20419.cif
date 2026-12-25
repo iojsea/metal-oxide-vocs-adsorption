@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       N2Ca8In4
+_chemical_formula_sum              "N2 Ca8 In4"
+_cell_length_a       5.003103700958972
+_cell_length_b       5.003103697447832
+_cell_length_c       15.19490210396328
+_cell_angle_alpha    99.47579878620513
+_cell_angle_beta     99.47579878187959
+_cell_angle_gamma    90.00000006974571
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.625  0.875  0.75  1.0000
+  N   N2        1.0  0.375  0.125  0.25  1.0000
+  Ca  Ca1       1.0  0.54383246  0.79383246  0.5876649199999999  1.0000
+  Ca  Ca2       1.0  0.37579625  0.62579625  0.2515925  1.0000
+  Ca  Ca3       1.0  0.70616754  0.95616754  0.91233508  1.0000
+  Ca  Ca4       1.0  0.29383246  0.04383246  0.08766492  1.0000
+  Ca  Ca5       1.0  0.45616754000000004  0.20616754  0.41233508  1.0000
+  Ca  Ca6       1.0  0.8742037500000001  0.12420374999999999  0.2484075  1.0000
+  Ca  Ca7       1.0  0.62420375  0.37420375  0.7484075  1.0000
+  Ca  Ca8       1.0  0.12579625  0.8757962500000002  0.7515925  1.0000
+  In  In1       1.0  0.78450244  0.53450244  0.06900487000000001  1.0000
+  In  In2       1.0  0.03450244  0.28450244  0.5690048699999999  1.0000
+  In  In3       1.0  0.9654975600000001  0.71549756  0.43099513  1.0000
+  In  In4       1.0  0.21549756  0.46549756000000003  0.93099513  1.0000

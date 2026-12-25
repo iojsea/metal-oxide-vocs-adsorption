@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Mn2Fe2Si4
+_chemical_formula_sum              "Mn2 Fe2 Si4"
+_cell_length_a       4.499455624918203
+_cell_length_b       4.49423091509322
+_cell_length_c       4.49825981
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    89.77252645500614
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.36108001  0.8655393299999999  0.63667889  1.0000
+  Mn  Mn2       1.0  0.13891999  0.13446066999999998  0.13667889  1.0000
+  Fe  Fe1       1.0  0.86443575  0.6392503999999999  0.36356591  1.0000
+  Fe  Fe2       1.0  0.63556425  0.36074959999999995  0.86356591  1.0000
+  Si  Si1       1.0  0.15597908  0.34666959999999997  0.65654871  1.0000
+  Si  Si2       1.0  0.34402092  0.6533304  0.15654871  1.0000
+  Si  Si3       1.0  0.65697454  0.16063103999999997  0.34320648  1.0000
+  Si  Si4       1.0  0.84302546  0.8393689599999999  0.84320648  1.0000

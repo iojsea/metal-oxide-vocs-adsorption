@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Sr2Cd2Pb2
+_chemical_formula_sum              "Sr2 Cd2 Pb2"
+_cell_length_a       5.42907962
+_cell_length_b       6.601578885793354
+_cell_length_c       6.765142785949409
+_cell_angle_alpha    96.32527751404294
+_cell_angle_beta     113.65658817154062
+_cell_angle_gamma    65.7200409489913
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.74655166  0.7126960699999999  0.20579938  1.0000
+  Sr  Sr2       1.0  0.25344834  0.28730393  0.79420062  1.0000
+  Cd  Cd1       1.0  0.55342606  0.28799739  0.39484951999999995  1.0000
+  Cd  Cd2       1.0  0.44657394  0.71200261  0.6051504799999999  1.0000
+  Pb  Pb1       1.0  0.05483038999999999  0.11454535000000002  0.22420613  1.0000
+  Pb  Pb2       1.0  0.94516961  0.88545465  0.7757938699999999  1.0000

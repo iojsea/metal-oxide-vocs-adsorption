@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       NaZn4As3
+_chemical_formula_sum              "Na1 Zn4 As3"
+_cell_length_a       4.249003347942422
+_cell_length_b       4.249003347942422
+_cell_length_c       11.360326973679122
+_cell_angle_alpha    79.22162260981398
+_cell_angle_beta     79.22162260981398
+_cell_angle_gamma    60.00000485891907
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.5  0.5  0.5  1.0000
+  Zn  Zn1       1.0  0.09179719  0.09179719000000004  0.72460842  1.0000
+  Zn  Zn2       1.0  0.9082028099999997  0.9082028100000001  0.27539158  1.0000
+  Zn  Zn3       1.0  0.30070976999999993  0.30070977000000004  0.09787069000000001  1.0000
+  Zn  Zn4       1.0  0.69929023  0.69929023  0.90212931  1.0000
+  As  As1       1.0  0.22534173  0.22534173  0.32397481  1.0000
+  As  As2       1.0  0.7746582699999999  0.7746582700000001  0.67602519  1.0000
+  As  As3       1.0  0.0  0.0  0.0  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4Fe6Si2
+_chemical_formula_sum              "Hf4 Fe6 Si2"
+_cell_length_a       4.939342271642428
+_cell_length_b       4.939342271642428
+_cell_length_c       7.95945454
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.01474763306868
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.6666883100000001  0.33331169000000005  0.56367947  1.0000
+  Hf  Hf2       1.0  0.33331169  0.66668831  0.43632053  1.0000
+  Hf  Hf3       1.0  0.33331169  0.66668831  0.06367947  1.0000
+  Hf  Hf4       1.0  0.6666883100000001  0.33331169000000005  0.93632053  1.0000
+  Fe  Fe1       1.0  0.16997934999999997  0.33994395  0.75  1.0000
+  Fe  Fe2       1.0  0.16999730999999996  0.83000269  0.75  1.0000
+  Fe  Fe3       1.0  0.6600560499999999  0.8300206499999999  0.75  1.0000
+  Fe  Fe4       1.0  0.8300206499999999  0.6600560499999999  0.25  1.0000
+  Fe  Fe5       1.0  0.83000269  0.16999730999999996  0.25  1.0000
+  Fe  Fe6       1.0  0.33994395  0.16997934999999997  0.25  1.0000
+  Si  Si1       1.0  0.0  0.0  0.5  1.0000
+  Si  Si2       1.0  0.0  0.0  0.0  1.0000

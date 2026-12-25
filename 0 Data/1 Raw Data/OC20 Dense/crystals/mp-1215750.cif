@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr3Fe8Si
+_chemical_formula_sum              "Zr3 Fe8 Si1"
+_cell_length_a       4.851759050087396
+_cell_length_b       4.851759050087396
+_cell_length_c       8.366662484875794
+_cell_angle_alpha    106.8547221609914
+_cell_angle_beta     73.1452778390086
+_cell_angle_gamma    119.99999990357763
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.3753541000000001  0.6246459  0.87393771  1.0000
+  Zr  Zr2       1.0  0.9958617799999999  0.004138219999999979  0.01241466000000002  1.0000
+  Zr  Zr3       1.0  0.50320914  0.49679086  0.49037259  1.0000
+  Fe  Fe1       1.0  0.43648368  0.56351632  0.19023784000000002  1.0000
+  Fe  Fe2       1.0  0.93790164  0.06209835999999999  0.68340164  1.0000
+  Fe  Fe3       1.0  0.43648368  0.06320519999999998  0.19023784000000002  1.0000
+  Fe  Fe4       1.0  0.93790164  0.5592049099999998  0.68340164  1.0000
+  Fe  Fe5       1.0  0.18800358000000006  0.8119964199999999  0.43598927000000004  1.0000
+  Fe  Fe6       1.0  0.6877292399999999  0.31227076  0.93681228  1.0000
+  Fe  Fe7       1.0  0.9367948  0.56351632  0.19023784000000002  1.0000
+  Fe  Fe8       1.0  0.44079508999999995  0.06209835999999999  0.68340164  1.0000
+  Si  Si1       1.0  0.8734816499999999  0.12651834999999997  0.37955506000000006  1.0000

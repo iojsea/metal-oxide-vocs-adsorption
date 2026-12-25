@@ -1,0 +1,11 @@
+{
+  "surface": "Co3O4_100",
+  "target_source": "Exp07_prediction",
+  "best_epoch": 169,
+  "train": 571,
+  "val": 82,
+  "test": 163,
+  "r2": 0.8777948356126748,
+  "mae": 0.0920616465112183,
+  "rmse": 0.13141009135887347
+}

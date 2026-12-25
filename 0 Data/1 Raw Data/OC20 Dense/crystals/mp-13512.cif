@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ca2Ni2Ge4
+_chemical_formula_sum              "Ca2 Ni2 Ge4"
+_cell_length_a       4.13085342
+_cell_length_b       4.285020026709264
+_cell_length_c       9.03697191622089
+_cell_angle_alpha    103.71442481125197
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.25  0.89134838  0.78269675  1.0000
+  Ca  Ca2       1.0  0.75  0.10865162  0.21730325000000003  1.0000
+  Ni  Ni1       1.0  0.75  0.32215811999999994  0.64431624  1.0000
+  Ni  Ni2       1.0  0.25  0.6778418799999999  0.35568376  1.0000
+  Ge  Ge1       1.0  0.75  0.75039863  0.50079725  1.0000
+  Ge  Ge2       1.0  0.25  0.24960137  0.49920275000000003  1.0000
+  Ge  Ge3       1.0  0.25  0.54298419  0.08596838  1.0000
+  Ge  Ge4       1.0  0.75  0.45701580999999997  0.9140316200000002  1.0000

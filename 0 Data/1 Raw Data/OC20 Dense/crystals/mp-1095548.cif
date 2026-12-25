@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta4P4Rh4
+_chemical_formula_sum              "Ta4 P4 Rh4"
+_cell_length_a       3.7899517
+_cell_length_b       6.32489739
+_cell_length_c       7.22807959
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.7500000000000001  0.46938478999999994  0.66668917  1.0000
+  Ta  Ta2       1.0  0.7500000000000001  0.9693847899999999  0.83331083  1.0000
+  Ta  Ta3       1.0  0.25  0.53061521  0.33331083  1.0000
+  Ta  Ta4       1.0  0.25  0.030615209999999997  0.16668917  1.0000
+  P   P1        1.0  0.7500000000000001  0.73782752  0.12562562  1.0000
+  P   P2        1.0  0.7500000000000001  0.23782752  0.37437438  1.0000
+  P   P3        1.0  0.25  0.26217248  0.87437438  1.0000
+  P   P4        1.0  0.25  0.7621724799999999  0.62562562  1.0000
+  Rh  Rh1       1.0  0.7500000000000001  0.35182805  0.06434969  1.0000
+  Rh  Rh2       1.0  0.7500000000000001  0.8518280499999998  0.43565031  1.0000
+  Rh  Rh3       1.0  0.25  0.6481719499999999  0.9356503100000001  1.0000
+  Rh  Rh4       1.0  0.25  0.14817194999999997  0.56434969  1.0000

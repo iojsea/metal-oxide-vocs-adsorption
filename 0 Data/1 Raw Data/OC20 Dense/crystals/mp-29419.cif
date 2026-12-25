@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Cl6Te4Hf
+_chemical_formula_sum              "Cl6 Te4 Hf1"
+_cell_length_a       7.411666257097172
+_cell_length_b       7.360116163961239
+_cell_length_c       7.94398237767039
+_cell_angle_alpha    74.95416465948537
+_cell_angle_beta     75.91788621218635
+_cell_angle_gamma    79.68671605766937
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.7846022000000001  0.001211349999999995  0.2977000899999999  1.0000
+  Cl  Cl2       1.0  0.21539780000000003  0.99878865  0.7022999099999999  1.0000
+  Cl  Cl3       1.0  0.75990266  0.8875556500000001  0.9009259199999998  1.0000
+  Cl  Cl4       1.0  0.24009734  0.11244434999999997  0.09907407999999997  1.0000
+  Cl  Cl5       1.0  0.8752827100000001  0.3374386  0.8809987499999998  1.0000
+  Cl  Cl6       1.0  0.12471729000000002  0.6625614  0.11900125000000006  1.0000
+  Te  Te1       1.0  0.50018862  0.6079613199999998  0.69789356  1.0000
+  Te  Te2       1.0  0.49981138  0.39203868  0.30210644  1.0000
+  Te  Te3       1.0  0.70756343  0.30980463  0.56209771  1.0000
+  Te  Te4       1.0  0.29243657000000006  0.69019537  0.43790228999999997  1.0000
+  Hf  Hf1       1.0  0.0  0.0  0.0  1.0000

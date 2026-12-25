@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       K4Ga6
+_chemical_formula_sum              "K4 Ga6"
+_cell_length_a       6.3333485410066395
+_cell_length_b       6.333348297595268
+_cell_length_c       8.841574126709181
+_cell_angle_alpha    110.98707625774439
+_cell_angle_beta     110.98707546204955
+_cell_angle_gamma    89.99999444138956
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.39035422  0.39035422  0.7807084299999999  1.0000
+  K   K2        1.0  0.25  0.75  0.4999999999999999  1.0000
+  K   K3        1.0  0.6096457800000001  0.60964578  0.21929156999999994  1.0000
+  K   K4        1.0  0.75  0.25  0.4999999999999999  1.0000
+  Ga  Ga1       1.0  0.0  0.29430928  0.0  1.0000
+  Ga  Ga2       1.0  0.13923475000000002  0.13923475000000002  0.2784695  1.0000
+  Ga  Ga3       1.0  0.29430928  0.0  0.0  1.0000
+  Ga  Ga4       1.0  0.0  0.70569072  2.513013078957313e-17  1.0000
+  Ga  Ga5       1.0  0.8607652500000001  0.86076525  0.7215305  1.0000
+  Ga  Ga6       1.0  0.70569072  1.4137365488319837e-25  0.0  1.0000

@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Te3Se3
+_chemical_formula_sum              "Te3 Se3"
+_cell_length_a       4.483816934978559
+_cell_length_b       4.546327945992049
+_cell_length_c       11.149471302936766
+_cell_angle_alpha    90.63396473372218
+_cell_angle_beta     91.23856745692063
+_cell_angle_gamma    58.95826290494248
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.27467818999999993  0.9888035899999998  0.9969123499999999  1.0000
+  Te  Te2       1.0  0.7377798799999999  0.2604480499999999  0.1750621  1.0000
+  Te  Te3       1.0  0.7421845899999998  0.24653806000000006  0.66128027  1.0000
+  Se  Se1       1.0  0.00424314  0.7624513599999998  0.34075951  1.0000
+  Se  Se2       1.0  0.007652619999999997  0.75437492  0.82792468  1.0000
+  Se  Se3       1.0  0.23346157999999997  0.9873840299999997  0.49796108  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si4Ir8
+_chemical_formula_sum              "Si4 Ir8"
+_cell_length_a       4.03049766
+_cell_length_b       5.34431229
+_cell_length_c       7.76189888
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.75  0.20759917  0.60108011  1.0000
+  Si  Si2       1.0  0.75  0.70759917  0.89891989  1.0000
+  Si  Si3       1.0  0.25  0.79240083  0.39891989  1.0000
+  Si  Si4       1.0  0.25  0.29240083  0.10108011  1.0000
+  Ir  Ir1       1.0  0.75  0.65936492  0.57571513  1.0000
+  Ir  Ir2       1.0  0.75  0.15936492  0.9242848699999999  1.0000
+  Ir  Ir3       1.0  0.25  0.34063508  0.42428487  1.0000
+  Ir  Ir4       1.0  0.25  0.84063508  0.07571512999999999  1.0000
+  Ir  Ir5       1.0  0.75  0.52189181  0.19937833999999996  1.0000
+  Ir  Ir6       1.0  0.75  0.02189181  0.30062166  1.0000
+  Ir  Ir7       1.0  0.25  0.47810819  0.80062166  1.0000
+  Ir  Ir8       1.0  0.25  0.97810819  0.69937834  1.0000

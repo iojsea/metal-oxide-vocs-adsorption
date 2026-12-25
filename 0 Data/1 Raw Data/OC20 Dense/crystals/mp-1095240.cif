@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Ca3Ge4Ir4
+_chemical_formula_sum              "Ca3 Ge4 Ir4"
+_cell_length_a       6.671906580050168
+_cell_length_b       6.671906580050168
+_cell_length_c       6.671906580050168
+_cell_angle_alpha    109.47122063449069
+_cell_angle_beta     109.47122063449069
+_cell_angle_gamma    109.47122063449069
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  5.764357349167513e-17  0.4999999999999999  0.49999999999999994  1.0000
+  Ca  Ca2       1.0  0.49999999999999994  0.9999999999999999  0.4999999999999999  1.0000
+  Ca  Ca3       1.0  0.5  0.49999999999999994  5.764357349167513e-17  1.0000
+  Ge  Ge1       1.0  0.6252953999999998  0.9999999999999999  0.0  1.0000
+  Ge  Ge2       1.0  0.0  0.6252954000000001  1.729307204750254e-16  1.0000
+  Ge  Ge3       1.0  0.9999999999999999  0.9999999999999999  0.6252953999999997  1.0000
+  Ge  Ge4       1.0  0.37470460000000005  0.37470459999999994  0.3747046  1.0000
+  Ir  Ir1       1.0  0.26849494  0.0  0.0  1.0000
+  Ir  Ir2       1.0  0.0  0.26849494000000007  8.64653602375127e-17  1.0000
+  Ir  Ir3       1.0  0.9999999999999999  0.0  0.26849493999999996  1.0000
+  Ir  Ir4       1.0  0.7315050600000002  0.7315050599999999  0.73150506  1.0000

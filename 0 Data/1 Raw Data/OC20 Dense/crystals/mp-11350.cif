@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Al9CaCo2
+_chemical_formula_sum              "Al9 Ca1 Co2"
+_cell_length_a       7.94137265
+_cell_length_b       7.9413726561208975
+_cell_length_c       3.88459462
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000001615838
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.5  0.0  0.0  1.0000
+  Al  Al2       1.0  0.5  0.5  0.0  1.0000
+  Al  Al3       1.0  0.0  0.5  0.0  1.0000
+  Al  Al4       1.0  0.21251354000000003  0.42502709  0.5  1.0000
+  Al  Al5       1.0  0.78748646  0.21251354  0.5  1.0000
+  Al  Al6       1.0  0.42502709000000005  0.21251354  0.5  1.0000
+  Al  Al7       1.0  0.5749729100000001  0.78748646  0.5  1.0000
+  Al  Al8       1.0  0.21251354000000003  0.78748646  0.5  1.0000
+  Al  Al9       1.0  0.7874864600000001  0.57497291  0.5  1.0000
+  Ca  Ca1       1.0  0.0  0.0  0.0  1.0000
+  Co  Co1       1.0  0.3333333300000001  0.6666666700000001  0.0  1.0000
+  Co  Co2       1.0  0.66666667  0.33333333  0.0  1.0000

@@ -1,0 +1,27 @@
+data_image0
+_chemical_formula_structural       SbAs
+_chemical_formula_sum              "Sb1 As1"
+_cell_length_a       4.140297008853764
+_cell_length_b       4.14029651
+_cell_length_c       4.413250633882022
+_cell_angle_alpha    90.0
+_cell_angle_beta     62.02569758950402
+_cell_angle_gamma    119.99999609420482
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sb  Sb1       1.0  0.53966036  0.7698301800000001  0.69050946  1.0000
+  As  As1       1.0  0.46033964  0.23016982  0.30949054  1.0000

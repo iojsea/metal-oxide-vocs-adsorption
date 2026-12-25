@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       In2AsP
+_chemical_formula_sum              "In2 As1 P1"
+_cell_length_a       4.355699085266522
+_cell_length_b       4.355699085266522
+_cell_length_c       7.548937027393928
+_cell_angle_alpha    106.76802550262036
+_cell_angle_beta     73.23197449737965
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.0023000099999998707  0.99769999  0.9930999599999999  1.0000
+  In  In2       1.0  0.49757564000000004  0.5024243600000002  0.50727307  1.0000
+  As  As1       1.0  0.8752547600000001  0.12474523999999992  0.37423573  1.0000
+  P   P1        1.0  0.37486959  0.62513041  0.87539124  1.0000

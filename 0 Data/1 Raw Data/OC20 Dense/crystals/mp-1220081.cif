@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Ni4Ru
+_chemical_formula_sum              "Ni4 Ru1"
+_cell_length_a       2.586236235680427
+_cell_length_b       2.586236235680427
+_cell_length_c       10.348543936544576
+_cell_angle_alpha    82.82175467684502
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.59839679  0.19679359  0.20480962000000003  1.0000
+  Ni  Ni2       1.0  0.19948718000000012  0.39897436000000025  0.40153846000000004  1.0000
+  Ni  Ni3       1.0  0.8005128200000001  0.6010256400000008  0.5984615400000001  1.0000
+  Ni  Ni4       1.0  0.4016032099999998  0.8032064100000003  0.79519038  1.0000
+  Ru  Ru1       1.0  0.0  0.0  0.0  1.0000

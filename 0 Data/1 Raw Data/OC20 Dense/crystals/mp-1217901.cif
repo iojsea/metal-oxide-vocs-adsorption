@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       TaNbW
+_chemical_formula_sum              "Ta1 Nb1 W1"
+_cell_length_a       2.8454327452570727
+_cell_length_b       2.8454327452570727
+_cell_length_c       7.11732451427841
+_cell_angle_alpha    82.42015827748114
+_cell_angle_beta     82.42015827748114
+_cell_angle_gamma    109.8838670485697
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.3292308000000001  0.3292308  0.34153739999999994  1.0000
+  Nb  Nb1       1.0  0.003329969999999981  0.0033299699999999816  0.9933400599999999  1.0000
+  W   W1        1.0  0.6674392299999999  0.66743923  0.66512253  1.0000

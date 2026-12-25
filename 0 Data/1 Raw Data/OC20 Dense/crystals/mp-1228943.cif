@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       AlGa3N4
+_chemical_formula_sum              "Al1 Ga3 N4"
+_cell_length_a       3.2358939999195533
+_cell_length_b       5.6029203689649725
+_cell_length_c       5.260937719511551
+_cell_angle_alpha    90.03539110596097
+_cell_angle_beta     90.00015727370722
+_cell_angle_gamma    89.99874813486747
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.9999945100000001  0.66732775  0.00032241  1.0000
+  Ga  Ga1       1.0  6.56999999999513e-06  0.33511849  0.4994207500000001  1.0000
+  Ga  Ga2       1.0  0.50000274  0.83138291  0.49925026000000006  1.0000
+  Ga  Ga3       1.0  0.49999652000000006  0.16627430000000007  0.0002977  1.0000
+  N   N1        1.0  1.4699999999981868e-06  0.34115188  0.11937123000000001  1.0000
+  N   N2        1.0  0.5000008200000001  0.8253978700000001  0.11673976  1.0000
+  N   N3        1.0  0.4999986300000001  0.16611031000000007  0.6203247  1.0000
+  N   N4        1.0  0.99999875  0.6672365  0.6318732  1.0000

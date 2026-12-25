@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       NbVRe
+_chemical_formula_sum              "Nb1 V1 Re1"
+_cell_length_a       2.760686516265175
+_cell_length_b       2.760686516265175
+_cell_length_c       6.771615248856845
+_cell_angle_alpha    97.56828602532418
+_cell_angle_beta     97.56828602532418
+_cell_angle_gamma    110.72452429853979
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.9989509800000002  0.9989509800000002  0.99790196  1.0000
+  V   V1        1.0  0.3272973800000001  0.3272973800000001  0.65459576  1.0000
+  Re  Re1       1.0  0.67375164  0.67375164  0.34750228  1.0000

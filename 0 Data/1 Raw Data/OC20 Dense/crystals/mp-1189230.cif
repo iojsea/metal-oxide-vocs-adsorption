@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Ca6Tl10
+_chemical_formula_sum              "Ca6 Tl10"
+_cell_length_a       6.818522593181566
+_cell_length_b       6.818522593181566
+_cell_length_c       11.06312225
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    103.31239854590623
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.08568929  0.08568929  0.25  1.0000
+  Ca  Ca2       1.0  0.9143107100000001  0.91431071  0.75  1.0000
+  Ca  Ca3       1.0  0.71376708  0.28623292  0.0  1.0000
+  Ca  Ca4       1.0  0.71376708  0.28623292  0.5  1.0000
+  Ca  Ca5       1.0  0.28623292  0.71376708  0.0  1.0000
+  Ca  Ca6       1.0  0.28623292  0.71376708  0.5  1.0000
+  Tl  Tl1       1.0  0.52558766  0.52558766  0.75  1.0000
+  Tl  Tl2       1.0  0.47441233999999993  0.47441233999999993  0.25  1.0000
+  Tl  Tl3       1.0  0.01780345999999999  0.44449826  0.75  1.0000
+  Tl  Tl4       1.0  0.55550174  0.98219654  0.25  1.0000
+  Tl  Tl5       1.0  0.9821965400000001  0.5555017400000001  0.25  1.0000
+  Tl  Tl6       1.0  0.44449826  0.017803459999999993  0.75  1.0000
+  Tl  Tl7       1.0  0.20396984  0.20396984  0.96502963  1.0000
+  Tl  Tl8       1.0  0.79603016  0.79603016  0.03497037  1.0000
+  Tl  Tl9       1.0  0.20396984  0.20396984  0.53497037  1.0000
+  Tl  Tl10      1.0  0.79603016  0.79603016  0.46502963  1.0000

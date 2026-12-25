@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Sc2GaTc
+_chemical_formula_sum              "Sc2 Ga1 Tc1"
+_cell_length_a       4.6963832526546785
+_cell_length_b       4.696407117528129
+_cell_length_c       4.6964058306103995
+_cell_angle_alpha    60.00012072926938
+_cell_angle_beta     60.00031372816298
+_cell_angle_gamma    60.00019787915822
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  4.499999999377898e-07  0.99999769  1.4700000000992732e-06  1.0000
+  Sc  Sc2       1.0  0.49999912000000013  0.5000023899999999  0.49999929000000004  1.0000
+  Ga  Ga1       1.0  0.24999969000000002  0.24999921999999997  0.2500000700000001  1.0000
+  Tc  Tc1       1.0  0.75000075  0.7500007  0.74999916  1.0000

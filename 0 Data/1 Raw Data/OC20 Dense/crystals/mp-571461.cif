@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       K4ZnAs2
+_chemical_formula_sum              "K4 Zn1 As2"
+_cell_length_a       9.845708054883591
+_cell_length_b       9.845708274633875
+_cell_length_c       9.845708684400849
+_cell_angle_alpha    34.8914309491178
+_cell_angle_beta     34.89142911716157
+_cell_angle_gamma    34.8914327155106
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.3847714600000001  0.38477146  0.38477145999999995  1.0000
+  K   K2        1.0  0.20880744000000007  0.20880744  0.20880743999999996  1.0000
+  K   K3        1.0  0.7911925600000003  0.79119256  0.7911925599999998  1.0000
+  K   K4        1.0  0.6152285400000004  0.6152285400000002  0.6152285399999998  1.0000
+  Zn  Zn1       1.0  0.0  0.0  0.0  1.0000
+  As  As1       1.0  0.08567837000000002  0.08567837  0.08567836999999998  1.0000
+  As  As2       1.0  0.91432163  0.9143216300000002  0.9143216299999997  1.0000

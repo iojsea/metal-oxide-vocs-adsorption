@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ca2ZnGa3
+_chemical_formula_sum              "Ca2 Zn1 Ga3"
+_cell_length_a       4.57710473
+_cell_length_b       5.879344815060884
+_cell_length_c       5.89074891262589
+_cell_angle_alpha    96.22087349697055
+_cell_angle_beta     112.86115924983645
+_cell_angle_gamma    67.09197575106411
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.7504392699999999  0.70813206  0.20901060999999999  1.0000
+  Ca  Ca2       1.0  0.24987195000000006  0.29187425999999994  0.79161815  1.0000
+  Zn  Zn1       1.0  0.55628269  0.27850843  0.39107382  1.0000
+  Ga  Ga1       1.0  0.44466240000000007  0.7163947899999998  0.6057195800000001  1.0000
+  Ga  Ga2       1.0  0.055048240000000026  0.10988493  0.21998141000000002  1.0000
+  Ga  Ga3       1.0  0.9436954499999999  0.8952055399999999  0.7825964300000002  1.0000

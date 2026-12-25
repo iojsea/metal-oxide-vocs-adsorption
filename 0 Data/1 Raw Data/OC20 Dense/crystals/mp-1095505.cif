@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ti6Ge2C4
+_chemical_formula_sum              "Ti6 Ge2 C4"
+_cell_length_a       3.118528777752555
+_cell_length_b       3.118528777752555
+_cell_length_c       18.00218435
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.0166033595569
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.66670662  0.33329337999999986  0.63254113  1.0000
+  Ti  Ti2       1.0  0.3332933799999998  0.6667066199999999  0.36745887  1.0000
+  Ti  Ti3       1.0  0.3332933799999998  0.6667066199999999  0.13254112999999998  1.0000
+  Ti  Ti4       1.0  0.66670662  0.33329337999999986  0.8674588699999999  1.0000
+  Ti  Ti5       1.0  0.0  0.0  0.49999999999999994  1.0000
+  Ti  Ti6       1.0  0.0  0.0  0.0  1.0000
+  Ge  Ge1       1.0  0.99999282  7.179999999968458e-06  0.75  1.0000
+  Ge  Ge2       1.0  7.1799999997910334e-06  0.9999928199999999  0.24999999999999997  1.0000
+  C   C1        1.0  0.66667425  0.33332575  0.07201189  1.0000
+  C   C2        1.0  0.33332575  0.66667425  0.9279881099999999  1.0000
+  C   C3        1.0  0.33332575  0.66667425  0.57201189  1.0000
+  C   C4        1.0  0.66667425  0.33332575  0.42798811  1.0000

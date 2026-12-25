@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       ScP4Rh6
+_chemical_formula_sum              "Sc1 P4 Rh6"
+_cell_length_a       3.683779430034677
+_cell_length_b       7.023339489983324
+_cell_length_c       7.023006958520681
+_cell_angle_alpha    119.99590555245322
+_cell_angle_beta     90.00003284684311
+_cell_angle_gamma    90.00041413091414
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.99975341  0.99999629  0.99996671  1.0000
+  P   P1        1.0  0.00025163  0.6666360500000001  0.33329173  1.0000
+  P   P2        1.0  0.49999818  0.6263855399999999  0.8085922699999999  1.0000
+  P   P3        1.0  0.50001743  0.19139227999999986  0.8178124699999999  1.0000
+  P   P4        1.0  0.50000099  0.18215476999999994  0.3736128899999999  1.0000
+  Rh  Rh1       1.0  0.9999079799999999  0.06549448000000002  0.51804657  1.0000
+  Rh  Rh2       1.0  0.99991074  0.4819409499999999  0.5474897199999998  1.0000
+  Rh  Rh3       1.0  0.9998738  0.45255661999999997  0.9344733399999999  1.0000
+  Rh  Rh4       1.0  0.49987533999999995  0.38601774999999994  0.20145793999999995  1.0000
+  Rh  Rh5       1.0  0.49993956  0.79864108  0.18459861  1.0000
+  Rh  Rh6       1.0  0.49987096  0.81538418  0.61395774  1.0000

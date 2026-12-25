@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       ScPb3
+_chemical_formula_sum              "Sc1 Pb3"
+_cell_length_a       6.451302597242805
+_cell_length_b       6.451302597242804
+_cell_length_c       6.451302597242805
+_cell_angle_alpha    138.41989955392756
+_cell_angle_beta     138.41989955392756
+_cell_angle_gamma    60.2605078365207
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.0  0.0  0.0  1.0000
+  Pb  Pb1       1.0  0.7500010000000001  0.250001  0.5000000000000001  1.0000
+  Pb  Pb2       1.0  0.2500009999999999  0.7500010000000001  0.5000000000000001  1.0000
+  Pb  Pb3       1.0  0.499999  0.499999  0.0  1.0000

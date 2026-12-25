@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Cs2Mo6S6
+_chemical_formula_sum              "Cs2 Mo6 S6"
+_cell_length_a       9.54436827
+_cell_length_b       9.544368009793683
+_cell_length_c       4.47267434
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000095507916
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.33333299999999993  0.6666669999999999  0.75  1.0000
+  Cs  Cs2       1.0  0.666667  0.33333299999999993  0.25  1.0000
+  Mo  Mo1       1.0  0.14984538999999977  0.9777164599999997  0.75  1.0000
+  Mo  Mo2       1.0  0.9777164599999999  0.8278710699999998  0.25  1.0000
+  Mo  Mo3       1.0  0.17212893  0.14984539  0.25  1.0000
+  Mo  Mo4       1.0  0.8501546100000001  0.02228354  0.25  1.0000
+  Mo  Mo5       1.0  0.022283539999999977  0.17212892999999999  0.75  1.0000
+  Mo  Mo6       1.0  0.8278710699999999  0.8501546099999999  0.75  1.0000
+  S   S1        1.0  0.32236052  0.27879426999999996  0.75  1.0000
+  S   S2        1.0  0.27879427  0.95643375  0.25  1.0000
+  S   S3        1.0  0.04356624999999997  0.32236051999999993  0.25  1.0000
+  S   S4        1.0  0.67763948  0.7212057299999999  0.25  1.0000
+  S   S5        1.0  0.9564337499999999  0.6776394799999998  0.75  1.0000
+  S   S6        1.0  0.72120573  0.04356625  0.75  1.0000

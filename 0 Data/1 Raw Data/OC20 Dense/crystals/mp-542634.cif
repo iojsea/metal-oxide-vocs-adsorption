@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ta4Te6
+_chemical_formula_sum              "Ta4 Te6"
+_cell_length_a       3.52779158193242
+_cell_length_b       7.912765191399907
+_cell_length_c       10.546332642264698
+_cell_angle_alpha    85.15873210086244
+_cell_angle_beta     80.36874748051548
+_cell_angle_gamma    77.1724603953927
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.41623127  0.022875010000000005  0.14477078  1.0000
+  Ta  Ta2       1.0  0.5837687299999997  0.9771249900000001  0.8552292200000002  1.0000
+  Ta  Ta3       1.0  0.22728725999999988  0.9340679000000001  0.6110570600000002  1.0000
+  Ta  Ta4       1.0  0.77271274  0.06593210000000001  0.38894294  1.0000
+  Te  Te1       1.0  0.42708246999999994  0.7853561600000001  0.35972870000000007  1.0000
+  Te  Te2       1.0  0.5729175300000001  0.21464384000000006  0.6402713000000001  1.0000
+  Te  Te3       1.0  0.1945691099999999  0.32379417000000005  0.28832869000000005  1.0000
+  Te  Te4       1.0  0.8054308899999999  0.6762058300000002  0.7116713100000002  1.0000
+  Te  Te5       1.0  0.09817987999999994  0.7744800900000001  0.027718010000000005  1.0000
+  Te  Te6       1.0  0.90182012  0.22551991000000002  0.9722819900000002  1.0000

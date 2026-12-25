@@ -1,0 +1,45 @@
+data_image0
+_chemical_formula_structural       Hf4Fe8Si8
+_chemical_formula_sum              "Hf4 Fe8 Si8"
+_cell_length_a       5.03410159
+_cell_length_b       7.05063087
+_cell_length_c       7.45034615
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.75  0.90648411  0.7514918499999999  1.0000
+  Hf  Hf2       1.0  0.25  0.09351589  0.24850814999999998  1.0000
+  Hf  Hf3       1.0  0.75  0.40648411  0.24850814999999998  1.0000
+  Hf  Hf4       1.0  0.25  0.59351589  0.7514918499999999  1.0000
+  Fe  Fe1       1.0  0.75  0.51679135  0.8915035199999999  1.0000
+  Fe  Fe2       1.0  0.25  0.48320865  0.10849647999999999  1.0000
+  Fe  Fe3       1.0  0.75  0.01679135  0.10849647999999999  1.0000
+  Fe  Fe4       1.0  0.25  0.98320865  0.8915035199999999  1.0000
+  Fe  Fe5       1.0  0.0  0.75  0.38986792  1.0000
+  Fe  Fe6       1.0  0.5  0.25  0.6101320799999999  1.0000
+  Fe  Fe7       1.0  0.0  0.25  0.6101320799999999  1.0000
+  Fe  Fe8       1.0  0.5  0.75  0.38986792  1.0000
+  Si  Si1       1.0  0.75  0.54906172  0.5855939199999999  1.0000
+  Si  Si2       1.0  0.25  0.4509382800000001  0.41440607999999995  1.0000
+  Si  Si3       1.0  0.75  0.04906172  0.41440607999999995  1.0000
+  Si  Si4       1.0  0.25  0.95093828  0.5855939199999999  1.0000
+  Si  Si5       1.0  0.0  0.75  0.05639379  1.0000
+  Si  Si6       1.0  0.5  0.25  0.9436062099999999  1.0000
+  Si  Si7       1.0  0.0  0.25  0.9436062099999999  1.0000
+  Si  Si8       1.0  0.5  0.75  0.05639379  1.0000

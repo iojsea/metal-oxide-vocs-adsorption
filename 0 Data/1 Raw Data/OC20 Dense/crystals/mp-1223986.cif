@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       In2Hg3Te6
+_chemical_formula_sum              "In2 Hg3 Te6"
+_cell_length_a       6.50667902
+_cell_length_b       9.31711435026967
+_cell_length_c       8.171055448335563
+_cell_angle_alpha    71.95769905838435
+_cell_angle_beta     66.53716487999232
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.98695149  0.5054992900000002  0.99971136  1.0000
+  In  In2       1.0  0.6533298500000001  0.8278337100000001  0.66695564  1.0000
+  Hg  Hg1       1.0  0.98547996  0.9870462  0.017226480000000054  1.0000
+  Hg  Hg2       1.0  0.3786386400000001  0.166667  0.333333  1.0000
+  Hg  Hg3       1.0  0.66937344  0.3462868000000001  0.64944052  1.0000
+  Te  Te1       1.0  0.2611726100000001  0.73643338  0.025665319999999988  1.0000
+  Te  Te2       1.0  0.55224174  0.88463142  0.34280795  1.0000
+  Te  Te3       1.0  0.91601058  0.08151866000000002  0.66557049  1.0000
+  Te  Te4       1.0  0.24824707000000001  0.25181434  0.0010965100000000063  1.0000
+  Te  Te5       1.0  0.56171669  0.44870258  0.32385805000000006  1.0000
+  Te  Te6       1.0  0.9535049300000001  0.59689962  0.6410016799999999  1.0000

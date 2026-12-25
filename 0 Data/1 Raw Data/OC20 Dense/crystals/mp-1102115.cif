@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Co4Si4Ni4
+_chemical_formula_sum              "Co4 Si4 Ni4"
+_cell_length_a       3.71673928
+_cell_length_b       5.02617618
+_cell_length_c       7.09956158
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.7499999999999999  0.46249564  0.21023489000000004  1.0000
+  Co  Co2       1.0  0.7499999999999999  0.96249564  0.28976511  1.0000
+  Co  Co3       1.0  0.24999999999999997  0.53750436  0.78976511  1.0000
+  Co  Co4       1.0  0.24999999999999997  0.03750436  0.7102348900000001  1.0000
+  Si  Si1       1.0  0.7499999999999999  0.29250003  0.8905829900000001  1.0000
+  Si  Si2       1.0  0.7499999999999999  0.79250003  0.60941701  1.0000
+  Si  Si3       1.0  0.24999999999999997  0.70749997  0.10941701000000001  1.0000
+  Si  Si4       1.0  0.24999999999999997  0.20749997  0.39058299  1.0000
+  Ni  Ni1       1.0  0.7499999999999999  0.32929807  0.564745  1.0000
+  Ni  Ni2       1.0  0.7499999999999999  0.8292980699999999  0.9352550000000001  1.0000
+  Ni  Ni3       1.0  0.24999999999999997  0.67070193  0.43525500000000006  1.0000
+  Ni  Ni4       1.0  0.24999999999999997  0.17070193  0.064745  1.0000

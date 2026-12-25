@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       VCo2Ge
+_chemical_formula_sum              "V1 Co2 Ge1"
+_cell_length_a       4.087673500986624
+_cell_length_b       4.087673500986624
+_cell_length_c       4.087673500986624
+_cell_angle_alpha    60.00846296620079
+_cell_angle_beta     60.00846296620079
+_cell_angle_gamma    60.00846296620079
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.7500007599999999  0.75000076  0.75000076  1.0000
+  Co  Co1       1.0  0.5000130099999999  0.5000130100000001  0.5000130100000001  1.0000
+  Co  Co2       1.0  0.9999872399999997  0.99998724  0.9999872400000004  1.0000
+  Ge  Ge1       1.0  0.2500009899999999  0.25000099000000003  0.25000099  1.0000

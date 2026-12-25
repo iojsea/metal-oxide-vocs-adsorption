@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Zn6Sn4Pt4
+_chemical_formula_sum              "Zn6 Sn4 Pt4"
+_cell_length_a       4.454634430168517
+_cell_length_b       4.454634430168517
+_cell_length_c       15.71981601
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99998708141143
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.0  0.0  0.83080115  1.0000
+  Zn  Zn2       1.0  0.0  0.0  0.16919885  1.0000
+  Zn  Zn3       1.0  0.0  0.0  0.33080115  1.0000
+  Zn  Zn4       1.0  0.0  0.0  0.66919885  1.0000
+  Zn  Zn5       1.0  0.666667  0.333333  0.25  1.0000
+  Zn  Zn6       1.0  0.33333300000000005  0.666667  0.75  1.0000
+  Sn  Sn1       1.0  0.666667  0.333333  0.92855978  1.0000
+  Sn  Sn2       1.0  0.33333300000000005  0.666667  0.07144022  1.0000
+  Sn  Sn3       1.0  0.33333300000000005  0.666667  0.42855978  1.0000
+  Sn  Sn4       1.0  0.666667  0.333333  0.57144022  1.0000
+  Pt  Pt1       1.0  0.0  0.0  0.0  1.0000
+  Pt  Pt2       1.0  0.0  0.0  0.5  1.0000
+  Pt  Pt3       1.0  0.666667  0.333333  0.75  1.0000
+  Pt  Pt4       1.0  0.33333300000000005  0.666667  0.25  1.0000

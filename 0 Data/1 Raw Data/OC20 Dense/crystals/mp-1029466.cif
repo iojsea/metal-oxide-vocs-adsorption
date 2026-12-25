@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Na4Ni4N4
+_chemical_formula_sum              "Na4 Ni4 N4"
+_cell_length_a       8.95167328
+_cell_length_b       3.47322455
+_cell_length_c       5.79508693
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.66295606  0.25  0.06720395  1.0000
+  Na  Na2       1.0  0.16295606  0.25  0.43279605  1.0000
+  Na  Na3       1.0  0.33704394  0.75  0.93279605  1.0000
+  Na  Na4       1.0  0.83704394  0.75  0.56720395  1.0000
+  Ni  Ni1       1.0  0.55085054  0.25  0.61168938  1.0000
+  Ni  Ni2       1.0  0.05085054  0.25  0.8883106199999999  1.0000
+  Ni  Ni3       1.0  0.44914945999999994  0.75  0.38831061999999994  1.0000
+  Ni  Ni4       1.0  0.9491494600000001  0.75  0.11168938  1.0000
+  N   N1        1.0  0.93055792  0.25  0.19443567999999997  1.0000
+  N   N2        1.0  0.43055792  0.25  0.30556432  1.0000
+  N   N3        1.0  0.06944207999999999  0.75  0.8055643199999999  1.0000
+  N   N4        1.0  0.56944208  0.75  0.69443568  1.0000

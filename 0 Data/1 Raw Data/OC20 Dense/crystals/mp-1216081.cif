@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Y2Ga3Cu
+_chemical_formula_sum              "Y2 Ga3 Cu1"
+_cell_length_a       4.418908555119115
+_cell_length_b       4.41695064
+_cell_length_c       7.371489503401255
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.00299204202169
+_cell_angle_gamma    60.014648290123446
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.99991706  4.147000000006904e-05  0.7689495600000001  1.0000
+  Y   Y2        1.0  6.545e-05  0.9999672800000001  0.23702419000000002  1.0000
+  Ga  Ga1       1.0  0.6669884499999998  0.6665057799999999  0.01858591  1.0000
+  Ga  Ga2       1.0  0.66694178  0.66652911  0.45919136000000005  1.0000
+  Ga  Ga3       1.0  0.33309119  0.33345441000000003  0.54346297  1.0000
+  Cu  Cu1       1.0  0.33299607999999997  0.33350196000000004  0.9727860200000001  1.0000

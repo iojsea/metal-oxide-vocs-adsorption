@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       MnCu2Cl4
+_chemical_formula_sum              "Mn1 Cu2 Cl4"
+_cell_length_a       3.788122499095114
+_cell_length_b       7.414146170350839
+_cell_length_c       7.414145730670366
+_cell_angle_alpha    60.23394906576185
+_cell_angle_beta     59.27408556931595
+_cell_angle_gamma    59.27408415655289
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.49999999999999994  0.77797356  0.7220264400000002  1.0000
+  Cu  Cu1       1.0  0.34238987000000004  0.16182107  0.99578906  1.0000
+  Cu  Cu2       1.0  0.65761013  0.50421094  0.33817893  1.0000
+  Cl  Cl1       1.0  0.02478447000000006  0.9816122100000001  0.9936033199999998  1.0000
+  Cl  Cl2       1.0  0.0  0.51551539  0.9844846099999999  1.0000
+  Cl  Cl3       1.0  0.0  0.98247017  0.51752983  1.0000
+  Cl  Cl4       1.0  0.97521553  0.50639668  0.51838779  1.0000

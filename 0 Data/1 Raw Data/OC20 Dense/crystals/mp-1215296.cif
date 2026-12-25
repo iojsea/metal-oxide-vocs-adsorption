@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Mn4Cr4
+_chemical_formula_sum              "Zr4 Mn4 Cr4"
+_cell_length_a       5.048981703882118
+_cell_length_b       5.060375161583903
+_cell_length_c       8.11689565
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    59.68004816907142
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.33350795  0.33325694000000006  0.55953847  1.0000
+  Zr  Zr2       1.0  0.66694567  0.6666490999999999  0.43601813  1.0000
+  Zr  Zr3       1.0  0.66694567  0.6666490999999999  0.06398187  1.0000
+  Zr  Zr4       1.0  0.33350795  0.33325694000000006  0.9404615300000001  1.0000
+  Mn  Mn1       1.0  0.83283086  0.83294832  0.75  1.0000
+  Mn  Mn2       1.0  0.17131773  0.65936938  0.25  1.0000
+  Mn  Mn3       1.0  0.65825427  0.17140625999999992  0.25  1.0000
+  Mn  Mn4       1.0  0.17055909  0.16962706000000002  0.25  1.0000
+  Cr  Cr1       1.0  0.99894019  0.9992613099999998  0.49045992  1.0000
+  Cr  Cr2       1.0  0.99894019  0.9992613099999998  0.009540080000000001  1.0000
+  Cr  Cr3       1.0  0.83359299  0.3347209300000001  0.75  1.0000
+  Cr  Cr4       1.0  0.33465745  0.83359334  0.75  1.0000

@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Sr2Cd2Ga2
+_chemical_formula_sum              "Sr2 Cd2 Ga2"
+_cell_length_a       4.96330072
+_cell_length_b       6.3723734862941495
+_cell_length_c       6.350544507926094
+_cell_angle_alpha    96.2135459610972
+_cell_angle_beta     113.00289081843191
+_cell_angle_gamma    67.08040703702952
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.74807719  0.70851383  0.20466820000000005  1.0000
+  Sr  Sr2       1.0  0.25192281  0.29148617  0.7953318  1.0000
+  Cd  Cd1       1.0  0.0606552  0.11309126  0.23440166  1.0000
+  Cd  Cd2       1.0  0.9393447999999999  0.8869087400000001  0.7655983399999999  1.0000
+  Ga  Ga1       1.0  0.54834998  0.29967572000000003  0.39637567  1.0000
+  Ga  Ga2       1.0  0.45165001999999993  0.70032428  0.60362433  1.0000

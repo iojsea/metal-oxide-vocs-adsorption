@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       CaAl8Fe4
+_chemical_formula_sum              "Ca1 Al8 Fe4"
+_cell_length_a       5.07367051
+_cell_length_b       6.667220708289375
+_cell_length_c       6.667220708289375
+_cell_angle_alpha    81.67572724883969
+_cell_angle_beta     67.63573841780311
+_cell_angle_gamma    67.63573841780311
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.0  0.0  0.0  1.0000
+  Al  Al1       1.0  4.376409632580404e-17  0.3379290299999999  0.66207097  1.0000
+  Al  Al2       1.0  0.9999999999999999  0.6620709700000001  0.3379290300000001  1.0000
+  Al  Al3       1.0  0.66207097  0.33792902999999996  0.33792903  1.0000
+  Al  Al4       1.0  0.33792902999999996  0.66207097  0.6620709700000003  1.0000
+  Al  Al5       1.0  0.5000000000000001  0.7715529899999999  0.22844701000000003  1.0000
+  Al  Al6       1.0  0.5  0.22844700999999998  0.77155299  1.0000
+  Al  Al7       1.0  0.7284470100000001  0.77155299  0.77155299  1.0000
+  Al  Al8       1.0  0.27155299  0.22844700999999998  0.22844701000000003  1.0000
+  Fe  Fe1       1.0  0.0  0.0  0.5  1.0000
+  Fe  Fe2       1.0  0.5  0.0  0.5  1.0000
+  Fe  Fe3       1.0  0.5  0.5  0.0  1.0000
+  Fe  Fe4       1.0  0.0  0.5  0.0  1.0000

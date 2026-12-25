@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       S4Mn2Sn
+_chemical_formula_sum              "S4 Mn2 Sn1"
+_cell_length_a       3.53926642
+_cell_length_b       6.13364365899246
+_cell_length_c       6.133643660702799
+_cell_angle_alpha    109.28115304467883
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.0  0.7518932  0.2481068  1.0000
+  S   S2        1.0  0.0  0.2481068  0.7518932  1.0000
+  S   S3        1.0  0.49999999999999994  0.7513308399999999  0.75133084  1.0000
+  S   S4        1.0  0.49999999999999994  0.24866916  0.24866916  1.0000
+  Mn  Mn1       1.0  0.49999999999999994  0.0  0.5  1.0000
+  Mn  Mn2       1.0  0.49999999999999994  0.49999999999999994  0.0  1.0000
+  Sn  Sn1       1.0  0.0  0.0  0.0  1.0000

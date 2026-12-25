@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cl7K3Mn2
+_chemical_formula_sum              "Cl7 K3 Mn2"
+_cell_length_a       4.925174178722938
+_cell_length_b       4.925174170624972
+_cell_length_c       12.960001327934535
+_cell_angle_alpha    100.95362547194435
+_cell_angle_beta     100.9536254851759
+_cell_angle_gamma    90.00000001306768
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.90300988  0.40300988  0.8060197599999999  1.0000
+  Cl  Cl2       1.0  0.40300988  0.90300988  0.8060197599999999  1.0000
+  Cl  Cl3       1.0  0.09699012  0.59699012  0.19398024  1.0000
+  Cl  Cl4       1.0  0.5969901199999998  0.09699012  0.19398024  1.0000
+  Cl  Cl5       1.0  0.6967145599999999  0.69671456  0.39342913  1.0000
+  Cl  Cl6       1.0  0.5  0.5  0.0  1.0000
+  Cl  Cl7       1.0  0.30328544  0.30328544  0.60657087  1.0000
+  K   K1        1.0  0.0  0.0  0.0  1.0000
+  K   K2        1.0  0.18162558999999998  0.18162559  0.36325118000000006  1.0000
+  K   K3        1.0  0.8183744099999999  0.81837441  0.63674882  1.0000
+  Mn  Mn1       1.0  0.39954139999999994  0.3995414  0.79908279  1.0000
+  Mn  Mn2       1.0  0.6004586  0.6004586  0.20091721  1.0000

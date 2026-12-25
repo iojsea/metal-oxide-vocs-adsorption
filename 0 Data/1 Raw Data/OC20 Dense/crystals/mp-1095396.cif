@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Na2Ge4Pd6
+_chemical_formula_sum              "Na2 Ge4 Pd6"
+_cell_length_a       6.01875654
+_cell_length_b       6.938676927928348
+_cell_length_c       6.938676927928348
+_cell_angle_alpha    64.679971152916
+_cell_angle_beta     64.2967193863316
+_cell_angle_gamma    64.2967193863316
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.04968545000000001  0.25000000000000006  0.24999999999999997  1.0000
+  Na  Na2       1.0  0.95031455  0.75  0.7499999999999999  1.0000
+  Ge  Ge1       1.0  0.3873871099999999  0.42551261  0.42551261  1.0000
+  Ge  Ge2       1.0  0.61261289  0.57448739  0.57448739  1.0000
+  Ge  Ge3       1.0  0.26158768000000004  0.92551261  0.92551261  1.0000
+  Ge  Ge4       1.0  0.73841232  0.07448739  0.07448738999999999  1.0000
+  Pd  Pd1       1.0  0.5000000000000001  0.7990620699999998  0.20093792999999988  1.0000
+  Pd  Pd2       1.0  0.0  0.29906207000000007  0.7009379299999999  1.0000
+  Pd  Pd3       1.0  0.5  0.20093793000000007  0.79906207  1.0000
+  Pd  Pd4       1.0  0.0  0.7009379300000002  0.29906207000000007  1.0000
+  Pd  Pd5       1.0  0.5000000000000001  8.826963966554479e-17  0.49999999999999994  1.0000
+  Pd  Pd6       1.0  0.5000000000000002  0.49999999999999994  0.0  1.0000

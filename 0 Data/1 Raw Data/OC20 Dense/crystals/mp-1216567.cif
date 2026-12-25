@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       TlIn3Se4
+_chemical_formula_sum              "Tl1 In3 Se4"
+_cell_length_a       6.88884218687132
+_cell_length_b       6.88884218687132
+_cell_length_c       6.88884218687132
+_cell_angle_alpha    61.511234905034705
+_cell_angle_beta     74.84051168666154
+_cell_angle_gamma    105.15948831333846
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Tl  Tl1       1.0  0.0  0.25  0.75  1.0000
+  In  In1       1.0  0.5  0.25000000000000006  0.24999999999999994  1.0000
+  In  In2       1.0  0.5  0.75  0.75  1.0000
+  In  In3       1.0  0.0  0.75  0.25  1.0000
+  Se  Se1       1.0  0.49999999999999994  0.32873405000000006  0.8287340499999999  1.0000
+  Se  Se2       1.0  0.5  0.67126595  0.17126594999999994  1.0000
+  Se  Se3       1.0  0.15746808999999987  0.8287340499999999  0.6712659499999999  1.0000
+  Se  Se4       1.0  0.8425319100000002  0.17126595000000017  0.32873404999999994  1.0000

@@ -1,0 +1,60 @@
+data_ZnCu\(1\0\0)
+_audit_creation_date              2025-11-24
+_audit_creation_method            'Materials Studio'
+_symmetry_space_group_name_H-M    'P1'
+_symmetry_Int_Tables_number       1
+_symmetry_cell_setting            triclinic
+loop_
+_symmetry_equiv_pos_as_xyz
+  x,y,z
+_cell_length_a                    8.7617
+_cell_length_b                    8.7617
+_cell_length_c                    14.3808
+_cell_angle_alpha                 90.0000
+_cell_angle_beta                  90.0000
+_cell_angle_gamma                 90.0000
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_adp_type
+_atom_site_occupancy
+Pt1    Pt    0.16671   0.16721   0.03477   0.00000  Uiso   1.00
+Pt2    Pt    0.16671   0.16721   0.23785   0.00000  Uiso   1.00
+Ru3    Ru    0.00004   0.00054   0.13631   0.00000  Uiso   1.00
+Ru4    Ru    0.00004   0.00054   0.33940   0.00000  Uiso   1.00
+Pt5    Pt    0.50004   0.16721   0.03477   0.00000  Uiso   1.00
+Pt6    Pt    0.50004   0.16721   0.23785   0.00000  Uiso   1.00
+Ru7    Ru    0.33337   0.00054   0.13631   0.00000  Uiso   1.00
+Ru8    Ru    0.33337   0.00054   0.33940   0.00000  Uiso   1.00
+Pt9    Pt    0.83337   0.16721   0.03477   0.00000  Uiso   1.00
+Pt10   Pt    0.83337   0.16721   0.23785   0.00000  Uiso   1.00
+Ru11   Ru    0.66671   0.00054   0.13631   0.00000  Uiso   1.00
+Ru12   Ru    0.66671   0.00054   0.33940   0.00000  Uiso   1.00
+Pt13   Pt    0.16671   0.50054   0.03477   0.00000  Uiso   1.00
+Pt14   Pt    0.16671   0.50054   0.23785   0.00000  Uiso   1.00
+Ru15   Ru    0.00004   0.33388   0.13631   0.00000  Uiso   1.00
+Ru16   Ru    0.00004   0.33388   0.33940   0.00000  Uiso   1.00
+Pt17   Pt    0.50004   0.50054   0.03477   0.00000  Uiso   1.00
+Pt18   Pt    0.50004   0.50054   0.23785   0.00000  Uiso   1.00
+Ru19   Ru    0.33337   0.33388   0.13631   0.00000  Uiso   1.00
+Ru20   Ru    0.33337   0.33388   0.33940   0.00000  Uiso   1.00
+Pt21   Pt    0.83337   0.50054   0.03477   0.00000  Uiso   1.00
+Pt22   Pt    0.83337   0.50054   0.23785   0.00000  Uiso   1.00
+Ru23   Ru    0.66671   0.33388   0.13631   0.00000  Uiso   1.00
+Ru24   Ru    0.66671   0.33388   0.33940   0.00000  Uiso   1.00
+Pt25   Pt    0.16671   0.83388   0.03477   0.00000  Uiso   1.00
+Pt26   Pt    0.16671   0.83388   0.23785   0.00000  Uiso   1.00
+Ru27   Ru    0.00004   0.66721   0.13631   0.00000  Uiso   1.00
+Ru28   Ru    0.00004   0.66721   0.33940   0.00000  Uiso   1.00
+Pt29   Pt    0.50004   0.83388   0.03477   0.00000  Uiso   1.00
+Pt30   Pt    0.50004   0.83388   0.23785   0.00000  Uiso   1.00
+Ru31   Ru    0.33337   0.66721   0.13631   0.00000  Uiso   1.00
+Ru32   Ru    0.33337   0.66721   0.33940   0.00000  Uiso   1.00
+Pt33   Pt    0.83337   0.83388   0.03477   0.00000  Uiso   1.00
+Pt34   Pt    0.83337   0.83388   0.23785   0.00000  Uiso   1.00
+Ru35   Ru    0.66671   0.66721   0.13631   0.00000  Uiso   1.00
+Ru36   Ru    0.66671   0.66721   0.33940   0.00000  Uiso   1.00

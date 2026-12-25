@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       CrSe4Nb2
+_chemical_formula_sum              "Cr1 Se4 Nb2"
+_cell_length_a       3.5186839029762655
+_cell_length_b       6.359859528862624
+_cell_length_c       7.0496003512011365
+_cell_angle_alpha    114.84815561235014
+_cell_angle_beta     104.45184345086409
+_cell_angle_gamma    90.00000003753622
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.0  0.0  0.0  1.0000
+  Se  Se1       1.0  0.89968991  0.5544898  0.79937982  1.0000
+  Se  Se2       1.0  0.36428992  0.02363611  0.72857984  1.0000
+  Se  Se3       1.0  0.10031008999999999  0.44551019999999997  0.20062018000000004  1.0000
+  Se  Se4       1.0  0.63571008  0.9763638899999999  0.27142015999999997  1.0000
+  Nb  Nb1       1.0  0.25669099  0.32103936  0.51338198  1.0000
+  Nb  Nb2       1.0  0.74330901  0.67896064  0.48661801999999993  1.0000

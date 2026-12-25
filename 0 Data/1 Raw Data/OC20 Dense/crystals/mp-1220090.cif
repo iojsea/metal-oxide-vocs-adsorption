@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Ni3Sb2Te2
+_chemical_formula_sum              "Ni3 Sb2 Te2"
+_cell_length_a       4.019097965696455
+_cell_length_b       6.650752924847933
+_cell_length_c       6.56635493325725
+_cell_angle_alpha    73.82511981308247
+_cell_angle_beta     72.11562157916177
+_cell_angle_gamma    107.58582867803594
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.00938021999999986  0.26324425999999995  0.24558392000000007  1.0000
+  Ni  Ni2       1.0  0.9896972999999999  0.73662132  0.75630769  1.0000
+  Ni  Ni3       1.0  0.0002069499999998851  0.99726709  0.9964820700000001  1.0000
+  Sb  Sb1       1.0  0.6603259899999999  0.53334904  0.21348602000000003  1.0000
+  Sb  Sb2       1.0  0.66497336  0.035386290000000105  0.70570415  1.0000
+  Te  Te1       1.0  0.34064469  0.47078237000000006  0.7890856900000001  1.0000
+  Te  Te2       1.0  0.33477148999999995  0.9633496399999999  0.2933504599999999  1.0000

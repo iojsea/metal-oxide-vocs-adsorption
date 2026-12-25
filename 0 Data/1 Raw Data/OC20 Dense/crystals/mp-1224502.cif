@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4Al4Co4
+_chemical_formula_sum              "Hf4 Al4 Co4"
+_cell_length_a       5.111273199447719
+_cell_length_b       5.111205964558915
+_cell_length_c       8.12665078
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.84669975341316
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.33396421  0.33396691  0.54347906  1.0000
+  Hf  Hf2       1.0  0.6701003  0.6700980899999999  0.42444020000000005  1.0000
+  Hf  Hf3       1.0  0.6701003  0.6700980899999999  0.0755598  1.0000
+  Hf  Hf4       1.0  0.33396421  0.33396691  0.95652094  1.0000
+  Al  Al1       1.0  0.99417732  0.9941164200000001  0.484665  1.0000
+  Al  Al2       1.0  0.99417732  0.9941164200000001  0.015335  1.0000
+  Al  Al3       1.0  0.8317141699999999  0.34364944000000003  0.7500000000000001  1.0000
+  Al  Al4       1.0  0.34364674  0.8316913599999999  0.7500000000000001  1.0000
+  Co  Co1       1.0  0.8315777699999999  0.8316003999999998  0.7500000000000001  1.0000
+  Co  Co2       1.0  0.17335761  0.65277822  0.25  1.0000
+  Co  Co3       1.0  0.6527117499999999  0.17338828000000003  0.25  1.0000
+  Co  Co4       1.0  0.17050829  0.17052946  0.25  1.0000

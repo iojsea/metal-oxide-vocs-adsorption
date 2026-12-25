@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ge4Os2
+_chemical_formula_sum              "Ge4 Os2"
+_cell_length_a       3.150085327357363
+_cell_length_b       4.84035222906707
+_cell_length_c       7.0384310878667575
+_cell_angle_alpha    79.92922356604966
+_cell_angle_beta     77.068997542172
+_cell_angle_gamma    71.0102889221971
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.8561468200000001  0.75555072  0.53215564  1.0000
+  Ge  Ge2       1.0  0.14385318  0.24444928  0.4678443600000001  1.0000
+  Ge  Ge3       1.0  0.60076169  0.68700849  0.11146814000000002  1.0000
+  Ge  Ge4       1.0  0.39923831  0.31299151  0.8885318600000001  1.0000
+  Os  Os1       1.0  0.15418974999999996  0.89257803  0.79904247  1.0000
+  Os  Os2       1.0  0.8458102499999999  0.10742197  0.20095753000000005  1.0000

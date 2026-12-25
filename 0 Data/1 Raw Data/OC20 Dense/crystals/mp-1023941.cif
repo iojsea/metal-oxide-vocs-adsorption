@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Te4MoW
+_chemical_formula_sum              "Te4 Mo1 W1"
+_cell_length_a       3.568527
+_cell_length_b       3.567986643155447
+_cell_length_c       25.16094210001183
+_cell_angle_alpha    90.00009597024312
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00500991554811
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.33334183000000006  0.66668466  0.52385187  1.0000
+  Te  Te2       1.0  0.6666580700000001  0.33331515  0.07793826  1.0000
+  Te  Te3       1.0  0.6666585000000002  0.333316  0.22301092  1.0000
+  Te  Te4       1.0  0.33334192  0.66668483  0.3789450100000001  1.0000
+  Mo  Mo1       1.0  0.66671489  0.33342977999999995  0.45141230000000004  1.0000
+  W   W1        1.0  0.33328479  0.6665695899999999  0.15044564  1.0000

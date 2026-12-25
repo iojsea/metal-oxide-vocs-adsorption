@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       TaInRu2
+_chemical_formula_sum              "Ta1 In1 Ru2"
+_cell_length_a       4.52174817921857
+_cell_length_b       4.523961290038974
+_cell_length_c       4.5231751942909755
+_cell_angle_alpha    59.978872036205054
+_cell_angle_beta     59.99861392083196
+_cell_angle_gamma    60.007307879110385
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.7499811700000001  0.749994  0.7499620099999998  1.0000
+  In  In1       1.0  0.2500854899999999  0.2500498999999999  0.24992943000000015  1.0000
+  Ru  Ru1       1.0  0.9999442  3.686000000004749e-05  6.278999999995251e-05  1.0000
+  Ru  Ru2       1.0  0.4999881399999998  0.49991823999999996  0.5000447700000002  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       P8Cu4
+_chemical_formula_sum              "P8 Cu4"
+_cell_length_a       4.86664702
+_cell_length_b       5.860624774550137
+_cell_length_c       7.605094611732987
+_cell_angle_alpha    112.64072082107674
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.38436581000000003  0.67387971  0.08016806999999995  1.0000
+  P   P2        1.0  0.8843658100000001  0.8261202899999999  0.41983192999999996  1.0000
+  P   P3        1.0  0.61563419  0.3261202899999999  0.9198319299999999  1.0000
+  P   P4        1.0  0.11563419000000001  0.17387971  0.58016807  1.0000
+  P   P5        1.0  0.7775633900000001  0.45269873  0.6987356000000001  1.0000
+  P   P6        1.0  0.27756339  0.04730126999999999  0.8012644  1.0000
+  P   P7        1.0  0.22243661000000003  0.5473012699999998  0.30126439999999993  1.0000
+  P   P8        1.0  0.72243661  0.95269873  0.1987356  1.0000
+  Cu  Cu1       1.0  0.03760494  0.77213018  0.9181731300000001  1.0000
+  Cu  Cu2       1.0  0.5376049400000001  0.72786982  0.58182687  1.0000
+  Cu  Cu3       1.0  0.96239506  0.22786982  0.08182687  1.0000
+  Cu  Cu4       1.0  0.46239506  0.27213018  0.41817313  1.0000

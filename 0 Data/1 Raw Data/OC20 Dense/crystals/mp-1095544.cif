@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sc4Ga4Pd4
+_chemical_formula_sum              "Sc4 Ga4 Pd4"
+_cell_length_a       4.33073656
+_cell_length_b       6.51720822
+_cell_length_c       7.72055012
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.75  0.48239020000000005  0.20103775999999998  1.0000
+  Sc  Sc2       1.0  0.75  0.9823902000000001  0.29896223999999993  1.0000
+  Sc  Sc3       1.0  0.25  0.5176098  0.79896224  1.0000
+  Sc  Sc4       1.0  0.25  0.0176098  0.7010377599999998  1.0000
+  Ga  Ga1       1.0  0.75  0.22527960000000002  0.89094022  1.0000
+  Ga  Ga2       1.0  0.75  0.7252796000000001  0.6090597799999999  1.0000
+  Ga  Ga3       1.0  0.25  0.7747204000000001  0.10905977999999998  1.0000
+  Ga  Ga4       1.0  0.25  0.2747204  0.39094021999999995  1.0000
+  Pd  Pd1       1.0  0.75  0.32527727000000006  0.5663436099999999  1.0000
+  Pd  Pd2       1.0  0.75  0.8252772700000001  0.9336563899999999  1.0000
+  Pd  Pd3       1.0  0.25  0.6747227300000002  0.43365638999999995  1.0000
+  Pd  Pd4       1.0  0.25  0.17472273000000002  0.06634360999999998  1.0000

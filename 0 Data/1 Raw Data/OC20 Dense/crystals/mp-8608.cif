@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       KCu4As2
+_chemical_formula_sum              "K1 Cu4 As2"
+_cell_length_a       9.127868040747142
+_cell_length_b       9.1278680386153
+_cell_length_c       9.127868042554145
+_cell_angle_alpha    26.55381972799904
+_cell_angle_beta     26.55381976485812
+_cell_angle_gamma    26.553819726720555
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.0  0.0  0.0  1.0000
+  Cu  Cu1       1.0  0.14552816000000002  0.14552815999999996  0.14552815999999996  1.0000
+  Cu  Cu2       1.0  0.8544718399999996  0.8544718399999999  0.8544718400000003  1.0000
+  Cu  Cu3       1.0  0.44594403999999993  0.44594403999999993  0.44594404000000004  1.0000
+  Cu  Cu4       1.0  0.55405596  0.55405596  0.5540559600000001  1.0000
+  As  As1       1.0  0.2415621900000001  0.24156218999999998  0.24156218999999998  1.0000
+  As  As2       1.0  0.7584378100000002  0.75843781  0.7584378099999997  1.0000

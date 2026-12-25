@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Re2Os6
+_chemical_formula_sum              "Re2 Os6"
+_cell_length_a       5.54182091
+_cell_length_b       5.5418210759330275
+_cell_length_c       4.37312604
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999906921877
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Re  Re1       1.0  0.33333299999999993  0.6666669999999999  0.750001  1.0000
+  Re  Re2       1.0  0.666667  0.333333  0.250001  1.0000
+  Os  Os1       1.0  0.16730179  0.33460258  0.250001  1.0000
+  Os  Os2       1.0  0.66539442  0.83269621  0.250001  1.0000
+  Os  Os3       1.0  0.16730178999999998  0.83269621  0.250001  1.0000
+  Os  Os4       1.0  0.83269621  0.66539542  0.750001  1.0000
+  Os  Os5       1.0  0.33460258  0.16730179  0.750001  1.0000
+  Os  Os6       1.0  0.83269821  0.16730179  0.750001  1.0000

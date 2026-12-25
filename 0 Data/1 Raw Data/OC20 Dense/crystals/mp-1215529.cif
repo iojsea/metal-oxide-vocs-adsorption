@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       ZnCu3
+_chemical_formula_sum              "Zn1 Cu3"
+_cell_length_a       2.6653440048155708
+_cell_length_b       2.6653440048155708
+_cell_length_c       8.614682812068917
+_cell_angle_alpha    81.1007379915668
+_cell_angle_beta     98.8992620084332
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.0  0.0  0.0  1.0000
+  Cu  Cu1       1.0  0.75140765  0.24859235  0.25422296  1.0000
+  Cu  Cu2       1.0  0.5  0.5  0.5  1.0000
+  Cu  Cu3       1.0  0.2485923500000002  0.7514076500000003  0.7457770400000001  1.0000

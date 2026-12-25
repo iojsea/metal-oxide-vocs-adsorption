@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       GeBi2Te4
+_chemical_formula_sum              "Ge1 Bi2 Te4"
+_cell_length_a       14.354536269574739
+_cell_length_b       14.354536332779594
+_cell_length_c       14.354536027257245
+_cell_angle_alpha    17.75695335168426
+_cell_angle_beta     17.756952610247826
+_cell_angle_gamma    17.756953974935573
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.0  0.0  0.0  1.0000
+  Bi  Bi1       1.0  0.42353475999999984  0.42353476000000007  0.42353476000000023  1.0000
+  Bi  Bi2       1.0  0.5764652399999999  0.5764652400000001  0.57646524  1.0000
+  Te  Te1       1.0  0.13200718999999997  0.13200719  0.13200719  1.0000
+  Te  Te2       1.0  0.8679928099999997  0.86799281  0.86799281  1.0000
+  Te  Te3       1.0  0.29341376999999985  0.2934137700000001  0.2934137700000002  1.0000
+  Te  Te4       1.0  0.7065862300000001  0.70658623  0.70658623  1.0000

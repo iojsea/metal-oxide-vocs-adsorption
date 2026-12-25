@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Nb2Cr2S10
+_chemical_formula_sum              "Nb2 Cr2 S10"
+_cell_length_a       3.39498687
+_cell_length_b       8.86969818886139
+_cell_length_c       9.943506882658085
+_cell_angle_alpha    115.24750912288376
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.75  0.22425375  0.13775938  1.0000
+  Nb  Nb2       1.0  0.25  0.77574625  0.86224062  1.0000
+  Cr  Cr1       1.0  0.75  0.92868782  0.59997927  1.0000
+  Cr  Cr2       1.0  0.25  0.07131218  0.40002073  1.0000
+  S   S1        1.0  0.75  0.86474657  0.35194528  1.0000
+  S   S2        1.0  0.25  0.13525343  0.64805472  1.0000
+  S   S3        1.0  0.75  0.98723852  0.8653431100000001  1.0000
+  S   S4        1.0  0.25  0.01276148  0.13465689000000003  1.0000
+  S   S5        1.0  0.75  0.26301568  0.40987841  1.0000
+  S   S6        1.0  0.25  0.73698432  0.59012159  1.0000
+  S   S7        1.0  0.75  0.53946481  0.75518342  1.0000
+  S   S8        1.0  0.25  0.46053519  0.24481658000000003  1.0000
+  S   S9        1.0  0.75  0.65896625  0.98254988  1.0000
+  S   S10       1.0  0.25  0.34103375  0.01745012  1.0000

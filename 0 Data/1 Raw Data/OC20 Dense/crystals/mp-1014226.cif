@@ -1,0 +1,45 @@
+data_image0
+_chemical_formula_structural       Zr12Zn4N4
+_chemical_formula_sum              "Zr12 Zn4 N4"
+_cell_length_a       3.37258273
+_cell_length_b       11.59852391
+_cell_length_c       8.99457425
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.0  0.37391760000000007  0.95238816  1.0000
+  Zr  Zr2       1.0  0.5  0.1260824  0.45238816  1.0000
+  Zr  Zr3       1.0  0.5  0.1260824  0.04761184  1.0000
+  Zr  Zr4       1.0  0.0  0.37391760000000007  0.54761184  1.0000
+  Zr  Zr5       1.0  0.0  0.04704921000000001  0.75  1.0000
+  Zr  Zr6       1.0  0.5  0.45295079  0.25  1.0000
+  Zr  Zr7       1.0  0.5  0.8739176  0.95238816  1.0000
+  Zr  Zr8       1.0  0.0  0.6260824  0.45238816  1.0000
+  Zr  Zr9       1.0  0.0  0.6260824  0.04761184  1.0000
+  Zr  Zr10      1.0  0.5  0.8739176  0.54761184  1.0000
+  Zr  Zr11      1.0  0.5  0.54704921  0.75  1.0000
+  Zr  Zr12      1.0  0.0  0.95295079  0.25  1.0000
+  Zn  Zn1       1.0  0.5  0.24427749000000004  0.75  1.0000
+  Zn  Zn2       1.0  0.0  0.25572251  0.25  1.0000
+  Zn  Zn3       1.0  0.0  0.7442774900000001  0.75  1.0000
+  Zn  Zn4       1.0  0.5  0.75572251  0.25  1.0000
+  N   N1        1.0  0.0  0.0  0.0  1.0000
+  N   N2        1.0  0.0  0.0  0.5  1.0000
+  N   N3        1.0  0.5  0.5  0.0  1.0000
+  N   N4        1.0  0.5  0.5  0.5  1.0000

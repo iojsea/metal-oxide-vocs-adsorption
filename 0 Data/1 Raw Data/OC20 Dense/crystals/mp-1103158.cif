@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ti4Ge4Ir4
+_chemical_formula_sum              "Ti4 Ge4 Ir4"
+_cell_length_a       4.0016592
+_cell_length_b       6.34332158
+_cell_length_c       7.46132419
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.7500000000000001  0.47285076  0.18522468000000003  1.0000
+  Ti  Ti2       1.0  0.7500000000000001  0.97285076  0.31477532  1.0000
+  Ti  Ti3       1.0  0.25  0.52714924  0.81477532  1.0000
+  Ti  Ti4       1.0  0.25  0.027149240000000005  0.68522468  1.0000
+  Ge  Ge1       1.0  0.7500000000000001  0.23895163  0.87648563  1.0000
+  Ge  Ge2       1.0  0.7500000000000001  0.7389516300000001  0.62351437  1.0000
+  Ge  Ge3       1.0  0.25  0.76104837  0.12351437  1.0000
+  Ge  Ge4       1.0  0.25  0.26104837  0.37648563  1.0000
+  Ir  Ir1       1.0  0.7500000000000001  0.34411428  0.55953307  1.0000
+  Ir  Ir2       1.0  0.7500000000000001  0.84411428  0.94046693  1.0000
+  Ir  Ir3       1.0  0.25  0.65588572  0.44046693  1.0000
+  Ir  Ir4       1.0  0.25  0.15588572  0.05953307  1.0000

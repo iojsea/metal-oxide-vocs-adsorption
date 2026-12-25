@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Zn6Mo2N8
+_chemical_formula_sum              "Zn6 Mo2 N8"
+_cell_length_a       6.62890554
+_cell_length_b       5.73502893
+_cell_length_c       5.41156635
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.25141542  0.8324610000000001  0.7308275  1.0000
+  Zn  Zn2       1.0  0.24858458  0.167539  0.23082749999999996  1.0000
+  Zn  Zn3       1.0  0.7485845800000002  0.8324610000000001  0.7308275  1.0000
+  Zn  Zn4       1.0  0.75141542  0.167539  0.23082749999999996  1.0000
+  Zn  Zn5       1.0  0.0  0.3343541  0.72969057  1.0000
+  Zn  Zn6       1.0  0.5  0.6656459  0.22969057  1.0000
+  Mo  Mo1       1.0  0.0  0.67001569  0.2293759  1.0000
+  Mo  Mo2       1.0  0.5  0.32998431  0.7293759  1.0000
+  N   N1        1.0  0.7634099  0.8261366900000001  0.113546  1.0000
+  N   N2        1.0  0.7365901  0.17386331  0.613546  1.0000
+  N   N3        1.0  0.23659010000000003  0.8261366900000001  0.113546  1.0000
+  N   N4        1.0  0.2634099  0.17386331  0.613546  1.0000
+  N   N5        1.0  0.0  0.35731919  0.11322376999999999  1.0000
+  N   N6        1.0  0.5  0.64268081  0.6132237699999998  1.0000
+  N   N7        1.0  0.0  0.67172062  0.5782217799999999  1.0000
+  N   N8        1.0  0.5  0.32827938  0.07822178  1.0000

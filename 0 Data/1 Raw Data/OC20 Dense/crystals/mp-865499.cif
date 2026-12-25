@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       V2TcOs
+_chemical_formula_sum              "V2 Tc1 Os1"
+_cell_length_a       4.274194386780767
+_cell_length_b       4.274188913771481
+_cell_length_c       4.274192689722533
+_cell_angle_alpha    60.00002572116595
+_cell_angle_beta     60.00008854648288
+_cell_angle_gamma    60.00007814858761
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.50000048  0.4999996500000001  0.5000001300000001  1.0000
+  V   V2        1.0  0.9999998899999999  0.9999992299999999  0.99999941  1.0000
+  Tc  Tc1       1.0  0.74999948  0.7500009399999995  0.7500003700000001  1.0000
+  Os  Os1       1.0  0.25000015000000003  0.25000018  0.25000008999999995  1.0000

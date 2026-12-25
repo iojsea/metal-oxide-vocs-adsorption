@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Y2TlAg
+_chemical_formula_sum              "Y2 Tl1 Ag1"
+_cell_length_a       5.336874041382813
+_cell_length_b       5.336874366652589
+_cell_length_c       5.336872726164343
+_cell_angle_alpha    60.0000582047148
+_cell_angle_beta     60.00001963532204
+_cell_angle_gamma    60.000038569384685
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  9.999999990734465e-08  3.999999997198855e-08  0.9999999100000001  1.0000
+  Y   Y2        1.0  0.4999991999999998  0.49999934  0.4999992900000001  1.0000
+  Tl  Tl1       1.0  0.75000074  0.7500007500000001  0.75000082  1.0000
+  Ag  Ag1       1.0  0.2500009599999999  0.25000088000000004  0.25000098000000004  1.0000

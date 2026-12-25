@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Mn4Ru2N6
+_chemical_formula_sum              "Mn4 Ru2 N6"
+_cell_length_a       5.209172778697544
+_cell_length_b       5.539851690140364
+_cell_length_c       4.94363252
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    122.12310258353104
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.35745613  0.38556128999999995  0.52020304  1.0000
+  Mn  Mn2       1.0  0.64254387  0.028105160000000004  0.52020304  1.0000
+  Mn  Mn3       1.0  0.64254387  0.6144387099999999  0.02020304  1.0000
+  Mn  Mn4       1.0  0.35745612999999987  0.9718948399999999  0.02020304  1.0000
+  Ru  Ru1       1.0  0.9999999999999999  0.6421457799999999  0.44293459  1.0000
+  Ru  Ru2       1.0  0.0  0.35785422  0.9429345900000001  1.0000
+  N   N1        1.0  0.33135226  0.27458773  0.88142881  1.0000
+  N   N2        1.0  0.66864774  0.94323547  0.88142881  1.0000
+  N   N3        1.0  0.6686477400000002  0.72541227  0.38142881  1.0000
+  N   N4        1.0  0.33135226  0.056764529999999994  0.38142881  1.0000
+  N   N5        1.0  0.0  0.7115275299999999  0.8418017100000001  1.0000
+  N   N6        1.0  0.0  0.28847247  0.34180171  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       S7Y5
+_chemical_formula_sum              "S7 Y5"
+_cell_length_a       3.8452811
+_cell_length_b       6.762666559804431
+_cell_length_c       11.713678956233213
+_cell_angle_alpha    103.96739198980622
+_cell_angle_beta     90.0
+_cell_angle_gamma    106.5171384415548
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.7406857700000001  0.48137155000000004  0.3526832200000001  1.0000
+  S   S2        1.0  0.25931423000000003  0.51862845  0.6473167800000001  1.0000
+  S   S3        1.0  0.041823149999999996  0.08364629999999999  0.7851146  1.0000
+  S   S4        1.0  0.9581768500000001  0.9163537  0.21488540000000003  1.0000
+  S   S5        1.0  0.34091282000000006  0.68182564  0.94881249  1.0000
+  S   S6        1.0  0.5  0.0  0.5  1.0000
+  S   S7        1.0  0.65908718  0.31817436  0.05118751  1.0000
+  Y   Y1        1.0  0.88805359  0.7761071799999999  0.57882764  1.0000
+  Y   Y2        1.0  0.11194641000000001  0.22389282  0.42117236000000013  1.0000
+  Y   Y3        1.0  0.6996839600000001  0.39936791000000005  0.81258294  1.0000
+  Y   Y4        1.0  0.30031604  0.60063209  0.18741706000000002  1.0000
+  Y   Y5        1.0  0.0  0.0  0.0  1.0000

@@ -1,0 +1,27 @@
+data_image0
+_chemical_formula_structural       Sb2
+_chemical_formula_sum              "Sb2"
+_cell_length_a       9.31071253881618
+_cell_length_b       5.3939544423959775
+_cell_length_c       4.37848298220638
+_cell_angle_alpha    89.9542783032881
+_cell_angle_beta     159.96418206903493
+_cell_angle_gamma    101.25602889755234
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sb  Sb1       1.0  0.18185993999999994  0.75703741  0.62470057  1.0000
+  Sb  Sb2       1.0  0.7956350599999998  0.28410758999999997  0.3579774299999998  1.0000

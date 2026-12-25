@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sr4Zn3Si5
+_chemical_formula_sum              "Sr4 Zn3 Si5"
+_cell_length_a       4.311735488547751
+_cell_length_b       4.31121609
+_cell_length_c       18.49986369
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.0039846808769
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.9999754700000001  1.2259999999942003e-05  0.2487361  1.0000
+  Sr  Sr2       1.0  2.64e-05  0.9999868000000001  0.74995449  1.0000
+  Sr  Sr3       1.0  2.64e-05  0.9999868000000001  4.551e-05  1.0000
+  Sr  Sr4       1.0  0.9999754700000001  1.2259999999942003e-05  0.5012638999999999  1.0000
+  Zn  Zn1       1.0  0.33301308  0.33349345999999996  0.8749999999999999  1.0000
+  Zn  Zn2       1.0  0.66668246  0.6666587699999998  0.12590389  1.0000
+  Zn  Zn3       1.0  0.66668246  0.6666587699999998  0.6240961099999999  1.0000
+  Si  Si1       1.0  0.33328413  0.33335792999999997  0.12393027  1.0000
+  Si  Si2       1.0  0.33328413  0.33335792999999997  0.62606973  1.0000
+  Si  Si3       1.0  0.66665479  0.6666726  0.375  1.0000
+  Si  Si4       1.0  0.6670128900000001  0.66649355  0.8749999999999999  1.0000
+  Si  Si5       1.0  0.3333823000000001  0.33330884999999993  0.375  1.0000

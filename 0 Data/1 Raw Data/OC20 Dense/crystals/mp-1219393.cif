@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sc4Al4Co4
+_chemical_formula_sum              "Sc4 Al4 Co4"
+_cell_length_a       5.154972805702986
+_cell_length_b       5.155044095300293
+_cell_length_c       8.20453665
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    61.02707771954601
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.33339912000000005  0.33337785  0.54502086  1.0000
+  Sc  Sc2       1.0  0.67075121  0.67076791  0.4233708  1.0000
+  Sc  Sc3       1.0  0.67075121  0.67076791  0.0766292  1.0000
+  Sc  Sc4       1.0  0.33339912000000005  0.33337785  0.95497914  1.0000
+  Al  Al1       1.0  0.99379326  0.9938104700000001  0.48053618  1.0000
+  Al  Al2       1.0  0.99379326  0.9938104700000001  0.01946382  1.0000
+  Al  Al3       1.0  0.8340175800000001  0.34325015  0.75  1.0000
+  Al  Al4       1.0  0.34324279  0.8340104199999998  0.75  1.0000
+  Co  Co1       1.0  0.8343046900000001  0.8343144899999998  0.75  1.0000
+  Co  Co2       1.0  0.17666253000000004  0.64187031  0.25  1.0000
+  Co  Co3       1.0  0.64189568  0.17665297  0.25  1.0000
+  Co  Co4       1.0  0.17398957  0.17398921  0.25  1.0000

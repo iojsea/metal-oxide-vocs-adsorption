@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       HfFe2Sn
+_chemical_formula_sum              "Hf1 Fe2 Sn1"
+_cell_length_a       4.4132453160279
+_cell_length_b       4.413263248268201
+_cell_length_c       4.413267420188577
+_cell_angle_alpha    59.999926645972586
+_cell_angle_beta     60.0000079498331
+_cell_angle_gamma    60.000110348742815
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.24999136000000005  0.25000759  0.25000435  1.0000
+  Fe  Fe1       1.0  2.1899999998186322e-06  0.9999974299999999  0.9999986900000001  1.0000
+  Fe  Fe2       1.0  0.5000018699999998  0.49999728999999987  0.4999979500000001  1.0000
+  Sn  Sn1       1.0  0.7500035799999997  0.7499966899999997  0.7499980100000003  1.0000

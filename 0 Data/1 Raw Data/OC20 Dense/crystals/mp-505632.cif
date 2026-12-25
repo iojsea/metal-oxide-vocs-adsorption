@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cs2Fe2S4
+_chemical_formula_sum              "Cs2 Fe2 S4"
+_cell_length_a       5.388877482860217
+_cell_length_b       7.062864589240661
+_cell_length_c       7.434214790868808
+_cell_angle_alpha    118.37322082853038
+_cell_angle_beta     111.26137940831426
+_cell_angle_gamma    89.99520388560133
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.32780132000000006  0.3278343  0.65561124  1.0000
+  Cs  Cs2       1.0  0.6721986799999999  0.6721656999999998  0.34438876  1.0000
+  Fe  Fe1       1.0  0.24662326  0.99996849  0.99995842  1.0000
+  Fe  Fe2       1.0  0.7533767400000001  3.1510000000000035e-05  4.157999999999361e-05  1.0000
+  S   S1        1.0  0.99997403  0.24289411  0.99998638  1.0000
+  S   S2        1.0  2.5970000000042643e-05  0.7571058900000001  1.362000000006309e-05  1.0000
+  S   S3        1.0  0.64199768  0.14201134  0.28393164000000004  1.0000
+  S   S4        1.0  0.35800231999999993  0.8579886599999998  0.7160683599999997  1.0000

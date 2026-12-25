@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       CoNiTe4
+_chemical_formula_sum              "Co1 Ni1 Te4"
+_cell_length_a       3.8793553334138173
+_cell_length_b       6.732325084622047
+_cell_length_c       5.5061205333810435
+_cell_angle_alpha    90.24434175392668
+_cell_angle_beta     89.46176125316981
+_cell_angle_gamma    89.35584120040461
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.0  0.0  0.0  1.0000
+  Ni  Ni1       1.0  0.5000000000000001  0.5000000000000001  3.938327383789207e-20  1.0000
+  Te  Te1       1.0  0.0005903900000000469  0.32865715000000006  0.23425871  1.0000
+  Te  Te2       1.0  0.5008425800000001  0.8412527300000001  0.24155373  1.0000
+  Te  Te3       1.0  0.4991574200000001  0.15874727000000002  0.7584462699999999  1.0000
+  Te  Te4       1.0  0.9994096100000001  0.6713428500000002  0.7657412900000001  1.0000

@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ca2Bi2Au2
+_chemical_formula_sum              "Ca2 Bi2 Au2"
+_cell_length_a       4.9152066
+_cell_length_b       4.9152289517438215
+_cell_length_c       8.01047117
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99984957177361
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.99999776  0.99999553  0.48348097000000007  1.0000
+  Ca  Ca2       1.0  2.24e-06  4.47e-06  0.98348097  1.0000
+  Bi  Bi1       1.0  0.66666597  0.33333193  0.20730399  1.0000
+  Bi  Bi2       1.0  0.33333403  0.66666807  0.70730399  1.0000
+  Au  Au1       1.0  0.66666707  0.33333414  0.80921504  1.0000
+  Au  Au2       1.0  0.33333293  0.66666586  0.30921504  1.0000

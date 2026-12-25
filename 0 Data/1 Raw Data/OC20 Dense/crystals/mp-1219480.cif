@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sb8Pd3Au
+_chemical_formula_sum              "Sb8 Pd3 Au1"
+_cell_length_a       6.665389814888868
+_cell_length_b       6.665389814888868
+_cell_length_c       6.665389814888868
+_cell_angle_alpha    90.2984463366954
+_cell_angle_beta     90.2984463366954
+_cell_angle_gamma    89.7015536633046
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sb  Sb1       1.0  0.87444575  0.3744457500000001  0.12555425  1.0000
+  Sb  Sb2       1.0  0.37031042  0.12898276  0.88310568  1.0000
+  Sb  Sb3       1.0  0.11689432  0.87031042  0.37101724  1.0000
+  Sb  Sb4       1.0  0.6289827599999999  0.61689432  0.62968958  1.0000
+  Sb  Sb5       1.0  0.12555425  0.62555425  0.87444575  1.0000
+  Sb  Sb6       1.0  0.62968958  0.8710172400000001  0.11689432  1.0000
+  Sb  Sb7       1.0  0.88310568  0.12968958  0.62898276  1.0000
+  Sb  Sb8       1.0  0.37101724  0.38310568  0.37031042  1.0000
+  Pd  Pd1       1.0  0.0  0.5  0.5  1.0000
+  Pd  Pd2       1.0  0.5  0.5  0.0  1.0000
+  Pd  Pd3       1.0  0.0  0.0  0.0  1.0000
+  Au  Au1       1.0  0.5  0.0  0.5  1.0000

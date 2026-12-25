@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Fe3NiAs8
+_chemical_formula_sum              "Fe3 Ni1 As8"
+_cell_length_a       2.99618469
+_cell_length_b       5.299233561488114
+_cell_length_c       12.035911131864475
+_cell_angle_alpha    90.01250720191352
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.5  0.49847721  0.251661  1.0000
+  Fe  Fe2       1.0  0.5  0.50152279  0.7483390000000001  1.0000
+  Fe  Fe3       1.0  0.0  0.0  0.0  1.0000
+  Ni  Ni1       1.0  0.0  0.0  0.5  1.0000
+  As  As1       1.0  0.5  0.68164648  0.06949908000000002  1.0000
+  As  As2       1.0  0.5  0.67708128  0.57058668  1.0000
+  As  As3       1.0  0.5  0.32291872  0.42941332000000004  1.0000
+  As  As4       1.0  0.5  0.31835352  0.93050092  1.0000
+  As  As5       1.0  0.0  0.18395644  0.18030297000000003  1.0000
+  As  As6       1.0  0.0  0.18401841  0.6845527899999999  1.0000
+  As  As7       1.0  0.0  0.81598159  0.31544721000000003  1.0000
+  As  As8       1.0  0.0  0.81604356  0.81969703  1.0000

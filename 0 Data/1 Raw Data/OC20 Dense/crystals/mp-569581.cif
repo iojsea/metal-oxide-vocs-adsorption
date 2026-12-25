@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Bi6Pt3
+_chemical_formula_sum              "Bi6 Pt3"
+_cell_length_a       7.258966880000098
+_cell_length_b       7.25896698567197
+_cell_length_c       5.64951584
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.9999995236416
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Bi  Bi1       1.0  0.33190365  0.9975890199999999  0.25501125  1.0000
+  Bi  Bi2       1.0  0.9975890200000002  0.66568536  0.74498875  1.0000
+  Bi  Bi3       1.0  0.6680963500000001  0.00241098  0.74498875  1.0000
+  Bi  Bi4       1.0  0.6656853600000001  0.66809635  0.25501125  1.0000
+  Bi  Bi5       1.0  0.33431464  0.33190365  0.74498875  1.0000
+  Bi  Bi6       1.0  0.002410979999999987  0.33431464  0.25501125  1.0000
+  Pt  Pt1       1.0  0.6666670000000001  0.333333  0.00344176  1.0000
+  Pt  Pt2       1.0  0.0  0.0  0.0  1.0000
+  Pt  Pt3       1.0  0.33333300000000005  0.666667  0.99655824  1.0000

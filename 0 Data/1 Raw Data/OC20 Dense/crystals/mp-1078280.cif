@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ca4Ga2Pd4
+_chemical_formula_sum              "Ca4 Ga2 Pd4"
+_cell_length_a       5.81564059
+_cell_length_b       5.8064521508882585
+_cell_length_c       7.970416901149136
+_cell_angle_alpha    101.35776286488048
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.05236671014224
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.78400529  0.30046671  0.14992355  1.0000
+  Ca  Ca2       1.0  0.4835385800000001  0.69953329  0.35007645  1.0000
+  Ca  Ca3       1.0  0.21599471000000006  0.69953329  0.85007645  1.0000
+  Ca  Ca4       1.0  0.51646142  0.30046671  0.6499235499999999  1.0000
+  Ga  Ga1       1.0  0.13395027  8.864250914060206e-20  0.24999999999999997  1.0000
+  Ga  Ga2       1.0  0.86604973  3.5457003656240823e-19  0.7499999999999999  1.0000
+  Pd  Pd1       1.0  0.003703879999999985  0.74397964  0.49737415999999995  1.0000
+  Pd  Pd2       1.0  0.25972424  0.25602036  0.002625840000000008  1.0000
+  Pd  Pd3       1.0  0.9962961199999998  0.25602036  0.50262584  1.0000
+  Pd  Pd4       1.0  0.7402757600000001  0.74397964  0.99737416  1.0000

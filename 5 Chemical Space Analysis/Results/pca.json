@@ -1,0 +1,10 @@
+{
+  "rows": 816,
+  "unique_smiles": 815,
+  "unique_fingerprints": 585,
+  "explained_variance_ratio": [
+    0.10193477312457022,
+    0.0781656337400025,
+    0.06465095041116219
+  ]
+}

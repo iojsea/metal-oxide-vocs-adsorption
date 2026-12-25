@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Hf4Ni4Sn2
+_chemical_formula_sum              "Hf4 Ni4 Sn2"
+_cell_length_a       3.41476975
+_cell_length_b       7.11416448
+_cell_length_c       7.11416448
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.5  0.16708858  0.66708858  1.0000
+  Hf  Hf2       1.0  0.5  0.8329114199999998  0.33291142  1.0000
+  Hf  Hf3       1.0  0.5  0.66708858  0.8329114199999998  1.0000
+  Hf  Hf4       1.0  0.5  0.33291142  0.16708858  1.0000
+  Ni  Ni1       1.0  0.0  0.8745959899999999  0.62540401  1.0000
+  Ni  Ni2       1.0  0.0  0.62540401  0.12540401  1.0000
+  Ni  Ni3       1.0  0.0  0.37459599  0.8745959899999999  1.0000
+  Ni  Ni4       1.0  0.0  0.12540401  0.37459599  1.0000
+  Sn  Sn1       1.0  0.0  0.5  0.5  1.0000
+  Sn  Sn2       1.0  0.0  0.0  0.0  1.0000

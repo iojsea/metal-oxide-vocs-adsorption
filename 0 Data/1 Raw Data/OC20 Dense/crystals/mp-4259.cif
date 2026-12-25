@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       CaCo2Ge2
+_chemical_formula_sum              "Ca1 Co2 Ge2"
+_cell_length_a       4.011155176083827
+_cell_length_b       4.011155184961469
+_cell_length_c       5.957645679754522
+_cell_angle_alpha    109.67225289186254
+_cell_angle_beta     109.6722528953187
+_cell_angle_gamma    90.0000001689165
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.0  0.0  0.0  1.0000
+  Co  Co1       1.0  0.75  0.24999999999999997  0.5  1.0000
+  Co  Co2       1.0  0.25  0.7499999999999999  0.4999999999999999  1.0000
+  Ge  Ge1       1.0  0.3685217  0.3685217  0.7370433999999999  1.0000
+  Ge  Ge2       1.0  0.6314783  0.6314782999999999  0.26295659999999993  1.0000

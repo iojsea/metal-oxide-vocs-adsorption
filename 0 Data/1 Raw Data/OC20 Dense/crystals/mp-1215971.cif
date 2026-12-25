@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Y2Ge2Pd2
+_chemical_formula_sum              "Y2 Ge2 Pd2"
+_cell_length_a       4.41186149
+_cell_length_b       5.727398717580841
+_cell_length_c       5.732386524503468
+_cell_angle_alpha    93.65707631560456
+_cell_angle_beta     112.63249308601002
+_cell_angle_gamma    67.34670199434065
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.7594543499999998  0.69553196  0.21444066  1.0000
+  Y   Y2        1.0  0.24054565000000006  0.30446803999999994  0.78555934  1.0000
+  Ge  Ge1       1.0  0.05538095000000001  0.10401603999999999  0.21477793  1.0000
+  Ge  Ge2       1.0  0.94461905  0.8959839600000001  0.78522207  1.0000
+  Pd  Pd1       1.0  0.5499607700000001  0.27260134999999996  0.37252288  1.0000
+  Pd  Pd2       1.0  0.45003923  0.72739865  0.62747712  1.0000

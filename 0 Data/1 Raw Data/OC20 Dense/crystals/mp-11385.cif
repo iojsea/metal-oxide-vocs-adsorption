@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       YFe5
+_chemical_formula_sum              "Y1 Fe5"
+_cell_length_a       3.82575377
+_cell_length_b       4.962504128951305
+_cell_length_c       4.959984938986266
+_cell_angle_alpha    120.01680118617314
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.9999829  0.0  1.0000
+  Fe  Fe1       1.0  0.5  0.49999847  0.0  1.0000
+  Fe  Fe2       1.0  0.5  0.49999225  0.50000297  1.0000
+  Fe  Fe3       1.0  0.5  0.9999892799999999  0.49999703000000006  1.0000
+  Fe  Fe4       1.0  0.0  0.3333443900000001  0.6667516700000001  1.0000
+  Fe  Fe5       1.0  0.0  0.66659272  0.33324833  1.0000

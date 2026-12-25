@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       CaTi2S4
+_chemical_formula_sum              "Ca1 Ti2 S4"
+_cell_length_a       7.525587025895242
+_cell_length_b       3.6142400640063483
+_cell_length_c       13.428901015487929
+_cell_angle_alpha    89.9999999130286
+_cell_angle_beta     152.01247935830406
+_cell_angle_gamma    103.89421691551654
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.0  0.0  0.75  1.0000
+  Ti  Ti1       1.0  0.034226650000000004  0.017113329999999996  0.020620380000000004  1.0000
+  Ti  Ti2       1.0  0.96577335  0.98288667  0.47937962000000006  1.0000
+  S   S1        1.0  0.6817419599999999  0.34087048  0.73728659  1.0000
+  S   S2        1.0  0.67921872  0.33960886  0.23080376  1.0000
+  S   S3        1.0  0.32078128  0.66039114  0.26919624  1.0000
+  S   S4        1.0  0.3182580400000003  0.65912952  0.7627134100000001  1.0000

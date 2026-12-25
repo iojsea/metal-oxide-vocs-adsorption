@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       V4As4Rh4
+_chemical_formula_sum              "V4 As4 Rh4"
+_cell_length_a       3.91524557
+_cell_length_b       6.14994219
+_cell_length_c       7.31832732
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.25  0.46858551000000004  0.81939479  1.0000
+  V   V2        1.0  0.25  0.96858551  0.6806052099999998  1.0000
+  V   V3        1.0  0.7500000000000001  0.53141449  0.18060520999999996  1.0000
+  V   V4        1.0  0.7500000000000001  0.03141449  0.31939478999999993  1.0000
+  As  As1       1.0  0.7500000000000001  0.24074747000000002  0.61798533  1.0000
+  As  As2       1.0  0.25  0.25925253  0.11798533  1.0000
+  As  As3       1.0  0.7500000000000001  0.74074747  0.88201467  1.0000
+  As  As4       1.0  0.25  0.7592525300000001  0.38201467  1.0000
+  Rh  Rh1       1.0  0.25  0.35488331  0.43664035  1.0000
+  Rh  Rh2       1.0  0.25  0.85488331  0.06335965  1.0000
+  Rh  Rh3       1.0  0.7500000000000001  0.14511669  0.93664035  1.0000
+  Rh  Rh4       1.0  0.7500000000000001  0.64511669  0.56335965  1.0000

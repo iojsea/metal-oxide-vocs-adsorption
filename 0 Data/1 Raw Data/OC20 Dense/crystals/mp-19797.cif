@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Mn4Ge4Y4
+_chemical_formula_sum              "Mn4 Ge4 Y4"
+_cell_length_a       4.03683035
+_cell_length_b       6.9652774
+_cell_length_c       7.91022194
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.75  0.36847615999999994  0.55402027  1.0000
+  Mn  Mn2       1.0  0.25  0.13152384  0.05402027  1.0000
+  Mn  Mn3       1.0  0.75  0.86847616  0.9459797300000001  1.0000
+  Mn  Mn4       1.0  0.25  0.6315238399999998  0.44597973  1.0000
+  Ge  Ge1       1.0  0.25  0.27486038  0.38118027  1.0000
+  Ge  Ge2       1.0  0.75  0.22513962  0.88118027  1.0000
+  Ge  Ge3       1.0  0.25  0.7748603799999999  0.11881973  1.0000
+  Ge  Ge4       1.0  0.75  0.72513962  0.61881973  1.0000
+  Y   Y1        1.0  0.25  0.52575782  0.8193394700000001  1.0000
+  Y   Y2        1.0  0.75  0.47424218  0.18066053  1.0000
+  Y   Y3        1.0  0.25  0.02575782  0.68066053  1.0000
+  Y   Y4        1.0  0.75  0.9742421799999998  0.31933947000000007  1.0000

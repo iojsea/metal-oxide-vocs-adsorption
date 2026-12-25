@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       As3Pd4Pb
+_chemical_formula_sum              "As3 Pd4 Pb1"
+_cell_length_a       3.9669132975803976
+_cell_length_b       7.186235818447403
+_cell_length_c       6.327005258757657
+_cell_angle_alpha    63.88628359982766
+_cell_angle_beta     89.98697644591407
+_cell_angle_gamma    106.01611089358629
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.3749553599999999  0.75  0.94121528  1.0000
+  As  As2       1.0  0.1661572  0.33257691999999994  0.50250553  1.0000
+  As  As3       1.0  0.5835802900000001  0.16742308000000003  0.08508245000000005  1.0000
+  Pd  Pd1       1.0  0.7510144000000001  0.50272582  0.17819063000000002  1.0000
+  Pd  Pd2       1.0  0.21908530000000018  0.43768527000000007  0.8460219199999999  1.0000
+  Pd  Pd3       1.0  0.5314000300000001  0.06231472999999999  0.53370719  1.0000
+  Pd  Pd4       1.0  0.9982885799999998  0.9972741799999999  0.93091645  1.0000
+  Pb  Pb1       1.0  0.8755188499999995  0.75  0.48236055000000005  1.0000

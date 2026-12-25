@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       HKS
+_chemical_formula_sum              "H1 K1 S1"
+_cell_length_a       4.451569839691431
+_cell_length_b       4.4515699859601385
+_cell_length_c       4.451570170848354
+_cell_angle_alpha    70.417025417979
+_cell_angle_beta     70.41702300664348
+_cell_angle_gamma    70.41702216520673
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  H   H1        1.0  0.6442950900000001  0.64429509  0.64429509  1.0000
+  K   K1        1.0  0.00106807  0.0010680699999999997  0.00106807  1.0000
+  S   S1        1.0  0.50563684  0.50563684  0.50563684  1.0000

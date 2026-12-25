@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Ga2CoS4
+_chemical_formula_sum              "Ga2 Co1 S4"
+_cell_length_a       5.309495916840076
+_cell_length_b       5.30949612912227
+_cell_length_c       6.486568370868295
+_cell_angle_alpha    114.15888732595864
+_cell_angle_beta     114.1588884843265
+_cell_angle_gamma    90.00000308119932
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.5  0.5  0.0  1.0000
+  Ga  Ga2       1.0  0.24999999999999994  0.7499999999999999  0.4999999999999999  1.0000
+  Co  Co1       1.0  0.0  0.0  0.0  1.0000
+  S   S1        1.0  0.87417068  0.8879254699999999  0.25412879  1.0000
+  S   S2        1.0  0.37995811  0.36620331999999994  0.25412878999999994  1.0000
+  S   S3        1.0  0.63379668  0.12582931999999994  0.7458712099999998  1.0000
+  S   S4        1.0  0.11207452999999999  0.62004189  0.7458712100000001  1.0000

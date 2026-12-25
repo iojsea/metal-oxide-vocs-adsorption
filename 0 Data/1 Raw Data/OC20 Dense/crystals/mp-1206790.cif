@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Y2CoGe6
+_chemical_formula_sum              "Y2 Co1 Ge6"
+_cell_length_a       4.11532713
+_cell_length_b       4.04287131
+_cell_length_c       11.03427767793241
+_cell_angle_alpha    100.55597407494746
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.5  0.22264045  0.44528091  1.0000
+  Y   Y2        1.0  0.5  0.88613436  0.77226872  1.0000
+  Co  Co1       1.0  0.0  0.44554242000000005  0.89108484  1.0000
+  Ge  Ge1       1.0  0.5  0.49990411  0.99980821  1.0000
+  Ge  Ge2       1.0  0.5  0.61653531  0.23307062000000003  1.0000
+  Ge  Ge3       1.0  0.0  0.00090505  0.00181009  1.0000
+  Ge  Ge4       1.0  0.0  0.11852221  0.23704442  1.0000
+  Ge  Ge5       1.0  0.0  0.3389642  0.67792839  1.0000
+  Ge  Ge6       1.0  0.0  0.7638519000000001  0.5277038100000001  1.0000

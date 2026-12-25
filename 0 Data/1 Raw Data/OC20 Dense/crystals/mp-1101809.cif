@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sr4Cd4Ge4
+_chemical_formula_sum              "Sr4 Cd4 Ge4"
+_cell_length_a       4.73736309
+_cell_length_b       7.96231394
+_cell_length_c       8.76217891
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.7500000000000001  0.98631025  0.18570626  1.0000
+  Sr  Sr2       1.0  0.7500000000000001  0.48631025000000005  0.31429374  1.0000
+  Sr  Sr3       1.0  0.25  0.01368975  0.81429374  1.0000
+  Sr  Sr4       1.0  0.25  0.5136897500000001  0.68570626  1.0000
+  Cd  Cd1       1.0  0.7500000000000001  0.8508727500000001  0.56656705  1.0000
+  Cd  Cd2       1.0  0.7500000000000001  0.35087275000000007  0.93343295  1.0000
+  Cd  Cd3       1.0  0.25  0.14912725000000002  0.43343294999999993  1.0000
+  Cd  Cd4       1.0  0.25  0.64912725  0.06656705  1.0000
+  Ge  Ge1       1.0  0.7500000000000001  0.22444666000000002  0.6114846  1.0000
+  Ge  Ge2       1.0  0.7500000000000001  0.72444666  0.8885154  1.0000
+  Ge  Ge3       1.0  0.25  0.77555334  0.38851539999999996  1.0000
+  Ge  Ge4       1.0  0.25  0.27555334  0.1114846  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Nb3V3Ir2
+_chemical_formula_sum              "Nb3 V3 Ir2"
+_cell_length_a       5.014676279869732
+_cell_length_b       5.014676279869732
+_cell_length_c       5.014676279869732
+_cell_angle_alpha    89.88314006971116
+_cell_angle_beta     90.11685993028884
+_cell_angle_gamma    90.11685993028884
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.50303999  0.7499999999999999  0.0030399900000000002  1.0000
+  Nb  Nb2       1.0  0.25  0.00303999  0.49696001000000006  1.0000
+  Nb  Nb3       1.0  0.9969600099999999  0.4969600099999999  0.75  1.0000
+  V   V1        1.0  0.5027834199999999  0.25  0.00278342  1.0000
+  V   V2        1.0  0.75  0.00278342  0.49721657999999996  1.0000
+  V   V3        1.0  0.9972165799999999  0.49721658  0.25  1.0000
+  Ir  Ir1       1.0  0.5036512699999999  0.4963487300000001  0.49634873000000007  1.0000
+  Ir  Ir2       1.0  0.9963487299999999  0.0036512699999999994  0.00365127  1.0000

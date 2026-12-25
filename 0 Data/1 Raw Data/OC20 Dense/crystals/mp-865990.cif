@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Y3Al7Cu2
+_chemical_formula_sum              "Y3 Al7 Cu2"
+_cell_length_a       5.54313034
+_cell_length_b       5.543130443119141
+_cell_length_c       9.13431992201411
+_cell_angle_alpha    107.66332551772103
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.00000061538398
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000
+  Y   Y2        1.0  0.8581381400000001  0.28372471  0.42558657000000005  1.0000
+  Y   Y3        1.0  0.14186186  0.7162772900000001  0.5744144300000001  1.0000
+  Al  Al1       1.0  0.41836139999999994  0.1632782  0.23595347000000003  1.0000
+  Al  Al2       1.0  0.4183614000000001  0.65431587  0.23595347000000003  1.0000
+  Al  Al3       1.0  0.9273237300000001  0.65431587  0.23595347000000003  1.0000
+  Al  Al4       1.0  0.5000010000000001  0.999999  0.5  1.0000
+  Al  Al5       1.0  0.07267727  0.34568513000000006  0.7640455300000001  1.0000
+  Al  Al6       1.0  0.5816386000000001  0.34568513000000006  0.7640455300000001  1.0000
+  Al  Al7       1.0  0.5816396000000001  0.8367218  0.7640455300000001  1.0000
+  Cu  Cu1       1.0  0.66477901  0.67044299  0.005665980000000001  1.0000
+  Cu  Cu2       1.0  0.33522299  0.32955501  0.99433402  1.0000

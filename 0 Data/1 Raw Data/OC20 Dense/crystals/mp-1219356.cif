@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sc4Al4Cu4
+_chemical_formula_sum              "Sc4 Al4 Cu4"
+_cell_length_a       5.248627677987202
+_cell_length_b       5.248547995343578
+_cell_length_c       8.48428536
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    61.04826156193843
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.33309214  0.33307688999999996  0.55348165  1.0000
+  Sc  Sc2       1.0  0.66690983  0.6669193699999999  0.43386957  1.0000
+  Sc  Sc3       1.0  0.66690983  0.6669193699999999  0.06613043  1.0000
+  Sc  Sc4       1.0  0.33309214  0.33307688999999996  0.94651835  1.0000
+  Al  Al1       1.0  0.9962478699999999  0.9962338199999999  0.48939716000000005  1.0000
+  Al  Al2       1.0  0.9962478699999999  0.9962338199999999  0.01060284  1.0000
+  Al  Al3       1.0  0.8312219599999999  0.34521291  0.75  1.0000
+  Al  Al4       1.0  0.34521653  0.83120759  0.75  1.0000
+  Cu  Cu1       1.0  0.8318187499999999  0.8318036199999996  0.75  1.0000
+  Cu  Cu2       1.0  0.17145785  0.65699076  0.25  1.0000
+  Cu  Cu3       1.0  0.6569749699999999  0.17147993000000003  0.25  1.0000
+  Cu  Cu4       1.0  0.17081025  0.17084501999999996  0.25  1.0000

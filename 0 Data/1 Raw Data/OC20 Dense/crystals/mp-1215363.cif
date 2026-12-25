@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Zr4Pd
+_chemical_formula_sum              "Zr4 Pd1"
+_cell_length_a       3.3164105954808245
+_cell_length_b       3.3164105954808245
+_cell_length_c       10.218857905255074
+_cell_angle_alpha    80.58038631640098
+_cell_angle_beta     80.58038631640098
+_cell_angle_gamma    89.5075950612948
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.41220940999999994  0.41220941000000005  0.17558117999999998  1.0000
+  Zr  Zr2       1.0  0.80479305  0.8047930499999999  0.39041388999999993  1.0000
+  Zr  Zr3       1.0  0.19520695000000018  0.19520694999999985  0.6095861099999998  1.0000
+  Zr  Zr4       1.0  0.5877905900000002  0.58779059  0.8244188199999999  1.0000
+  Pd  Pd1       1.0  0.0  0.0  0.0  1.0000

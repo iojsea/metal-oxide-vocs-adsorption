@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Na2Cl6Mn2
+_chemical_formula_sum              "Na2 Cl6 Mn2"
+_cell_length_a       7.0481128692190165
+_cell_length_b       7.048112865904097
+_cell_length_c       7.048112859704565
+_cell_angle_alpha    53.63794608657901
+_cell_angle_beta     53.63794609289977
+_cell_angle_gamma    53.63794608275774
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.8547681200000001  0.85476812  0.8547681199999998  1.0000
+  Na  Na2       1.0  0.14523188  0.14523188  0.14523187999999995  1.0000
+  Cl  Cl1       1.0  0.9338101799999999  0.54849661  0.28764726  1.0000
+  Cl  Cl2       1.0  0.28764725999999996  0.93381018  0.5484966099999998  1.0000
+  Cl  Cl3       1.0  0.45150339000000006  0.7123527399999999  0.06618981999999995  1.0000
+  Cl  Cl4       1.0  0.06618981999999997  0.4515033900000001  0.71235274  1.0000
+  Cl  Cl5       1.0  0.7123527399999999  0.06618982  0.45150339000000006  1.0000
+  Cl  Cl6       1.0  0.54849661  0.28764726  0.93381018  1.0000
+  Mn  Mn1       1.0  0.65962709  0.65962709  0.6596270900000001  1.0000
+  Mn  Mn2       1.0  0.3403729099999999  0.34037291  0.34037291  1.0000

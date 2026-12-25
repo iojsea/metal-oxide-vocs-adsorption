@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ga6Te6
+_chemical_formula_sum              "Ga6 Te6"
+_cell_length_a       4.20714188
+_cell_length_b       9.474722833778689
+_cell_length_c       10.972675351151818
+_cell_angle_alpha    106.05107238958705
+_cell_angle_beta     90.0
+_cell_angle_gamma    102.82766151019199
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.13901791  0.27803583  0.41599917999999997  1.0000
+  Ga  Ga2       1.0  0.8609820900000001  0.72196417  0.58400082  1.0000
+  Ga  Ga3       1.0  0.23842518  0.4768503700000001  0.30234358000000006  1.0000
+  Ga  Ga4       1.0  0.76157482  0.52314963  0.6976564200000002  1.0000
+  Ga  Ga5       1.0  0.56301143  0.12602285  0.08287608000000002  1.0000
+  Ga  Ga6       1.0  0.43698857  0.87397715  0.9171239200000001  1.0000
+  Te  Te1       1.0  0.15317045  0.30634089  0.05415141999999999  1.0000
+  Te  Te2       1.0  0.8468295500000002  0.69365911  0.9458485799999999  1.0000
+  Te  Te3       1.0  0.16313121000000003  0.32626242000000005  0.67278151  1.0000
+  Te  Te4       1.0  0.83686879  0.67373758  0.32721849000000003  1.0000
+  Te  Te5       1.0  0.54368245  0.0873649  0.32393616  1.0000
+  Te  Te6       1.0  0.45631755000000007  0.9126351000000001  0.67606384  1.0000

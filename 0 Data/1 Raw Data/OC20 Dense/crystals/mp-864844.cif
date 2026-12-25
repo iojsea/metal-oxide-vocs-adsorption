@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Zn2RhAu
+_chemical_formula_sum              "Zn2 Rh1 Au1"
+_cell_length_a       4.415800616086558
+_cell_length_b       4.415800015044402
+_cell_length_c       4.415799095804117
+_cell_angle_alpha    59.9999702303831
+_cell_angle_beta     60.000049739695115
+_cell_angle_gamma    59.99989061503864
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.9999997800000001  1.2999999998485243e-07  0.9999998700000001  1.0000
+  Zn  Zn2       1.0  0.5000005299999999  0.5000005800000001  0.5000007299999999  1.0000
+  Rh  Rh1       1.0  0.7500001199999999  0.7499988000000003  0.74999907  1.0000
+  Au  Au1       1.0  0.2499995699999999  0.25000049000000013  0.25000031999999994  1.0000

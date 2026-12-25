@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Zr4In5Co2
+_chemical_formula_sum              "Zr4 In5 Co2"
+_cell_length_a       3.334522
+_cell_length_b       7.6144725275264875
+_cell_length_c       9.18239696561469
+_cell_angle_alpha    94.89787463523959
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.49999999999999994  0.20063967  0.43994215  1.0000
+  Zr  Zr2       1.0  0.49999999999999994  0.81850288  0.15834812000000004  1.0000
+  Zr  Zr3       1.0  0.49999999999999994  0.7993603300000001  0.5600578499999999  1.0000
+  Zr  Zr4       1.0  0.49999999999999994  0.18149712  0.84165188  1.0000
+  In  In1       1.0  0.0  0.45775090000000007  0.6684696599999999  1.0000
+  In  In2       1.0  0.0  0.84175682  0.85759768  1.0000
+  In  In3       1.0  0.0  0.5  6.047170690130218e-18  1.0000
+  In  In4       1.0  0.0  0.15824318000000004  0.14240232  1.0000
+  In  In5       1.0  0.0  0.5422491  0.3315303399999999  1.0000
+  Co  Co1       1.0  0.0  0.9240673  0.36616271  1.0000
+  Co  Co2       1.0  0.0  0.07593270000000002  0.6338372899999999  1.0000

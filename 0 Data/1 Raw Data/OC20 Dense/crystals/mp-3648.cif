@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       CuZn2Au
+_chemical_formula_sum              "Cu1 Zn2 Au1"
+_cell_length_a       4.419099984725636
+_cell_length_b       4.419099984096187
+_cell_length_c       4.41909999
+_cell_angle_alpha    60.00000003066251
+_cell_angle_beta     60.00000003537434
+_cell_angle_gamma    60.00000006208937
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.49999999999999994  0.5  0.5000000000000001  1.0000
+  Zn  Zn1       1.0  0.75  0.7500000000000001  0.7499999999999999  1.0000
+  Zn  Zn2       1.0  0.24999999999999997  0.25  0.25000000000000006  1.0000
+  Au  Au1       1.0  0.0  0.0  0.0  1.0000

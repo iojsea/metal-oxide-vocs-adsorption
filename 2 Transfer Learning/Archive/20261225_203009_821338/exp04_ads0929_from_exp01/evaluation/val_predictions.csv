@@ -1,0 +1,8 @@
+index,split,pair_id,crystal,molecule,miller,actual_eV,predicted_eV,residual_eV,absolute_error_eV
+56,val,27-15,2 Transfer Learning/Data/Raw/ads0929/crystals/27.cif,2 Transfer Learning/Data/Raw/ads0929/molecules/15-C7H8.cif,"[1, 0, 0]",-0.4099999964237213,-0.40525802969932556,0.004741966724395752,0.004741966724395752
+33,val,24-19,2 Transfer Learning/Data/Raw/ads0929/crystals/24.cif,2 Transfer Learning/Data/Raw/ads0929/molecules/19-CH3SH.cif,"[1, 0, 0]",-1.5800000429153442,-1.504607915878296,0.07539212703704834,0.07539212703704834
+59,val,27-18,2 Transfer Learning/Data/Raw/ads0929/crystals/27.cif,2 Transfer Learning/Data/Raw/ads0929/molecules/18-CH3OH.cif,"[1, 0, 0]",-0.5699999928474426,-0.5507723689079285,0.01922762393951416,0.01922762393951416
+50,val,26-18,2 Transfer Learning/Data/Raw/ads0929/crystals/26.cif,2 Transfer Learning/Data/Raw/ads0929/molecules/18-CH3OH.cif,"[1, 1, 0]",-1.0299999713897705,-1.0825016498565674,-0.052501678466796875,0.052501678466796875
+63,val,28-13,2 Transfer Learning/Data/Raw/ads0929/crystals/28.cif,2 Transfer Learning/Data/Raw/ads0929/molecules/13-C3H6.cif,"[1, 1, 0]",-0.8299999833106995,-0.6921508312225342,0.13784915208816528,0.13784915208816528
+28,val,24-14,2 Transfer Learning/Data/Raw/ads0929/crystals/24.cif,2 Transfer Learning/Data/Raw/ads0929/molecules/14-C3H8.cif,"[1, 0, 0]",-0.6100000143051147,-0.6377660036087036,-0.027765989303588867,0.027765989303588867
+23,val,23-18,2 Transfer Learning/Data/Raw/ads0929/crystals/23.cif,2 Transfer Learning/Data/Raw/ads0929/molecules/18-CH3OH.cif,"[1, 1, 1]",-0.8199999928474426,-0.7991573810577393,0.02084261178970337,0.02084261178970337

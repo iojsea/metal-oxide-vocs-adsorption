@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Cu2SiTe3
+_chemical_formula_sum              "Cu2 Si1 Te3"
+_cell_length_a       4.31630118845488
+_cell_length_b       6.03338772
+_cell_length_c       7.386928316803761
+_cell_angle_alpha    65.89671598871239
+_cell_angle_beta     73.0128056874625
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.99940045  0.9955423299999999  0.0011991100000000442  1.0000
+  Cu  Cu2       1.0  0.3339325499999999  0.33007443999999997  0.33213389000000004  1.0000
+  Si  Si1       1.0  0.6666669999999999  0.6771618099999999  0.666667  1.0000
+  Te  Te1       1.0  0.4994717  0.7501046099999998  0.00105660000000001  1.0000
+  Te  Te2       1.0  0.8338613000000001  0.08449419999999999  0.3322764  1.0000
+  Te  Te3       1.0  0.1666669999999999  0.41262259999999995  0.666667  1.0000

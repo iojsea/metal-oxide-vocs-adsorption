@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Nb2V2Cr2
+_chemical_formula_sum              "Nb2 V2 Cr2"
+_cell_length_a       5.001731482415551
+_cell_length_b       4.961047840770925
+_cell_length_c       5.0568937607977045
+_cell_angle_alpha    90.0
+_cell_angle_beta     59.634500093000284
+_cell_angle_gamma    119.73129516407751
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.2476403  0.12382014999999999  0.12617985  1.0000
+  Nb  Nb2       1.0  0.7523597000000003  0.8761798500000001  0.8738201499999999  1.0000
+  V   V1        1.0  0.0  0.5  0.0  1.0000
+  V   V2        1.0  0.0  0.5  0.5  1.0000
+  Cr  Cr1       1.0  0.49999999999999994  0.9999999999999999  0.5  1.0000
+  Cr  Cr2       1.0  0.49999999999999994  0.4999999999999999  0.5  1.0000

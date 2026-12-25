@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       K3AsCl6
+_chemical_formula_sum              "K3 As1 Cl6"
+_cell_length_a       7.885626200000001
+_cell_length_b       7.885626540144873
+_cell_length_c       7.885626528882324
+_cell_angle_alpha    59.99999886888212
+_cell_angle_beta     59.99999835911996
+_cell_angle_gamma    59.999998422987325
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.25  0.25  0.24999999999999997  1.0000
+  K   K2        1.0  0.75  0.7499999999999999  0.75  1.0000
+  K   K3        1.0  0.5  0.5  0.49999999999999994  1.0000
+  As  As1       1.0  0.0  0.0  0.0  1.0000
+  Cl  Cl1       1.0  0.22872496000000006  0.7712750399999998  0.22872496  1.0000
+  Cl  Cl2       1.0  0.77127504  0.7712750399999998  0.22872495999999998  1.0000
+  Cl  Cl3       1.0  0.7712750399999999  0.22872496000000003  0.7712750399999999  1.0000
+  Cl  Cl4       1.0  0.77127504  0.22872496  0.22872496  1.0000
+  Cl  Cl5       1.0  0.22872495999999995  0.77127504  0.7712750399999999  1.0000
+  Cl  Cl6       1.0  0.22872496  0.22872496000000003  0.7712750399999999  1.0000

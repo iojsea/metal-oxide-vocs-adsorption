@@ -1,0 +1,18 @@
+{
+  "source": "merged_adsorption_molecular_data.xlsx",
+  "target": "\u5438\u9644\u80fd (eV)",
+  "source_type": "Exp07_epoch154_by_id",
+  "fingerprint": "MACCS",
+  "model": "RF",
+  "dimensions": 167,
+  "train": 653,
+  "test": 163,
+  "best_params": {
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+  },
+  "cv_rmse": 0.1606099335574012,
+  "r2": 0.8795802549178535,
+  "mae": 0.07747629328030009,
+  "rmse": 0.1162750365486481
+}

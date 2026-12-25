@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       Si2Ca
+_chemical_formula_sum              "Si2 Ca1"
+_cell_length_a       5.778093598180831
+_cell_length_b       5.778093598908747
+_cell_length_c       5.778093595634485
+_cell_angle_alpha    39.15851624562866
+_cell_angle_beta     39.158516218046515
+_cell_angle_gamma    39.1585162332304
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.8026700199999998  0.8026700200000001  0.8026700200000001  1.0000
+  Si  Si2       1.0  0.19732997999999993  0.19732998  0.19732998000000004  1.0000
+  Ca  Ca1       1.0  0.0  0.0  0.0  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Hf4Te6
+_chemical_formula_sum              "Hf4 Te6"
+_cell_length_a       7.021835274064032
+_cell_length_b       7.824194537976372
+_cell_length_c       7.021252728992497
+_cell_angle_alpha    63.34026874307454
+_cell_angle_beta     59.99283610278685
+_cell_angle_gamma    89.98903367961589
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.666667  0.0  0.666667  1.0000
+  Hf  Hf2       1.0  0.3267903  0.98040076  0.3462968000000001  1.0000
+  Hf  Hf3       1.0  0.0065427  0.01959924  0.9870362  1.0000
+  Hf  Hf4       1.0  0.166667  0.5  0.666667  1.0000
+  Te  Te1       1.0  0.7389533200000001  0.26377401  0.1702818899999999  1.0000
+  Te  Te2       1.0  0.09050256000000002  0.26372053000000006  0.47539106  1.0000
+  Te  Te3       1.0  0.43400812  0.26368988  0.8268632599999999  1.0000
+  Te  Te4       1.0  0.8993248800000001  0.7363101199999998  0.5064697400000001  1.0000
+  Te  Te5       1.0  0.24283044000000004  0.7362794700000002  0.8579419400000001  1.0000
+  Te  Te6       1.0  0.5943806800000001  0.7362259900000001  0.16305211  1.0000

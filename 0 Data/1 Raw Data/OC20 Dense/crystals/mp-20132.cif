@@ -1,0 +1,27 @@
+data_image0
+_chemical_formula_structural       InHg
+_chemical_formula_sum              "In1 Hg1"
+_cell_length_a       5.1045021681994225
+_cell_length_b       5.104502161358007
+_cell_length_c       5.104502164189816
+_cell_angle_alpha    44.19090844053346
+_cell_angle_beta     44.19090848862716
+_cell_angle_gamma    44.19090850675417
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.4999999999999998  0.4999999999999999  0.5000000000000002  1.0000
+  Hg  Hg1       1.0  0.0  0.0  0.0  1.0000

@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Sr3Sn4Ir4
+_chemical_formula_sum              "Sr3 Sn4 Ir4"
+_cell_length_a       7.125873050445531
+_cell_length_b       7.125873062639785
+_cell_length_c       7.12587305
+_cell_angle_alpha    109.47122062698644
+_cell_angle_beta     109.47122066165171
+_cell_angle_gamma    109.47122065306965
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.0  0.5  0.5000000000000001  1.0000
+  Sr  Sr2       1.0  0.49999999999999994  0.0  0.5000000000000001  1.0000
+  Sr  Sr3       1.0  0.49999999999999994  0.5  0.0  1.0000
+  Sn  Sn1       1.0  0.0  0.3860515  0.0  1.0000
+  Sn  Sn2       1.0  0.38605149999999994  0.0  0.0  1.0000
+  Sn  Sn3       1.0  0.0  0.0  0.3860515  1.0000
+  Sn  Sn4       1.0  0.6139485  0.6139485000000001  0.6139485000000001  1.0000
+  Ir  Ir1       1.0  0.0  0.0  0.7508146  1.0000
+  Ir  Ir2       1.0  0.7508146  0.0  0.0  1.0000
+  Ir  Ir3       1.0  0.24918540000000003  0.24918540000000003  0.24918540000000006  1.0000
+  Ir  Ir4       1.0  6.610105657925347e-17  0.7508146000000001  6.232067379449914e-17  1.0000

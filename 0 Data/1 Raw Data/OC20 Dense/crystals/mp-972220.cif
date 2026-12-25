@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ti2Pt6
+_chemical_formula_sum              "Ti2 Pt6"
+_cell_length_a       5.63173096
+_cell_length_b       5.631730325127206
+_cell_length_c       4.53724376
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999763609722
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.333333  0.666666  0.7499990000000001  1.0000
+  Ti  Ti2       1.0  0.666666  0.33333299999999993  0.249999  1.0000
+  Pt  Pt1       1.0  0.16739549999999997  0.3347919999999999  0.249999  1.0000
+  Pt  Pt2       1.0  0.665209  0.8326065000000002  0.249999  1.0000
+  Pt  Pt3       1.0  0.16739650000000003  0.8326065  0.249999  1.0000
+  Pt  Pt4       1.0  0.8326045  0.665209  0.7499990000000001  1.0000
+  Pt  Pt5       1.0  0.334792  0.1673965  0.7499990000000001  1.0000
+  Pt  Pt6       1.0  0.8326045  0.16739649999999998  0.7499990000000001  1.0000

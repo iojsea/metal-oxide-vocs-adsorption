@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       TiSb4Mo
+_chemical_formula_sum              "Ti1 Sb4 Mo1"
+_cell_length_a       3.65081824
+_cell_length_b       5.463005223296545
+_cell_length_c       7.494758440431135
+_cell_angle_alpha    87.60669477197911
+_cell_angle_beta     75.90336211862734
+_cell_angle_gamma    109.52025645305086
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.03852237999999995  0.8873193999999999  0.8102746300000001  1.0000
+  Sb  Sb1       1.0  0.6135721800000001  0.76281038  0.53566602  1.0000
+  Sb  Sb2       1.0  0.38847339  0.23565803999999993  0.45871126000000007  1.0000
+  Sb  Sb3       1.0  0.70419708  0.30142592999999984  0.8930317700000001  1.0000
+  Sb  Sb4       1.0  0.29406331  0.7000415799999999  0.11191495999999995  1.0000
+  Mo  Mo1       1.0  0.9611716500000002  0.11274466999999999  0.19040137  1.0000

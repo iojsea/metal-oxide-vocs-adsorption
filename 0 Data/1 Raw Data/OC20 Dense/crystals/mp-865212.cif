@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Fe6Re2
+_chemical_formula_sum              "Fe6 Re2"
+_cell_length_a       5.0942954511046725
+_cell_length_b       5.094654814334941
+_cell_length_c       4.05967741053364
+_cell_angle_alpha    90.00159914702873
+_cell_angle_beta     89.99838021216779
+_cell_angle_gamma    119.99943192773499
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.16257556  0.32518201  0.25001130999999993  1.0000
+  Fe  Fe2       1.0  0.67484169  0.83742562  0.25000756999999996  1.0000
+  Fe  Fe3       1.0  0.1625793599999999  0.8374052199999998  0.25000169  1.0000
+  Fe  Fe4       1.0  0.83740958  0.67483575  0.7499867499999998  1.0000
+  Fe  Fe5       1.0  0.32516471999999996  0.16257869999999996  0.74999104  1.0000
+  Fe  Fe6       1.0  0.83740901  0.16256841999999996  0.7499975999999999  1.0000
+  Re  Re1       1.0  0.33331388  0.6666419800000001  0.7499808299999999  1.0000
+  Re  Re2       1.0  0.6667032  0.33336129999999997  0.2500192  1.0000

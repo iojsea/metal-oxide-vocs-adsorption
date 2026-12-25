@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Nb4Cr4Ni4
+_chemical_formula_sum              "Nb4 Cr4 Ni4"
+_cell_length_a       4.943132343750165
+_cell_length_b       4.820017636079104
+_cell_length_c       7.92740222
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.18706031972235
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.67424866  0.33710828  0.56124975  1.0000
+  Nb  Nb2       1.0  0.32709311  0.66356766  0.43951411000000007  1.0000
+  Nb  Nb3       1.0  0.32709311  0.66356766  0.06048589000000001  1.0000
+  Nb  Nb4       1.0  0.67424866  0.33710828  0.9387502500000001  1.0000
+  Cr  Cr1       1.0  0.00217097  0.0009716800000000002  0.50125743  1.0000
+  Cr  Cr2       1.0  0.00217097  0.0009716800000000002  0.99874257  1.0000
+  Cr  Cr3       1.0  0.16705953000000007  0.33266669000000004  0.75  1.0000
+  Cr  Cr4       1.0  0.16712689000000006  0.83456019  0.75  1.0000
+  Ni  Ni1       1.0  0.6519938200000001  0.8259747100000001  0.75  1.0000
+  Ni  Ni2       1.0  0.8341032  0.66453905  0.25  1.0000
+  Ni  Ni3       1.0  0.8341178000000001  0.16964163000000002  0.25  1.0000
+  Ni  Ni4       1.0  0.33857329  0.16932250000000001  0.25  1.0000

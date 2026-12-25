@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Te2W3S4
+_chemical_formula_sum              "Te2 W3 S4"
+_cell_length_a       3.31019928
+_cell_length_b       3.310209232317457
+_cell_length_c       30.658128380099352
+_cell_angle_alpha    90.00025423467339
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99990054409757
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.6666469600000001  0.33329292  0.51529327  1.0000
+  Te  Te2       1.0  0.66664883  0.3332966700000001  0.64137326  1.0000
+  W   W1        1.0  0.3333090300000001  0.6666180600000001  0.11565215999999999  1.0000
+  W   W2        1.0  0.33330946000000006  0.66661892  0.57836168  1.0000
+  W   W3        1.0  0.66668924  0.33337849  0.34693877000000006  1.0000
+  S   S1        1.0  0.33335432  0.66670964  0.39717994  1.0000
+  S   S2        1.0  0.6666458000000001  0.33329059000000005  0.06540508  1.0000
+  S   S3        1.0  0.66664462  0.33328823  0.16590584  1.0000
+  S   S4        1.0  0.33335274000000004  0.66670648  0.29673099  1.0000

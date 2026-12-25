@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       GaCuTe2
+_chemical_formula_sum              "Ga1 Cu1 Te2"
+_cell_length_a       4.387650030443556
+_cell_length_b       4.387650037514624
+_cell_length_c       7.547376439662497
+_cell_angle_alpha    73.10170212486207
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.0000000533108
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.49302717000000007  0.9860543400000001  0.52091849  1.0000
+  Cu  Cu1       1.0  0.005957850000000029  0.011915689999999767  0.9821264600000001  1.0000
+  Te  Te1       1.0  0.8817089700000001  0.76341794  0.3548730900000001  1.0000
+  Te  Te2       1.0  0.36930601000000013  0.73861203  0.89208196  1.0000

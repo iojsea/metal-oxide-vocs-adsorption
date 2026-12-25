@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Zn2GeS4
+_chemical_formula_sum              "Zn2 Ge1 S4"
+_cell_length_a       7.850306964792031
+_cell_length_b       10.18637312712066
+_cell_length_c       6.4797127599755155
+_cell_angle_alpha    29.53586731206668
+_cell_angle_beta     52.718969080182625
+_cell_angle_gamma    39.45576183597631
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.003209449999999971  0.9974257800000002  0.0015559099999998378  1.0000
+  Zn  Zn2       1.0  0.5000206499999998  0.9981217700000002  0.00521469999999974  1.0000
+  Ge  Ge1       1.0  0.2498523099999999  0.5002628300000002  0.0005923999999999601  1.0000
+  S   S1        1.0  0.11940010999999998  0.9937366900000001  0.27406408999999987  1.0000
+  S   S2        1.0  0.61447254  0.007609809999999966  0.25853468  1.0000
+  S   S3        1.0  0.38132914  0.49639063000000005  0.23828431999999994  1.0000
+  S   S4        1.0  0.8866418  0.4999795  0.23534789999999992  1.0000

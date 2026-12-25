@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       ScSbRu2
+_chemical_formula_sum              "Sc1 Sb1 Ru2"
+_cell_length_a       4.543722815989728
+_cell_length_b       4.543744976692024
+_cell_length_c       4.543734179177975
+_cell_angle_alpha    59.99994939578097
+_cell_angle_beta     59.99970867718139
+_cell_angle_gamma    59.99993956282098
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.7499996999999999  0.7500013599999996  0.7499982600000001  1.0000
+  Sb  Sb1       1.0  0.2499995  0.24999957999999997  0.24999923000000002  1.0000
+  Ru  Ru1       1.0  1.7000000017984485e-07  0.99999922  0.9999994799999999  1.0000
+  Ru  Ru2       1.0  0.50000062  0.4999998399999999  0.5000030400000001  1.0000

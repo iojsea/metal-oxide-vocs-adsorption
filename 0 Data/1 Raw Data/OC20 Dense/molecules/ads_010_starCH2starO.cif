@@ -1,0 +1,15 @@
+data_image0
+_chemical_formula_structural       CH2O
+_chemical_formula_sum              "C1 H2 O1"
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_Cartn_x
+  _atom_site_Cartn_y
+  _atom_site_Cartn_z
+  _atom_site_occupancy
+  C   C1        1.0  0.6236500000000005  0.24564999999999948  0.3741999999999992  1.0000
+  H   H1        1.0  1.2830500000000002  -0.45015000000000027  0.9180000000000001  1.0000
+  H   H2        1.0  -0.30654999999999966  0.4503499999999998  0.9279999999999999  1.0000
+  O   O1        1.0  1.3065500000000005  1.4501499999999998  0.07200000000000006  1.0000

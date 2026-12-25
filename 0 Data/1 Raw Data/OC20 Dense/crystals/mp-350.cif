@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Zr5Te4
+_chemical_formula_sum              "Zr5 Te4"
+_cell_length_a       3.89362147
+_cell_length_b       7.991257710643569
+_cell_length_c       7.991257703785543
+_cell_angle_alpha    86.59752559868392
+_cell_angle_beta     75.89985328609859
+_cell_angle_gamma    75.89985329844957
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.0  0.0  0.0  1.0000
+  Zr  Zr2       1.0  0.62986825  0.67957977  0.060683730000000005  1.0000
+  Zr  Zr3       1.0  0.3701317500000002  0.3204202299999997  0.9393162699999997  1.0000
+  Zr  Zr4       1.0  0.30944802000000005  0.06068372999999991  0.3204202299999999  1.0000
+  Zr  Zr5       1.0  0.69055198  0.9393162699999998  0.6795797699999999  1.0000
+  Te  Te1       1.0  0.71919449  0.33443741  0.22717361  1.0000
+  Te  Te2       1.0  0.28080551000000026  0.6655625899999996  0.7728263899999998  1.0000
+  Te  Te3       1.0  0.05363190000000026  0.22717360999999978  0.6655625899999997  1.0000
+  Te  Te4       1.0  0.9463681000000002  0.7728263899999998  0.3344374099999999  1.0000

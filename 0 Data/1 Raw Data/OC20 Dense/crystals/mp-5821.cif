@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       S6Ag2Ta2
+_chemical_formula_sum              "S6 Ag2 Ta2"
+_cell_length_a       3.411194
+_cell_length_b       7.4192615623836975
+_cell_length_c       7.82983333
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    103.29046045758743
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.6746016000000001  0.34920321  0.9296475400000002  1.0000
+  S   S2        1.0  0.3253984  0.65079679  0.07035246000000002  1.0000
+  S   S3        1.0  0.3253984  0.65079679  0.42964754000000005  1.0000
+  S   S4        1.0  0.6746016000000001  0.34920321  0.57035246  1.0000
+  S   S5        1.0  0.8956958  0.79139161  0.7500000000000001  1.0000
+  S   S6        1.0  0.1043042  0.20860839  0.25  1.0000
+  Ag  Ag1       1.0  0.0  0.0  0.5  1.0000
+  Ag  Ag2       1.0  0.0  0.0  0.0  1.0000
+  Ta  Ta1       1.0  0.26301048  0.52602095  0.7500000000000001  1.0000
+  Ta  Ta2       1.0  0.7369895200000001  0.47397905  0.25  1.0000

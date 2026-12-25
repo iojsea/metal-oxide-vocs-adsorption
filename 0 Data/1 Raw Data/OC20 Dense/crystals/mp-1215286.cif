@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Mn4Fe4
+_chemical_formula_sum              "Zr4 Mn4 Fe4"
+_cell_length_a       4.939932139041828
+_cell_length_b       4.940872862776322
+_cell_length_c       8.11814475
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    59.7072976574882
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.33322602  0.33314903999999995  0.56399326  1.0000
+  Zr  Zr2       1.0  0.66641626  0.6663917699999999  0.43722696  1.0000
+  Zr  Zr3       1.0  0.66641626  0.6663917699999999  0.06277304000000002  1.0000
+  Zr  Zr4       1.0  0.33322602  0.33314903999999995  0.93600674  1.0000
+  Mn  Mn1       1.0  0.8339362  0.8339018300000001  0.7500000000000001  1.0000
+  Mn  Mn2       1.0  0.16938275  0.6613811499999999  0.25  1.0000
+  Mn  Mn3       1.0  0.66130365  0.16942654999999993  0.25  1.0000
+  Mn  Mn4       1.0  0.16926751  0.16926175  0.25  1.0000
+  Fe  Fe1       1.0  7.614e-05  0.00015992000000000003  0.4958195100000001  1.0000
+  Fe  Fe2       1.0  7.614e-05  0.00015992000000000003  0.00418049  1.0000
+  Fe  Fe3       1.0  0.83376457  0.3328872299999999  0.7500000000000001  1.0000
+  Fe  Fe4       1.0  0.33290849000000006  0.8337400299999997  0.7500000000000001  1.0000

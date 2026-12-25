@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cl6Cr2Cs2
+_chemical_formula_sum              "Cl6 Cr2 Cs2"
+_cell_length_a       6.195370594179139
+_cell_length_b       7.223662153046039
+_cell_length_c       7.277249692757456
+_cell_angle_alpha    119.75670798568763
+_cell_angle_beta     88.81918323891412
+_cell_angle_gamma    89.99999998403986
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.7691259  0.3041077  0.15007646  1.0000
+  Cl  Cl2       1.0  0.2308741  0.15403125000000004  0.84992354  1.0000
+  Cl  Cl3       1.0  0.2308741  0.6958923  0.8499235400000003  1.0000
+  Cl  Cl4       1.0  0.7691259  0.84596875  0.15007645999999997  1.0000
+  Cl  Cl5       1.0  0.29368837  0.15762672999999996  0.31525345  1.0000
+  Cl  Cl6       1.0  0.70631163  0.8423732699999997  0.68474655  1.0000
+  Cr  Cr1       1.0  0.5  0.0  0.0  1.0000
+  Cr  Cr2       1.0  0.0  0.0  0.0  1.0000
+  Cs  Cs1       1.0  0.25335248  0.6670545  0.33410899000000005  1.0000
+  Cs  Cs2       1.0  0.74664752  0.33294549999999995  0.66589101  1.0000

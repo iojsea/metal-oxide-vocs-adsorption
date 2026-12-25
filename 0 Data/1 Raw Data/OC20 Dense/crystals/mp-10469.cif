@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si4Nb4Pt4
+_chemical_formula_sum              "Si4 Nb4 Pt4"
+_cell_length_a       3.87289157
+_cell_length_b       6.5111215
+_cell_length_c       7.46121307
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.25  0.26878128  0.87409729  1.0000
+  Si  Si2       1.0  0.25  0.76878128  0.62590271  1.0000
+  Si  Si3       1.0  0.75  0.73121872  0.12590271  1.0000
+  Si  Si4       1.0  0.75  0.23121872  0.37409729  1.0000
+  Nb  Nb1       1.0  0.75  0.47325924  0.6651313099999999  1.0000
+  Nb  Nb2       1.0  0.25  0.02674076  0.16513131  1.0000
+  Nb  Nb3       1.0  0.75  0.97325924  0.8348686899999999  1.0000
+  Nb  Nb4       1.0  0.25  0.52674076  0.33486869  1.0000
+  Pt  Pt1       1.0  0.25  0.65203468  0.9347626499999999  1.0000
+  Pt  Pt2       1.0  0.25  0.15203468  0.56523735  1.0000
+  Pt  Pt3       1.0  0.75  0.84796532  0.43476265  1.0000
+  Pt  Pt4       1.0  0.75  0.34796532  0.06523735  1.0000

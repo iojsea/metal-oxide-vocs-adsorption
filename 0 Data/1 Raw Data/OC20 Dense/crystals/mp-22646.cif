@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Pd8In4
+_chemical_formula_sum              "Pd8 In4"
+_cell_length_a       4.30520355
+_cell_length_b       5.76064513
+_cell_length_c       8.44541453
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Pd  Pd1       1.0  0.25  0.43280934  0.7689979300000002  1.0000
+  Pd  Pd2       1.0  0.75  0.56719066  0.23100207000000003  1.0000
+  Pd  Pd3       1.0  0.25  0.9328093399999999  0.73100207  1.0000
+  Pd  Pd4       1.0  0.75  0.06719066  0.26899793  1.0000
+  Pd  Pd5       1.0  0.75  0.1593632  0.9277863500000001  1.0000
+  Pd  Pd6       1.0  0.25  0.8406368  0.07221365000000002  1.0000
+  Pd  Pd7       1.0  0.75  0.6593632  0.57221365  1.0000
+  Pd  Pd8       1.0  0.25  0.3406368  0.42778635  1.0000
+  In  In1       1.0  0.25  0.32203812  0.10020582000000001  1.0000
+  In  In2       1.0  0.75  0.67796188  0.89979418  1.0000
+  In  In3       1.0  0.25  0.82203812  0.39979418  1.0000
+  In  In4       1.0  0.75  0.17796188  0.60020582  1.0000

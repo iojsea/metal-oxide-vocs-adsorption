@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Nb4Fe4Si4
+_chemical_formula_sum              "Nb4 Fe4 Si4"
+_cell_length_a       3.69746888
+_cell_length_b       6.25606375
+_cell_length_c       7.16115231
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.75  0.97570222  0.3179493400000001  1.0000
+  Nb  Nb2       1.0  0.25  0.02429778  0.6820506600000001  1.0000
+  Nb  Nb3       1.0  0.25  0.52429778  0.81794934  1.0000
+  Nb  Nb4       1.0  0.75  0.47570222000000006  0.18205066  1.0000
+  Fe  Fe1       1.0  0.75  0.8590402700000002  0.9397438900000001  1.0000
+  Fe  Fe2       1.0  0.25  0.14095973  0.06025611  1.0000
+  Fe  Fe3       1.0  0.25  0.6409597300000001  0.43974389  1.0000
+  Fe  Fe4       1.0  0.75  0.35904027000000005  0.56025611  1.0000
+  Si  Si1       1.0  0.75  0.7282902300000001  0.6221904  1.0000
+  Si  Si2       1.0  0.25  0.27170977  0.3778096  1.0000
+  Si  Si3       1.0  0.25  0.7717097700000001  0.12219040000000002  1.0000
+  Si  Si4       1.0  0.75  0.22829023  0.8778096000000001  1.0000

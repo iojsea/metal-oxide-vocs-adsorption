@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Sc4Si8Rh4
+_chemical_formula_sum              "Sc4 Si8 Rh4"
+_cell_length_a       4.06343628
+_cell_length_b       6.3774684
+_cell_length_c       9.62870359
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.25  0.7400253  0.18217548  1.0000
+  Sc  Sc2       1.0  0.25  0.2400253  0.31782452  1.0000
+  Sc  Sc3       1.0  0.7499999999999999  0.2599747  0.8178245200000002  1.0000
+  Sc  Sc4       1.0  0.7499999999999999  0.7599747  0.68217548  1.0000
+  Si  Si1       1.0  0.25  0.73139702  0.4714576  1.0000
+  Si  Si2       1.0  0.7499999999999999  0.26860298  0.5285424  1.0000
+  Si  Si3       1.0  0.25  0.23139702  0.028542400000000002  1.0000
+  Si  Si4       1.0  0.7499999999999999  0.76860298  0.9714576  1.0000
+  Si  Si5       1.0  0.25  0.45656963  0.65848102  1.0000
+  Si  Si6       1.0  0.7499999999999999  0.04343037  0.15848102  1.0000
+  Si  Si7       1.0  0.25  0.95656963  0.84151898  1.0000
+  Si  Si8       1.0  0.7499999999999999  0.54343037  0.34151898  1.0000
+  Rh  Rh1       1.0  0.7499999999999999  0.41603879999999993  0.09965693  1.0000
+  Rh  Rh2       1.0  0.25  0.5839612  0.9003430700000001  1.0000
+  Rh  Rh3       1.0  0.7499999999999999  0.9160388  0.40034307  1.0000
+  Rh  Rh4       1.0  0.25  0.0839612  0.59965693  1.0000

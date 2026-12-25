@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Ca4
+_chemical_formula_sum              "Ca4"
+_cell_length_a       3.94544856
+_cell_length_b       6.53472624
+_cell_length_c       6.91278581
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.0019639999999999996  0.7499999999999999  0.15594005999999996  1.0000
+  Ca  Ca2       1.0  0.4980359999999999  0.7499999999999999  0.65594006  1.0000
+  Ca  Ca3       1.0  0.9980359999999999  0.24999999999999997  0.84405994  1.0000
+  Ca  Ca4       1.0  0.501964  0.24999999999999997  0.34405993999999995  1.0000

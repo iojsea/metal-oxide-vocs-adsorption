@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       C5Nb6
+_chemical_formula_sum              "C5 Nb6"
+_cell_length_a       5.543981564972639
+_cell_length_b       5.532918321416026
+_cell_length_c       5.535003149695836
+_cell_angle_alpha    80.28765818873974
+_cell_angle_beta     70.3222211589805
+_cell_angle_gamma    59.93383396362975
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  C   C1        1.0  0.5  0.0  0.5000000000000001  1.0000
+  C   C2        1.0  0.3351893  0.32962139  0.0  1.0000
+  C   C3        1.0  0.6648107000000001  0.67037861  0.0  1.0000
+  C   C4        1.0  0.16675793999999997  0.66648413  0.5000000000000001  1.0000
+  C   C5        1.0  0.8332420599999999  0.33351587  0.5000000000000001  1.0000
+  Nb  Nb1       1.0  0.73556489  0.0  0.7355812500000001  1.0000
+  Nb  Nb2       1.0  0.26443511000000003  0.0  0.26441875  1.0000
+  Nb  Nb3       1.0  0.43627965  0.64681141  0.7463283000000001  1.0000
+  Nb  Nb4       1.0  0.9169089400000002  0.64681141  0.2536717  1.0000
+  Nb  Nb5       1.0  0.56372035  0.35318859  0.2536717  1.0000
+  Nb  Nb6       1.0  0.08309106  0.35318859  0.7463283000000001  1.0000

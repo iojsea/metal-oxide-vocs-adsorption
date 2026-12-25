@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta2Al2Fe8
+_chemical_formula_sum              "Ta2 Al2 Fe8"
+_cell_length_a       4.750980070510387
+_cell_length_b       4.750980070510387
+_cell_length_c       7.641066045320068
+_cell_angle_alpha    90.03327884852061
+_cell_angle_beta     89.96672115147939
+_cell_angle_gamma    120.05384807373173
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.33334392  0.66665608  0.0765792  1.0000
+  Ta  Ta2       1.0  0.66665608  0.33334392  0.9234208  1.0000
+  Al  Al1       1.0  0.6666365799999999  0.3333634199999999  0.55570707  1.0000
+  Al  Al2       1.0  0.33336342  0.66663658  0.44429293  1.0000
+  Fe  Fe1       1.0  0.0  0.0  0.5  1.0000
+  Fe  Fe2       1.0  0.0  0.0  0.0  1.0000
+  Fe  Fe3       1.0  0.16945189999999993  0.33889666999999996  0.74839901  1.0000
+  Fe  Fe4       1.0  0.1694436900000001  0.8305563100000001  0.74828318  1.0000
+  Fe  Fe5       1.0  0.66110333  0.8305481  0.74839901  1.0000
+  Fe  Fe6       1.0  0.8305481  0.66110333  0.25160099  1.0000
+  Fe  Fe7       1.0  0.8305563099999999  0.16944368999999995  0.25171682  1.0000
+  Fe  Fe8       1.0  0.33889667  0.16945189999999996  0.25160099  1.0000

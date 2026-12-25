@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Mn3VP4
+_chemical_formula_sum              "Mn3 V1 P4"
+_cell_length_a       3.12829114
+_cell_length_b       5.2863390730756885
+_cell_length_c       5.922072302103295
+_cell_angle_alpha    89.78560189724315
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.75  0.99605437  0.8055800200000001  1.0000
+  Mn  Mn2       1.0  0.25  0.50554472  0.30582794  1.0000
+  Mn  Mn3       1.0  0.25  0.0051972  0.19662924000000004  1.0000
+  V   V1        1.0  0.75  0.49260223  0.6930535900000001  1.0000
+  P   P1        1.0  0.75  0.30993627  0.07149105  1.0000
+  P   P2        1.0  0.75  0.81369725  0.4272062300000001  1.0000
+  P   P3        1.0  0.25  0.69442173  0.93671924  1.0000
+  P   P4        1.0  0.25  0.18254623  0.56349269  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Mn8Nb3Al
+_chemical_formula_sum              "Mn8 Nb3 Al1"
+_cell_length_a       4.788401770962734
+_cell_length_b       4.78989928
+_cell_length_c       7.906788288852593
+_cell_angle_alpha    90.0
+_cell_angle_beta     89.9932697908535
+_cell_angle_gamma    59.989654351605154
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.9999352299999998  3.239000000010328e-05  0.50088408  1.0000
+  Mn  Mn2       1.0  0.99970979  0.0001450999999999644  0.00809547  1.0000
+  Mn  Mn3       1.0  0.82864341  0.34278989000000004  0.7481576900000001  1.0000
+  Mn  Mn4       1.0  0.34270677999999993  0.82864661  0.7482816900000001  1.0000
+  Mn  Mn5       1.0  0.82864341  0.8285666900000002  0.7481576900000001  1.0000
+  Mn  Mn6       1.0  0.17359116  0.6529177900000002  0.25115609  1.0000
+  Mn  Mn7       1.0  0.65308344  0.17345828000000002  0.25108203  1.0000
+  Mn  Mn8       1.0  0.17359116  0.17349105000000004  0.25115609  1.0000
+  Nb  Nb1       1.0  0.66669752  0.6666512400000001  0.44312738  1.0000
+  Nb  Nb2       1.0  0.66670315  0.66664843  0.06525413  1.0000
+  Nb  Nb3       1.0  0.33330529999999997  0.33334735000000004  0.9227409100000002  1.0000
+  Al  Al1       1.0  0.33338964  0.3333051799999999  0.56190673  1.0000

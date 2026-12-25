@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Nb4Co4Ge4
+_chemical_formula_sum              "Nb4 Co4 Ge4"
+_cell_length_a       3.79096892
+_cell_length_b       6.39854703
+_cell_length_c       7.21576692
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.75  0.5210035000000001  0.68536704  1.0000
+  Nb  Nb2       1.0  0.75  0.0210035  0.81463296  1.0000
+  Nb  Nb3       1.0  0.25  0.47899650000000005  0.31463296  1.0000
+  Nb  Nb4       1.0  0.25  0.9789965000000002  0.18536704  1.0000
+  Co  Co1       1.0  0.75  0.6398485000000002  0.0636339  1.0000
+  Co  Co2       1.0  0.75  0.1398485  0.4363661  1.0000
+  Co  Co3       1.0  0.25  0.3601515  0.9363661  1.0000
+  Co  Co4       1.0  0.25  0.8601515  0.5636339  1.0000
+  Ge  Ge1       1.0  0.75  0.2680819300000001  0.11667475  1.0000
+  Ge  Ge2       1.0  0.75  0.7680819300000001  0.38332525  1.0000
+  Ge  Ge3       1.0  0.25  0.73191807  0.88332525  1.0000
+  Ge  Ge4       1.0  0.25  0.23191807  0.6166747499999999  1.0000

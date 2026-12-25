@@ -1,0 +1,26 @@
+data_image0
+_chemical_formula_structural       Ir
+_chemical_formula_sum              "Ir1"
+_cell_length_a       2.748233924773023
+_cell_length_b       2.748233931811613
+_cell_length_c       2.74823392
+_cell_angle_alpha    59.99999990143865
+_cell_angle_beta     59.999999816717086
+_cell_angle_gamma    60.000000101521074
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ir  Ir1       1.0  0.0  0.0  0.0  1.0000

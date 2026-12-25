@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       InPbCl3
+_chemical_formula_sum              "In1 Pb1 Cl3"
+_cell_length_a       5.836055064582226
+_cell_length_b       5.837390432587902
+_cell_length_c       5.843970400261846
+_cell_angle_alpha    89.19818350585345
+_cell_angle_beta     88.85990453825991
+_cell_angle_gamma    90.46991539293299
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.08941673  0.08081787  0.10426374999999999  1.0000
+  Pb  Pb1       1.0  0.4878104  0.4997152000000001  0.49958147999999997  1.0000
+  Cl  Cl1       1.0  0.44169138  0.0016794700000000015  0.46439937999999986  1.0000
+  Cl  Cl2       1.0  0.9839942200000001  0.45503598000000006  0.44510705  1.0000
+  Cl  Cl3       1.0  0.43708827  0.46274749000000004  0.9966453399999999  1.0000

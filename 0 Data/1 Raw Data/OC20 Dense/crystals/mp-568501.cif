@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Sr2Cd2Bi4
+_chemical_formula_sum              "Sr2 Cd2 Bi4"
+_cell_length_a       4.7626894508132125
+_cell_length_b       4.762690197165042
+_cell_length_c       12.30708611404572
+_cell_angle_alpha    101.15675012393051
+_cell_angle_beta     101.15675188315217
+_cell_angle_gamma    89.99999634557135
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.11476482  0.11476482  0.22952963999999998  1.0000
+  Sr  Sr2       1.0  0.8852351799999999  0.8852351799999999  0.77047036  1.0000
+  Cd  Cd1       1.0  0.25  0.7499999999999999  0.5  1.0000
+  Cd  Cd2       1.0  0.75  0.25  0.5  1.0000
+  Bi  Bi1       1.0  0.663155  0.6631549999999999  0.32631001  1.0000
+  Bi  Bi2       1.0  0.5  1.5759018695254098e-20  0.0  1.0000
+  Bi  Bi3       1.0  0.336845  0.336845  0.6736899899999998  1.0000
+  Bi  Bi4       1.0  0.0  0.5  0.0  1.0000

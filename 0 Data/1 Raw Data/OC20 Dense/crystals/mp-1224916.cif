@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Fe4Si4Mo4
+_chemical_formula_sum              "Fe4 Si4 Mo4"
+_cell_length_a       4.902391240176028
+_cell_length_b       4.702184270402798
+_cell_length_c       7.66718456
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    58.576374665827736
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.17179354  0.6564115900000002  0.75  1.0000
+  Fe  Fe2       1.0  0.6524546  0.17381742  0.75  1.0000
+  Fe  Fe3       1.0  0.17371179999999997  0.17385100000000003  0.75  1.0000
+  Fe  Fe4       1.0  0.84918513  0.30165001999999996  0.25  1.0000
+  Si  Si1       1.0  0.35500924  0.81153862  0.25  1.0000
+  Si  Si2       1.0  0.8334769199999998  0.81154632  0.25  1.0000
+  Si  Si3       1.0  0.98936508  0.021218430000000062  0.512095  1.0000
+  Si  Si4       1.0  0.98936508  0.021218430000000062  0.987905  1.0000
+  Mo  Mo1       1.0  0.33013138999999997  0.33973154  0.0609995  1.0000
+  Mo  Mo2       1.0  0.66268791  0.67464254  0.93183617  1.0000
+  Mo  Mo3       1.0  0.66268791  0.67464254  0.56816383  1.0000
+  Mo  Mo4       1.0  0.33013138999999997  0.33973154  0.4390005  1.0000

@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Sr2In6Au6
+_chemical_formula_sum              "Sr2 In6 Au6"
+_cell_length_a       4.69152583
+_cell_length_b       8.0341293
+_cell_length_c       9.35435158
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.75  0.25  0.72861058  1.0000
+  Sr  Sr2       1.0  0.25  0.75  0.27138942  1.0000
+  In  In1       1.0  0.25  0.55392657  0.8850237100000001  1.0000
+  In  In2       1.0  0.75  0.44607343  0.11497629  1.0000
+  In  In3       1.0  0.25  0.9460734299999999  0.8850237100000001  1.0000
+  In  In4       1.0  0.25  0.25  0.36625217  1.0000
+  In  In5       1.0  0.75  0.05392656999999999  0.11497629  1.0000
+  In  In6       1.0  0.75  0.75  0.63374783  1.0000
+  Au  Au1       1.0  0.25  0.97664117  0.58839415  1.0000
+  Au  Au2       1.0  0.75  0.023358829999999997  0.41160585  1.0000
+  Au  Au3       1.0  0.75  0.75  0.9558131700000001  1.0000
+  Au  Au4       1.0  0.25  0.25  0.04418683  1.0000
+  Au  Au5       1.0  0.75  0.47664117  0.41160585  1.0000
+  Au  Au6       1.0  0.25  0.52335883  0.58839415  1.0000

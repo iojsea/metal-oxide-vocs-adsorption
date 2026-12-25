@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ca4Fe2N4
+_chemical_formula_sum              "Ca4 Fe2 N4"
+_cell_length_a       4.9760900410155715
+_cell_length_b       5.991424069915183
+_cell_length_c       6.5560618855614665
+_cell_angle_alpha    64.68424791160294
+_cell_angle_beta     67.69710337794034
+_cell_angle_gamma    65.46382607918743
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.681024  0.24016800000000002  0.397785  1.0000
+  Ca  Ca2       1.0  0.3189759999999999  0.7598320000000001  0.602215  1.0000
+  Ca  Ca3       1.0  0.04115299999999995  0.6931250000000001  0.22456799999999993  1.0000
+  Ca  Ca4       1.0  0.9588470000000001  0.30687500000000006  0.775432  1.0000
+  Fe  Fe1       1.0  0.373179  0.12434500000000001  0.129298  1.0000
+  Fe  Fe2       1.0  0.6268209999999999  0.8756550000000001  0.870702  1.0000
+  N   N1        1.0  0.19068299999999996  0.238921  0.37971400000000005  1.0000
+  N   N2        1.0  0.8093170000000001  0.761079  0.6202860000000001  1.0000
+  N   N3        1.0  0.48069000000000006  0.234844  0.8037760000000002  1.0000
+  N   N4        1.0  0.5193100000000002  0.7651560000000001  0.19622399999999987  1.0000

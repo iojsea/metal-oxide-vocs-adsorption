@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ni6Te4
+_chemical_formula_sum              "Ni6 Te4"
+_cell_length_a       3.85038013
+_cell_length_b       6.177402593380836
+_cell_length_c       7.629549301128152
+_cell_angle_alpha    91.59504069923462
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.25  0.29030236  0.63520573  1.0000
+  Ni  Ni2       1.0  0.75  0.70969764  0.36479427  1.0000
+  Ni  Ni3       1.0  0.25  0.00772988  0.37111418  1.0000
+  Ni  Ni4       1.0  0.75  0.99227012  0.6288858199999999  1.0000
+  Ni  Ni5       1.0  0.25  0.99382353  0.8768878399999999  1.0000
+  Ni  Ni6       1.0  0.75  0.00617647  0.12311215999999998  1.0000
+  Te  Te1       1.0  0.25  0.71940563  0.11905165999999999  1.0000
+  Te  Te2       1.0  0.75  0.28059437  0.8809483399999999  1.0000
+  Te  Te3       1.0  0.25  0.71263903  0.61765309  1.0000
+  Te  Te4       1.0  0.75  0.28736097  0.38234691  1.0000

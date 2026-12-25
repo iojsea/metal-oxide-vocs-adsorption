@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Si4Pd4
+_chemical_formula_sum              "Zr4 Si4 Pd4"
+_cell_length_a       3.92529669
+_cell_length_b       6.70565755
+_cell_length_c       7.70672549
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.75  0.47416813  0.17993695999999998  1.0000
+  Zr  Zr2       1.0  0.75  0.9741681300000001  0.32006304  1.0000
+  Zr  Zr3       1.0  0.24999999999999997  0.52583187  0.8200630399999999  1.0000
+  Zr  Zr4       1.0  0.24999999999999997  0.02583187  0.67993696  1.0000
+  Si  Si1       1.0  0.75  0.23689760000000004  0.8773413699999999  1.0000
+  Si  Si2       1.0  0.75  0.7368976  0.62265863  1.0000
+  Si  Si3       1.0  0.24999999999999997  0.7631024000000001  0.12265862999999999  1.0000
+  Si  Si4       1.0  0.24999999999999997  0.2631024  0.37734137  1.0000
+  Pd  Pd1       1.0  0.75  0.35627216  0.5616401  1.0000
+  Pd  Pd2       1.0  0.75  0.85627216  0.9383598999999999  1.0000
+  Pd  Pd3       1.0  0.24999999999999997  0.64372784  0.43835989999999997  1.0000
+  Pd  Pd4       1.0  0.24999999999999997  0.14372784  0.0616401  1.0000

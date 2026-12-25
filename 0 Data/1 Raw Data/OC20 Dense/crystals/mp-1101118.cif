@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       TiCr2Te4
+_chemical_formula_sum              "Ti1 Cr2 Te4"
+_cell_length_a       3.9051910369672265
+_cell_length_b       6.684007448124362
+_cell_length_c       7.148529819572233
+_cell_angle_alpha    116.76989007151725
+_cell_angle_beta     105.9356809196856
+_cell_angle_gamma    90.11581811707309
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.24962200000000004  0.21804263000000004  0.50049409  1.0000
+  Cr  Cr1       1.0  0.4935117700000001  0.49424018000000003  0.98749552  1.0000
+  Cr  Cr2       1.0  0.7558644200000001  0.7845499500000002  0.5096352700000001  1.0000
+  Te  Te1       1.0  0.13068698000000006  0.4719795000000001  0.26205844000000006  1.0000
+  Te  Te2       1.0  0.38874639  0.04278323  0.7758363100000001  1.0000
+  Te  Te3       1.0  0.6138442800000001  0.95123325  0.22900741000000008  1.0000
+  Te  Te4       1.0  0.8677241700000001  0.5371712500000001  0.73547295  1.0000

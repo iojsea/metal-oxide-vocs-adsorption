@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       GaCuPd2
+_chemical_formula_sum              "Ga1 Cu1 Pd2"
+_cell_length_a       4.346279313770282
+_cell_length_b       4.34636955763965
+_cell_length_c       4.346456359148752
+_cell_angle_alpha    59.99774033083143
+_cell_angle_beta     59.99983230901269
+_cell_angle_gamma    60.001987355535775
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.74999904  0.7500000100000002  0.7499999799999999  1.0000
+  Cu  Cu1       1.0  0.25000449999999996  0.2500001499999999  0.25000122  1.0000
+  Pd  Pd1       1.0  0.9999979600000003  0.9999989499999999  0.9999980099999998  1.0000
+  Pd  Pd2       1.0  0.4999985  0.50000089  0.50000078  1.0000

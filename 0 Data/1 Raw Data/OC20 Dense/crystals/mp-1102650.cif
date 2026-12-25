@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta4Co4Si4
+_chemical_formula_sum              "Ta4 Co4 Si4"
+_cell_length_a       3.67056836
+_cell_length_b       6.24346322
+_cell_length_c       7.06194379
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.75  0.47978393  0.6799787100000001  1.0000
+  Ta  Ta2       1.0  0.75  0.9797839300000001  0.8200212900000001  1.0000
+  Ta  Ta3       1.0  0.25  0.52021607  0.32002129  1.0000
+  Ta  Ta4       1.0  0.25  0.02021607  0.17997871  1.0000
+  Co  Co1       1.0  0.75  0.35797954000000004  0.0640878  1.0000
+  Co  Co2       1.0  0.75  0.85797954  0.4359122  1.0000
+  Co  Co3       1.0  0.25  0.64202046  0.9359122  1.0000
+  Co  Co4       1.0  0.25  0.14202046  0.5640878000000001  1.0000
+  Si  Si1       1.0  0.75  0.72490961  0.11693463000000001  1.0000
+  Si  Si2       1.0  0.75  0.22490961  0.38306537000000007  1.0000
+  Si  Si3       1.0  0.25  0.27509039  0.8830653700000001  1.0000
+  Si  Si4       1.0  0.25  0.7750903900000001  0.6169346300000002  1.0000

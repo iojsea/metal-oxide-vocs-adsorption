@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Ca6Ga2N6
+_chemical_formula_sum              "Ca6 Ga2 N6"
+_cell_length_a       7.309058000000612
+_cell_length_b       7.3090580553316284
+_cell_length_c       5.15868874
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00006410195087
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.9312272700000002  0.6488385400000001  0.25  1.0000
+  Ca  Ca2       1.0  0.71761536  0.06877424  0.25  1.0000
+  Ca  Ca3       1.0  0.3511595  0.28238792  0.25  1.0000
+  Ca  Ca4       1.0  0.06877273000000002  0.35116146  0.7500000000000001  1.0000
+  Ca  Ca5       1.0  0.2823846400000001  0.9312257600000001  0.7500000000000001  1.0000
+  Ca  Ca6       1.0  0.6488405  0.71761208  0.7500000000000001  1.0000
+  Ga  Ga1       1.0  0.66666412  0.33333147  0.7500000000000001  1.0000
+  Ga  Ga2       1.0  0.3333358800000001  0.6666685300000001  0.25  1.0000
+  N   N1        1.0  0.91751094  0.6115916399999999  0.7500000000000001  1.0000
+  N   N2        1.0  0.69407963  0.08248753999999998  0.7500000000000001  1.0000
+  N   N3        1.0  0.38840493  0.30591823  0.7500000000000001  1.0000
+  N   N4        1.0  0.08248906  0.38840836  0.25  1.0000
+  N   N5        1.0  0.30592037  0.91751246  0.25  1.0000
+  N   N6        1.0  0.6115950699999999  0.6940817699999999  0.25  1.0000

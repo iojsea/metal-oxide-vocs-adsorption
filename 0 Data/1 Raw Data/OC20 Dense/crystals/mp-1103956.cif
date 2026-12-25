@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       K2Te6Mo6
+_chemical_formula_sum              "K2 Te6 Mo6"
+_cell_length_a       4.64147463
+_cell_length_b       10.045565872078772
+_cell_length_c       10.057811416690635
+_cell_angle_alpha    119.98151508706235
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.75  0.6664187500000001  0.33306386  1.0000
+  K   K2        1.0  0.25  0.33358125000000005  0.66693614  1.0000
+  Te  Te1       1.0  0.75  0.65069314  0.70371613  1.0000
+  Te  Te2       1.0  0.75  0.2967026199999998  0.9473368799999999  1.0000
+  Te  Te3       1.0  0.75  0.05260363000000003  0.34897157  1.0000
+  Te  Te4       1.0  0.25  0.34930686000000005  0.29628387  1.0000
+  Te  Te5       1.0  0.25  0.70329738  0.05266311999999995  1.0000
+  Te  Te6       1.0  0.25  0.94739637  0.65102843  1.0000
+  Mo  Mo1       1.0  0.75  0.9747781100000001  0.83542898  1.0000
+  Mo  Mo2       1.0  0.75  0.16467641  0.1393882  1.0000
+  Mo  Mo3       1.0  0.75  0.86045058  0.025197209999999942  1.0000
+  Mo  Mo4       1.0  0.25  0.02522189  0.16457102  1.0000
+  Mo  Mo5       1.0  0.25  0.83532359  0.8606117999999999  1.0000
+  Mo  Mo6       1.0  0.25  0.13954942  0.97480279  1.0000

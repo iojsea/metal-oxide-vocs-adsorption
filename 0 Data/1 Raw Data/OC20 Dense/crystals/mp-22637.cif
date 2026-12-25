@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       P4Nb4Hf4
+_chemical_formula_sum              "P4 Nb4 Hf4"
+_cell_length_a       3.55439387
+_cell_length_b       6.91493375
+_cell_length_c       8.35361894
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.25  0.7625082199999998  0.85584955  1.0000
+  P   P2        1.0  0.25  0.26250822  0.64415045  1.0000
+  P   P3        1.0  0.75  0.23749178  0.14415045  1.0000
+  P   P4        1.0  0.75  0.7374917799999999  0.35584954999999996  1.0000
+  Nb  Nb1       1.0  0.75  0.35832776999999993  0.43972435  1.0000
+  Nb  Nb2       1.0  0.25  0.14167223  0.93972435  1.0000
+  Nb  Nb3       1.0  0.75  0.85832777  0.06027565  1.0000
+  Nb  Nb4       1.0  0.25  0.6416722299999998  0.56027565  1.0000
+  Hf  Hf1       1.0  0.25  0.53295668  0.16779778  1.0000
+  Hf  Hf2       1.0  0.25  0.03295668  0.33220222  1.0000
+  Hf  Hf3       1.0  0.75  0.96704332  0.6677977799999999  1.0000
+  Hf  Hf4       1.0  0.75  0.46704331999999993  0.83220222  1.0000

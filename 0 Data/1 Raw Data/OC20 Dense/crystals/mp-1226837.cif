@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cd4Te5Pb
+_chemical_formula_sum              "Cd4 Te5 Pb1"
+_cell_length_a       4.787629068298921
+_cell_length_b       6.85297814
+_cell_length_c       13.001312089111549
+_cell_angle_alpha    74.71921736668904
+_cell_angle_beta     79.39011108298722
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  0.9939131  0.9962530599999999  0.012173800000000005  1.0000
+  Cd  Cd2       1.0  0.39640583  0.39717782999999995  0.20718834  1.0000
+  Cd  Cd3       1.0  0.8035941699999999  0.80436617  0.39281166  1.0000
+  Cd  Cd4       1.0  0.20608689999999988  0.20842686000000007  0.5878261999999999  1.0000
+  Te  Te1       1.0  0.48984638999999996  0.75055925  0.020307210000000006  1.0000
+  Te  Te2       1.0  0.8988486099999999  0.15537522  0.20230278  1.0000
+  Te  Te3       1.0  0.3011513899999999  0.557678  0.39769722  1.0000
+  Te  Te4       1.0  0.7101536099999998  0.9708664600000001  0.57969279  1.0000
+  Te  Te5       1.0  0.09999999999999971  0.3035733400000001  0.7999999999999999  1.0000
+  Pb  Pb1       1.0  0.5999999999999999  0.6057238000000001  0.8  1.0000

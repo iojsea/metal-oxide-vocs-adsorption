@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si4Ni8
+_chemical_formula_sum              "Si4 Ni8"
+_cell_length_a       3.76978488
+_cell_length_b       5.03078314
+_cell_length_c       7.13580934
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.25  0.78921363  0.11433390999999998  1.0000
+  Si  Si2       1.0  0.7500000000000001  0.21078637  0.8856660899999999  1.0000
+  Si  Si3       1.0  0.25  0.28921363  0.38566609  1.0000
+  Si  Si4       1.0  0.7500000000000001  0.7107863699999999  0.61433391  1.0000
+  Ni  Ni1       1.0  0.25  0.9582338799999999  0.7948343599999999  1.0000
+  Ni  Ni2       1.0  0.7500000000000001  0.04176612  0.20516564  1.0000
+  Ni  Ni3       1.0  0.25  0.4582338799999999  0.70516564  1.0000
+  Ni  Ni4       1.0  0.7500000000000001  0.54176612  0.29483435999999996  1.0000
+  Ni  Ni5       1.0  0.25  0.8295109399999999  0.44000618999999996  1.0000
+  Ni  Ni6       1.0  0.7500000000000001  0.17048906  0.55999381  1.0000
+  Ni  Ni7       1.0  0.25  0.3295109399999999  0.059993809999999995  1.0000
+  Ni  Ni8       1.0  0.7500000000000001  0.67048906  0.94000619  1.0000

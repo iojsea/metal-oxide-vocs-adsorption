@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ni4Ge4Ta4
+_chemical_formula_sum              "Ni4 Ge4 Ta4"
+_cell_length_a       3.79896127
+_cell_length_b       6.33925739
+_cell_length_c       7.26736024
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.75  0.83872586  0.57116349  1.0000
+  Ni  Ni2       1.0  0.25  0.16127414  0.42883651  1.0000
+  Ni  Ni3       1.0  0.75  0.33872586  0.92883651  1.0000
+  Ni  Ni4       1.0  0.25  0.6612741400000001  0.07116349  1.0000
+  Ge  Ge1       1.0  0.75  0.71739545  0.88410928  1.0000
+  Ge  Ge2       1.0  0.25  0.7826045500000001  0.38410928  1.0000
+  Ge  Ge3       1.0  0.25  0.28260455000000007  0.11589072000000002  1.0000
+  Ge  Ge4       1.0  0.75  0.21739545  0.61589072  1.0000
+  Ta  Ta1       1.0  0.25  0.5170192300000002  0.6758837800000002  1.0000
+  Ta  Ta2       1.0  0.25  0.01701923  0.82411622  1.0000
+  Ta  Ta3       1.0  0.75  0.98298077  0.17588378  1.0000
+  Ta  Ta4       1.0  0.75  0.48298077  0.32411622  1.0000

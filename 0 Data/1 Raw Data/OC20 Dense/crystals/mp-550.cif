@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       Al12Mo
+_chemical_formula_sum              "Al12 Mo1"
+_cell_length_a       6.59992342442769
+_cell_length_b       6.599923422874274
+_cell_length_c       6.59992342
+_cell_angle_alpha    109.47122059497575
+_cell_angle_beta     109.47122059020785
+_cell_angle_gamma    109.47122068354145
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.49451093  0.30834258  0.18616835000000004  1.0000
+  Al  Al2       1.0  0.30834258000000003  0.8138316500000001  0.12217422000000007  1.0000
+  Al  Al3       1.0  0.18616834999999998  0.8778257799999999  0.69165742  1.0000
+  Al  Al4       1.0  0.69165742  0.8138316500000001  0.50548907  1.0000
+  Al  Al5       1.0  0.81383165  0.12217422  0.3083425800000001  1.0000
+  Al  Al6       1.0  0.6916574199999999  0.18616835  0.87782578  1.0000
+  Al  Al7       1.0  0.81383165  0.50548907  0.69165742  1.0000
+  Al  Al8       1.0  0.18616834999999995  0.49451092999999996  0.3083425799999999  1.0000
+  Al  Al9       1.0  0.30834258  0.18616835  0.49451092999999996  1.0000
+  Al  Al10      1.0  0.12217422  0.30834258  0.81383165  1.0000
+  Al  Al11      1.0  0.8778257799999999  0.69165742  0.18616835000000004  1.0000
+  Al  Al12      1.0  0.50548907  0.69165742  0.8138316500000001  1.0000
+  Mo  Mo1       1.0  0.0  0.0  0.0  1.0000

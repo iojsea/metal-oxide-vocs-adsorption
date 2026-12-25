@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       In5AgTe8
+_chemical_formula_sum              "In5 Ag1 Te8"
+_cell_length_a       6.41809199
+_cell_length_b       6.41809199
+_cell_length_c       13.0325834
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.0  0.5  0.25469264  1.0000
+  In  In2       1.0  0.0  0.5  0.74530736  1.0000
+  In  In3       1.0  0.5  0.0  0.74530736  1.0000
+  In  In4       1.0  0.5  0.5  0.0  1.0000
+  In  In5       1.0  0.5  0.0  0.25469264  1.0000
+  Ag  Ag1       1.0  0.0  0.0  0.5  1.0000
+  Te  Te1       1.0  0.7292666899999999  0.27073331  0.3865969  1.0000
+  Te  Te2       1.0  0.22265765  0.77734235  0.88844279  1.0000
+  Te  Te3       1.0  0.77734235  0.22265765  0.88844279  1.0000
+  Te  Te4       1.0  0.77734235  0.77734235  0.11155721  1.0000
+  Te  Te5       1.0  0.27073331  0.7292666899999999  0.3865969  1.0000
+  Te  Te6       1.0  0.22265765  0.22265765  0.11155721  1.0000
+  Te  Te7       1.0  0.7292666899999999  0.7292666899999999  0.6134031  1.0000
+  Te  Te8       1.0  0.27073331  0.27073331  0.6134031  1.0000

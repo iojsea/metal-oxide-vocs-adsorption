@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ca4In2Pt4
+_chemical_formula_sum              "Ca4 In2 Pt4"
+_cell_length_a       5.77352147
+_cell_length_b       5.90326700987938
+_cell_length_c       8.309385113486405
+_cell_angle_alpha    102.74801871523081
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.27557855723123
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.20395563999999997  0.70210606  0.35091396  1.0000
+  Ca  Ca2       1.0  0.50184958  0.29789394  0.14908604  1.0000
+  Ca  Ca3       1.0  0.79604436  0.29789394  0.64908604  1.0000
+  Ca  Ca4       1.0  0.49815042  0.70210606  0.8509139599999999  1.0000
+  In  In1       1.0  0.84831543  0.0  0.25  1.0000
+  In  In2       1.0  0.15168457  1.3914150017823936e-18  0.7500000000000001  1.0000
+  Pt  Pt1       1.0  0.002801320000000032  0.72680946  0.99630163  1.0000
+  Pt  Pt2       1.0  0.27599186  0.27319054  0.50369837  1.0000
+  Pt  Pt3       1.0  0.9971986799999999  0.27319054  0.00369837  1.0000
+  Pt  Pt4       1.0  0.7240081399999999  0.72680946  0.49630162999999994  1.0000

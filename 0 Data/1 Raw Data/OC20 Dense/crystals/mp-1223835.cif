@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       InAgS2
+_chemical_formula_sum              "In1 Ag1 S2"
+_cell_length_a       4.210915107527007
+_cell_length_b       4.21108779
+_cell_length_c       6.984441901355718
+_cell_angle_alpha    90.0
+_cell_angle_beta     89.9722771947636
+_cell_angle_gamma    59.998643368501966
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.33323068  0.33338466  0.9774669899999999  1.0000
+  Ag  Ag1       1.0  0.66671377  0.66664311  0.51469684  1.0000
+  S   S1        1.0  0.66667044  0.66666478  0.13047332  1.0000
+  S   S2        1.0  0.3333851  0.33330744999999995  0.6273628499999998  1.0000

@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Te2Hf3
+_chemical_formula_sum              "Te2 Hf3"
+_cell_length_a       3.726479377111638
+_cell_length_b       3.726479381403553
+_cell_length_c       9.97740435126546
+_cell_angle_alpha    100.76294116283356
+_cell_angle_beta     100.76294122760883
+_cell_angle_gamma    89.9999998831184
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.84117031  0.8411703100000001  0.6823406099999999  1.0000
+  Te  Te2       1.0  0.15882969  0.15882969  0.31765938999999993  1.0000
+  Hf  Hf1       1.0  0.41137255999999994  0.41137256  0.8227451199999999  1.0000
+  Hf  Hf2       1.0  0.58862744  0.5886274400000001  0.17725487999999998  1.0000
+  Hf  Hf3       1.0  0.0  0.0  0.0  1.0000

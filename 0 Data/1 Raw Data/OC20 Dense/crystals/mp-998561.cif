@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cs2Sr2Cl6
+_chemical_formula_sum              "Cs2 Sr2 Cl6"
+_cell_length_a       8.185362115221563
+_cell_length_b       8.185361311437592
+_cell_length_c       8.18536192
+_cell_angle_alpha    60.722711156964515
+_cell_angle_beta     60.722714311373586
+_cell_angle_gamma    60.72271139943919
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.267189  0.267189  0.26718900000000007  1.0000
+  Cs  Cs2       1.0  0.767189  0.767189  0.7671890000000001  1.0000
+  Sr  Sr1       1.0  0.006489  0.006489  0.006489  1.0000
+  Sr  Sr2       1.0  0.506489  0.506489  0.506489  1.0000
+  Cl  Cl1       1.0  0.24370500000000003  0.823487  0.6876290000000002  1.0000
+  Cl  Cl2       1.0  0.8234869999999999  0.687629  0.2437050000000001  1.0000
+  Cl  Cl3       1.0  0.687629  0.243705  0.823487  1.0000
+  Cl  Cl4       1.0  0.18762900000000002  0.323487  0.7437049999999998  1.0000
+  Cl  Cl5       1.0  0.743705  0.187629  0.323487  1.0000
+  Cl  Cl6       1.0  0.3234870000000001  0.743705  0.18762900000000013  1.0000

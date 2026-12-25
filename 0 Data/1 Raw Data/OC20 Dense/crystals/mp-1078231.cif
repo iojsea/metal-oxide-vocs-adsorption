@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Sr2Ga4Rh4
+_chemical_formula_sum              "Sr2 Ga4 Rh4"
+_cell_length_a       5.85803121
+_cell_length_b       6.087113483419711
+_cell_length_c       7.4316823437082515
+_cell_angle_alpha    79.06784491005479
+_cell_angle_beta     66.7885544317849
+_cell_angle_gamma    61.23730507308061
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.12499999999999999  0.25  0.7500000000000001  1.0000
+  Sr  Sr2       1.0  0.8750000000000001  0.75  0.25  1.0000
+  Ga  Ga1       1.0  0.4437755399999999  0.61244892  0.7500000000000001  1.0000
+  Ga  Ga2       1.0  0.8062244599999999  0.88755108  0.7500000000000001  1.0000
+  Ga  Ga3       1.0  0.5562244600000001  0.38755108  0.25  1.0000
+  Ga  Ga4       1.0  0.19377554000000005  0.11244892  0.25  1.0000
+  Rh  Rh1       1.0  0.50890326  0.25  0.98219348  1.0000
+  Rh  Rh2       1.0  0.7410967399999998  0.25  0.5178065200000002  1.0000
+  Rh  Rh3       1.0  0.4910967400000001  0.75  0.017806520000000003  1.0000
+  Rh  Rh4       1.0  0.2589032600000001  0.75  0.48219348  1.0000

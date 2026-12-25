@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sb4As4Rh4
+_chemical_formula_sum              "Sb4 As4 Rh4"
+_cell_length_a       6.43010819
+_cell_length_b       6.450849692191391
+_cell_length_c       6.524718136970833
+_cell_angle_alpha    114.84548184431559
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sb  Sb1       1.0  0.12990235  0.84411725  0.13175993  1.0000
+  Sb  Sb2       1.0  0.62990235  0.15588275  0.36824007  1.0000
+  Sb  Sb3       1.0  0.87009765  0.15588275  0.86824007  1.0000
+  Sb  Sb4       1.0  0.37009765  0.84411725  0.63175993  1.0000
+  As  As1       1.0  0.86343326  0.6530005  0.32363284  1.0000
+  As  As2       1.0  0.36343326  0.34699950000000007  0.17636716  1.0000
+  As  As3       1.0  0.13656674  0.34699950000000007  0.67636716  1.0000
+  As  As4       1.0  0.63656674  0.6530005  0.82363284  1.0000
+  Rh  Rh1       1.0  0.50807494  0.71528833  0.20426375000000002  1.0000
+  Rh  Rh2       1.0  0.00807494  0.28471167  0.29573625  1.0000
+  Rh  Rh3       1.0  0.4919250600000001  0.28471167  0.79573625  1.0000
+  Rh  Rh4       1.0  0.9919250600000001  0.71528833  0.70426375  1.0000

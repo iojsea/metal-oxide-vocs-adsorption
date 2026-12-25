@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Cu2Sn2Au2
+_chemical_formula_sum              "Cu2 Sn2 Au2"
+_cell_length_a       4.21360659
+_cell_length_b       4.21360659
+_cell_length_c       7.1865786545771995
+_cell_angle_alpha    107.04711801449352
+_cell_angle_beta     107.04711801449352
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.5  0.0  0.0  1.0000
+  Cu  Cu2       1.0  0.0  0.5  0.0  1.0000
+  Sn  Sn1       1.0  0.65598183  0.65598183  0.31196366000000003  1.0000
+  Sn  Sn2       1.0  0.34401817  0.34401817  0.68803634  1.0000
+  Au  Au1       1.0  0.8707591400000001  0.8707591400000001  0.7415182800000001  1.0000
+  Au  Au2       1.0  0.12924086  0.12924086  0.25848172  1.0000

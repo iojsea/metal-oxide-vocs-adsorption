@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       PZr2Te2
+_chemical_formula_sum              "P1 Zr2 Te2"
+_cell_length_a       10.460864081220434
+_cell_length_b       10.46086408362848
+_cell_length_c       10.460864078321395
+_cell_angle_alpha    21.348966842444604
+_cell_angle_beta     21.348966811506394
+_cell_angle_gamma    21.348966826381815
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.0  0.0  0.0  1.0000
+  Zr  Zr1       1.0  0.61952464  0.6195246399999998  0.61952464  1.0000
+  Zr  Zr2       1.0  0.3804753599999998  0.38047535999999993  0.3804753600000001  1.0000
+  Te  Te1       1.0  0.2240370700000001  0.22403706999999992  0.22403707000000003  1.0000
+  Te  Te2       1.0  0.7759629300000003  0.7759629299999999  0.77596293  1.0000

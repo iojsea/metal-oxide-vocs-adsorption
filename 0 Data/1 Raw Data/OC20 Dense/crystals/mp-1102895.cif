@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta4Zn8
+_chemical_formula_sum              "Ta4 Zn8"
+_cell_length_a       5.084109762437443
+_cell_length_b       5.084109762437443
+_cell_length_c       8.1893552
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99813604233599
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.66668442  0.33331558  0.56597196  1.0000
+  Ta  Ta2       1.0  0.33331558  0.66668442  0.43402804000000006  1.0000
+  Ta  Ta3       1.0  0.33331558  0.66668442  0.06597196  1.0000
+  Ta  Ta4       1.0  0.66668442  0.33331558  0.93402804  1.0000
+  Zn  Zn1       1.0  0.0  0.0  0.5  1.0000
+  Zn  Zn2       1.0  0.0  0.0  0.0  1.0000
+  Zn  Zn3       1.0  0.17215499  0.34428812  0.75  1.0000
+  Zn  Zn4       1.0  0.17214606999999993  0.8278539299999998  0.75  1.0000
+  Zn  Zn5       1.0  0.6557118800000001  0.8278450100000001  0.75  1.0000
+  Zn  Zn6       1.0  0.82784501  0.65571188  0.25  1.0000
+  Zn  Zn7       1.0  0.82785393  0.1721460700000001  0.25  1.0000
+  Zn  Zn8       1.0  0.34428812  0.17215499000000004  0.25  1.0000

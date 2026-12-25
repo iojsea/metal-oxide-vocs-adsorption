@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ge4Nb4Ir4
+_chemical_formula_sum              "Ge4 Nb4 Ir4"
+_cell_length_a       3.94698674
+_cell_length_b       6.55315548
+_cell_length_c       7.51221789
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.25  0.24058066000000003  0.12334587  1.0000
+  Ge  Ge2       1.0  0.25  0.74058066  0.37665413000000003  1.0000
+  Ge  Ge3       1.0  0.7500000000000001  0.7594193400000001  0.87665413  1.0000
+  Ge  Ge4       1.0  0.7500000000000001  0.25941934  0.62334587  1.0000
+  Nb  Nb1       1.0  0.7500000000000001  0.5262984300000001  0.17858898  1.0000
+  Nb  Nb2       1.0  0.25  0.9737015700000001  0.6785889800000001  1.0000
+  Nb  Nb3       1.0  0.7500000000000001  0.02629843  0.32141102  1.0000
+  Nb  Nb4       1.0  0.25  0.47370157  0.82141102  1.0000
+  Ir  Ir1       1.0  0.25  0.8561279700000001  0.06139931  1.0000
+  Ir  Ir2       1.0  0.25  0.35612797  0.43860069  1.0000
+  Ir  Ir3       1.0  0.7500000000000001  0.6438720300000002  0.56139931  1.0000
+  Ir  Ir4       1.0  0.7500000000000001  0.14387203  0.9386006900000001  1.0000

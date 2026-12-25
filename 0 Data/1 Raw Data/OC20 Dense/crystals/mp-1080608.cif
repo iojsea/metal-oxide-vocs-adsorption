@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Sr2In6
+_chemical_formula_sum              "Sr2 In6"
+_cell_length_a       5.3406687
+_cell_length_b       7.277920187084939
+_cell_length_c       7.277920187084939
+_cell_angle_alpha    119.92293110608057
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.7499999999999999  0.66650763  0.33349237  1.0000
+  Sr  Sr2       1.0  0.25  0.33349236999999987  0.6665076299999999  1.0000
+  In  In1       1.0  0.7499999999999999  0.15509317999999997  0.31067443  1.0000
+  In  In2       1.0  0.7499999999999999  0.15535598999999992  0.8446440099999999  1.0000
+  In  In3       1.0  0.7499999999999999  0.68932557  0.84490682  1.0000
+  In  In4       1.0  0.25  0.84490682  0.68932557  1.0000
+  In  In5       1.0  0.25  0.84464401  0.15535599000000005  1.0000
+  In  In6       1.0  0.25  0.31067443  0.15509317999999997  1.0000

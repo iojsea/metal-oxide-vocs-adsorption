@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si2S6Tl4
+_chemical_formula_sum              "Si2 S6 Tl4"
+_cell_length_a       7.053907662541487
+_cell_length_b       6.984229311232823
+_cell_length_c       8.66172914901817
+_cell_angle_alpha    112.39406639789085
+_cell_angle_beta     88.80019363653749
+_cell_angle_gamma    112.38795635991256
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.45051869000000005  0.56687735  0.6744356000000001  1.0000
+  Si  Si2       1.0  0.54948131  0.43312265  0.3255644  1.0000
+  S   S1        1.0  0.32025745000000005  0.26022462  0.10865429  1.0000
+  S   S2        1.0  0.6797425500000001  0.7397753799999999  0.89134571  1.0000
+  S   S3        1.0  0.14017313  0.49338855  0.72639913  1.0000
+  S   S4        1.0  0.85982687  0.5066114500000001  0.27360087  1.0000
+  S   S5        1.0  0.52723784  0.74793198  0.50488168  1.0000
+  S   S6        1.0  0.4727621600000001  0.25206802  0.49511832000000006  1.0000
+  Tl  Tl1       1.0  0.6842398099999999  0.2763024499999999  0.89665855  1.0000
+  Tl  Tl2       1.0  0.31576019000000016  0.7236975500000002  0.10334145000000002  1.0000
+  Tl  Tl3       1.0  0.9591316500000002  0.13855108  0.33161193000000005  1.0000
+  Tl  Tl4       1.0  0.04086835000000001  0.86144892  0.66838807  1.0000

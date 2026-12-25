@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Sn4Hf4
+_chemical_formula_sum              "Sn4 Hf4"
+_cell_length_a       5.69684921
+_cell_length_b       5.69684921
+_cell_length_c       5.69684921
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sn  Sn1       1.0  0.15636491  0.34363509  0.65636491  1.0000
+  Sn  Sn2       1.0  0.34363509  0.65636491  0.15636491  1.0000
+  Sn  Sn3       1.0  0.65636491  0.15636491  0.34363509  1.0000
+  Sn  Sn4       1.0  0.8436350900000001  0.8436350900000001  0.8436350900000001  1.0000
+  Hf  Hf1       1.0  0.85706943  0.64293057  0.35706943  1.0000
+  Hf  Hf2       1.0  0.64293057  0.35706943  0.85706943  1.0000
+  Hf  Hf3       1.0  0.35706943  0.85706943  0.64293057  1.0000
+  Hf  Hf4       1.0  0.14293057  0.14293057  0.14293057  1.0000

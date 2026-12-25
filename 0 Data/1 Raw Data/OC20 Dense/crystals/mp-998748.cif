@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Tl2Ag2Cl6
+_chemical_formula_sum              "Tl2 Ag2 Cl6"
+_cell_length_a       7.366866676002508
+_cell_length_b       7.366866395726485
+_cell_length_c       7.366867186394144
+_cell_angle_alpha    60.519695766266274
+_cell_angle_beta     60.519696924034534
+_cell_angle_gamma    60.51969752725953
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Tl  Tl1       1.0  0.26688603  0.26688603000000005  0.26688602999999994  1.0000
+  Tl  Tl2       1.0  0.7668860300000002  0.7668860299999998  0.76688603  1.0000
+  Ag  Ag1       1.0  0.00372611  0.00372611  0.003726109999999999  1.0000
+  Ag  Ag2       1.0  0.5037261100000001  0.5037261100000001  0.5037261099999999  1.0000
+  Cl  Cl1       1.0  0.25084237  0.79722405  0.7098214399999999  1.0000
+  Cl  Cl2       1.0  0.7972240500000001  0.7098214399999999  0.25084237  1.0000
+  Cl  Cl3       1.0  0.7098214399999999  0.25084237000000004  0.7972240499999999  1.0000
+  Cl  Cl4       1.0  0.20982144000000005  0.29722405  0.7508423699999999  1.0000
+  Cl  Cl5       1.0  0.75084237  0.20982144  0.2972240500000001  1.0000
+  Cl  Cl6       1.0  0.29722405  0.75084237  0.20982143999999991  1.0000

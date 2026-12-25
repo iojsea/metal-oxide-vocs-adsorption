@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       S6Ge2Ag4
+_chemical_formula_sum              "S6 Ge2 Ag4"
+_cell_length_a       6.636681
+_cell_length_b       7.053382847982281
+_cell_length_c       7.053382851551023
+_cell_angle_alpha    118.96569758230001
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.8236275599999999  0.64266473  0.6426647299999999  1.0000
+  S   S2        1.0  0.32362756  0.35733527  0.35733527  1.0000
+  S   S3        1.0  0.37683578  0.65160729  0.9635324899999997  1.0000
+  S   S4        1.0  0.37683578  0.96353249  0.6516072899999998  1.0000
+  S   S5        1.0  0.8768357799999998  0.03646751  0.34839271  1.0000
+  S   S6        1.0  0.8768357799999998  0.34839271  0.03646750999999998  1.0000
+  Ge  Ge1       1.0  0.95946783  0.33923351  0.33923350999999996  1.0000
+  Ge  Ge2       1.0  0.45946782999999997  0.66076649  0.66076649  1.0000
+  Ag  Ag1       1.0  0.49011653  0.30997035  0.9959202899999999  1.0000
+  Ag  Ag2       1.0  0.99011653  0.69002965  0.0040797100000000055  1.0000
+  Ag  Ag3       1.0  0.49011653  0.99592029  0.30997035  1.0000
+  Ag  Ag4       1.0  0.99011653  0.0040797099999999985  0.6900296499999999  1.0000

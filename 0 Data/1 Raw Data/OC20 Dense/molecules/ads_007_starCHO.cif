@@ -1,0 +1,14 @@
+data_image0
+_chemical_formula_structural       CHO
+_chemical_formula_sum              "C1 H1 O1"
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_Cartn_x
+  _atom_site_Cartn_y
+  _atom_site_Cartn_z
+  _atom_site_occupancy
+  C   C1        1.0  0.5212500000000002  0.5038999999999998  0.1858000000000004  1.0000
+  H   H1        1.0  1.3622499999999995  1.0316  0.7170000000000005  1.0000
+  O   O1        1.0  -0.3622500000000004  -0.03160000000000052  0.8142000000000014  1.0000

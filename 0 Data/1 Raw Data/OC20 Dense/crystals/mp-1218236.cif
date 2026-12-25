@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       SrIn3Au
+_chemical_formula_sum              "Sr1 In3 Au1"
+_cell_length_a       4.6449159
+_cell_length_b       4.6449159
+_cell_length_c       7.360178723712948
+_cell_angle_alpha    71.60636105401609
+_cell_angle_beta     71.60636105401609
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.0013139699999999194  0.0013139699999999194  0.9973720500000001  1.0000
+  In  In1       1.0  0.2687689100000001  0.76876891  0.46246218000000006  1.0000
+  In  In2       1.0  0.76876891  0.2687689100000001  0.46246218000000006  1.0000
+  In  In3       1.0  0.61460395  0.61460395  0.7707921100000001  1.0000
+  Au  Au1       1.0  0.40477426  0.40477426  0.19045148000000003  1.0000

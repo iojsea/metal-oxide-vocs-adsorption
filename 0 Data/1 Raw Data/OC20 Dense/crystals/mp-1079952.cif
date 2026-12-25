@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Na8
+_chemical_formula_sum              "Na8"
+_cell_length_a       4.61750693
+_cell_length_b       8.25592695
+_cell_length_c       8.85247799
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.75  0.3439294  0.07975607  1.0000
+  Na  Na2       1.0  0.75  0.8439294000000002  0.42024393  1.0000
+  Na  Na3       1.0  0.25  0.6560706  0.9202439300000002  1.0000
+  Na  Na4       1.0  0.25  0.1560706  0.57975607  1.0000
+  Na  Na5       1.0  0.75  0.47899745000000005  0.66614631  1.0000
+  Na  Na6       1.0  0.75  0.9789974499999999  0.83385369  1.0000
+  Na  Na7       1.0  0.25  0.52100255  0.33385369  1.0000
+  Na  Na8       1.0  0.25  0.02100255  0.16614631  1.0000

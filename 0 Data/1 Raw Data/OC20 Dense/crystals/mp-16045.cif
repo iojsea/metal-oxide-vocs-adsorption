@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       As4SrRh6
+_chemical_formula_sum              "As4 Sr1 Rh6"
+_cell_length_a       7.33961124
+_cell_length_b       7.3396112332954
+_cell_length_c       3.89221437
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000003021773
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.8088084900000001  0.61761697  0.5  1.0000
+  As  As2       1.0  0.38238303000000007  0.19119151  0.5  1.0000
+  As  As3       1.0  0.33333333  0.66666667  0.0  1.0000
+  As  As4       1.0  0.8088084900000001  0.19119151  0.5  1.0000
+  Sr  Sr1       1.0  0.0  0.0  0.0  1.0000
+  Rh  Rh1       1.0  0.20183076000000003  0.79816924  0.5  1.0000
+  Rh  Rh2       1.0  0.20183076000000003  0.40366151  0.5  1.0000
+  Rh  Rh3       1.0  0.53482788  0.06965575  0.0  1.0000
+  Rh  Rh4       1.0  0.9303442500000001  0.46517212  0.0  1.0000
+  Rh  Rh5       1.0  0.53482788  0.46517212  0.0  1.0000
+  Rh  Rh6       1.0  0.5963384900000002  0.79816924  0.5  1.0000

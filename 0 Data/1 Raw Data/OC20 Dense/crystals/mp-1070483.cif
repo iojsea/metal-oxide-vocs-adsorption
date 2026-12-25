@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       SrAl2Ge2
+_chemical_formula_sum              "Sr1 Al2 Ge2"
+_cell_length_a       4.307066337073334
+_cell_length_b       4.307675991187216
+_cell_length_c       7.567246551803037
+_cell_angle_alpha    89.99986271128576
+_cell_angle_beta     89.99792905850836
+_cell_angle_gamma    120.00450509124869
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.0  0.0  0.0  1.0000
+  Al  Al1       1.0  0.33344003  0.66668077  0.62561439  1.0000
+  Al  Al2       1.0  0.66655997  0.33331923  0.37438561  1.0000
+  Ge  Ge1       1.0  0.3334022900000001  0.6666470400000001  0.27165475  1.0000
+  Ge  Ge2       1.0  0.66659771  0.3333529599999999  0.72834525  1.0000

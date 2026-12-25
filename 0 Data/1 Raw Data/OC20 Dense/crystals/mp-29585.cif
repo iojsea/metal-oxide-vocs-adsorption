@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       K4As2Cd
+_chemical_formula_sum              "K4 As2 Cd1"
+_cell_length_a       10.167452318684093
+_cell_length_b       10.167452315093353
+_cell_length_c       10.167452314548783
+_cell_angle_alpha    34.09379744290995
+_cell_angle_beta     34.09379746978227
+_cell_angle_gamma    34.093797441262055
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.20840282000000002  0.20840282000000002  0.20840282  1.0000
+  K   K2        1.0  0.7915971800000003  0.7915971799999999  0.7915971799999998  1.0000
+  K   K3        1.0  0.39180296  0.39180296  0.39180296  1.0000
+  K   K4        1.0  0.60819704  0.60819704  0.6081970400000002  1.0000
+  As  As1       1.0  0.9104975300000001  0.9104975300000001  0.9104975299999999  1.0000
+  As  As2       1.0  0.08950247000000001  0.08950247000000001  0.08950246999999999  1.0000
+  Cd  Cd1       1.0  0.0  0.0  0.0  1.0000

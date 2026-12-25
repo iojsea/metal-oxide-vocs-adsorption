@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sb8Ir4
+_chemical_formula_sum              "Sb8 Ir4"
+_cell_length_a       6.67152594
+_cell_length_b       6.725760514692944
+_cell_length_c       6.827410858682483
+_cell_angle_alpha    114.92775051954128
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sb  Sb1       1.0  0.13497061  0.85092717  0.12116107000000005  1.0000
+  Sb  Sb2       1.0  0.63497061  0.14907283  0.37883893  1.0000
+  Sb  Sb3       1.0  0.86502939  0.14907283  0.87883893  1.0000
+  Sb  Sb4       1.0  0.36502938999999995  0.85092717  0.6211610700000001  1.0000
+  Sb  Sb5       1.0  0.6374456699999999  0.65539396  0.82129793  1.0000
+  Sb  Sb6       1.0  0.13744567  0.34460604  0.67870207  1.0000
+  Sb  Sb7       1.0  0.36255433  0.34460604  0.17870207  1.0000
+  Sb  Sb8       1.0  0.86255433  0.65539396  0.32129793  1.0000
+  Ir  Ir1       1.0  0.49901828  0.7283074800000001  0.20892961000000004  1.0000
+  Ir  Ir2       1.0  0.99901828  0.27169252  0.29107039  1.0000
+  Ir  Ir3       1.0  0.50098172  0.27169252  0.79107039  1.0000
+  Ir  Ir4       1.0  0.00098172  0.7283074800000001  0.70892961  1.0000

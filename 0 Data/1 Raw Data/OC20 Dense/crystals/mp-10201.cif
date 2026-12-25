@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       Ge2Mo
+_chemical_formula_sum              "Ge2 Mo1"
+_cell_length_a       3.3585270629031383
+_cell_length_b       3.358527061810955
+_cell_length_c       4.788013980385999
+_cell_angle_alpha    110.53150375932998
+_cell_angle_beta     110.53150377667065
+_cell_angle_gamma    90.00000013390319
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.6613494099999999  0.66134941  0.32269882  1.0000
+  Ge  Ge2       1.0  0.3386505899999999  0.33865059  0.67730118  1.0000
+  Mo  Mo1       1.0  0.0  0.0  0.0  1.0000

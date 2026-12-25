@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sr4In4Au4
+_chemical_formula_sum              "Sr4 In4 Au4"
+_cell_length_a       4.91979912
+_cell_length_b       7.87767832
+_cell_length_c       8.73777639
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.75  0.9773803299999999  0.31470721  1.0000
+  Sr  Sr2       1.0  0.25  0.02261967  0.68529279  1.0000
+  Sr  Sr3       1.0  0.75  0.47738033  0.18529279  1.0000
+  Sr  Sr4       1.0  0.25  0.52261967  0.81470721  1.0000
+  In  In1       1.0  0.75  0.34204312  0.56790229  1.0000
+  In  In2       1.0  0.25  0.15795687999999997  0.06790229  1.0000
+  In  In3       1.0  0.25  0.65795688  0.43209771  1.0000
+  In  In4       1.0  0.75  0.8420431199999999  0.9320977099999999  1.0000
+  Au  Au1       1.0  0.25  0.7826090899999999  0.11380755  1.0000
+  Au  Au2       1.0  0.25  0.28260909  0.38619244999999996  1.0000
+  Au  Au3       1.0  0.75  0.71739091  0.61380755  1.0000
+  Au  Au4       1.0  0.75  0.21739091  0.88619245  1.0000

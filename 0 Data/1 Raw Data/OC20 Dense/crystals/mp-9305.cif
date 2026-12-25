@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Mn8As6
+_chemical_formula_sum              "Mn8 As6"
+_cell_length_a       3.42737073
+_cell_length_b       6.535757212792331
+_cell_length_c       9.113674015160578
+_cell_angle_alpha    103.35374577574322
+_cell_angle_beta     90.0
+_cell_angle_gamma    105.20073169328563
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.21723599000000002  0.43447198  0.16595183999999996  1.0000
+  Mn  Mn2       1.0  0.78276401  0.5655280200000001  0.8340481599999999  1.0000
+  Mn  Mn3       1.0  0.34305777  0.68611554  0.54976668  1.0000
+  Mn  Mn4       1.0  0.6569422300000001  0.31388446  0.45023332  1.0000
+  Mn  Mn5       1.0  0.43216051  0.86432102  0.28763578  1.0000
+  Mn  Mn6       1.0  0.56783949  0.13567898  0.7123642199999999  1.0000
+  Mn  Mn7       1.0  0.0  0.0  0.5  1.0000
+  Mn  Mn8       1.0  0.0  0.0  0.0  1.0000
+  As  As1       1.0  0.062480700000000014  0.12496139000000002  0.27329344  1.0000
+  As  As2       1.0  0.9375193  0.8750386100000002  0.7267065599999999  1.0000
+  As  As3       1.0  0.18652085000000002  0.37304170000000003  0.65341645  1.0000
+  As  As4       1.0  0.8134791500000002  0.6269583000000001  0.34658354999999996  1.0000
+  As  As5       1.0  0.36164714  0.72329428  0.02077011000000003  1.0000
+  As  As6       1.0  0.63835286  0.27670572  0.9792298899999998  1.0000

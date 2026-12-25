@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Re6Rh2
+_chemical_formula_sum              "Re6 Rh2"
+_cell_length_a       5.577585321711526
+_cell_length_b       5.578092111025487
+_cell_length_c       4.395563829118301
+_cell_angle_alpha    89.95034130609281
+_cell_angle_beta     90.04178873878355
+_cell_angle_gamma    120.00037526370512
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Re  Re1       1.0  0.16060557999999994  0.32121020999999994  0.24999638  1.0000
+  Re  Re2       1.0  0.67875733  0.8393801700000001  0.24999853000000002  1.0000
+  Re  Re3       1.0  0.16062653000000002  0.8393938600000002  0.25033504  1.0000
+  Re  Re4       1.0  0.83934539  0.67871883  0.74999707  1.0000
+  Re  Re5       1.0  0.32132294  0.1606716  0.75000657  1.0000
+  Re  Re6       1.0  0.8393527199999999  0.16061508  0.7496351599999999  1.0000
+  Rh  Rh1       1.0  0.33332016  0.66666091  0.7500341999999999  1.0000
+  Rh  Rh2       1.0  0.6666683499999999  0.33334633  0.24999705999999997  1.0000

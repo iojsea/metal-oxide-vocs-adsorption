@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Mo2Se2S2
+_chemical_formula_sum              "Mo2 Se2 S2"
+_cell_length_a       3.26767124
+_cell_length_b       3.267678215790662
+_cell_length_c       23.06783823001798
+_cell_angle_alpha    89.99987668097457
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99992938190351
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mo  Mo1       1.0  0.33330989  0.66661978  0.15043558999999998  1.0000
+  Mo  Mo2       1.0  0.6666917499999999  0.3333835  0.45144218999999997  1.0000
+  Se  Se1       1.0  0.33335087999999996  0.66670277  0.52531279  1.0000
+  Se  Se2       1.0  0.33335163  0.66670426  0.37754583999999997  1.0000
+  S   S1        1.0  0.66664779  0.33329459  0.08328258  1.0000
+  S   S2        1.0  0.66664805  0.33329509  0.21758500999999997  1.0000

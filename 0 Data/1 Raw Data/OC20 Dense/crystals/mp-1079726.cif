@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Zr4Se2N4
+_chemical_formula_sum              "Zr4 Se2 N4"
+_cell_length_a       3.686811442589175
+_cell_length_b       3.686811442589175
+_cell_length_c       13.33566587
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99896821195584
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.6666675100000001  0.3333324899999999  0.40147064  1.0000
+  Zr  Zr2       1.0  0.33333249  0.66666751  0.5985293600000001  1.0000
+  Zr  Zr3       1.0  0.33333249  0.66666751  0.9014706400000001  1.0000
+  Zr  Zr4       1.0  0.6666675100000001  0.3333324899999999  0.09852936  1.0000
+  Se  Se1       1.0  0.99999816  1.8400000000481773e-06  0.7500000000000001  1.0000
+  Se  Se2       1.0  1.8400000000642368e-06  0.99999816  0.25  1.0000
+  N   N1        1.0  0.66666858  0.33333142  0.56685063  1.0000
+  N   N2        1.0  0.33333142000000004  0.66666858  0.43314937000000003  1.0000
+  N   N3        1.0  0.33333142000000004  0.66666858  0.06685063  1.0000
+  N   N4        1.0  0.66666858  0.33333142  0.93314937  1.0000

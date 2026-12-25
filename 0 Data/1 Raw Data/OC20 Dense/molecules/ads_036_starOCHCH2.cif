@@ -1,0 +1,17 @@
+data_image0
+_chemical_formula_structural       C2H3O
+_chemical_formula_sum              "C2 H3 O1"
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_Cartn_x
+  _atom_site_Cartn_y
+  _atom_site_Cartn_z
+  _atom_site_occupancy
+  C   C1        1.0  0.13619999999999965  0.9645000000000001  0.39039999999999964  1.0000
+  C   C2        1.0  1.154  0.06530000000000014  0.628400000000001  1.0000
+  H   H1        1.0  0.2626999999999997  2.0042  0.7349999999999994  1.0000
+  H   H2        1.0  0.9858000000000002  -1.0042  0.4863999999999997  1.0000
+  H   H3        1.0  1.9623999999999997  0.36300000000000043  1.298  1.0000
+  O   O1        1.0  -0.9623999999999997  0.7266000000000004  -0.29800000000000004  1.0000

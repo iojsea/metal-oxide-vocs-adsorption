@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Na3Ge4Pt4
+_chemical_formula_sum              "Na3 Ge4 Pt4"
+_cell_length_a       6.737281920128821
+_cell_length_b       6.7372819156942105
+_cell_length_c       6.73728192
+_cell_angle_alpha    109.471220647437
+_cell_angle_beta     109.47122063410337
+_cell_angle_gamma    109.47122060569023
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.0  0.49999999999999994  0.5  1.0000
+  Na  Na2       1.0  0.5  0.0  0.5000000000000001  1.0000
+  Na  Na3       1.0  0.49999999999999994  0.49999999999999994  0.0  1.0000
+  Ge  Ge1       1.0  0.0  0.36703645  1.6478797203504237e-17  1.0000
+  Ge  Ge2       1.0  0.36703645000000007  0.0  0.0  1.0000
+  Ge  Ge3       1.0  0.0  0.0  0.36703645  1.0000
+  Ge  Ge4       1.0  0.63296355  0.63296355  0.63296355  1.0000
+  Pt  Pt1       1.0  0.0  0.0  0.7223280500000001  1.0000
+  Pt  Pt2       1.0  0.7223280500000001  0.0  0.0  1.0000
+  Pt  Pt3       1.0  0.27767195  0.27767195  0.27767194999999995  1.0000
+  Pt  Pt4       1.0  0.0  0.72232805  0.0  1.0000

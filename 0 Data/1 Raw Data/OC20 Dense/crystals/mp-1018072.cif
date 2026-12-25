@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       KTiS2
+_chemical_formula_sum              "K1 Ti1 S2"
+_cell_length_a       3.6793101896885436
+_cell_length_b       3.67931057
+_cell_length_c       7.72851058773073
+_cell_angle_alpha    76.22941211308706
+_cell_angle_beta     76.22941468094741
+_cell_angle_gamma    59.99999649080979
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.8183309999999999  0.818331  0.54500701  1.0000
+  Ti  Ti1       1.0  0.9868014899999998  0.9868014900000001  0.03959553999999999  1.0000
+  S   S1        1.0  0.38218841000000003  0.38218841000000003  0.8534347699999999  1.0000
+  S   S2        1.0  0.59067911  0.5906791099999998  0.22796267999999997  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta4Co4Ge4
+_chemical_formula_sum              "Ta4 Co4 Ge4"
+_cell_length_a       3.76123649
+_cell_length_b       6.35856014
+_cell_length_c       7.19907055
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.75  0.47958114  0.31896382999999995  1.0000
+  Ta  Ta2       1.0  0.75  0.9795811399999999  0.18103616999999997  1.0000
+  Ta  Ta3       1.0  0.25  0.52041886  0.6810361699999999  1.0000
+  Ta  Ta4       1.0  0.25  0.02041886  0.8189638299999998  1.0000
+  Co  Co1       1.0  0.75  0.3576699  0.9361929899999999  1.0000
+  Co  Co2       1.0  0.75  0.8576698999999999  0.56380701  1.0000
+  Co  Co3       1.0  0.25  0.6423301  0.06380701  1.0000
+  Co  Co4       1.0  0.25  0.1423301  0.43619299  1.0000
+  Ge  Ge1       1.0  0.75  0.7282895499999998  0.8805777899999999  1.0000
+  Ge  Ge2       1.0  0.75  0.22828954999999998  0.6194222099999999  1.0000
+  Ge  Ge3       1.0  0.25  0.27171044999999994  0.11942220999999999  1.0000
+  Ge  Ge4       1.0  0.25  0.7717104499999999  0.38057779  1.0000

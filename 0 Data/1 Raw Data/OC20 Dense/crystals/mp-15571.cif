@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       K6Se4Au2
+_chemical_formula_sum              "K6 Se4 Au2"
+_cell_length_a       8.200376053270134
+_cell_length_b       8.200376051868727
+_cell_length_c       8.200376041028253
+_cell_angle_alpha    68.43770215650942
+_cell_angle_beta     68.43770213223144
+_cell_angle_gamma    68.43770217025519
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.9590447000000001  0.5409553000000001  0.2499999999999999  1.0000
+  K   K2        1.0  0.25  0.9590447  0.5409553  1.0000
+  K   K3        1.0  0.5409553  0.25000000000000006  0.9590447  1.0000
+  K   K4        1.0  0.04095529999999999  0.4590447  0.7499999999999999  1.0000
+  K   K5        1.0  0.75  0.04095530000000001  0.4590447000000001  1.0000
+  K   K6        1.0  0.4590446999999999  0.75  0.040955299999999986  1.0000
+  Se  Se1       1.0  0.63394512  0.63394512  0.6339451199999998  1.0000
+  Se  Se2       1.0  0.8660548800000001  0.86605488  0.8660548799999997  1.0000
+  Se  Se3       1.0  0.13394511999999995  0.13394512  0.13394512  1.0000
+  Se  Se4       1.0  0.36605488  0.3660548800000001  0.36605487999999997  1.0000
+  Au  Au1       1.0  0.5  0.5000000000000001  0.4999999999999999  1.0000
+  Au  Au2       1.0  0.0  0.0  0.0  1.0000

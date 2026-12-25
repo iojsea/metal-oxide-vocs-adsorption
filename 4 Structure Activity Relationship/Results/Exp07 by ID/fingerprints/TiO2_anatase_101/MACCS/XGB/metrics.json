@@ -1,0 +1,18 @@
+{
+  "source": "merged_adsorption_molecular_data.xlsx",
+  "target": "\u5438\u9644\u80fd (eV)",
+  "source_type": "Exp07_epoch154_by_id",
+  "fingerprint": "MACCS",
+  "model": "XGB",
+  "dimensions": 167,
+  "train": 653,
+  "test": 163,
+  "best_params": {
+    "learning_rate": 0.04,
+    "max_depth": 6
+  },
+  "cv_rmse": 0.16107529311903704,
+  "r2": 0.8867952337530856,
+  "mae": 0.07917778404212437,
+  "rmse": 0.1127379125244575
+}

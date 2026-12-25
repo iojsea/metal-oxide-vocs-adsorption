@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Zn5TeSe4
+_chemical_formula_sum              "Zn5 Te1 Se4"
+_cell_length_a       4.1877903292498315
+_cell_length_b       14.982483306496203
+_cell_length_c       4.1877903292498315
+_cell_angle_alpha    98.03373973525125
+_cell_angle_beta     90.0
+_cell_angle_gamma    98.03373973525125
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.99394517  0.9878903400000001  0.99394517  1.0000
+  Zn  Zn2       1.0  0.60605483  0.21210966  0.60605483  1.0000
+  Zn  Zn3       1.0  0.20305675000000006  0.4061134900000001  0.20305675000000004  1.0000
+  Zn  Zn4       1.0  0.8000000000000002  0.6  0.8000000000000002  1.0000
+  Zn  Zn5       1.0  0.39694325  0.79388651  0.39694325  1.0000
+  Te  Te1       1.0  0.05000000000000005  0.10000000000000002  0.5500000000000002  1.0000
+  Se  Se1       1.0  0.6545637600000002  0.30912751000000005  0.15456376000000005  1.0000
+  Se  Se2       1.0  0.25128919  0.50257838  0.75128919  1.0000
+  Se  Se3       1.0  0.8487108100000001  0.6974216200000001  0.34871081000000004  1.0000
+  Se  Se4       1.0  0.4454362400000001  0.89087249  0.9454362400000001  1.0000

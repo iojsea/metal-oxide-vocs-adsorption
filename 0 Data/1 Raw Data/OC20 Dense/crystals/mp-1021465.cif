@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Na4Zn2Se4
+_chemical_formula_sum              "Na4 Zn2 Se4"
+_cell_length_a       6.286882746110031
+_cell_length_b       6.828654617239438
+_cell_length_c       7.534956540862112
+_cell_angle_alpha    116.94478446695254
+_cell_angle_beta     114.65675040482233
+_cell_angle_gamma    89.99999661794843
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.13966061000000002  0.48476276  0.27932122000000004  1.0000
+  Na  Na2       1.0  0.86033939  0.51523724  0.7206787800000001  1.0000
+  Na  Na3       1.0  0.36033939  0.20544154000000003  0.72067878  1.0000
+  Na  Na4       1.0  0.63966061  0.79455846  0.27932122000000004  1.0000
+  Zn  Zn1       1.0  0.25  0.0  1.470580781678345e-17  1.0000
+  Zn  Zn2       1.0  0.75  0.0  2.94116156335669e-17  1.0000
+  Se  Se1       1.0  0.61323728  0.32816964  0.22647554999999997  1.0000
+  Se  Se2       1.0  0.38676272000000006  0.67183036  0.7735244499999999  1.0000
+  Se  Se3       1.0  0.8867627200000001  0.10169409000000001  0.77352445  1.0000
+  Se  Se4       1.0  0.11323728  0.89830591  0.22647555000000005  1.0000

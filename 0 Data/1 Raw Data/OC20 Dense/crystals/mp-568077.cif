@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta4Fe8
+_chemical_formula_sum              "Ta4 Fe8"
+_cell_length_a       4.763143363960185
+_cell_length_b       4.763143363960185
+_cell_length_c       7.85190316
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.0086424250752
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.66657162  0.33342838  0.56576505  1.0000
+  Ta  Ta2       1.0  0.3334283799999999  0.6665716199999999  0.43423494999999995  1.0000
+  Ta  Ta3       1.0  0.3334283799999999  0.6665716199999999  0.06576505  1.0000
+  Ta  Ta4       1.0  0.66657162  0.33342838  0.93423495  1.0000
+  Fe  Fe1       1.0  0.0  0.0  0.5  1.0000
+  Fe  Fe2       1.0  0.0  0.0  0.0  1.0000
+  Fe  Fe3       1.0  0.16825167  0.33656213  0.75  1.0000
+  Fe  Fe4       1.0  0.16838676000000002  0.83161324  0.75  1.0000
+  Fe  Fe5       1.0  0.66343787  0.83174833  0.75  1.0000
+  Fe  Fe6       1.0  0.8317483299999999  0.6634378699999999  0.25  1.0000
+  Fe  Fe7       1.0  0.83161324  0.16838676  0.25  1.0000
+  Fe  Fe8       1.0  0.33656213  0.16825167000000002  0.25  1.0000

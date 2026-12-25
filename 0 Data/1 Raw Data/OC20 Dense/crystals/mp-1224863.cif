@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       GaCo4Ge3
+_chemical_formula_sum              "Ga1 Co4 Ge3"
+_cell_length_a       4.6739078000748355
+_cell_length_b       4.6739078000748355
+_cell_length_c       4.6739078000748355
+_cell_angle_alpha    90.6863415314955
+_cell_angle_beta     89.3136584685045
+_cell_angle_gamma    90.6863415314955
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.15881594  0.34118406  0.65881594  1.0000
+  Co  Co1       1.0  0.8585342099999999  0.64146579  0.3585342100000001  1.0000
+  Co  Co2       1.0  0.63891886  0.36368482  0.8679009500000001  1.0000
+  Co  Co3       1.0  0.36790095  0.8610811400000001  0.63631518  1.0000
+  Co  Co4       1.0  0.13631518  0.13209905  0.13891886  1.0000
+  Ge  Ge1       1.0  0.33583485  0.65655079  0.1602308  1.0000
+  Ge  Ge2       1.0  0.6602308  0.16416515  0.34344921000000006  1.0000
+  Ge  Ge3       1.0  0.84344921  0.8397692000000001  0.8358348500000001  1.0000

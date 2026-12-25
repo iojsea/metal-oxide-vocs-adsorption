@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       V4Ga10
+_chemical_formula_sum              "V4 Ga10"
+_cell_length_a       2.70636607
+_cell_length_b       9.05845946
+_cell_length_c       9.05845946
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.5  0.67946238  0.17946238  1.0000
+  V   V2        1.0  0.5  0.82053762  0.67946238  1.0000
+  V   V3        1.0  0.5  0.17946238  0.32053762  1.0000
+  V   V4        1.0  0.5  0.32053762  0.82053762  1.0000
+  Ga  Ga1       1.0  0.0  0.56154106  0.70663041  1.0000
+  Ga  Ga2       1.0  0.0  0.70663041  0.43845894  1.0000
+  Ga  Ga3       1.0  0.0  0.79336959  0.9384589399999999  1.0000
+  Ga  Ga4       1.0  0.0  0.20663041  0.06154106  1.0000
+  Ga  Ga5       1.0  0.0  0.06154106  0.79336959  1.0000
+  Ga  Ga6       1.0  0.0  0.9384589399999999  0.20663041  1.0000
+  Ga  Ga7       1.0  0.0  0.43845894  0.29336959  1.0000
+  Ga  Ga8       1.0  0.0  0.29336959  0.56154106  1.0000
+  Ga  Ga9       1.0  0.0  0.5  0.0  1.0000
+  Ga  Ga10      1.0  0.0  0.0  0.5  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Si4Mo4
+_chemical_formula_sum              "Zr4 Si4 Mo4"
+_cell_length_a       3.55792507
+_cell_length_b       7.01334997
+_cell_length_c       8.25602698
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.7500000000000001  0.45727081  0.1681225  1.0000
+  Zr  Zr2       1.0  0.7500000000000001  0.95727081  0.3318775  1.0000
+  Zr  Zr3       1.0  0.25  0.54272919  0.8318775000000002  1.0000
+  Zr  Zr4       1.0  0.25  0.04272919  0.6681225  1.0000
+  Si  Si1       1.0  0.7500000000000001  0.24266228000000004  0.8632628500000001  1.0000
+  Si  Si2       1.0  0.7500000000000001  0.74266228  0.63673715  1.0000
+  Si  Si3       1.0  0.25  0.75733772  0.13673715000000003  1.0000
+  Si  Si4       1.0  0.25  0.25733772  0.3632628500000001  1.0000
+  Mo  Mo1       1.0  0.7500000000000001  0.36809421  0.56151064  1.0000
+  Mo  Mo2       1.0  0.7500000000000001  0.8680942100000001  0.93848936  1.0000
+  Mo  Mo3       1.0  0.25  0.63190579  0.43848936  1.0000
+  Mo  Mo4       1.0  0.25  0.13190579  0.06151064  1.0000

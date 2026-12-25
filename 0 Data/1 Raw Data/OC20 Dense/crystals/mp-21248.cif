@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si4Nb4Ir4
+_chemical_formula_sum              "Si4 Nb4 Ir4"
+_cell_length_a       3.83231007
+_cell_length_b       6.49126108
+_cell_length_c       7.36396314
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.24999999999999997  0.23013773999999998  0.12490331  1.0000
+  Si  Si2       1.0  0.24999999999999997  0.73013774  0.37509668999999995  1.0000
+  Si  Si3       1.0  0.75  0.76986226  0.87509669  1.0000
+  Si  Si4       1.0  0.75  0.26986225999999996  0.62490331  1.0000
+  Nb  Nb1       1.0  0.75  0.5241394999999999  0.17186557  1.0000
+  Nb  Nb2       1.0  0.24999999999999997  0.9758604999999999  0.67186557  1.0000
+  Nb  Nb3       1.0  0.75  0.024139499999999998  0.32813443  1.0000
+  Nb  Nb4       1.0  0.24999999999999997  0.4758605  0.82813443  1.0000
+  Ir  Ir1       1.0  0.24999999999999997  0.8541218099999999  0.0629274  1.0000
+  Ir  Ir2       1.0  0.24999999999999997  0.35412181  0.4370725999999999  1.0000
+  Ir  Ir3       1.0  0.75  0.6458781899999999  0.5629274  1.0000
+  Ir  Ir4       1.0  0.75  0.14587819  0.9370726  1.0000

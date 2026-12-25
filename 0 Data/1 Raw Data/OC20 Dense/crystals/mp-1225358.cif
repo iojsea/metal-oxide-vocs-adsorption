@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Fe7Ge4
+_chemical_formula_sum              "Fe7 Ge4"
+_cell_length_a       4.030261721485923
+_cell_length_b       4.03194368
+_cell_length_c       9.87799829
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    59.986193797157846
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.9999245999999999  3.7700000000056644e-05  0.24876824  1.0000
+  Fe  Fe2       1.0  0.00011348  0.99994326  0.74879048  1.0000
+  Fe  Fe3       1.0  0.9999245999999999  3.7700000000056644e-05  0.00123176  1.0000
+  Fe  Fe4       1.0  0.00011348  0.99994326  0.50120952  1.0000
+  Fe  Fe5       1.0  0.33287903999999996  0.33356048000000005  0.625  1.0000
+  Fe  Fe6       1.0  0.66673841  0.66663079  0.36514122  1.0000
+  Fe  Fe7       1.0  0.66673841  0.66663079  0.88485878  1.0000
+  Ge  Ge1       1.0  0.33363121999999995  0.33318439000000005  0.37221934  1.0000
+  Ge  Ge2       1.0  0.33363121999999995  0.33318439000000005  0.87778066  1.0000
+  Ge  Ge3       1.0  0.66669095  0.66665452  0.125  1.0000
+  Ge  Ge4       1.0  0.66621458  0.66689271  0.625  1.0000

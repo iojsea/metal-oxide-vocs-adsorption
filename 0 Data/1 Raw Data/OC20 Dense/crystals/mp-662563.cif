@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cs2Fe4Se6
+_chemical_formula_sum              "Cs2 Fe4 Se6"
+_cell_length_a       5.37628242
+_cell_length_b       7.773456377208324
+_cell_length_c       7.773456377208324
+_cell_angle_alpha    102.89386734415783
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.7500000000000001  0.33541001000000004  0.6645899900000001  1.0000
+  Cs  Cs2       1.0  0.25  0.66458999  0.33541001000000004  1.0000
+  Fe  Fe1       1.0  0.5  0.8716119699999999  0.8716119699999999  1.0000
+  Fe  Fe2       1.0  0.0  0.8716119699999999  0.8716119699999999  1.0000
+  Fe  Fe3       1.0  0.5  0.12838803  0.12838803  1.0000
+  Fe  Fe4       1.0  0.0  0.12838803  0.12838803  1.0000
+  Se  Se1       1.0  0.7500000000000001  0.87356543  0.12643457  1.0000
+  Se  Se2       1.0  0.25  0.12643456999999994  0.87356543  1.0000
+  Se  Se3       1.0  0.7500000000000001  0.84142006  0.62717892  1.0000
+  Se  Se4       1.0  0.25  0.6271789200000001  0.8414200600000001  1.0000
+  Se  Se5       1.0  0.25  0.15857994  0.37282108  1.0000
+  Se  Se6       1.0  0.7500000000000001  0.3728210800000001  0.15857994  1.0000

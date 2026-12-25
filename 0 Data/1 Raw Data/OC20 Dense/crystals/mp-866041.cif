@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Ga2IrRu
+_chemical_formula_sum              "Ga2 Ir1 Ru1"
+_cell_length_a       4.314541076449962
+_cell_length_b       4.314514114917581
+_cell_length_c       4.314386103727489
+_cell_angle_alpha    60.00325502944237
+_cell_angle_beta     60.00182614197539
+_cell_angle_gamma    60.00451913093846
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.49999855  0.5000002400000001  0.50000008  1.0000
+  Ga  Ga2       1.0  1.1999999991052464e-07  0.9999994099999999  3.400000000894647e-07  1.0000
+  Ir  Ir1       1.0  0.2499992  0.25000252  0.24999861999999998  1.0000
+  Ru  Ru1       1.0  0.7500021300000002  0.7499978300000001  0.75000095  1.0000

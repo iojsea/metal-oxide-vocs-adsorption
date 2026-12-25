@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cs2N6
+_chemical_formula_sum              "Cs2 N6"
+_cell_length_a       6.316534949749781
+_cell_length_b       6.316535284201473
+_cell_length_c       6.31653501881401
+_cell_angle_alpha    98.34782526506088
+_cell_angle_beta     115.30323723973409
+_cell_angle_gamma    115.30323372297492
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.0  0.25  0.25  1.0000
+  Cs  Cs2       1.0  0.9999999999999999  0.7499999999999999  0.75  1.0000
+  N   N1        1.0  0.5  4.146142968316882e-20  0.49999999999999994  1.0000
+  N   N2        1.0  0.5000000000000001  0.8741781100000001  0.6258218899999999  1.0000
+  N   N3        1.0  0.75164378  0.62582189  0.12582188999999994  1.0000
+  N   N4        1.0  0.24835622  0.37417811  0.8741781099999999  1.0000
+  N   N5        1.0  0.5  0.12582189000000002  0.37417810999999995  1.0000
+  N   N6        1.0  0.4999999999999999  0.49999999999999994  0.0  1.0000

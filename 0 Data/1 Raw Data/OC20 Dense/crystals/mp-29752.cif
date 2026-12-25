@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ni2Ge2Pt4
+_chemical_formula_sum              "Ni2 Ge2 Pt4"
+_cell_length_a       5.408234865312791
+_cell_length_b       5.408234863777403
+_cell_length_c       5.45918591124142
+_cell_angle_alpha    118.1930561391924
+_cell_angle_beta     118.19305606675816
+_cell_angle_gamma    92.6485979094468
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.20138240000000002  0.7986176  0.9999999999999999  1.0000
+  Ni  Ni2       1.0  0.7986176  0.20138239999999996  0.9999999999999999  1.0000
+  Ge  Ge1       1.0  0.76735541  0.7673554099999998  0.53471081  1.0000
+  Ge  Ge2       1.0  0.23264459  0.23264458999999996  0.46528918999999996  1.0000
+  Pt  Pt1       1.0  0.69795976  0.69795976  0.9999999999999999  1.0000
+  Pt  Pt2       1.0  0.75  0.25  0.49999999999999994  1.0000
+  Pt  Pt3       1.0  0.30204024  0.30204023999999996  0.0  1.0000
+  Pt  Pt4       1.0  0.25  0.75  0.49999999999999994  1.0000

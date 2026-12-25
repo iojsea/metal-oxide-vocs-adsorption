@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Zr4Ga6
+_chemical_formula_sum              "Zr4 Ga6"
+_cell_length_a       5.5535742942924395
+_cell_length_b       5.5535742942924395
+_cell_length_c       7.51994049524942
+_cell_angle_alpha    100.82765202418415
+_cell_angle_beta     100.82765202418415
+_cell_angle_gamma    119.42346791371422
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.13736819999999994  0.99880686  0.6045834  1.0000
+  Zr  Zr2       1.0  0.3942234600000002  0.5327847900000001  0.39541660000000006  1.0000
+  Zr  Zr3       1.0  0.2488068599999999  0.8873682  0.1045834  1.0000
+  Zr  Zr4       1.0  0.78278479  0.14422346000000003  0.8954166  1.0000
+  Ga  Ga1       1.0  0.64668089  0.14668089  0.5  1.0000
+  Ga  Ga2       1.0  0.39668088999999995  0.39668089  0.0  1.0000
+  Ga  Ga3       1.0  0.73121657  0.5906845000000001  0.77017362  1.0000
+  Ga  Ga4       1.0  0.8205108800000002  0.9610429600000002  0.22982638  1.0000
+  Ga  Ga5       1.0  0.8406845  0.48121656999999995  0.27017362  1.0000
+  Ga  Ga6       1.0  0.21104296  0.57051088  0.72982638  1.0000

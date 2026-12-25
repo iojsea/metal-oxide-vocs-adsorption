@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ti4Cr6Si2
+_chemical_formula_sum              "Ti4 Cr6 Si2"
+_cell_length_a       4.816693115863823
+_cell_length_b       4.81639644
+_cell_length_c       8.0814235
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.0020374679475
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.33336484  0.33331758  0.56237169  1.0000
+  Ti  Ti2       1.0  0.66663516  0.66668242  0.43762831  1.0000
+  Ti  Ti3       1.0  0.66663516  0.66668242  0.06237169000000001  1.0000
+  Ti  Ti4       1.0  0.33336484  0.33331758  0.93762831  1.0000
+  Cr  Cr1       1.0  0.82723903  0.3455338000000001  0.75  1.0000
+  Cr  Cr2       1.0  0.34551341  0.8272433  0.75  1.0000
+  Cr  Cr3       1.0  0.82723903  0.82722717  0.75  1.0000
+  Cr  Cr4       1.0  0.17276097  0.6544662  0.25  1.0000
+  Cr  Cr5       1.0  0.65448659  0.1727567  0.25  1.0000
+  Cr  Cr6       1.0  0.17276097  0.17277283  0.25  1.0000
+  Si  Si1       1.0  0.0  0.0  0.5  1.0000
+  Si  Si2       1.0  0.0  0.0  0.0  1.0000

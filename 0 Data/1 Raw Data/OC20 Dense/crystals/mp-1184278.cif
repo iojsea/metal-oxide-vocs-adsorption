@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ga2Pd6
+_chemical_formula_sum              "Ga2 Pd6"
+_cell_length_a       5.64697634
+_cell_length_b       5.646976266379466
+_cell_length_c       4.482322
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000043126578
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.3333340000000001  0.666667  0.749999  1.0000
+  Ga  Ga2       1.0  0.666666  0.333332  0.250001  1.0000
+  Pd  Pd1       1.0  0.16839949  0.33679899  0.250001  1.0000
+  Pd  Pd2       1.0  0.66320001  0.8315985100000001  0.250001  1.0000
+  Pd  Pd3       1.0  0.16839949000000004  0.8315985100000001  0.250001  1.0000
+  Pd  Pd4       1.0  0.8316015100000002  0.66320001  0.749999  1.0000
+  Pd  Pd5       1.0  0.33679999  0.16840049  0.749999  1.0000
+  Pd  Pd6       1.0  0.83159951  0.16840049  0.749999  1.0000

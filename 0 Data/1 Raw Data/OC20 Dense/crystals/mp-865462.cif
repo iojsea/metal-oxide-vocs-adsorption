@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       MnV2Os
+_chemical_formula_sum              "Mn1 V2 Os1"
+_cell_length_a       4.186561292813098
+_cell_length_b       4.186561306955147
+_cell_length_c       4.186561299883724
+_cell_angle_alpha    59.99992675258507
+_cell_angle_beta     59.99992284158824
+_cell_angle_gamma    59.999906806499474
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.24999947000000006  0.24999893999999995  0.24999926000000006  1.0000
+  V   V1        1.0  0.4999997200000001  0.4999999599999999  0.4999998700000001  1.0000
+  V   V2        1.0  0.9999997899999998  1.000000015927071e-08  0.9999998100000002  1.0000
+  Os  Os1       1.0  0.7499990199999997  0.7499990900000001  0.7499990600000002  1.0000

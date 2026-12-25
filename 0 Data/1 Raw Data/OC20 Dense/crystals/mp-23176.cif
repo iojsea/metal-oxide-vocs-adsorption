@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cl10Sb2
+_chemical_formula_sum              "Cl10 Sb2"
+_cell_length_a       8.07883808
+_cell_length_b       8.0788380797046
+_cell_length_c       8.50698547
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000120954
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.83478724  0.66957448  0.75  1.0000
+  Cl  Cl2       1.0  0.16521276000000004  0.8347872400000002  0.25  1.0000
+  Cl  Cl3       1.0  0.33333333  0.66666667  0.9682100000000001  1.0000
+  Cl  Cl4       1.0  0.66666667  0.33333333  0.46821  1.0000
+  Cl  Cl5       1.0  0.66666667  0.33333333  0.03179  1.0000
+  Cl  Cl6       1.0  0.33333333  0.66666667  0.53179  1.0000
+  Cl  Cl7       1.0  0.16521276  0.33042552  0.25  1.0000
+  Cl  Cl8       1.0  0.83478724  0.16521276  0.75  1.0000
+  Cl  Cl9       1.0  0.33042552  0.16521276  0.75  1.0000
+  Cl  Cl10      1.0  0.66957448  0.8347872400000002  0.25  1.0000
+  Sb  Sb1       1.0  0.66666667  0.33333333  0.75  1.0000
+  Sb  Sb2       1.0  0.33333333  0.66666667  0.25  1.0000

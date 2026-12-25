@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Te8W4
+_chemical_formula_sum              "Te8 W4"
+_cell_length_a       3.57277228
+_cell_length_b       3.5724474555674637
+_cell_length_c       40.31443370014961
+_cell_angle_alpha    89.99973010247189
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.0030080023085
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.3333482  0.6666973899999998  0.32704794  1.0000
+  Te  Te2       1.0  0.33335044  0.66670187  0.7027811  1.0000
+  Te  Te3       1.0  0.6666495600000001  0.33329813  0.0486769  1.0000
+  Te  Te4       1.0  0.6666518  0.33330261  0.4244100599999999  1.0000
+  Te  Te5       1.0  0.6666536800000001  0.33330636  0.13918654  1.0000
+  Te  Te6       1.0  0.66665456  0.33330813  0.51492514  1.0000
+  Te  Te7       1.0  0.33334543999999994  0.6666918699999999  0.23653286  1.0000
+  Te  Te8       1.0  0.3333463199999999  0.6666936399999999  0.61227146  1.0000
+  W   W1        1.0  0.33329385  0.6665877  0.09393526  1.0000
+  W   W2        1.0  0.33329500999999995  0.6665900199999999  0.46963999000000006  1.0000
+  W   W3        1.0  0.66670499  0.33340997999999994  0.28181801  1.0000
+  W   W4        1.0  0.6667061500000001  0.3334123  0.65752274  1.0000

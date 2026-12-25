@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Y3Cu4Sn4
+_chemical_formula_sum              "Y3 Cu4 Sn4"
+_cell_length_a       4.53501163
+_cell_length_b       7.04590816
+_cell_length_c       8.532083434815162
+_cell_angle_alpha    114.38755448232558
+_cell_angle_beta     105.41224832908868
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  5.564536768448818e-26  0.5  1.1129075917311296e-25  1.0000
+  Y   Y2        1.0  0.86948178  0.8694817800000001  0.73896356  1.0000
+  Y   Y3        1.0  0.13051822  0.13051822  0.26103644  1.0000
+  Cu  Cu1       1.0  0.67174117  0.48388554999999994  0.34348235  1.0000
+  Cu  Cu2       1.0  0.67174117  0.85959679  0.34348235  1.0000
+  Cu  Cu3       1.0  0.32825883  0.14040321  0.65651765  1.0000
+  Cu  Cu4       1.0  0.32825883  0.51611445  0.65651765  1.0000
+  Sn  Sn1       1.0  0.7838762  0.28387620000000013  0.5677524000000002  1.0000
+  Sn  Sn2       1.0  0.2161238  0.7161238  0.4322476  1.0000
+  Sn  Sn3       1.0  0.5  0.79647154  2.2258151834622593e-25  1.0000
+  Sn  Sn4       1.0  0.5  0.20352846  1.1129075917311296e-25  1.0000

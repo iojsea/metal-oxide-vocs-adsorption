@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Ti5Al11
+_chemical_formula_sum              "Ti5 Al11"
+_cell_length_a       3.95190077
+_cell_length_b       3.95190077
+_cell_length_c       16.59753229
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.5  0.5  0.37612692  1.0000
+  Ti  Ti2       1.0  0.0  0.0  0.8793982999999999  1.0000
+  Ti  Ti3       1.0  0.0  0.0  0.11787059  1.0000
+  Ti  Ti4       1.0  0.5  0.5  0.6171059899999999  1.0000
+  Ti  Ti5       1.0  0.5  0.5  0.13422513  1.0000
+  Al  Al1       1.0  0.5  0.0  0.00140904  1.0000
+  Al  Al2       1.0  0.0  0.5  0.49929827  1.0000
+  Al  Al3       1.0  0.5  0.0  0.49929827  1.0000
+  Al  Al4       1.0  0.0  0.5  0.00140904  1.0000
+  Al  Al5       1.0  0.0  0.5  0.24958566999999998  1.0000
+  Al  Al6       1.0  0.5  0.0  0.7496408199999999  1.0000
+  Al  Al7       1.0  0.5  0.0  0.24958566999999998  1.0000
+  Al  Al8       1.0  0.0  0.5  0.7496408199999999  1.0000
+  Al  Al9       1.0  0.0  0.0  0.62541179  1.0000
+  Al  Al10      1.0  0.0  0.0  0.37460588  1.0000
+  Al  Al11      1.0  0.5  0.5  0.8753878099999999  1.0000

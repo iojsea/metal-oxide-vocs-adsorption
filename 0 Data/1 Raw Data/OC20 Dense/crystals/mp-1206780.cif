@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ti4Sb2
+_chemical_formula_sum              "Ti4 Sb2"
+_cell_length_a       3.95545756
+_cell_length_b       3.95545756
+_cell_length_c       7.92961558300881
+_cell_angle_alpha    104.44262288788354
+_cell_angle_beta     104.44262288788354
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.17010689999999998  0.17010689999999998  0.34021380999999995  1.0000
+  Ti  Ti2       1.0  0.8298931000000002  0.8298931000000002  0.65978619  1.0000
+  Ti  Ti3       1.0  0.0  0.5  0.0  1.0000
+  Ti  Ti4       1.0  0.5  0.0  0.0  1.0000
+  Sb  Sb1       1.0  0.35986374000000004  0.35986374000000004  0.71972748  1.0000
+  Sb  Sb2       1.0  0.64013626  0.64013626  0.28027252  1.0000

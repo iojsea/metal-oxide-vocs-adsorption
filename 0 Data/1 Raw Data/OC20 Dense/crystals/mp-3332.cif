@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       NaCrSe2
+_chemical_formula_sum              "Na1 Cr1 Se2"
+_cell_length_a       7.061902781075929
+_cell_length_b       7.0619027747632925
+_cell_length_c       7.0619027749086944
+_cell_angle_alpha    30.601557178115545
+_cell_angle_beta     30.601557249224463
+_cell_angle_gamma    30.601557225436157
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.5  0.5000000000000001  0.4999999999999999  1.0000
+  Cr  Cr1       1.0  0.0  0.0  0.0  1.0000
+  Se  Se1       1.0  0.2670019899999999  0.26700199  0.26700199  1.0000
+  Se  Se2       1.0  0.7329980100000001  0.7329980100000001  0.73299801  1.0000

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       HfScRh2
+_chemical_formula_sum              "Hf1 Sc1 Rh2"
+_cell_length_a       4.622926214220824
+_cell_length_b       4.6229315458096885
+_cell_length_c       4.622926836477462
+_cell_angle_alpha    59.99993341352913
+_cell_angle_beta     60.00005636579178
+_cell_angle_gamma    60.00009927246544
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.24999943000000002  0.24999992999999998  0.24999967  1.0000
+  Sc  Sc1       1.0  0.7500003899999997  0.7499999999999998  0.7499998500000001  1.0000
+  Rh  Rh1       1.0  2.800000000947479e-07  0.9999995499999998  4.39999999905252e-07  1.0000
+  Rh  Rh2       1.0  0.49999889999999997  0.49999952  0.49999904000000006  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Tl2Fe4S6
+_chemical_formula_sum              "Tl2 Fe4 S6"
+_cell_length_a       5.19917997
+_cell_length_b       7.077177773474465
+_cell_length_c       7.077177773474465
+_cell_angle_alpha    100.88137940812986
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Tl  Tl1       1.0  0.75  0.34158112  0.65841888  1.0000
+  Tl  Tl2       1.0  0.25  0.65841888  0.34158112  1.0000
+  Fe  Fe1       1.0  0.5  0.8576232500000001  0.8576232500000001  1.0000
+  Fe  Fe2       1.0  0.0  0.8576232500000001  0.8576232500000001  1.0000
+  Fe  Fe3       1.0  0.5  0.14237675000000002  0.14237675000000002  1.0000
+  Fe  Fe4       1.0  0.0  0.14237675000000002  0.14237675000000002  1.0000
+  S   S1        1.0  0.75  0.8876760400000001  0.11232395999999993  1.0000
+  S   S2        1.0  0.25  0.1123239600000001  0.88767604  1.0000
+  S   S3        1.0  0.75  0.8353286  0.61339976  1.0000
+  S   S4        1.0  0.25  0.6133997599999998  0.8353286  1.0000
+  S   S5        1.0  0.25  0.1646714000000001  0.38660024000000004  1.0000
+  S   S6        1.0  0.75  0.38660024000000004  0.1646714  1.0000

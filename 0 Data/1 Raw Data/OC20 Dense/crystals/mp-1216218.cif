@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       YCo10Mo2
+_chemical_formula_sum              "Y1 Co10 Mo2"
+_cell_length_a       4.65225389
+_cell_length_b       6.380447901821633
+_cell_length_c       6.380447901821633
+_cell_angle_alpha    97.58646607651394
+_cell_angle_beta     111.38119023887613
+_cell_angle_gamma    68.61880976112388
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000
+  Co  Co1       1.0  0.7134516700000001  0.78654833  0.21345166999999998  1.0000
+  Co  Co2       1.0  0.28654833  0.21345167  0.78654833  1.0000
+  Co  Co3       1.0  0.5  0.77917826  0.77917826  1.0000
+  Co  Co4       1.0  0.5  0.22082174  0.22082174  1.0000
+  Co  Co5       1.0  0.5  0.0  0.5  1.0000
+  Co  Co6       1.0  0.0  0.0  0.5  1.0000
+  Co  Co7       1.0  0.5  0.5  0.0  1.0000
+  Co  Co8       1.0  0.0  0.5  0.0  1.0000
+  Co  Co9       1.0  0.6406355100000001  0.3593644899999999  0.6406355100000001  1.0000
+  Co  Co10      1.0  0.35936449  0.64063551  0.35936449000000004  1.0000
+  Mo  Mo1       1.0  0.0  0.3581312  0.3581312  1.0000
+  Mo  Mo2       1.0  0.0  0.6418688  0.6418688  1.0000

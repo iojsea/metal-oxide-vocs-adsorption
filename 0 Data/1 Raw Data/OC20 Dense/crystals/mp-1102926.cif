@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Y4Ga4Co4
+_chemical_formula_sum              "Y4 Ga4 Co4"
+_cell_length_a       4.26722419
+_cell_length_b       6.92539582
+_cell_length_c       7.44345832
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.75  0.48344939  0.6908643500000001  1.0000
+  Y   Y2        1.0  0.75  0.9834493899999999  0.80913565  1.0000
+  Y   Y3        1.0  0.25  0.51655061  0.30913565000000004  1.0000
+  Y   Y4        1.0  0.25  0.01655061  0.19086435000000002  1.0000
+  Ga  Ga1       1.0  0.75  0.3268032  0.07814214000000001  1.0000
+  Ga  Ga2       1.0  0.75  0.8268031999999998  0.42185786000000003  1.0000
+  Ga  Ga3       1.0  0.25  0.6731968  0.9218578600000001  1.0000
+  Ga  Ga4       1.0  0.25  0.1731968  0.57814214  1.0000
+  Co  Co1       1.0  0.75  0.7022776399999999  0.10037453000000002  1.0000
+  Co  Co2       1.0  0.75  0.20227764  0.39962547000000004  1.0000
+  Co  Co3       1.0  0.25  0.29772236  0.89962547  1.0000
+  Co  Co4       1.0  0.25  0.79772236  0.60037453  1.0000

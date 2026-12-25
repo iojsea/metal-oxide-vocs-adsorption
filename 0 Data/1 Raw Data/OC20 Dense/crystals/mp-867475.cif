@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       TaSnRu2
+_chemical_formula_sum              "Ta1 Sn1 Ru2"
+_cell_length_a       4.533429084195027
+_cell_length_b       4.54443556245168
+_cell_length_c       4.534992766276918
+_cell_angle_alpha    59.82265899611901
+_cell_angle_beta     59.83718164425148
+_cell_angle_gamma    59.794503717282716
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.7499135799999999  0.7499500100000002  0.7499190699999999  1.0000
+  Sn  Sn1       1.0  0.24996414000000006  0.2499906199999999  0.25001514  1.0000
+  Ru  Ru1       1.0  0.9999702000000003  0.0001310199999999191  8.811000000008065e-05  1.0000
+  Ru  Ru2       1.0  0.5001510799999999  0.49992736000000004  0.49997668  1.0000

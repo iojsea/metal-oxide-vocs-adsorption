@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Al4GaSb5
+_chemical_formula_sum              "Al4 Ga1 Sb5"
+_cell_length_a       4.447538962535169
+_cell_length_b       6.27812407
+_cell_length_c       11.753732482503851
+_cell_angle_alpha    74.51004805155002
+_cell_angle_beta     79.09408137531749
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.4000186600000001  0.39998961  0.19996267  1.0000
+  Al  Al2       1.0  0.8000068099999998  0.7999804700000002  0.3999863699999999  1.0000
+  Al  Al3       1.0  0.19999319000000007  0.19996685000000003  0.60001363  1.0000
+  Al  Al4       1.0  0.5999813399999997  0.5999522800000001  0.8000373299999999  1.0000
+  Ga  Ga1       1.0  0.0  1.631e-05  0.0  1.0000
+  Sb  Sb1       1.0  0.5  0.75001596  0.0  1.0000
+  Sb  Sb2       1.0  0.9000270199999999  0.15003799000000007  0.19994594999999996  1.0000
+  Sb  Sb3       1.0  0.2999825300000001  0.55001082  0.40003494  1.0000
+  Sb  Sb4       1.0  0.7000174699999999  0.9500457600000001  0.5999650599999999  1.0000
+  Sb  Sb5       1.0  0.09997297999999974  0.3499839500000001  0.8000540499999999  1.0000

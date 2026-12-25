@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       ScAu4
+_chemical_formula_sum              "Sc1 Au4"
+_cell_length_a       4.13194719
+_cell_length_b       5.179738730351194
+_cell_length_c       5.179738730351194
+_cell_angle_alpha    80.84611727065085
+_cell_angle_beta     66.49328109422278
+_cell_angle_gamma    66.49328109422278
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.0  0.0  0.0  1.0000
+  Au  Au1       1.0  0.6012456200000001  0.60153556  0.19597320000000001  1.0000
+  Au  Au2       1.0  0.39875438000000024  0.3984644399999998  0.8040267999999999  1.0000
+  Au  Au3       1.0  0.20278117999999998  0.1959732  0.39846444  1.0000
+  Au  Au4       1.0  0.79721882  0.8040267999999999  0.60153556  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       P8Cd4
+_chemical_formula_sum              "P8 Cd4"
+_cell_length_a       5.29751633
+_cell_length_b       5.53441596
+_cell_length_c       10.1096664
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.59797565  0.22492538  0.49337912  1.0000
+  P   P2        1.0  0.09797565  0.77507462  0.50662088  1.0000
+  P   P3        1.0  0.59797565  0.27507462000000005  0.9933791199999998  1.0000
+  P   P4        1.0  0.09797565  0.72492538  0.006620879999999999  1.0000
+  P   P5        1.0  0.40155111000000004  0.5595485  0.8805061499999999  1.0000
+  P   P6        1.0  0.9015511100000001  0.44045150000000005  0.11949385  1.0000
+  P   P7        1.0  0.40155111000000004  0.9404515  0.38050614999999993  1.0000
+  P   P8        1.0  0.9015511100000001  0.059548500000000004  0.6194938499999999  1.0000
+  Cd  Cd1       1.0  0.24777324  0.39892561  0.65203798  1.0000
+  Cd  Cd2       1.0  0.74777324  0.60107439  0.3479620199999999  1.0000
+  Cd  Cd3       1.0  0.24777324  0.10107439000000001  0.15203798  1.0000
+  Cd  Cd4       1.0  0.74777324  0.8989256100000002  0.84796202  1.0000

@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Sr6Cr2N6
+_chemical_formula_sum              "Sr6 Cr2 N6"
+_cell_length_a       7.908548145794381
+_cell_length_b       7.9085481421341255
+_cell_length_c       5.30438108
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000363035582
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.64173537  0.72537464  0.75  1.0000
+  Sr  Sr2       1.0  0.91636073  0.64173537  0.25  1.0000
+  Sr  Sr3       1.0  0.72537464  0.08363927000000007  0.25  1.0000
+  Sr  Sr4       1.0  0.2746253600000001  0.9163607300000001  0.75  1.0000
+  Sr  Sr5       1.0  0.08363926999999999  0.35826463  0.75  1.0000
+  Sr  Sr6       1.0  0.3582646299999999  0.27462536  0.25  1.0000
+  Cr  Cr1       1.0  0.666667  0.333333  0.75  1.0000
+  Cr  Cr2       1.0  0.333333  0.6666670000000001  0.25  1.0000
+  N   N1        1.0  0.56310147  0.68508466  0.25  1.0000
+  N   N2        1.0  0.87801681  0.56310147  0.75  1.0000
+  N   N3        1.0  0.68508466  0.12198319000000002  0.75  1.0000
+  N   N4        1.0  0.31491533999999993  0.87801681  0.25  1.0000
+  N   N5        1.0  0.12198318999999998  0.43689853  0.25  1.0000
+  N   N6        1.0  0.43689853  0.31491534  0.75  1.0000

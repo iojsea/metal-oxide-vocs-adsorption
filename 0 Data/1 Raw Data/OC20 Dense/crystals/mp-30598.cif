@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cu2Sr2Sn4
+_chemical_formula_sum              "Cu2 Sr2 Sn4"
+_cell_length_a       4.64525492
+_cell_length_b       4.706047014933639
+_cell_length_c       10.214878751957036
+_cell_angle_alpha    103.31782956244442
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.7500000000000001  0.17515852  0.3503170299999999  1.0000
+  Cu  Cu2       1.0  0.25  0.82484148  0.64968297  1.0000
+  Sr  Sr1       1.0  0.7500000000000001  0.39191097  0.7838219299999999  1.0000
+  Sr  Sr2       1.0  0.25  0.60808903  0.21617807  1.0000
+  Sn  Sn1       1.0  0.25  0.24965399999999996  0.499308  1.0000
+  Sn  Sn2       1.0  0.25  0.9567451900000001  0.91349038  1.0000
+  Sn  Sn3       1.0  0.7500000000000001  0.750346  0.500692  1.0000
+  Sn  Sn4       1.0  0.7500000000000001  0.04325481  0.08650962  1.0000

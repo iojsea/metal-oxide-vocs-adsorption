@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       P4Ni2
+_chemical_formula_sum              "P4 Ni2"
+_cell_length_a       4.314316189412463
+_cell_length_b       4.314316190731801
+_cell_length_c       5.666924194018943
+_cell_angle_alpha    68.161164708046
+_cell_angle_beta     68.16116473322855
+_cell_angle_gamma    81.79898366729515
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.91838973  0.18890646  0.33364703999999995  1.0000
+  P   P2        1.0  0.31109354  0.58161027  0.16635296000000005  1.0000
+  P   P3        1.0  0.6889064599999999  0.4183897299999999  0.83364704  1.0000
+  P   P4        1.0  0.08161026999999998  0.8110935399999998  0.6663529600000001  1.0000
+  Ni  Ni1       1.0  0.5  0.5  0.5  1.0000
+  Ni  Ni2       1.0  0.0  0.0  0.0  1.0000

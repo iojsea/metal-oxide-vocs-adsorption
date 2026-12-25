@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Si2Ni6
+_chemical_formula_sum              "Zr4 Si2 Ni6"
+_cell_length_a       5.0599791143219575
+_cell_length_b       5.0599791143219575
+_cell_length_c       7.89631441
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.96365868749967
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.6667219999999999  0.333278  0.55442386  1.0000
+  Zr  Zr2       1.0  0.3332779999999999  0.6667219999999999  0.44557614  1.0000
+  Zr  Zr3       1.0  0.3332779999999999  0.6667219999999999  0.05442386  1.0000
+  Zr  Zr4       1.0  0.6667219999999999  0.333278  0.94557614  1.0000
+  Si  Si1       1.0  0.0  0.0  0.5  1.0000
+  Si  Si2       1.0  0.0  0.0  0.0  1.0000
+  Ni  Ni1       1.0  0.16728839  0.33454425000000004  0.75  1.0000
+  Ni  Ni2       1.0  0.16735049999999996  0.8326495  0.75  1.0000
+  Ni  Ni3       1.0  0.66545575  0.8327116100000002  0.75  1.0000
+  Ni  Ni4       1.0  0.83271161  0.66545575  0.25  1.0000
+  Ni  Ni5       1.0  0.8326495  0.16735050000000007  0.25  1.0000
+  Ni  Ni6       1.0  0.33454425  0.16728839000000004  0.25  1.0000

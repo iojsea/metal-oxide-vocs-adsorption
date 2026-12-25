@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Ca12Pd4
+_chemical_formula_sum              "Ca12 Pd4"
+_cell_length_a       6.74224917
+_cell_length_b       7.82801205
+_cell_length_c       10.02551602
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.3375104  0.67221316  0.06548435  1.0000
+  Ca  Ca2       1.0  0.1624896  0.17221316  0.43451565  1.0000
+  Ca  Ca3       1.0  0.6624896  0.32778684  0.56548435  1.0000
+  Ca  Ca4       1.0  0.8375104000000001  0.82778684  0.93451565  1.0000
+  Ca  Ca5       1.0  0.6624896  0.32778684  0.93451565  1.0000
+  Ca  Ca6       1.0  0.8375104000000001  0.82778684  0.56548435  1.0000
+  Ca  Ca7       1.0  0.3375104  0.67221316  0.43451565  1.0000
+  Ca  Ca8       1.0  0.1624896  0.17221316  0.06548435  1.0000
+  Ca  Ca9       1.0  0.86181403  0.53898906  0.25  1.0000
+  Ca  Ca10      1.0  0.6381859700000001  0.03898906  0.25  1.0000
+  Ca  Ca11      1.0  0.13818597  0.46101094  0.7500000000000001  1.0000
+  Ca  Ca12      1.0  0.36181403  0.96101094  0.7500000000000001  1.0000
+  Pd  Pd1       1.0  0.051148530000000005  0.87954945  0.25  1.0000
+  Pd  Pd2       1.0  0.44885147  0.37954945  0.25  1.0000
+  Pd  Pd3       1.0  0.94885147  0.12045055  0.7500000000000001  1.0000
+  Pd  Pd4       1.0  0.55114853  0.62045055  0.7500000000000001  1.0000

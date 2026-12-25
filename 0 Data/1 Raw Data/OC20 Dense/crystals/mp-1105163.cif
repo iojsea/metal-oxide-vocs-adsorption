@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Cu4Sn4Pd8
+_chemical_formula_sum              "Cu4 Sn4 Pd8"
+_cell_length_a       4.00172927
+_cell_length_b       8.0224631
+_cell_length_c       8.12552966
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.0  0.0  0.0  1.0000
+  Cu  Cu2       1.0  0.0  0.5  0.5  1.0000
+  Cu  Cu3       1.0  0.5  0.24897728  0.5  1.0000
+  Cu  Cu4       1.0  0.5  0.75102272  0.5  1.0000
+  Sn  Sn1       1.0  0.0  0.24966196999999998  0.7517800599999999  1.0000
+  Sn  Sn2       1.0  0.0  0.75033803  0.24821994  1.0000
+  Sn  Sn3       1.0  0.0  0.24966196999999998  0.24821994  1.0000
+  Sn  Sn4       1.0  0.0  0.75033803  0.7517800599999999  1.0000
+  Pd  Pd1       1.0  0.0  0.5  0.0  1.0000
+  Pd  Pd2       1.0  0.5  0.0  0.74647657  1.0000
+  Pd  Pd3       1.0  0.5  0.0  0.25352343  1.0000
+  Pd  Pd4       1.0  0.5  0.24531919000000002  0.0  1.0000
+  Pd  Pd5       1.0  0.5  0.7546808100000001  0.0  1.0000
+  Pd  Pd6       1.0  0.0  0.0  0.5  1.0000
+  Pd  Pd7       1.0  0.5  0.5  0.72979157  1.0000
+  Pd  Pd8       1.0  0.5  0.5  0.27020842999999994  1.0000

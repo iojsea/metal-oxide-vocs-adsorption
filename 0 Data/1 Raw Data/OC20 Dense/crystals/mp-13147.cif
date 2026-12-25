@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       N2Ca3
+_chemical_formula_sum              "N2 Ca3"
+_cell_length_a       3.8935239
+_cell_length_b       3.893523888381953
+_cell_length_c       7.00321543
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999992878618
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.66666667  0.33333333  0.77116248  1.0000
+  N   N2        1.0  0.33333333  0.66666667  0.22883752  1.0000
+  Ca  Ca1       1.0  0.0  0.0  0.0  1.0000
+  Ca  Ca2       1.0  0.66666667  0.33333333  0.33396074000000003  1.0000
+  Ca  Ca3       1.0  0.33333333  0.66666667  0.66603926  1.0000

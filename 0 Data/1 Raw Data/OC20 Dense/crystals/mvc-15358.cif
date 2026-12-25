@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ca4Ni2N4
+_chemical_formula_sum              "Ca4 Ni2 N4"
+_cell_length_a       5.016646040725398
+_cell_length_b       5.993026062224056
+_cell_length_c       6.546921816234601
+_cell_angle_alpha    65.71452256035212
+_cell_angle_beta     67.5234348865278
+_cell_angle_gamma    65.33554675724301
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.67871565  0.23154234000000004  0.40310365  1.0000
+  Ca  Ca2       1.0  0.31828847  0.7605464799999999  0.59556119  1.0000
+  Ca  Ca3       1.0  0.040803740000000054  0.6791131199999999  0.23281799000000003  1.0000
+  Ca  Ca4       1.0  0.9554922400000001  0.31030288999999994  0.76925738  1.0000
+  Ni  Ni1       1.0  0.37237005  0.12081940999999999  0.12341247999999999  1.0000
+  Ni  Ni2       1.0  0.6253185900000002  0.8737524499999997  0.8753232400000001  1.0000
+  N   N1        1.0  0.18561321  0.23164332999999998  0.38964233  1.0000
+  N   N2        1.0  0.81428781  0.7596663299999998  0.60675996  1.0000
+  N   N3        1.0  0.4711508600000001  0.24385027999999995  0.80268918  1.0000
+  N   N4        1.0  0.52445638  0.74659035  0.1969695999999999  1.0000

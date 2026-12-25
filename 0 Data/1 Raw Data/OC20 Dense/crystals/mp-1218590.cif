@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Sr2Al2In2
+_chemical_formula_sum              "Sr2 Al2 In2"
+_cell_length_a       5.04324407
+_cell_length_b       6.446933657660358
+_cell_length_c       6.354499240342572
+_cell_angle_alpha    97.03137385408652
+_cell_angle_beta     113.37982241200969
+_cell_angle_gamma    66.97485301376663
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.7507415799999999  0.70327074  0.20475391  1.0000
+  Sr  Sr2       1.0  0.24925841999999998  0.29672926000000005  0.79524609  1.0000
+  Al  Al1       1.0  0.05961282  0.09276204999999998  0.21198769  1.0000
+  Al  Al2       1.0  0.9403871799999998  0.90723795  0.7880123099999999  1.0000
+  In  In1       1.0  0.5680614000000002  0.26291307999999997  0.39903589000000006  1.0000
+  In  In2       1.0  0.43193859999999995  0.73708692  0.60096411  1.0000

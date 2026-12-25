@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si4Sc4Fe4
+_chemical_formula_sum              "Si4 Sc4 Fe4"
+_cell_length_a       4.08360021
+_cell_length_b       6.58245972
+_cell_length_c       6.71235175
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.25  0.7991538599999999  0.10768077  1.0000
+  Si  Si2       1.0  0.25  0.29915386  0.39231923  1.0000
+  Si  Si3       1.0  0.75  0.20084614  0.89231923  1.0000
+  Si  Si4       1.0  0.75  0.70084614  0.60768077  1.0000
+  Sc  Sc1       1.0  0.75  0.51255297  0.19128375000000003  1.0000
+  Sc  Sc2       1.0  0.25  0.9874470299999999  0.69128375  1.0000
+  Sc  Sc3       1.0  0.75  0.01255297  0.30871625  1.0000
+  Sc  Sc4       1.0  0.25  0.48744702999999995  0.8087162500000001  1.0000
+  Fe  Fe1       1.0  0.25  0.65351558  0.43784665  1.0000
+  Fe  Fe2       1.0  0.25  0.15351558  0.06215335  1.0000
+  Fe  Fe3       1.0  0.75  0.84648442  0.93784665  1.0000
+  Fe  Fe4       1.0  0.75  0.34648442  0.56215335  1.0000

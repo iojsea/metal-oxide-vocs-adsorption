@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       ZrInCu2
+_chemical_formula_sum              "Zr1 In1 Cu2"
+_cell_length_a       4.603974989619785
+_cell_length_b       4.604165459895669
+_cell_length_c       4.601934989021064
+_cell_angle_alpha    59.962068811995884
+_cell_angle_beta     59.96335629518782
+_cell_angle_gamma    59.993013747081
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.4999423800000001  0.50032076  0.49989425000000004  1.0000
+  In  In1       1.0  0.9999026700000003  0.9999103399999999  0.00017388999999996759  1.0000
+  Cu  Cu1       1.0  0.2500351800000001  0.24992439999999994  0.2499472  1.0000
+  Cu  Cu2       1.0  0.7501197600000001  0.7498445  0.74998466  1.0000

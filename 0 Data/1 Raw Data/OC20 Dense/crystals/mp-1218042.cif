@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta2Co8Mo2
+_chemical_formula_sum              "Ta2 Co8 Mo2"
+_cell_length_a       4.732992894620662
+_cell_length_b       4.732992894620662
+_cell_length_c       7.720412240328683
+_cell_angle_alpha    89.99908467023113
+_cell_angle_beta     90.00091532976889
+_cell_angle_gamma    119.99760010585453
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.3333271  0.6666729  0.07563897  1.0000
+  Ta  Ta2       1.0  0.6666729  0.3333271  0.92436103  1.0000
+  Co  Co1       1.0  0.0  0.0  0.5  1.0000
+  Co  Co2       1.0  0.0  0.0  0.0  1.0000
+  Co  Co3       1.0  0.1690793  0.33810571  0.7494967099999998  1.0000
+  Co  Co4       1.0  0.1690389599999999  0.8309610399999999  0.7495368  1.0000
+  Co  Co5       1.0  0.66189429  0.8309207  0.7494967099999998  1.0000
+  Co  Co6       1.0  0.8309206999999998  0.6618942899999999  0.25050329  1.0000
+  Co  Co7       1.0  0.83096104  0.16903896000000002  0.2504632  1.0000
+  Co  Co8       1.0  0.33810571  0.1690793  0.25050329  1.0000
+  Mo  Mo1       1.0  0.6667122799999999  0.33328771999999995  0.5558025300000001  1.0000
+  Mo  Mo2       1.0  0.33328771999999995  0.6667122799999999  0.44419747  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       InSn3Se4
+_chemical_formula_sum              "In1 Sn3 Se4"
+_cell_length_a       4.15365477
+_cell_length_b       4.634002582937657
+_cell_length_c       11.90010686729537
+_cell_angle_alpha    88.54811660538968
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.25  0.3968974  0.6184176  1.0000
+  Sn  Sn1       1.0  0.25  0.10532422  0.11732495999999999  1.0000
+  Sn  Sn2       1.0  0.7500000000000001  0.5995066599999999  0.38473045999999994  1.0000
+  Sn  Sn3       1.0  0.7500000000000001  0.8966890599999999  0.8817092099999998  1.0000
+  Se  Se1       1.0  0.25  0.49334271  0.85375841  1.0000
+  Se  Se2       1.0  0.25  0.010415239999999997  0.35086603  1.0000
+  Se  Se3       1.0  0.7500000000000001  0.51258943  0.1496046  1.0000
+  Se  Se4       1.0  0.7500000000000001  0.9852352899999999  0.6435887299999999  1.0000

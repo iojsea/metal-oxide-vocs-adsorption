@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Nb3Al2Mo3
+_chemical_formula_sum              "Nb3 Al2 Mo3"
+_cell_length_a       5.1099097608982165
+_cell_length_b       5.1099097608982165
+_cell_length_c       5.1099097608982165
+_cell_angle_alpha    90.23344820860743
+_cell_angle_beta     89.76655179139259
+_cell_angle_gamma    89.76655179139259
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.49625027999999993  0.25  0.99625028  1.0000
+  Nb  Nb2       1.0  0.7499999999999999  0.9962502800000002  0.50374972  1.0000
+  Nb  Nb3       1.0  0.0037497199999999994  0.50374972  0.25  1.0000
+  Al  Al1       1.0  0.49810824  0.50189176  0.50189176  1.0000
+  Al  Al2       1.0  0.0018917600000000006  0.9981082399999998  0.9981082399999999  1.0000
+  Mo  Mo1       1.0  0.49971913  0.7499999999999999  0.9997191300000001  1.0000
+  Mo  Mo2       1.0  0.25  0.99971913  0.50028087  1.0000
+  Mo  Mo3       1.0  0.00028087000000000007  0.50028087  0.7499999999999999  1.0000

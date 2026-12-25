@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       TiGaIr2
+_chemical_formula_sum              "Ti1 Ga1 Ir2"
+_cell_length_a       4.38556879598748
+_cell_length_b       4.385571751693755
+_cell_length_c       4.385574961956247
+_cell_angle_alpha    59.99987572706251
+_cell_angle_beta     59.999927889615606
+_cell_angle_gamma    59.999887034195254
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.7500008599999999  0.7500001700000001  0.7499995300000001  1.0000
+  Ga  Ga1       1.0  0.24999991000000005  0.25000015  0.25000025  1.0000
+  Ir  Ir1       1.0  0.5000006700000001  0.5000008  0.50000109  1.0000
+  Ir  Ir2       1.0  0.9999995599999999  0.9999998700000002  1.399999998418648e-07  1.0000

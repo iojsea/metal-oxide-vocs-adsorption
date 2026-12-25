@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Al4Os4
+_chemical_formula_sum              "Zr4 Al4 Os4"
+_cell_length_a       5.312769762750004
+_cell_length_b       5.312756636716702
+_cell_length_c       8.46060363
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.715788484522314
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.33519394  0.3351993799999999  0.5480684200000001  1.0000
+  Zr  Zr2       1.0  0.67299974  0.6729885799999998  0.42932726  1.0000
+  Zr  Zr3       1.0  0.67299974  0.6729885799999998  0.07067274  1.0000
+  Zr  Zr4       1.0  0.33519394  0.3351993799999999  0.95193158  1.0000
+  Al  Al1       1.0  0.99468467  0.9946677299999999  0.49943134000000006  1.0000
+  Al  Al2       1.0  0.99468467  0.9946677299999999  0.0005686600000000001  1.0000
+  Al  Al3       1.0  0.82893748  0.34346758999999993  0.75  1.0000
+  Al  Al4       1.0  0.3434621400000001  0.8289201599999999  0.75  1.0000
+  Os  Os1       1.0  0.8303640400000001  0.8303887399999997  0.75  1.0000
+  Os  Os2       1.0  0.16726959  0.6601902099999999  0.25  1.0000
+  Os  Os3       1.0  0.6601733800000001  0.16727334999999985  0.25  1.0000
+  Os  Os4       1.0  0.16403668  0.16404857999999997  0.25  1.0000

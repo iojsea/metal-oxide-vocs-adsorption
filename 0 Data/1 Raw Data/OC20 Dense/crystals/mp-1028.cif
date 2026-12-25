@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       V3Te4
+_chemical_formula_sum              "V3 Te4"
+_cell_length_a       3.8801706804885354
+_cell_length_b       6.734913454205853
+_cell_length_c       7.14287275660487
+_cell_angle_alpha    116.42084422880912
+_cell_angle_beta     105.7601743537571
+_cell_angle_gamma    90.00000001912846
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.2557855  0.29361185  0.51157101  1.0000
+  V   V2        1.0  0.7442145  0.7063881500000001  0.48842899000000006  1.0000
+  V   V3        1.0  0.0  0.0  0.0  1.0000
+  Te  Te1       1.0  0.63669439  0.97630747  0.27338878999999994  1.0000
+  Te  Te2       1.0  0.36330561  0.023692530000000003  0.7266112100000001  1.0000
+  Te  Te3       1.0  0.11116707  0.45254011  0.22233413000000002  1.0000
+  Te  Te4       1.0  0.88883293  0.54745989  0.77766587  1.0000

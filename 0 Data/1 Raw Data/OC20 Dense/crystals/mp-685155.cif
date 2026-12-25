@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Zr2Cl6
+_chemical_formula_sum              "Zr2 Cl6"
+_cell_length_a       10.894087802515765
+_cell_length_b       6.289705239398771
+_cell_length_c       7.502413495097073
+_cell_angle_alpha    65.21725327308637
+_cell_angle_beta     61.05132697054513
+_cell_angle_gamma    30.000002738022353
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.33334241000000003  0.0  0.9999717700000001  1.0000
+  Zr  Zr2       1.0  0.66665759  0.0  2.823000000002831e-05  1.0000
+  Cl  Cl1       1.0  0.07734210999999996  0.3394194200000001  0.76743719  1.0000
+  Cl  Cl2       1.0  0.26154082  0.6611180699999999  0.23256281000000006  1.0000
+  Cl  Cl3       1.0  0.41676153  0.32169764999999995  0.7674371900000001  1.0000
+  Cl  Cl4       1.0  0.58323847  0.67830235  0.23256280999999998  1.0000
+  Cl  Cl5       1.0  0.7384591799999999  0.33888193000000005  0.7674371899999999  1.0000
+  Cl  Cl6       1.0  0.92265789  0.66058058  0.23256280999999998  1.0000

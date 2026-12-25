@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Rb2Hg4
+_chemical_formula_sum              "Rb2 Hg4"
+_cell_length_a       5.691015062575838
+_cell_length_b       7.428522156658133
+_cell_length_c       7.4285221612830945
+_cell_angle_alpha    75.5596401496845
+_cell_angle_beta     67.47716364600807
+_cell_angle_gamma    67.47716368376182
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rb  Rb1       1.0  0.9476160299999999  0.30238397  0.30238397000000006  1.0000
+  Rb  Rb2       1.0  0.05238396999999995  0.6976160300000002  0.6976160299999999  1.0000
+  Hg  Hg1       1.0  0.33532929  0.10319316  0.7261482499999999  1.0000
+  Hg  Hg2       1.0  0.66467071  0.8968068399999999  0.27385175  1.0000
+  Hg  Hg3       1.0  0.6646707100000001  0.27385175  0.8968068399999999  1.0000
+  Hg  Hg4       1.0  0.33532928999999995  0.72614825  0.10319316  1.0000

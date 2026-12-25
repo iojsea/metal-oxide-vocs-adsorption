@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Nb4Pd
+_chemical_formula_sum              "Nb4 Pd1"
+_cell_length_a       2.841929646886693
+_cell_length_b       2.841929646886693
+_cell_length_c       11.662084530288904
+_cell_angle_alpha    84.88538201148481
+_cell_angle_beta     84.88538201148481
+_cell_angle_gamma    105.56579399043413
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.4045189500000001  0.4045189499999999  0.19096211  1.0000
+  Nb  Nb2       1.0  0.8023003500000003  0.8023003500000001  0.39539930999999995  1.0000
+  Nb  Nb3       1.0  0.19769965000000003  0.19769964999999998  0.60460069  1.0000
+  Nb  Nb4       1.0  0.5954810500000001  0.5954810499999998  0.80903789  1.0000
+  Pd  Pd1       1.0  0.0  0.0  0.0  1.0000

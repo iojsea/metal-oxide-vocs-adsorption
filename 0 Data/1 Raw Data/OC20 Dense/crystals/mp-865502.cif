@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       YAgHg2
+_chemical_formula_sum              "Y1 Ag1 Hg2"
+_cell_length_a       5.091431352078411
+_cell_length_b       5.091428891347198
+_cell_length_c       5.091428686286794
+_cell_angle_alpha    59.999950980165785
+_cell_angle_beta     59.999930030758485
+_cell_angle_gamma    59.99994863715438
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.75000004  0.7499999199999999  0.75000003  1.0000
+  Ag  Ag1       1.0  0.24999994999999997  0.25000005999999997  0.25000003  1.0000
+  Hg  Hg1       1.0  0.9999999999999999  1.999999989689262e-08  0.9999999600000001  1.0000
+  Hg  Hg2       1.0  0.5000000099999999  0.4999999899999999  0.49999997000000007  1.0000

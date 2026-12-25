@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sc8Pt4
+_chemical_formula_sum              "Sc8 Pt4"
+_cell_length_a       4.56021946
+_cell_length_b       6.6827382
+_cell_length_c       8.3268964
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.25  0.48715812999999997  0.82613725  1.0000
+  Sc  Sc2       1.0  0.75  0.5128418699999999  0.17386275  1.0000
+  Sc  Sc3       1.0  0.25  0.9871581299999999  0.67386275  1.0000
+  Sc  Sc4       1.0  0.75  0.01284187  0.32613725  1.0000
+  Sc  Sc5       1.0  0.75  0.14810453999999998  0.9231148  1.0000
+  Sc  Sc6       1.0  0.25  0.8518954599999999  0.07688520000000001  1.0000
+  Sc  Sc7       1.0  0.75  0.6481045399999998  0.5768852000000001  1.0000
+  Sc  Sc8       1.0  0.25  0.35189545999999994  0.4231148  1.0000
+  Pt  Pt1       1.0  0.25  0.7592397499999999  0.4026532  1.0000
+  Pt  Pt2       1.0  0.75  0.24076025  0.5973468  1.0000
+  Pt  Pt3       1.0  0.25  0.25923974999999994  0.0973468  1.0000
+  Pt  Pt4       1.0  0.75  0.7407602499999999  0.9026532  1.0000

@@ -1,0 +1,11 @@
+{
+  "surface": "prototype",
+  "target_source": "historical_unverified",
+  "best_epoch": 118,
+  "train": 571,
+  "val": 82,
+  "test": 163,
+  "r2": 0.5602767737577983,
+  "mae": 0.10807538288502605,
+  "rmse": 0.2433546773628066
+}

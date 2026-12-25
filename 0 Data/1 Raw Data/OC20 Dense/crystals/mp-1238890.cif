@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Cr4Hg2S8
+_chemical_formula_sum              "Cr4 Hg2 S8"
+_cell_length_a       18.23100032749785
+_cell_length_b       3.02115162
+_cell_length_c       5.578782121981748
+_cell_angle_alpha    90.0
+_cell_angle_beta     98.92737322561317
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.24586162  0.0  0.19586577000000002  1.0000
+  Cr  Cr2       1.0  0.75413838  0.0  0.8041342300000001  1.0000
+  Cr  Cr3       1.0  0.74586162  0.49999999999999994  0.19586576999999997  1.0000
+  Cr  Cr4       1.0  0.25413838  0.49999999999999994  0.80413423  1.0000
+  Hg  Hg1       1.0  0.0  0.49999999999999994  0.5  1.0000
+  Hg  Hg2       1.0  0.5  0.0  0.5  1.0000
+  S   S1        1.0  0.15912729  0.49999999999999994  0.026769590000000003  1.0000
+  S   S2        1.0  0.84087271  0.49999999999999994  0.97323041  1.0000
+  S   S3        1.0  0.65912729  0.0  0.026769590000000024  1.0000
+  S   S4        1.0  0.34087271  0.0  0.9732304100000001  1.0000
+  S   S5        1.0  0.18161527  0.0  0.53863746  1.0000
+  S   S6        1.0  0.81838473  0.0  0.46136254  1.0000
+  S   S7        1.0  0.68161527  0.49999999999999994  0.53863746  1.0000
+  S   S8        1.0  0.31838473  0.49999999999999994  0.46136254  1.0000

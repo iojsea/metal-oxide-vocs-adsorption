@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       KCr5Te8
+_chemical_formula_sum              "K1 Cr5 Te8"
+_cell_length_a       3.91838596
+_cell_length_b       9.342727944991447
+_cell_length_c       10.14381527685131
+_cell_angle_alpha    104.32822478896003
+_cell_angle_beta     101.13618298197618
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.5  0.5  9.005906865291606e-20  1.0000
+  Cr  Cr1       1.0  0.0  0.0  0.0  1.0000
+  Cr  Cr2       1.0  0.6591585  0.98654372  0.31831701  1.0000
+  Cr  Cr3       1.0  0.3408415  0.013456280000000001  0.68168299  1.0000
+  Cr  Cr4       1.0  0.70426123  0.33135746  0.40852245  1.0000
+  Cr  Cr5       1.0  0.29573877000000004  0.66864254  0.5914775500000001  1.0000
+  Te  Te1       1.0  0.42747732  0.8372016200000001  0.8549546500000001  1.0000
+  Te  Te2       1.0  0.57252268  0.16279838  0.14504535  1.0000
+  Te  Te3       1.0  0.9118798699999999  0.17002119000000002  0.82375975  1.0000
+  Te  Te4       1.0  0.08812013  0.82997881  0.17624025  1.0000
+  Te  Te5       1.0  0.82959612  0.5091159099999999  0.65919224  1.0000
+  Te  Te6       1.0  0.17040387999999998  0.49088409000000005  0.34080775999999996  1.0000
+  Te  Te7       1.0  0.7602551599999999  0.84201202  0.52051032  1.0000
+  Te  Te8       1.0  0.23974484  0.15798797999999997  0.47948968  1.0000

@@ -1,0 +1,794 @@
+[
+  {
+    "pair_id": "21-13",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/21.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/13-C3H6.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.94
+  },
+  {
+    "pair_id": "21-14",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/21.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/14-C3H8.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.48
+  },
+  {
+    "pair_id": "21-15",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/21.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/15-C7H8.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.87
+  },
+  {
+    "pair_id": "21-16",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/21.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/16-CH3CN.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.91
+  },
+  {
+    "pair_id": "21-17",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/21.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/17-CH3NH2.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -1.21
+  },
+  {
+    "pair_id": "21-18",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/21.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/18-CH3OH.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -1.04
+  },
+  {
+    "pair_id": "21-19",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/21.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/19-CH3SH.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -1.03
+  },
+  {
+    "pair_id": "21-20",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/21.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/20-EA.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.76
+  },
+  {
+    "pair_id": "21-21",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/21.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/21-H2S.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.92
+  },
+  {
+    "pair_id": "22-13",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/22.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/13-C3H6.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -1.05
+  },
+  {
+    "pair_id": "22-14",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/22.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/14-C3H8.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.54
+  },
+  {
+    "pair_id": "22-15",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/22.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/15-C7H8.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.99
+  },
+  {
+    "pair_id": "22-16",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/22.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/16-CH3CN.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -1.02
+  },
+  {
+    "pair_id": "22-17",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/22.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/17-CH3NH2.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -1.31
+  },
+  {
+    "pair_id": "22-18",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/22.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/18-CH3OH.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -1.08
+  },
+  {
+    "pair_id": "22-19",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/22.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/19-CH3SH.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -1.14
+  },
+  {
+    "pair_id": "22-20",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/22.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/20-EA.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.87
+  },
+  {
+    "pair_id": "22-21",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/22.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/21-H2S.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -1.03
+  },
+  {
+    "pair_id": "23-13",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/23.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/13-C3H6.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -0.71
+  },
+  {
+    "pair_id": "23-14",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/23.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/14-C3H8.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -0.29
+  },
+  {
+    "pair_id": "23-15",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/23.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/15-C7H8.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -0.66
+  },
+  {
+    "pair_id": "23-16",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/23.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/16-CH3CN.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -0.73
+  },
+  {
+    "pair_id": "23-17",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/23.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/17-CH3NH2.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -1.02
+  },
+  {
+    "pair_id": "23-18",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/23.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/18-CH3OH.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -0.82
+  },
+  {
+    "pair_id": "23-19",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/23.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/19-CH3SH.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -0.77
+  },
+  {
+    "pair_id": "23-20",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/23.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/20-EA.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -0.64
+  },
+  {
+    "pair_id": "23-21",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/23.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/21-H2S.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -0.68
+  },
+  {
+    "pair_id": "24-13",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/24.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/13-C3H6.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -1.23
+  },
+  {
+    "pair_id": "24-14",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/24.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/14-C3H8.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.61
+  },
+  {
+    "pair_id": "24-15",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/24.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/15-C7H8.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -1.08
+  },
+  {
+    "pair_id": "24-16",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/24.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/16-CH3CN.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -1.09
+  },
+  {
+    "pair_id": "24-17",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/24.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/17-CH3NH2.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -1.53
+  },
+  {
+    "pair_id": "24-18",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/24.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/18-CH3OH.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -1.24
+  },
+  {
+    "pair_id": "24-19",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/24.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/19-CH3SH.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -1.58
+  },
+  {
+    "pair_id": "24-20",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/24.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/20-EA.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -1.05
+  },
+  {
+    "pair_id": "24-21",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/24.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/21-H2S.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -1.41
+  },
+  {
+    "pair_id": "25-13",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/25.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/13-C3H6.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -0.98
+  },
+  {
+    "pair_id": "25-14",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/25.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/14-C3H8.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -0.46
+  },
+  {
+    "pair_id": "25-15",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/25.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/15-C7H8.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -1.05
+  },
+  {
+    "pair_id": "25-16",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/25.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/16-CH3CN.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -0.97
+  },
+  {
+    "pair_id": "25-17",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/25.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/17-CH3NH2.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -1.38
+  },
+  {
+    "pair_id": "25-18",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/25.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/18-CH3OH.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -1.12
+  },
+  {
+    "pair_id": "25-19",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/25.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/19-CH3SH.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -1.51
+  },
+  {
+    "pair_id": "25-20",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/25.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/20-EA.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -0.93
+  },
+  {
+    "pair_id": "25-21",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/25.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/21-H2S.cif",
+    "miller_indices": [
+      1,
+      1,
+      1
+    ],
+    "adsorption_energy": -1.27
+  },
+  {
+    "pair_id": "26-13",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/26.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/13-C3H6.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -1.07
+  },
+  {
+    "pair_id": "26-14",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/26.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/14-C3H8.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.52
+  },
+  {
+    "pair_id": "26-15",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/26.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/15-C7H8.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.96
+  },
+  {
+    "pair_id": "26-16",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/26.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/16-CH3CN.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.88
+  },
+  {
+    "pair_id": "26-17",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/26.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/17-CH3NH2.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -1.25
+  },
+  {
+    "pair_id": "26-18",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/26.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/18-CH3OH.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -1.03
+  },
+  {
+    "pair_id": "26-19",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/26.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/19-CH3SH.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -1.42
+  },
+  {
+    "pair_id": "26-20",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/26.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/20-EA.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.81
+  },
+  {
+    "pair_id": "26-21",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/26.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/21-H2S.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -1.19
+  },
+  {
+    "pair_id": "27-13",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/27.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/13-C3H6.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.32
+  },
+  {
+    "pair_id": "27-14",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/27.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/14-C3H8.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.18
+  },
+  {
+    "pair_id": "27-15",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/27.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/15-C7H8.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.41
+  },
+  {
+    "pair_id": "27-16",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/27.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/16-CH3CN.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.53
+  },
+  {
+    "pair_id": "27-17",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/27.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/17-CH3NH2.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.68
+  },
+  {
+    "pair_id": "27-18",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/27.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/18-CH3OH.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.57
+  },
+  {
+    "pair_id": "27-19",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/27.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/19-CH3SH.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.36
+  },
+  {
+    "pair_id": "27-20",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/27.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/20-EA.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.49
+  },
+  {
+    "pair_id": "27-21",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/27.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/21-H2S.cif",
+    "miller_indices": [
+      1,
+      0,
+      0
+    ],
+    "adsorption_energy": -0.25
+  },
+  {
+    "pair_id": "28-13",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/28.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/13-C3H6.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.83
+  },
+  {
+    "pair_id": "28-14",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/28.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/14-C3H8.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.37
+  },
+  {
+    "pair_id": "28-15",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/28.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/15-C7H8.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.79
+  },
+  {
+    "pair_id": "28-16",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/28.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/16-CH3CN.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.94
+  },
+  {
+    "pair_id": "28-17",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/28.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/17-CH3NH2.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -1.14
+  },
+  {
+    "pair_id": "28-18",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/28.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/18-CH3OH.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.86
+  },
+  {
+    "pair_id": "28-19",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/28.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/19-CH3SH.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.75
+  },
+  {
+    "pair_id": "28-20",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/28.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/20-EA.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.72
+  },
+  {
+    "pair_id": "28-21",
+    "crystal_cif": "2 Transfer Learning/Data/Raw/ads0929/crystals/28.cif",
+    "molecule_cif": "2 Transfer Learning/Data/Raw/ads0929/molecules/21-H2S.cif",
+    "miller_indices": [
+      1,
+      1,
+      0
+    ],
+    "adsorption_energy": -0.66
+  }
+]

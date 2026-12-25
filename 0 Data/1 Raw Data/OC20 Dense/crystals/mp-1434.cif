@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       S2Mo
+_chemical_formula_sum              "S2 Mo1"
+_cell_length_a       7.3665413776037525
+_cell_length_b       7.366541377048856
+_cell_length_c       7.366541390327521
+_cell_angle_alpha    25.103119073454316
+_cell_angle_beta     25.103119139768374
+_cell_angle_gamma    25.103119069422316
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.4065353100000001  0.40653531  0.40653530999999976  1.0000
+  S   S2        1.0  0.25968772000000007  0.25968771999999996  0.25968772000000007  1.0000
+  Mo  Mo1       1.0  0.9997769599999996  0.9997769600000003  0.9997769600000002  1.0000

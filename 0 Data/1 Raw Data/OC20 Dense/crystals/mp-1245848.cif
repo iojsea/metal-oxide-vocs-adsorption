@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Sb4S3N2
+_chemical_formula_sum              "Sb4 S3 N2"
+_cell_length_a       8.524432238170165
+_cell_length_b       3.7311414334815276
+_cell_length_c       9.270168584632302
+_cell_angle_alpha    90.00000320047391
+_cell_angle_beta     50.80709724722814
+_cell_angle_gamma    77.35851276051835
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sb  Sb1       1.0  0.27798400000000006  0.8610079999999998  0.587243  1.0000
+  Sb  Sb2       1.0  0.722016  0.13899199999999998  0.412757  1.0000
+  Sb  Sb3       1.0  0.679702  0.6601489999999999  0.08761199999999998  1.0000
+  Sb  Sb4       1.0  0.32029799999999997  0.33985099999999996  0.912388  1.0000
+  S   S1        1.0  0.0  0.0  0.0  1.0000
+  S   S2        1.0  0.609599  0.6952009999999998  0.7501  1.0000
+  S   S3        1.0  0.3904010000000001  0.304799  0.2499  1.0000
+  N   N1        1.0  0.620528  0.6897359999999999  0.35279399999999994  1.0000
+  N   N2        1.0  0.379472  0.310264  0.647206  1.0000

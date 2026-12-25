@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zn8Ag4
+_chemical_formula_sum              "Zn8 Ag4"
+_cell_length_a       5.185791972850982
+_cell_length_b       5.185791972850982
+_cell_length_c       8.47429265
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.9999899576841
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.0  0.0  0.0  1.0000
+  Zn  Zn2       1.0  0.0  0.0  0.5  1.0000
+  Zn  Zn3       1.0  0.82983465  0.17016535  0.25  1.0000
+  Zn  Zn4       1.0  0.17016535  0.3403307  0.7499999999999999  1.0000
+  Zn  Zn5       1.0  0.6596693  0.82983465  0.7499999999999999  1.0000
+  Zn  Zn6       1.0  0.34033070000000004  0.17016535000000002  0.25  1.0000
+  Zn  Zn7       1.0  0.8298346500000001  0.6596693000000001  0.25  1.0000
+  Zn  Zn8       1.0  0.17016534999999997  0.82983465  0.7499999999999999  1.0000
+  Ag  Ag1       1.0  0.666667  0.333334  0.93826215  1.0000
+  Ag  Ag2       1.0  0.3333329999999999  0.6666659999999999  0.43826215  1.0000
+  Ag  Ag3       1.0  0.3333329999999999  0.6666659999999999  0.06173784999999999  1.0000
+  Ag  Ag4       1.0  0.666667  0.333334  0.56173785  1.0000

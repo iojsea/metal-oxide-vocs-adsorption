@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf2Ta2Fe8
+_chemical_formula_sum              "Hf2 Ta2 Fe8"
+_cell_length_a       4.830777460243903
+_cell_length_b       4.83123162
+_cell_length_c       7.889616441187739
+_cell_angle_alpha    89.99999999999795
+_cell_angle_beta     90.00169535951788
+_cell_angle_gamma    59.99688354432008
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.33340231  0.3332988399999999  0.56542484  1.0000
+  Hf  Hf2       1.0  0.66659769  0.6667011599999998  0.43457516  1.0000
+  Ta  Ta1       1.0  0.66667852  0.6666607400000001  0.05888705  1.0000
+  Ta  Ta2       1.0  0.33332148  0.33333925999999997  0.9411129500000001  1.0000
+  Fe  Fe1       1.0  0.0  0.0  0.5  1.0000
+  Fe  Fe2       1.0  0.0  0.0  0.0  1.0000
+  Fe  Fe3       1.0  0.83180332  0.33650469  0.75469051  1.0000
+  Fe  Fe4       1.0  0.33656098  0.8317195099999999  0.75454674  1.0000
+  Fe  Fe5       1.0  0.83180332  0.83169199  0.75469051  1.0000
+  Fe  Fe6       1.0  0.16819668  0.66349531  0.24530949000000002  1.0000
+  Fe  Fe7       1.0  0.66343902  0.16828049  0.24545326  1.0000
+  Fe  Fe8       1.0  0.16819668  0.16830800999999995  0.24530949000000002  1.0000

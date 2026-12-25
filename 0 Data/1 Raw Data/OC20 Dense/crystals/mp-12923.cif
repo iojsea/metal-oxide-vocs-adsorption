@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       P4Sr4Ir4
+_chemical_formula_sum              "P4 Sr4 Ir4"
+_cell_length_a       6.42338794
+_cell_length_b       6.42338794
+_cell_length_c       6.42338794
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.16139930000000002  0.3386007  0.6613993  1.0000
+  P   P2        1.0  0.6613993  0.16139930000000002  0.3386007  1.0000
+  P   P3        1.0  0.3386007  0.6613993  0.16139930000000002  1.0000
+  P   P4        1.0  0.8386007000000001  0.8386007000000001  0.8386007000000001  1.0000
+  Sr  Sr1       1.0  0.61895931  0.38104069000000007  0.8810406900000001  1.0000
+  Sr  Sr2       1.0  0.38104069000000007  0.8810406900000001  0.61895931  1.0000
+  Sr  Sr3       1.0  0.11895931  0.11895931  0.11895931  1.0000
+  Sr  Sr4       1.0  0.8810406900000001  0.61895931  0.38104069000000007  1.0000
+  Ir  Ir1       1.0  0.5916937800000001  0.9083062200000002  0.09169378  1.0000
+  Ir  Ir2       1.0  0.09169378  0.5916937800000001  0.9083062200000002  1.0000
+  Ir  Ir3       1.0  0.40830622  0.40830622  0.40830622  1.0000
+  Ir  Ir4       1.0  0.9083062200000002  0.09169378  0.5916937800000001  1.0000

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       N2SrHf
+_chemical_formula_sum              "N2 Sr1 Hf1"
+_cell_length_a       6.264548938271228
+_cell_length_b       6.2645489354908745
+_cell_length_c       6.264548942171482
+_cell_angle_alpha    31.25163153205745
+_cell_angle_beta     31.251631659259886
+_cell_angle_gamma    31.251631555882113
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.7673676400000001  0.7673676399999998  0.7673676400000005  1.0000
+  N   N2        1.0  0.23263235999999998  0.23263236  0.23263235999999998  1.0000
+  Sr  Sr1       1.0  0.0  0.0  0.0  1.0000
+  Hf  Hf1       1.0  0.49999999999999983  0.49999999999999983  0.5000000000000003  1.0000

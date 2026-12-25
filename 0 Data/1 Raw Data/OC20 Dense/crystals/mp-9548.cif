@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ge6As6
+_chemical_formula_sum              "Ge6 As6"
+_cell_length_a       3.87605709
+_cell_length_b       8.63796479470633
+_cell_length_c       10.012908291324358
+_cell_angle_alpha    104.43334358759604
+_cell_angle_beta     90.0
+_cell_angle_gamma    102.96534724887873
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.25981309999999996  0.51962621  0.21004409  1.0000
+  Ge  Ge2       1.0  0.7401869  0.48037378999999997  0.78995591  1.0000
+  Ge  Ge3       1.0  0.36929572999999993  0.7385914599999999  0.07971170000000001  1.0000
+  Ge  Ge4       1.0  0.63070427  0.26140853999999997  0.9202883  1.0000
+  Ge  Ge5       1.0  0.9325504699999999  0.8651009299999999  0.40864339  1.0000
+  Ge  Ge6       1.0  0.06744953  0.13489907  0.59135661  1.0000
+  As  As1       1.0  0.66110283  0.32220565999999995  0.17980466  1.0000
+  As  As2       1.0  0.33889717  0.67779434  0.8201953399999999  1.0000
+  As  As3       1.0  0.9632986899999999  0.9265973899999999  0.17261408999999997  1.0000
+  As  As4       1.0  0.03670131  0.07340261  0.82738591  1.0000
+  As  As5       1.0  0.34645263  0.69290526  0.45388429  1.0000
+  As  As6       1.0  0.6535473699999998  0.30709474  0.54611571  1.0000

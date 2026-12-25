@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ca4Cu2N4
+_chemical_formula_sum              "Ca4 Cu2 N4"
+_cell_length_a       5.025586099986463
+_cell_length_b       6.02791455359746
+_cell_length_c       6.734375175262732
+_cell_angle_alpha    65.29486353102635
+_cell_angle_beta     68.09126036788207
+_cell_angle_gamma    65.36353483683492
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.6759813  0.22867038  0.41936803000000006  1.0000
+  Ca  Ca2       1.0  0.3240187  0.77132962  0.5806319700000001  1.0000
+  Ca  Ca3       1.0  0.04016149  0.68197925  0.23769676000000006  1.0000
+  Ca  Ca4       1.0  0.9598385099999999  0.31802074999999996  0.76230324  1.0000
+  Cu  Cu1       1.0  0.36371314  0.15649783  0.11607688  1.0000
+  Cu  Cu2       1.0  0.63628686  0.8435021699999999  0.8839231200000001  1.0000
+  N   N1        1.0  0.18320347  0.23288179999999997  0.40071225  1.0000
+  N   N2        1.0  0.81679653  0.7671182  0.59928775  1.0000
+  N   N3        1.0  0.47593111999999993  0.24980244  0.79833533  1.0000
+  N   N4        1.0  0.52406888  0.75019756  0.20166467000000007  1.0000

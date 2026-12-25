@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       S4NiGa2
+_chemical_formula_sum              "S4 Ni1 Ga2"
+_cell_length_a       3.69517655
+_cell_length_b       3.6951765578966036
+_cell_length_c       12.68566866
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000001882992
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.66666667  0.33333333  0.5927689299999999  1.0000
+  S   S2        1.0  0.33333333  0.66666667  0.40723107  1.0000
+  S   S3        1.0  0.66666667  0.33333333  0.14601774  1.0000
+  S   S4        1.0  0.33333333  0.66666667  0.85398226  1.0000
+  Ni  Ni1       1.0  0.0  0.0  0.49999999999999994  1.0000
+  Ga  Ga1       1.0  0.33333333  0.66666667  0.22960490999999997  1.0000
+  Ga  Ga2       1.0  0.66666667  0.33333333  0.7703950899999998  1.0000

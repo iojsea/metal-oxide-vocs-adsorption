@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ga2Cl6
+_chemical_formula_sum              "Ga2 Cl6"
+_cell_length_a       7.28777986918632
+_cell_length_b       7.229522985852737
+_cell_length_c       7.4072815168388635
+_cell_angle_alpha    116.13160262994172
+_cell_angle_beta     91.93479476149562
+_cell_angle_gamma    116.90915962682963
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.15191058  0.06895438000000001  0.22018773000000003  1.0000
+  Ga  Ga2       1.0  0.84808942  0.93104562  0.77981227  1.0000
+  Cl  Cl1       1.0  0.82839616  0.65490263  0.48260208  1.0000
+  Cl  Cl2       1.0  0.21472124  0.21097792000000004  0.98081718  1.0000
+  Cl  Cl3       1.0  0.31902532  0.88148043  0.19655692  1.0000
+  Cl  Cl4       1.0  0.17160384  0.34509737  0.51739792  1.0000
+  Cl  Cl5       1.0  0.7852787599999999  0.78902208  0.01918282000000005  1.0000
+  Cl  Cl6       1.0  0.68097468  0.11851957  0.8034430799999999  1.0000

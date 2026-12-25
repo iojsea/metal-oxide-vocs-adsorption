@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       V4Ir4
+_chemical_formula_sum              "V4 Ir4"
+_cell_length_a       4.0700437
+_cell_length_b       5.264407975130809
+_cell_length_c       5.264407975130809
+_cell_angle_alpha    84.1141598324102
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.0  0.02509551  0.02509551  1.0000
+  V   V2        1.0  0.0  0.45105308000000005  0.45105308  1.0000
+  V   V3        1.0  0.5  0.21242892000000002  0.21242892  1.0000
+  V   V4        1.0  0.5  0.7865046500000001  0.78650465  1.0000
+  Ir  Ir1       1.0  0.0  0.9622675  0.52329388  1.0000
+  Ir  Ir2       1.0  0.0  0.5232938800000002  0.9622675  1.0000
+  Ir  Ir3       1.0  0.5  0.2751430000000001  0.71421547  1.0000
+  Ir  Ir4       1.0  0.5  0.7142154700000001  0.2751430000000001  1.0000

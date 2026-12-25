@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       KCd4P3
+_chemical_formula_sum              "K1 Cd4 P3"
+_cell_length_a       4.477098099162095
+_cell_length_b       4.477098099162095
+_cell_length_c       12.347135208273942
+_cell_angle_alpha    79.55444644596633
+_cell_angle_beta     79.55444644596633
+_cell_angle_gamma    60.00000149011302
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.5000000000000001  0.49999999999999994  0.5  1.0000
+  Cd  Cd1       1.0  0.09032711999999998  0.09032712000000002  0.72901865  1.0000
+  Cd  Cd2       1.0  0.90967288  0.9096728799999999  0.27098135  1.0000
+  Cd  Cd3       1.0  0.30168421000000006  0.30168420999999995  0.09494738  1.0000
+  Cd  Cd4       1.0  0.69831579  0.6983157899999999  0.90505262  1.0000
+  P   P1        1.0  0.22878935000000006  0.22878934999999995  0.31363194  1.0000
+  P   P2        1.0  0.7712106500000001  0.7712106499999999  0.6863680600000001  1.0000
+  P   P3        1.0  0.0  0.0  0.0  1.0000

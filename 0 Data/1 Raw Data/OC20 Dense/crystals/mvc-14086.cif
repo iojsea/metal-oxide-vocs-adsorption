@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       Ca5Mn2N6
+_chemical_formula_sum              "Ca5 Mn2 N6"
+_cell_length_a       4.99698824
+_cell_length_b       6.895056689310048
+_cell_length_c       6.409732537492866
+_cell_angle_alpha    103.04930891547559
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.25  0.92661942  0.69452682  1.0000
+  Ca  Ca2       1.0  0.75  0.5951308000000001  0.37677742000000003  1.0000
+  Ca  Ca3       1.0  0.75  0.65804053  0.8966353800000001  1.0000
+  Ca  Ca4       1.0  0.25  0.39091368  0.60808549  1.0000
+  Ca  Ca5       1.0  0.75  0.09751367  0.29438572  1.0000
+  Mn  Mn1       1.0  0.75  0.20303384  0.7958989400000002  1.0000
+  Mn  Mn2       1.0  0.25  0.7897024300000001  0.20918583000000002  1.0000
+  N   N1        1.0  0.75  0.9461301  0.70051707  1.0000
+  N   N2        1.0  0.25  0.63772704  0.39452041000000004  1.0000
+  N   N3        1.0  0.75  0.36677609  0.60934188  1.0000
+  N   N4        1.0  0.25  0.6972341300000001  0.93264033  1.0000
+  N   N5        1.0  0.25  0.03664049  0.33954197999999997  1.0000
+  N   N6        1.0  0.75  0.32600378  0.05226774000000001  1.0000

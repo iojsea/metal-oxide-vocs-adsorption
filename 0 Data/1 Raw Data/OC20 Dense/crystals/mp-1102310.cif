@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4Co4Ge4
+_chemical_formula_sum              "Hf4 Co4 Ge4"
+_cell_length_a       3.91956874
+_cell_length_b       6.54680991
+_cell_length_c       7.26480512
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.7500000000000001  0.48864388  0.69837065  1.0000
+  Hf  Hf2       1.0  0.7500000000000001  0.9886438799999999  0.80162935  1.0000
+  Hf  Hf3       1.0  0.25  0.51135612  0.30162935  1.0000
+  Hf  Hf4       1.0  0.25  0.01135612  0.19837065000000004  1.0000
+  Co  Co1       1.0  0.7500000000000001  0.35889843999999993  0.07061636000000002  1.0000
+  Co  Co2       1.0  0.7500000000000001  0.85889844  0.42938364000000007  1.0000
+  Co  Co3       1.0  0.25  0.64110156  0.92938364  1.0000
+  Co  Co4       1.0  0.25  0.14110156  0.5706163600000002  1.0000
+  Ge  Ge1       1.0  0.7500000000000001  0.72787574  0.10650843000000002  1.0000
+  Ge  Ge2       1.0  0.7500000000000001  0.22787573999999997  0.39349157000000007  1.0000
+  Ge  Ge3       1.0  0.25  0.27212426  0.89349157  1.0000
+  Ge  Ge4       1.0  0.25  0.77212426  0.6065084300000001  1.0000

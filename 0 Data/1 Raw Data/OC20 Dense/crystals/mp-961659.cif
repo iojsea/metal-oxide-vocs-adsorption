@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       TiSiPd
+_chemical_formula_sum              "Ti1 Si1 Pd1"
+_cell_length_a       4.172566471941853
+_cell_length_b       4.172567055498991
+_cell_length_c       4.17256637
+_cell_angle_alpha    59.99999693503493
+_cell_angle_beta     59.999992346564106
+_cell_angle_gamma    59.99999943255427
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.49999999999999994  0.5  0.5  1.0000
+  Si  Si1       1.0  0.0  0.0  0.0  1.0000
+  Pd  Pd1       1.0  0.24999999999999997  0.25  0.25  1.0000

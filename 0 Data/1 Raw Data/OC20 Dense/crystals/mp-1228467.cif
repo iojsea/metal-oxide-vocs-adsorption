@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Al6Fe2Si4
+_chemical_formula_sum              "Al6 Fe2 Si4"
+_cell_length_a       6.08208526
+_cell_length_b       6.08208526
+_cell_length_c       6.451862361335886
+_cell_angle_alpha    61.87847077584955
+_cell_angle_beta     61.87847077584955
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.50179994  0.50179994  0.99640013  1.0000
+  Al  Al2       1.0  0.0017999399999999916  0.0017999399999999916  0.99640013  1.0000
+  Al  Al3       1.0  0.69491029  0.51551181  0.2895779  1.0000
+  Al  Al4       1.0  0.015511809999999963  0.19491029  0.28957790000000005  1.0000
+  Al  Al5       1.0  0.51551181  0.015511809999999963  0.28957790000000005  1.0000
+  Al  Al6       1.0  0.19491029  0.69491029  0.28957790000000005  1.0000
+  Fe  Fe1       1.0  0.24485147999999995  0.24485147999999995  0.5102970300000002  1.0000
+  Fe  Fe2       1.0  0.74485148  0.74485148  0.51029703  1.0000
+  Si  Si1       1.0  0.29394978999999993  0.49897669  0.7070735200000001  1.0000
+  Si  Si2       1.0  0.9989766900000001  0.7939497899999999  0.70707352  1.0000
+  Si  Si3       1.0  0.49897669000000006  0.9989766900000001  0.70707352  1.0000
+  Si  Si4       1.0  0.7939497899999999  0.29394979  0.70707352  1.0000

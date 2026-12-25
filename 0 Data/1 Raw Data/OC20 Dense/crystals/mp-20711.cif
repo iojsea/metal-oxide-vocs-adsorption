@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Fe3Ge
+_chemical_formula_sum              "Fe3 Ge1"
+_cell_length_a       4.016411843896595
+_cell_length_b       4.016411836385061
+_cell_length_c       4.01641184
+_cell_angle_alpha    59.99999997022686
+_cell_angle_beta     60.0000000320929
+_cell_angle_gamma    59.999999959529234
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.49999999999999994  0.5  0.5  1.0000
+  Fe  Fe2       1.0  0.24999999999999997  0.25  0.25  1.0000
+  Fe  Fe3       1.0  0.7500000000000001  0.7500000000000001  0.75  1.0000
+  Ge  Ge1       1.0  0.0  0.0  0.0  1.0000

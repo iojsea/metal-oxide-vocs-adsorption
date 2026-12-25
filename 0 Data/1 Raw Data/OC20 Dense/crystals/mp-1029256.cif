@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Te8Mo2W2
+_chemical_formula_sum              "Te8 Mo2 W2"
+_cell_length_a       3.57410893
+_cell_length_b       3.5740264618960795
+_cell_length_c       40.26231890072734
+_cell_angle_alpha    90.00059611164379
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00076338668413
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.33335424  0.66670947  0.32712231  1.0000
+  Te  Te2       1.0  0.3333514000000001  0.6667038000000001  0.70280829  1.0000
+  Te  Te3       1.0  0.6666417500000001  0.33328251  0.04879982000000001  1.0000
+  Te  Te4       1.0  0.66665042  0.33329984  0.42452509000000005  1.0000
+  Te  Te5       1.0  0.666651  0.33330099  0.13906575000000002  1.0000
+  Te  Te6       1.0  0.666651  0.33330099  0.51479698  1.0000
+  Te  Te7       1.0  0.33335095000000003  0.6667029000000001  0.23649297000000002  1.0000
+  Te  Te8       1.0  0.33335134000000005  0.6667036800000001  0.61222687  1.0000
+  Mo  Mo1       1.0  0.33330593  0.66661187  0.09390975  1.0000
+  Mo  Mo2       1.0  0.33330761000000003  0.66661523  0.46966025000000006  1.0000
+  W   W1        1.0  0.6666927  0.33338539  0.28179521  1.0000
+  W   W2        1.0  0.6666916600000001  0.33338332  0.65754472  1.0000

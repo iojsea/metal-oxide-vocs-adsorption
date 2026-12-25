@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4Al4Pd4
+_chemical_formula_sum              "Hf4 Al4 Pd4"
+_cell_length_a       5.314913903420093
+_cell_length_b       5.374384920291234
+_cell_length_c       8.44439664
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.36926860917627
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.66487604  0.33242473000000006  0.5520199  1.0000
+  Hf  Hf2       1.0  0.32957340000000007  0.66479579  0.4326786  1.0000
+  Hf  Hf3       1.0  0.32957340000000007  0.66479579  0.0673214  1.0000
+  Hf  Hf4       1.0  0.66487604  0.33242473000000006  0.9479801  1.0000
+  Al  Al1       1.0  0.99435023  0.99717798  0.49591182  1.0000
+  Al  Al2       1.0  0.99435023  0.99717798  0.00408818  1.0000
+  Al  Al3       1.0  0.17668038999999996  0.3475562  0.75  1.0000
+  Al  Al4       1.0  0.1766823900000001  0.8291244000000001  0.75  1.0000
+  Pd  Pd1       1.0  0.66577295  0.83289215  0.75  1.0000
+  Pd  Pd2       1.0  0.83294996  0.66330101  0.25  1.0000
+  Pd  Pd3       1.0  0.8329456  0.1696509800000001  0.25  1.0000
+  Pd  Pd4       1.0  0.33736934999999996  0.16867826  0.25  1.0000

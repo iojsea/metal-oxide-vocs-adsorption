@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       P2SrRu2
+_chemical_formula_sum              "P2 Sr1 Ru2"
+_cell_length_a       4.085361564123105
+_cell_length_b       4.085361570398931
+_cell_length_c       6.359157044394092
+_cell_angle_alpha    108.73664871773255
+_cell_angle_beta     108.73664866750248
+_cell_angle_gamma    90.00000008451836
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.6488435400000001  0.64884354  0.29768708000000005  1.0000
+  P   P2        1.0  0.35115646000000006  0.35115646  0.7023129200000001  1.0000
+  Sr  Sr1       1.0  0.0  0.0  0.0  1.0000
+  Ru  Ru1       1.0  0.75  0.25  0.5  1.0000
+  Ru  Ru2       1.0  0.25  0.75  0.5  1.0000

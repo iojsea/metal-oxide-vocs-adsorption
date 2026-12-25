@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Nb3IrSe8
+_chemical_formula_sum              "Nb3 Ir1 Se8"
+_cell_length_a       6.8992351067864846
+_cell_length_b       6.902748649954818
+_cell_length_c       7.707012518778044
+_cell_angle_alpha    63.384568825234055
+_cell_angle_beta     77.21800187410484
+_cell_angle_gamma    59.96876486862135
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.0  0.5  0.0  1.0000
+  Nb  Nb2       1.0  0.5  3.218550369695891e-17  0.0  1.0000
+  Nb  Nb3       1.0  0.49999999999999994  0.5  0.0  1.0000
+  Ir  Ir1       1.0  0.0  0.0  0.0  1.0000
+  Se  Se1       1.0  0.32275472  0.71445419  0.24827544  1.0000
+  Se  Se2       1.0  0.33487522000000003  0.20783395999999996  0.24937705  1.0000
+  Se  Se3       1.0  0.84057027  0.7146836499999999  0.24771999  1.0000
+  Se  Se4       1.0  0.8405678299999998  0.19695986000000001  0.24768423999999997  1.0000
+  Se  Se5       1.0  0.15942972999999994  0.2853163500000001  0.75228001  1.0000
+  Se  Se6       1.0  0.15943217000000004  0.80304014  0.75231576  1.0000
+  Se  Se7       1.0  0.6772452799999998  0.2855458100000001  0.75172456  1.0000
+  Se  Se8       1.0  0.66512478  0.7921660399999998  0.75062295  1.0000

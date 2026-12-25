@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si4Mn4Co4
+_chemical_formula_sum              "Si4 Mn4 Co4"
+_cell_length_a       3.59972531
+_cell_length_b       5.63473737
+_cell_length_c       6.75207892
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.24999999999999997  0.26664235000000003  0.8769003400000001  1.0000
+  Si  Si2       1.0  0.7499999999999999  0.73335765  0.12309966  1.0000
+  Si  Si3       1.0  0.24999999999999997  0.7666423500000001  0.62309966  1.0000
+  Si  Si4       1.0  0.7499999999999999  0.23335765000000003  0.37690034000000006  1.0000
+  Mn  Mn1       1.0  0.7499999999999999  0.9729200700000001  0.81596533  1.0000
+  Mn  Mn2       1.0  0.24999999999999997  0.027079930000000002  0.18403467000000004  1.0000
+  Mn  Mn3       1.0  0.7499999999999999  0.4729200700000001  0.68403467  1.0000
+  Mn  Mn4       1.0  0.24999999999999997  0.52707993  0.31596533000000004  1.0000
+  Co  Co1       1.0  0.24999999999999997  0.6578629000000001  0.9401842500000002  1.0000
+  Co  Co2       1.0  0.7499999999999999  0.3421371000000001  0.05981575  1.0000
+  Co  Co3       1.0  0.24999999999999997  0.15786290000000003  0.55981575  1.0000
+  Co  Co4       1.0  0.7499999999999999  0.8421371  0.44018425  1.0000

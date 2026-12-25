@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cu6Si2
+_chemical_formula_sum              "Cu6 Si2"
+_cell_length_a       5.23497790119656
+_cell_length_b       5.23505858648276
+_cell_length_c       4.20179511739283
+_cell_angle_alpha    89.99465592645127
+_cell_angle_beta     90.0063209462072
+_cell_angle_gamma    119.99547416129178
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.16769888  0.3354062  0.2500229  1.0000
+  Cu  Cu2       1.0  0.6645962699999999  0.8323021199999999  0.25001974999999993  1.0000
+  Cu  Cu3       1.0  0.16769825999999996  0.8323014799999999  0.24996521999999996  1.0000
+  Cu  Cu4       1.0  0.8323389599999999  0.6646708499999999  0.7499726399999999  1.0000
+  Cu  Cu5       1.0  0.33533264  0.16766005000000003  0.74997784  1.0000
+  Cu  Cu6       1.0  0.8323372699999999  0.16766091  0.7500365399999999  1.0000
+  Si  Si1       1.0  0.33334057  0.66665313  0.7500097899999999  1.0000
+  Si  Si2       1.0  0.66665415  0.33334126  0.24999130999999997  1.0000

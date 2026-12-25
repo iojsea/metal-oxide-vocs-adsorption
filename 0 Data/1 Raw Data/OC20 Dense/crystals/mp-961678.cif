@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       ScCoTe
+_chemical_formula_sum              "Sc1 Co1 Te1"
+_cell_length_a       4.322379176770752
+_cell_length_b       4.322379279163945
+_cell_length_c       4.32237893
+_cell_angle_alpha    59.99999442306401
+_cell_angle_beta     59.99999358766897
+_cell_angle_gamma    59.999991707697546
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.0  0.0  0.0  1.0000
+  Co  Co1       1.0  0.25  0.25  0.25  1.0000
+  Te  Te1       1.0  0.5  0.5  0.5  1.0000

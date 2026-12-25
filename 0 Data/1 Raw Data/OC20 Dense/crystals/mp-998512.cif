@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       In2Pb2Cl6
+_chemical_formula_sum              "In2 Pb2 Cl6"
+_cell_length_a       4.370657754994972
+_cell_length_b       7.455009971052205
+_cell_length_c       10.864709730001332
+_cell_angle_alpha    90.00001073726375
+_cell_angle_beta     89.99993023052907
+_cell_angle_gamma    107.02438517136653
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.2542794  0.50672805  6.79e-06  1.0000
+  In  In2       1.0  0.74572025  0.49327148999999987  0.5000066000000001  1.0000
+  Pb  Pb1       1.0  1.543e-05  1.09e-05  0.74998666  1.0000
+  Pb  Pb2       1.0  0.99998397  0.9999881000000002  0.2499881  1.0000
+  Cl  Cl1       1.0  0.36488873  0.7299242  0.69292478  1.0000
+  Cl  Cl2       1.0  0.63510962  0.27007687  0.19292858  1.0000
+  Cl  Cl3       1.0  0.36487897  0.72990112  0.30703576  1.0000
+  Cl  Cl4       1.0  0.6351216799999999  0.2700975  0.80703314  1.0000
+  Cl  Cl5       1.0  0.91652775  0.83048438  0.99998486  1.0000
+  Cl  Cl6       1.0  0.08347221  0.1695144  0.49998475  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Sn6Pt4
+_chemical_formula_sum              "Sn6 Pt4"
+_cell_length_a       4.44313535
+_cell_length_b       4.443135269748967
+_cell_length_c       13.28015496
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000067193098
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sn  Sn1       1.0  0.666667  0.333333  0.07088264  1.0000
+  Sn  Sn2       1.0  0.33333300000000005  0.666667  0.92911736  1.0000
+  Sn  Sn3       1.0  0.666667  0.333333  0.42911736  1.0000
+  Sn  Sn4       1.0  0.33333300000000005  0.666667  0.57088264  1.0000
+  Sn  Sn5       1.0  0.0  0.0  0.25  1.0000
+  Sn  Sn6       1.0  0.0  0.0  0.7499999999999999  1.0000
+  Pt  Pt1       1.0  0.33333300000000005  0.666667  0.14335185  1.0000
+  Pt  Pt2       1.0  0.666667  0.333333  0.64335185  1.0000
+  Pt  Pt3       1.0  0.33333300000000005  0.666667  0.35664815  1.0000
+  Pt  Pt4       1.0  0.666667  0.333333  0.85664815  1.0000

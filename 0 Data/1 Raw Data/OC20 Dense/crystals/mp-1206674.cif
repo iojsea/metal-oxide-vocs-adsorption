@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Y3Cd3Au3
+_chemical_formula_sum              "Y3 Cd3 Au3"
+_cell_length_a       3.92343743
+_cell_length_b       7.93953535417789
+_cell_length_c       7.93953535417789
+_cell_angle_alpha    119.9999979515854
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.40769127  0.40769126999999994  1.0000
+  Y   Y2        1.0  0.0  0.9999999999999999  0.5923087299999998  1.0000
+  Y   Y3        1.0  0.0  0.59230873  0.0  1.0000
+  Cd  Cd1       1.0  0.5  0.73703465  0.7370346499999999  1.0000
+  Cd  Cd2       1.0  0.5  0.9999999999999999  0.26296534999999993  1.0000
+  Cd  Cd3       1.0  0.5  0.26296535000000004  0.0  1.0000
+  Au  Au1       1.0  0.5  0.666667  0.333333  1.0000
+  Au  Au2       1.0  0.5  0.3333329999999999  0.6666669999999999  1.0000
+  Au  Au3       1.0  0.0  0.0  0.0  1.0000

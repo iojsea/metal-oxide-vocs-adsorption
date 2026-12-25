@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Ti4Pt4
+_chemical_formula_sum              "Zr4 Ti4 Pt4"
+_cell_length_a       5.359404176974955
+_cell_length_b       5.476939204964587
+_cell_length_c       8.77826358
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.64555642188326
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.64974455  0.3248185599999999  0.56387561  1.0000
+  Zr  Zr2       1.0  0.3180418999999999  0.6589993999999999  0.44889424999999994  1.0000
+  Zr  Zr3       1.0  0.3180418999999999  0.6589993999999999  0.05110574999999999  1.0000
+  Zr  Zr4       1.0  0.64974455  0.3248185599999999  0.9361243899999999  1.0000
+  Ti  Ti1       1.0  0.69906838  0.84957727  0.75  1.0000
+  Ti  Ti2       1.0  0.8187087799999999  0.6530283199999999  0.25  1.0000
+  Ti  Ti3       1.0  0.81848659  0.16538671  0.25  1.0000
+  Ti  Ti4       1.0  0.33855095999999996  0.16936322999999995  0.25  1.0000
+  Pt  Pt1       1.0  0.9894463299999999  0.9948374299999998  0.49128917  1.0000
+  Pt  Pt2       1.0  0.9894463299999999  0.9948374299999998  0.008710829999999998  1.0000
+  Pt  Pt3       1.0  0.20539810999999994  0.35688269999999994  0.75  1.0000
+  Pt  Pt4       1.0  0.20532159999999977  0.8484509699999998  0.75  1.0000

@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Cs2SnCl6
+_chemical_formula_sum              "Cs2 Sn1 Cl6"
+_cell_length_a       7.673887858693555
+_cell_length_b       7.673889965398317
+_cell_length_c       7.673889810001643
+_cell_angle_alpha    59.999995677767835
+_cell_angle_beta     60.00005993341485
+_cell_angle_gamma    60.000059443945524
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.2500001600000001  0.24999972999999998  0.25000009999999995  1.0000
+  Cs  Cs2       1.0  0.7500000400000001  0.75000016  0.7500000699999999  1.0000
+  Sn  Sn1       1.0  3.9999999999999974e-08  1.2000000000000002e-07  0.9999997  1.0000
+  Cl  Cl1       1.0  0.2329223300000001  0.7670777899999999  0.23292233999999998  1.0000
+  Cl  Cl2       1.0  0.23292215000000002  0.23292228999999998  0.7670778100000001  1.0000
+  Cl  Cl3       1.0  0.7670774000000001  0.23292263999999996  0.2329223599999999  1.0000
+  Cl  Cl4       1.0  0.76707779  0.23292166999999997  0.7670777599999999  1.0000
+  Cl  Cl5       1.0  0.7670778500000001  0.76707798  0.2329219899999998  1.0000
+  Cl  Cl6       1.0  0.23292225000000008  0.7670776099999999  0.76707787  1.0000

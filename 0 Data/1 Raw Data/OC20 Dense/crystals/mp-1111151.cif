@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       K3YCl6
+_chemical_formula_sum              "K3 Y1 Cl6"
+_cell_length_a       8.0643804
+_cell_length_b       8.064380782655759
+_cell_length_c       8.064380770805734
+_cell_angle_alpha    59.99999872936822
+_cell_angle_beta     59.99999820699219
+_cell_angle_gamma    59.99999824410772
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.24999999999999994  0.25  0.24999999999999997  1.0000
+  K   K2        1.0  0.7500000000000002  0.7500000000000001  0.7499999999999999  1.0000
+  K   K3        1.0  0.4999999999999999  0.5  0.49999999999999994  1.0000
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000
+  Cl  Cl1       1.0  0.23457736  0.7654226400000002  0.23457735999999998  1.0000
+  Cl  Cl2       1.0  0.76542264  0.7654226400000002  0.23457735999999998  1.0000
+  Cl  Cl3       1.0  0.76542264  0.23457736000000004  0.76542264  1.0000
+  Cl  Cl4       1.0  0.76542264  0.23457736000000004  0.23457735999999998  1.0000
+  Cl  Cl5       1.0  0.2345773599999999  0.7654226400000002  0.76542264  1.0000
+  Cl  Cl6       1.0  0.23457736  0.23457736000000004  0.76542264  1.0000

@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       NiSrSn3
+_chemical_formula_sum              "Ni1 Sr1 Sn3"
+_cell_length_a       4.845183880445919
+_cell_length_b       4.845183880282914
+_cell_length_c       6.524001972697359
+_cell_angle_alpha    111.79798946519558
+_cell_angle_beta     111.79798946630491
+_cell_angle_gamma    90.00000011077239
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.6587420699999998  0.6587420700000001  0.31748413000000003  1.0000
+  Sr  Sr1       1.0  0.99995211  0.9999521100000001  0.99990422  1.0000
+  Sn  Sn1       1.0  0.42998534  0.42998534  0.8599706799999999  1.0000
+  Sn  Sn2       1.0  0.74966024  0.24966024  0.49932048  1.0000
+  Sn  Sn3       1.0  0.24966024  0.74966024  0.49932048  1.0000

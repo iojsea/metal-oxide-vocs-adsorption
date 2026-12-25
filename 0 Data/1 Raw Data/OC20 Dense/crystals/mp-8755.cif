@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Na4K4Te4
+_chemical_formula_sum              "Na4 K4 Te4"
+_cell_length_a       5.25162284
+_cell_length_b       8.81548764
+_cell_length_c       9.57248544
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.25  0.64481588  0.9272744200000002  1.0000
+  Na  Na2       1.0  0.25  0.14481588  0.57272558  1.0000
+  Na  Na3       1.0  0.75  0.35518412  0.07272558  1.0000
+  Na  Na4       1.0  0.75  0.8551841200000001  0.42727442000000004  1.0000
+  K   K1        1.0  0.75  0.4852219400000001  0.68456757  1.0000
+  K   K2        1.0  0.25  0.01477806  0.18456757000000001  1.0000
+  K   K3        1.0  0.75  0.98522194  0.8154324300000001  1.0000
+  K   K4        1.0  0.25  0.51477806  0.31543243000000004  1.0000
+  Te  Te1       1.0  0.25  0.7769529  0.60821519  1.0000
+  Te  Te2       1.0  0.25  0.2769529  0.89178481  1.0000
+  Te  Te3       1.0  0.75  0.7230471  0.10821519000000002  1.0000
+  Te  Te4       1.0  0.75  0.2230471  0.39178481  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Sr4SeS3
+_chemical_formula_sum              "Sr4 Se1 S3"
+_cell_length_a       4.385080630674894
+_cell_length_b       7.599917315532976
+_cell_length_c       7.596590434965839
+_cell_angle_alpha    99.61479162054691
+_cell_angle_beta     106.77545301850208
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.25104763999999996  0.75549093  0.50209527  1.0000
+  Sr  Sr2       1.0  0.99895236  0.9945090700000001  0.9979047299999999  1.0000
+  Sr  Sr3       1.0  0.7533564  0.24593182  0.5067128  1.0000
+  Sr  Sr4       1.0  0.49664360000000013  0.50406818  0.9932872  1.0000
+  Se  Se1       1.0  0.12499999999999993  0.375  0.24999999999999997  1.0000
+  S   S1        1.0  0.8744666799999998  0.6254909700000001  0.7489333600000001  1.0000
+  S   S2        1.0  0.6250000000000001  0.8749999999999999  0.25  1.0000
+  S   S3        1.0  0.3755333200000001  0.12450902999999994  0.75106664  1.0000

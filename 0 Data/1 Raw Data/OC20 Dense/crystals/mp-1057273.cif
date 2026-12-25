@@ -1,0 +1,27 @@
+data_image0
+_chemical_formula_structural       Pb2
+_chemical_formula_sum              "Pb2"
+_cell_length_a       3.53930129685173
+_cell_length_b       3.53930129685173
+_cell_length_c       6.680327944398363
+_cell_angle_alpha    74.63870600851702
+_cell_angle_beta     74.63870600851702
+_cell_angle_gamma    59.999997068001285
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Pb  Pb1       1.0  0.09208637000000004  0.09208637000000008  0.7237398999999999  1.0000
+  Pb  Pb2       1.0  0.90791363  0.9079136299999999  0.27626009999999995  1.0000

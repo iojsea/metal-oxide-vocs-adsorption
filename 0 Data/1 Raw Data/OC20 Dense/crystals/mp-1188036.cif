@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Zr2Ni2H2
+_chemical_formula_sum              "Zr2 Ni2 H2"
+_cell_length_a       5.430364887216991
+_cell_length_b       5.430364887216991
+_cell_length_c       4.09562144
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    35.87418906439206
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.8573296200000001  0.8573296199999998  0.25  1.0000
+  Zr  Zr2       1.0  0.14267038  0.14267037999999999  0.749999  1.0000
+  Ni  Ni1       1.0  0.57255793  0.5725579299999999  0.25  1.0000
+  Ni  Ni2       1.0  0.42744207000000006  0.42744206999999995  0.749999  1.0000
+  H   H1        1.0  0.21724860000000001  0.21724859999999996  0.25  1.0000
+  H   H2        1.0  0.7827494000000002  0.7827493999999999  0.749999  1.0000

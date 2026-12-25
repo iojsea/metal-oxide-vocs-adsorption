@@ -1,0 +1,11 @@
+{
+  "surface": "ZnO_100",
+  "target_source": "Exp07_prediction",
+  "best_epoch": 174,
+  "train": 234,
+  "val": 34,
+  "test": 68,
+  "r2": 0.6021658906503731,
+  "mae": 0.13705188649542188,
+  "rmse": 0.22511628873823963
+}

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       S4Fe2Rb2
+_chemical_formula_sum              "S4 Fe2 Rb2"
+_cell_length_a       5.4042604475939315
+_cell_length_b       6.851656569735701
+_cell_length_c       6.851656578707897
+_cell_angle_alpha    116.30911953643451
+_cell_angle_beta     101.14635160104069
+_cell_angle_gamma    101.14635166438958
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.4047986899999999  0.9120076599999998  0.7152517499999999  1.0000
+  S   S2        1.0  0.09520131  0.28474825  0.08799233999999999  1.0000
+  S   S3        1.0  0.9047986899999999  0.71525175  0.91200766  1.0000
+  S   S4        1.0  0.59520131  0.08799233999999999  0.28474825  1.0000
+  Fe  Fe1       1.0  0.25  0.99750547  0.0024945299999999775  1.0000
+  Fe  Fe2       1.0  0.75  0.0024945299999999996  0.9975054700000001  1.0000
+  Rb  Rb1       1.0  0.75  0.6459656399999999  0.3540343599999999  1.0000
+  Rb  Rb2       1.0  0.24999999999999994  0.35403435999999994  0.64596564  1.0000

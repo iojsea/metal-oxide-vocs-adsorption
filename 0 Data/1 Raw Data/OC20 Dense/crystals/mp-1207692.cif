@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Y2Zn6P6
+_chemical_formula_sum              "Y2 Zn6 P6"
+_cell_length_a       4.038628055441089
+_cell_length_b       4.038628055441089
+_cell_length_c       20.09224459
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000156348432
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000
+  Y   Y2        1.0  0.0  0.0  0.5  1.0000
+  Zn  Zn1       1.0  0.6666669999999999  0.33333299999999993  0.25  1.0000
+  Zn  Zn2       1.0  0.333333  0.666667  0.75  1.0000
+  Zn  Zn3       1.0  0.6666669999999999  0.33333299999999993  0.8716853500000001  1.0000
+  Zn  Zn4       1.0  0.333333  0.666667  0.12831465  1.0000
+  Zn  Zn5       1.0  0.333333  0.666667  0.37168535  1.0000
+  Zn  Zn6       1.0  0.6666669999999999  0.33333299999999993  0.62831465  1.0000
+  P   P1        1.0  0.6666669999999999  0.33333299999999993  0.41590970000000005  1.0000
+  P   P2        1.0  0.333333  0.666667  0.5840903000000001  1.0000
+  P   P3        1.0  0.333333  0.666667  0.9159097  1.0000
+  P   P4        1.0  0.6666669999999999  0.33333299999999993  0.0840903  1.0000
+  P   P5        1.0  0.6666669999999999  0.33333299999999993  0.75  1.0000
+  P   P6        1.0  0.333333  0.666667  0.25  1.0000

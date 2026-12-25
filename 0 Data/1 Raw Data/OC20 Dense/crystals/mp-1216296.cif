@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       VPd4
+_chemical_formula_sum              "V1 Pd4"
+_cell_length_a       2.7854870613670077
+_cell_length_b       2.7854870613670077
+_cell_length_c       11.426197636868363
+_cell_angle_alpha    82.99878581123745
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.0  0.0  0.0  1.0000
+  Pd  Pd1       1.0  0.60418328  0.20836655  0.18745017  1.0000
+  Pd  Pd2       1.0  0.20107162999999997  0.40214325999999995  0.3967851  1.0000
+  Pd  Pd3       1.0  0.7989283699999999  0.5978567400000002  0.6032149  1.0000
+  Pd  Pd4       1.0  0.3958167199999999  0.7916334499999998  0.81254983  1.0000

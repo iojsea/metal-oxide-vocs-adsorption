@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Na4Co2S4
+_chemical_formula_sum              "Na4 Co2 S4"
+_cell_length_a       5.5040849174400215
+_cell_length_b       6.294605156798075
+_cell_length_c       7.026600799380258
+_cell_angle_alpha    116.60615261733332
+_cell_angle_beta     113.05487977962646
+_cell_angle_gamma    89.99604449007532
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.8567052300000001  0.5135012999999999  0.7133353399999999  1.0000
+  Na  Na2       1.0  0.64336933  0.8003143999999999  0.28683090000000006  1.0000
+  Na  Na3       1.0  0.14329477  0.48649869999999995  0.28666466  1.0000
+  Na  Na4       1.0  0.35663067  0.19968559999999996  0.7131691  1.0000
+  Co  Co1       1.0  0.2500009999999999  0.9999852299999998  0.9999858800000002  1.0000
+  Co  Co2       1.0  0.749999  1.4769999999999975e-05  1.412000000000248e-05  1.0000
+  S   S1        1.0  0.10984412000000003  0.9033064799999999  0.21972395999999994  1.0000
+  S   S2        1.0  0.6098806  0.3163653  0.21982414000000008  1.0000
+  S   S3        1.0  0.89015588  0.09669351999999996  0.78027604  1.0000
+  S   S4        1.0  0.3901194  0.6836346999999999  0.7801758599999999  1.0000

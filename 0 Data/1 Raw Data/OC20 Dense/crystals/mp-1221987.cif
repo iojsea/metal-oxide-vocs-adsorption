@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Mn2CrSe3
+_chemical_formula_sum              "Mn2 Cr1 Se3"
+_cell_length_a       3.561757484172059
+_cell_length_b       5.0685622
+_cell_length_c       6.12594007937502
+_cell_angle_alpha    114.43726727658866
+_cell_angle_beta     106.90053297174948
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.66681306  0.66681306  0.33362512000000005  1.0000
+  Mn  Mn2       1.0  0.3331869399999999  0.33318694  0.66637488  1.0000
+  Cr  Cr1       1.0  0.0  0.0  0.0  1.0000
+  Se  Se1       1.0  0.33757534999999994  0.8375753500000002  0.6751517  1.0000
+  Se  Se2       1.0  0.0  0.5  0.0  1.0000
+  Se  Se3       1.0  0.66242465  0.16242465  0.3248483  1.0000

@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       Mo8P5
+_chemical_formula_sum              "Mo8 P5"
+_cell_length_a       3.21143014
+_cell_length_b       6.595617549846391
+_cell_length_c       9.488953667795228
+_cell_angle_alpha    109.37495726118182
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mo  Mo1       1.0  0.0  0.00428147  0.0024189999999999997  1.0000
+  Mo  Mo2       1.0  0.0  0.23647385000000004  0.7800870699999999  1.0000
+  Mo  Mo3       1.0  0.0  0.7908122100000001  0.24929241000000002  1.0000
+  Mo  Mo4       1.0  0.0  0.35800185000000007  0.30743799  1.0000
+  Mo  Mo5       1.0  0.0  0.7986578200000001  0.57100835  1.0000
+  Mo  Mo6       1.0  0.5  0.39781423  0.05196432000000001  1.0000
+  Mo  Mo7       1.0  0.5  0.6101277200000002  0.78152649  1.0000
+  Mo  Mo8       1.0  0.5  0.1289866  0.4973773599999999  1.0000
+  P   P1        1.0  0.0  0.42423315000000006  0.5748866099999999  1.0000
+  P   P2        1.0  0.0  0.62486372  0.9825675099999999  1.0000
+  P   P3        1.0  0.5  0.062439320000000006  0.20754863999999998  1.0000
+  P   P4        1.0  0.5  0.65240112  0.3763137  1.0000
+  P   P5        1.0  0.5  0.9782069300000001  0.78787055  1.0000

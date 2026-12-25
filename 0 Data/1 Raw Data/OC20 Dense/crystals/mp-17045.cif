@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Rh10Hf6
+_chemical_formula_sum              "Rh10 Hf6"
+_cell_length_a       4.3076481
+_cell_length_b       5.62414362
+_cell_length_c       10.9348115
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rh  Rh1       1.0  0.5  0.18272473999999997  0.8927168099999999  1.0000
+  Rh  Rh2       1.0  0.5  0.81727526  0.10728318999999999  1.0000
+  Rh  Rh3       1.0  0.5  0.68272474  0.60728319  1.0000
+  Rh  Rh4       1.0  0.5  0.31727526000000006  0.39271681  1.0000
+  Rh  Rh5       1.0  0.0  0.39887499000000004  0.74210628  1.0000
+  Rh  Rh6       1.0  0.0  0.60112501  0.25789372  1.0000
+  Rh  Rh7       1.0  0.0  0.0  0.5  1.0000
+  Rh  Rh8       1.0  0.0  0.5  0.0  1.0000
+  Rh  Rh9       1.0  0.0  0.10112501000000002  0.24210628  1.0000
+  Rh  Rh10      1.0  0.0  0.8988749900000002  0.75789372  1.0000
+  Hf  Hf1       1.0  0.5  0.15630714  0.64551801  1.0000
+  Hf  Hf2       1.0  0.5  0.84369286  0.35448198999999997  1.0000
+  Hf  Hf3       1.0  0.5  0.65630714  0.8544819899999999  1.0000
+  Hf  Hf4       1.0  0.5  0.34369286  0.14551801  1.0000
+  Hf  Hf5       1.0  0.0  0.5  0.5  1.0000
+  Hf  Hf6       1.0  0.0  0.0  0.0  1.0000

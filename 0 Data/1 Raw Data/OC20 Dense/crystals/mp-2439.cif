@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ni5Zr
+_chemical_formula_sum              "Ni5 Zr1"
+_cell_length_a       4.781970837081569
+_cell_length_b       4.781970835412895
+_cell_length_c       4.78197084
+_cell_angle_alpha    60.00000010662015
+_cell_angle_beta     60.00000011816336
+_cell_angle_gamma    60.00000002729362
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.25  0.25  0.25  1.0000
+  Ni  Ni2       1.0  0.62397238  0.6239723800000001  0.6239723800000001  1.0000
+  Ni  Ni3       1.0  0.62397238  0.6239723800000001  0.12808284999999997  1.0000
+  Ni  Ni4       1.0  0.12808284999999994  0.6239723800000001  0.62397238  1.0000
+  Ni  Ni5       1.0  0.62397238  0.12808285  0.62397238  1.0000
+  Zr  Zr1       1.0  0.0  0.0  0.0  1.0000

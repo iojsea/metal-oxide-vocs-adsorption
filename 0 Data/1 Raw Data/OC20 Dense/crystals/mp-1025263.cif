@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Ti2NiS4
+_chemical_formula_sum              "Ti2 Ni1 S4"
+_cell_length_a       3.4341905
+_cell_length_b       5.913208194758258
+_cell_length_c       6.622127959641881
+_cell_angle_alpha    116.29945671552012
+_cell_angle_beta     105.02832884874981
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.25691020000000003  0.2634987100000001  0.5138204000000001  1.0000
+  Ti  Ti2       1.0  0.7430898  0.73650129  0.48617960000000005  1.0000
+  Ni  Ni1       1.0  0.0  0.0  0.0  1.0000
+  S   S1        1.0  0.11791528000000001  0.44609799  0.23583056000000005  1.0000
+  S   S2        1.0  0.88208472  0.55390201  0.76416944  1.0000
+  S   S3        1.0  0.37613069  0.03746739999999998  0.75226137  1.0000
+  S   S4        1.0  0.62386931  0.9625326000000001  0.24773863000000004  1.0000

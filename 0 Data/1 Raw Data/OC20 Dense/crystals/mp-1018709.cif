@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Hf2GaSb3
+_chemical_formula_sum              "Hf2 Ga1 Sb3"
+_cell_length_a       3.95636164
+_cell_length_b       3.95636164
+_cell_length_c       8.75591052
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.49999999999999994  0.0  0.73922739  1.0000
+  Hf  Hf2       1.0  0.0  0.49999999999999994  0.26077261  1.0000
+  Ga  Ga1       1.0  0.49999999999999994  0.49999999999999994  0.0  1.0000
+  Sb  Sb1       1.0  0.49999999999999994  0.0  0.38419768  1.0000
+  Sb  Sb2       1.0  0.0  0.49999999999999994  0.61580232  1.0000
+  Sb  Sb3       1.0  0.0  0.0  0.0  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       K4Zn2Se4
+_chemical_formula_sum              "K4 Zn2 Se4"
+_cell_length_a       6.66467821
+_cell_length_b       7.183723945647483
+_cell_length_c       8.33797349629591
+_cell_angle_alpha    115.51730255725228
+_cell_angle_beta     113.55680594138585
+_cell_angle_gamma    90.00000003217168
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.64143769  0.81154134  0.28287537999999995  1.0000
+  K   K2        1.0  0.35856231000000005  0.18845866000000014  0.7171246200000001  1.0000
+  K   K3        1.0  0.14143768999999998  0.4713340399999999  0.28287537999999995  1.0000
+  K   K4        1.0  0.85856231  0.52866596  0.71712462  1.0000
+  Zn  Zn1       1.0  0.75  0.0  0.0  1.0000
+  Zn  Zn2       1.0  0.25  0.0  0.0  1.0000
+  Se  Se1       1.0  0.3950887799999999  0.70550409  0.79017755  1.0000
+  Se  Se2       1.0  0.6049112199999999  0.29449591  0.20982245  1.0000
+  Se  Se3       1.0  0.89508878  0.08467346000000013  0.7901775500000001  1.0000
+  Se  Se4       1.0  0.10491122000000007  0.9153265400000001  0.20982245000000013  1.0000

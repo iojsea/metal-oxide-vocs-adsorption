@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Si3P3Rh
+_chemical_formula_sum              "Si3 P3 Rh1"
+_cell_length_a       4.956359809621493
+_cell_length_b       4.937968767851589
+_cell_length_c       5.556121877778371
+_cell_angle_alpha    108.13215255905304
+_cell_angle_beta     108.81163728921788
+_cell_angle_gamma    95.0576689331548
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.39879005000000006  0.4150487500000001  0.6368783400000001  1.0000
+  Si  Si2       1.0  0.5887962800000001  0.5966647  0.36519479  1.0000
+  Si  Si3       1.0  0.8409570499999999  0.28671480999999993  0.84059978  1.0000
+  P   P1        1.0  0.7077849300000001  0.16127741999999998  0.15686464999999997  1.0000
+  P   P2        1.0  0.29290062  0.84948274  0.8528059000000001  1.0000
+  P   P3        1.0  0.15823711000000013  0.7067289400000001  0.14734941000000001  1.0000
+  Rh  Rh1       1.0  0.9981339600000001  0.9984826500000001  0.50030713  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ga2Ag2Te4
+_chemical_formula_sum              "Ga2 Ag2 Te4"
+_cell_length_a       6.4996565063619185
+_cell_length_b       6.499656507192449
+_cell_length_c       7.762195406721426
+_cell_angle_alpha    114.75089045018932
+_cell_angle_beta     114.75089046319853
+_cell_angle_gamma    90.00000005461118
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.75  0.25  0.4999999999999999  1.0000
+  Ga  Ga2       1.0  0.5  0.5  0.0  1.0000
+  Ag  Ag1       1.0  0.24999999999999997  0.7499999999999999  0.49999999999999994  1.0000
+  Ag  Ag2       1.0  0.0  0.0  0.0  1.0000
+  Te  Te1       1.0  0.39180629000000006  0.37499999999999994  0.25  1.0000
+  Te  Te2       1.0  0.125  0.60819371  0.75  1.0000
+  Te  Te3       1.0  0.625  0.14180629  0.75  1.0000
+  Te  Te4       1.0  0.85819371  0.875  0.25  1.0000

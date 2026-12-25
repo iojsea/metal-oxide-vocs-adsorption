@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       CrCuS2
+_chemical_formula_sum              "Cr1 Cu1 S2"
+_cell_length_a       6.3637609842295815
+_cell_length_b       6.363760662523598
+_cell_length_c       6.363761450230963
+_cell_angle_alpha    31.74480799652438
+_cell_angle_beta     31.74481282566041
+_cell_angle_gamma    31.744812412938664
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.0008312199999999999  0.00083122  0.0008312199999999999  1.0000
+  Cu  Cu1       1.0  0.8541963100000001  0.8541963100000001  0.8541963099999997  1.0000
+  S   S1        1.0  0.25558635  0.25558634999999996  0.25558635000000013  1.0000
+  S   S2        1.0  0.73398612  0.7339861199999999  0.7339861200000001  1.0000

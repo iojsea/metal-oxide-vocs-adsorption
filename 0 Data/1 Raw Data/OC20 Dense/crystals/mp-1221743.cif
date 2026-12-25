@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Mn3CdTe4
+_chemical_formula_sum              "Mn3 Cd1 Te4"
+_cell_length_a       4.282810815246662
+_cell_length_b       4.282810815246662
+_cell_length_c       14.094172714520225
+_cell_angle_alpha    90.0
+_cell_angle_beta     81.26089074861495
+_cell_angle_gamma    119.99999999999999
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.49939138  0.2496956900000001  0.25091293  1.0000
+  Mn  Mn2       1.0  3.860999999985898e-05  0.5000193099999997  0.49994207999999996  1.0000
+  Mn  Mn3       1.0  0.5021595699999997  0.7510797899999999  0.7467606399999999  1.0000
+  Cd  Cd1       1.0  0.99908787  0.99954393  0.0013682000000000245  1.0000
+  Te  Te1       1.0  0.8706128000000001  0.9353064  0.1940808  1.0000
+  Te  Te2       1.0  0.37461903999999985  0.1873095199999997  0.4380714399999999  1.0000
+  Te  Te3       1.0  0.8748343099999998  0.4374171499999994  0.6877485399999999  1.0000
+  Te  Te4       1.0  0.3792564299999997  0.6896282100000001  0.9311153599999998  1.0000

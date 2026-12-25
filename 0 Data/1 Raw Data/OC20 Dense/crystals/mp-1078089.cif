@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Pd3Pb2Se2
+_chemical_formula_sum              "Pd3 Pb2 Se2"
+_cell_length_a       6.119353189768637
+_cell_length_b       6.119353189768637
+_cell_length_c       6.0988364850652035
+_cell_angle_alpha    59.88865690922526
+_cell_angle_beta     59.88865690922526
+_cell_angle_gamma    59.999994272399505
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Pd  Pd1       1.0  0.5  0.49999999999999994  0.0  1.0000
+  Pd  Pd2       1.0  0.49999999999999994  0.0  0.0  1.0000
+  Pd  Pd3       1.0  8.379807783636163e-17  0.49999999999999994  0.0  1.0000
+  Pb  Pb1       1.0  0.0  0.0  0.0  1.0000
+  Pb  Pb2       1.0  0.5  0.4999999999999999  0.4999999999999999  1.0000
+  Se  Se1       1.0  0.21497593  0.21497593000000004  0.35507221999999994  1.0000
+  Se  Se2       1.0  0.78502407  0.78502407  0.6449277799999997  1.0000

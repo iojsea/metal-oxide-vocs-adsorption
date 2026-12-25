@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Sr2Cd4
+_chemical_formula_sum              "Sr2 Cd4"
+_cell_length_a       5.238760766931693
+_cell_length_b       6.572164321824188
+_cell_length_c       6.572164330417288
+_cell_angle_alpha    78.00452033121847
+_cell_angle_beta     66.51201584090904
+_cell_angle_gamma    66.51201577957333
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.45418673999999987  0.29581326  0.7958132599999999  1.0000
+  Sr  Sr2       1.0  0.5458132600000001  0.7041867399999999  0.20418673999999995  1.0000
+  Cd  Cd1       1.0  0.83544335  0.10940438  0.21970892999999997  1.0000
+  Cd  Cd2       1.0  0.1645566500000001  0.8905956199999999  0.7802910699999999  1.0000
+  Cd  Cd3       1.0  0.16455665  0.28029107  0.39059562  1.0000
+  Cd  Cd4       1.0  0.83544335  0.71970893  0.60940438  1.0000

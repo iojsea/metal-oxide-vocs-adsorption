@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       P3Zr3Mo3
+_chemical_formula_sum              "P3 Zr3 Mo3"
+_cell_length_a       6.98087851
+_cell_length_b       6.980878512159773
+_cell_length_c       3.46286753
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000003715185
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.66666667  0.33333333  0.0  1.0000
+  P   P2        1.0  0.33333333  0.66666667  0.0  1.0000
+  P   P3        1.0  0.0  0.0  0.49999999999999994  1.0000
+  Zr  Zr1       1.0  0.40408563000000003  0.40408563000000003  0.49999999999999994  1.0000
+  Zr  Zr2       1.0  0.59591437  0.0  0.49999999999999994  1.0000
+  Zr  Zr3       1.0  0.0  0.59591437  0.49999999999999994  1.0000
+  Mo  Mo1       1.0  0.0  0.25133287  0.0  1.0000
+  Mo  Mo2       1.0  0.25133287  0.0  0.0  1.0000
+  Mo  Mo3       1.0  0.7486671300000001  0.74866713  0.0  1.0000

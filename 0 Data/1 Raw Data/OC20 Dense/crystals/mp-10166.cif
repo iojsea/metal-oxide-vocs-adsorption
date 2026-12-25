@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Na2Al2Se4
+_chemical_formula_sum              "Na2 Al2 Se4"
+_cell_length_a       6.43753085226507
+_cell_length_b       6.370626746621625
+_cell_length_c       6.3706267560877805
+_cell_angle_alpha    75.2099086175488
+_cell_angle_beta     59.651985490963845
+_cell_angle_gamma    59.65198555092744
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.25  0.0  0.0  1.0000
+  Na  Na2       1.0  0.75  0.0  0.0  1.0000
+  Al  Al1       1.0  0.25000000000000006  0.49999999999999994  0.4999999999999999  1.0000
+  Al  Al2       1.0  0.75  0.49999999999999994  0.49999999999999983  1.0000
+  Se  Se1       1.0  0.16854408  0.49999999999999994  0.16291184000000003  1.0000
+  Se  Se2       1.0  0.33145592000000007  0.8370881599999999  0.4999999999999999  1.0000
+  Se  Se3       1.0  0.6685440800000001  0.16291184  0.49999999999999983  1.0000
+  Se  Se4       1.0  0.8314559200000001  0.49999999999999994  0.8370881599999997  1.0000

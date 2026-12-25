@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ni4Si4Ti4
+_chemical_formula_sum              "Ni4 Si4 Ti4"
+_cell_length_a       3.6852259
+_cell_length_b       6.19784348
+_cell_length_c       7.07460684
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.7500000000000001  0.8590688600000002  0.55991228  1.0000
+  Ni  Ni2       1.0  0.25  0.14093114  0.44008772000000007  1.0000
+  Ni  Ni3       1.0  0.7500000000000001  0.35906886000000005  0.94008772  1.0000
+  Ni  Ni4       1.0  0.25  0.6409311400000001  0.05991228  1.0000
+  Si  Si1       1.0  0.7500000000000001  0.23438896  0.62238586  1.0000
+  Si  Si2       1.0  0.25  0.7656110400000001  0.37761414000000004  1.0000
+  Si  Si3       1.0  0.7500000000000001  0.7343889600000001  0.87761414  1.0000
+  Si  Si4       1.0  0.25  0.26561104  0.12238586  1.0000
+  Ti  Ti1       1.0  0.7500000000000001  0.97685523  0.18068139  1.0000
+  Ti  Ti2       1.0  0.25  0.02314477  0.81931861  1.0000
+  Ti  Ti3       1.0  0.7500000000000001  0.4768552300000001  0.31931861  1.0000
+  Ti  Ti4       1.0  0.25  0.52314477  0.68068139  1.0000

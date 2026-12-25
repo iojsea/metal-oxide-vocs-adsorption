@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Si4P4Os
+_chemical_formula_sum              "Si4 P4 Os1"
+_cell_length_a       5.002923715012273
+_cell_length_b       5.683371156940008
+_cell_length_c       6.244745083338797
+_cell_angle_alpha    85.71965818101958
+_cell_angle_beta     68.33311126388242
+_cell_angle_gamma    70.89452153777773
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.9955168899999999  0.00032032000000000024  0.9915012200000002  1.0000
+  Si  Si2       1.0  0.38973673  0.37054851  0.736223  1.0000
+  Si  Si3       1.0  0.5135417  0.62015879  0.18405950999999998  1.0000
+  Si  Si4       1.0  0.8223807000000001  0.8022590099999998  0.5309322699999999  1.0000
+  P   P1        1.0  0.31277993  0.04052677999999999  0.62193673  1.0000
+  P   P2        1.0  0.49309117  0.25257857  0.0622004  1.0000
+  P   P3        1.0  0.7739776299999999  0.43699967999999995  0.42593500999999995  1.0000
+  P   P4        1.0  0.91958487  0.66707531  0.86668289  1.0000
+  Os  Os1       1.0  0.15229039  0.026133039999999996  0.30282898  1.0000

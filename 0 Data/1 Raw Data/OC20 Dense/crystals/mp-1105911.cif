@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Ti4Pd12
+_chemical_formula_sum              "Ti4 Pd12"
+_cell_length_a       5.593986704410998
+_cell_length_b       5.593986704410998
+_cell_length_c       9.10398345
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.001949587201
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.0  0.0  0.5  1.0000
+  Ti  Ti2       1.0  0.0  0.0  0.0  1.0000
+  Ti  Ti3       1.0  0.6666869799999999  0.33331301999999996  0.7499999999999999  1.0000
+  Ti  Ti4       1.0  0.3333130200000001  0.6666869800000002  0.25  1.0000
+  Pd  Pd1       1.0  0.5  0.0  0.5  1.0000
+  Pd  Pd2       1.0  0.5  0.5  0.5  1.0000
+  Pd  Pd3       1.0  0.0  0.5  0.5  1.0000
+  Pd  Pd4       1.0  0.5  0.0  0.0  1.0000
+  Pd  Pd5       1.0  0.5  0.5  0.0  1.0000
+  Pd  Pd6       1.0  0.0  0.5  0.0  1.0000
+  Pd  Pd7       1.0  0.16633270000000006  0.33266613000000006  0.7499999999999999  1.0000
+  Pd  Pd8       1.0  0.16633518000000014  0.8336648200000002  0.7499999999999999  1.0000
+  Pd  Pd9       1.0  0.6673338700000002  0.8336673000000001  0.7499999999999999  1.0000
+  Pd  Pd10      1.0  0.8336673000000002  0.6673338700000001  0.25  1.0000
+  Pd  Pd11      1.0  0.8336648200000001  0.16633517999999994  0.25  1.0000
+  Pd  Pd12      1.0  0.33266613  0.1663327  0.25  1.0000

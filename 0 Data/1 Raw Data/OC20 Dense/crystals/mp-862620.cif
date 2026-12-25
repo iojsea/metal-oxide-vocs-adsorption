@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ir2Ru6
+_chemical_formula_sum              "Ir2 Ru6"
+_cell_length_a       5.47774753
+_cell_length_b       5.4777465779053705
+_cell_length_c       4.32359334
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000568924463
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ir  Ir1       1.0  0.333334  0.666667  0.749999  1.0000
+  Ir  Ir2       1.0  0.6666679999999999  0.333335  0.250001  1.0000
+  Ru  Ru1       1.0  0.16592739  0.33185478  0.250001  1.0000
+  Ru  Ru2       1.0  0.66814522  0.83407261  0.250001  1.0000
+  Ru  Ru3       1.0  0.16592739000000004  0.83407261  0.250001  1.0000
+  Ru  Ru4       1.0  0.83407361  0.66814522  0.749999  1.0000
+  Ru  Ru5       1.0  0.33185578  0.16592739  0.749999  1.0000
+  Ru  Ru6       1.0  0.8340736099999999  0.16592739  0.749999  1.0000

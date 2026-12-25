@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       NSr2
+_chemical_formula_sum              "N1 Sr2"
+_cell_length_a       7.412801158887464
+_cell_length_b       7.4128011562241065
+_cell_length_c       7.412801158128054
+_cell_angle_alpha    30.497843834743072
+_cell_angle_beta     30.497843851185056
+_cell_angle_gamma    30.497843828035027
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.0  0.0  0.0  1.0000
+  Sr  Sr1       1.0  0.26776864000000006  0.26776863999999995  0.26776864000000006  1.0000
+  Sr  Sr2       1.0  0.7322313599999997  0.7322313600000001  0.73223136  1.0000

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       MoPd2Rh
+_chemical_formula_sum              "Mo1 Pd2 Rh1"
+_cell_length_a       2.7855891534440755
+_cell_length_b       2.7855891534440755
+_cell_length_c       9.248051717844618
+_cell_angle_alpha    81.33806290506008
+_cell_angle_beta     98.66193709493993
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mo  Mo1       1.0  0.0018078999999999966  0.9981921000000001  0.005423709999999998  1.0000
+  Pd  Pd1       1.0  0.4993446799999999  0.5006553199999998  0.49803403999999996  1.0000
+  Pd  Pd2       1.0  0.25197389999999975  0.7480260999999997  0.7559217099999999  1.0000
+  Rh  Rh1       1.0  0.74687351  0.25312649000000004  0.24062053  1.0000

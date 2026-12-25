@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si4Ca4Pt4
+_chemical_formula_sum              "Si4 Ca4 Pt4"
+_cell_length_a       4.40331508
+_cell_length_b       7.22465299
+_cell_length_c       7.31110877
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.25  0.8260957499999999  0.08187274  1.0000
+  Si  Si2       1.0  0.25  0.32609575  0.41812726  1.0000
+  Si  Si3       1.0  0.75  0.17390424999999998  0.9181272599999999  1.0000
+  Si  Si4       1.0  0.75  0.67390425  0.58187274  1.0000
+  Ca  Ca1       1.0  0.75  0.50573977  0.18899635  1.0000
+  Ca  Ca2       1.0  0.25  0.9942602299999999  0.68899635  1.0000
+  Ca  Ca3       1.0  0.75  0.00573977  0.31100365  1.0000
+  Ca  Ca4       1.0  0.25  0.49426022999999997  0.81100365  1.0000
+  Pt  Pt1       1.0  0.25  0.6906861399999998  0.40296753  1.0000
+  Pt  Pt2       1.0  0.25  0.19068613999999998  0.09703247  1.0000
+  Pt  Pt3       1.0  0.75  0.8093138599999999  0.90296753  1.0000
+  Pt  Pt4       1.0  0.75  0.30931385999999994  0.59703247  1.0000

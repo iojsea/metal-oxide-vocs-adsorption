@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       CoCl2
+_chemical_formula_sum              "Co1 Cl2"
+_cell_length_a       12.4628398526438
+_cell_length_b       5.546305906343286
+_cell_length_c       6.467519670190114
+_cell_angle_alpha    147.70044355810475
+_cell_angle_beta     164.47087367528943
+_cell_angle_gamma    28.682586370939593
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.0  0.0  0.0  1.0000
+  Cl  Cl1       1.0  0.3274030900000001  0.11184649999999995  1.0937333765690043e-16  1.0000
+  Cl  Cl2       1.0  0.67259691  0.8881534999999999  0.0  1.0000

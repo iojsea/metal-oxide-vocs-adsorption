@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       V3NiS6
+_chemical_formula_sum              "V3 Ni1 S6"
+_cell_length_a       6.624431417222871
+_cell_length_b       6.62443137605963
+_cell_length_c       6.624431628482125
+_cell_angle_alpha    50.53220834195703
+_cell_angle_beta     50.53220870636309
+_cell_angle_gamma    50.53220561552853
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.0  0.0  0.0  1.0000
+  V   V2        1.0  0.32951646  0.32951646  0.3295164599999999  1.0000
+  V   V3        1.0  0.6704835400000003  0.6704835399999999  0.6704835399999999  1.0000
+  Ni  Ni1       1.0  0.5000000000000001  0.49999999999999994  0.5000000000000001  1.0000
+  S   S1        1.0  0.41420473  0.08672695000000001  0.7522496299999999  1.0000
+  S   S2        1.0  0.75224963  0.41420473  0.08672695000000001  1.0000
+  S   S3        1.0  0.08672694999999997  0.75224963  0.41420473  1.0000
+  S   S4        1.0  0.9132730500000001  0.24775036999999997  0.5857952699999999  1.0000
+  S   S5        1.0  0.24775037000000005  0.5857952699999999  0.9132730499999999  1.0000
+  S   S6        1.0  0.5857952699999999  0.91327305  0.24775037000000003  1.0000

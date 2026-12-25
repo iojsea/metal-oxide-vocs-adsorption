@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sc4Mn6Si2
+_chemical_formula_sum              "Sc4 Mn6 Si2"
+_cell_length_a       4.950766819907678
+_cell_length_b       4.950766819907678
+_cell_length_c       8.14890271
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000026603584
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.666667  0.333333  0.43377816  1.0000
+  Sc  Sc2       1.0  0.3333330000000001  0.6666670000000001  0.56622184  1.0000
+  Sc  Sc3       1.0  0.3333330000000001  0.6666670000000001  0.9337781600000001  1.0000
+  Sc  Sc4       1.0  0.666667  0.333333  0.06622184  1.0000
+  Mn  Mn1       1.0  0.8253981300000001  0.17460187  0.75  1.0000
+  Mn  Mn2       1.0  0.1746018700000001  0.8253981300000001  0.25  1.0000
+  Mn  Mn3       1.0  0.34920375  0.17460187000000002  0.75  1.0000
+  Mn  Mn4       1.0  0.6507962500000001  0.8253981300000001  0.25  1.0000
+  Mn  Mn5       1.0  0.8253981300000003  0.6507962500000001  0.75  1.0000
+  Mn  Mn6       1.0  0.17460187000000005  0.34920375000000003  0.25  1.0000
+  Si  Si1       1.0  0.0  0.0  0.0  1.0000
+  Si  Si2       1.0  0.0  0.0  0.5  1.0000

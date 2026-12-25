@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cr4Se6
+_chemical_formula_sum              "Cr4 Se6"
+_cell_length_a       6.729404847726521
+_cell_length_b       6.729404855815195
+_cell_length_c       6.729404854910086
+_cell_angle_alpha    54.528271526666934
+_cell_angle_beta     54.528271499739034
+_cell_angle_gamma    54.52827145739125
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.0  0.0  0.0  1.0000
+  Cr  Cr2       1.0  0.5  0.4999999999999999  0.5000000000000001  1.0000
+  Cr  Cr3       1.0  0.32428457  0.32428457  0.32428457  1.0000
+  Cr  Cr4       1.0  0.6757154299999999  0.67571543  0.67571543  1.0000
+  Se  Se1       1.0  0.5952679799999999  0.9050658899999999  0.26123662000000003  1.0000
+  Se  Se2       1.0  0.26123662000000003  0.59526798  0.90506589  1.0000
+  Se  Se3       1.0  0.90506589  0.26123662  0.5952679800000001  1.0000
+  Se  Se4       1.0  0.4047320200000001  0.09493411  0.7387633799999999  1.0000
+  Se  Se5       1.0  0.7387633799999999  0.40473201999999997  0.0949341100000002  1.0000
+  Se  Se6       1.0  0.09493410999999999  0.73876338  0.40473202  1.0000

@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Nb4N3
+_chemical_formula_sum              "Nb4 N3"
+_cell_length_a       4.448454557714678
+_cell_length_b       4.448454878680827
+_cell_length_c       5.3882755946161
+_cell_angle_alpha    114.38023503585609
+_cell_angle_beta     114.3802369483756
+_cell_angle_gamma    89.99999522010077
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.5  0.0  0.0  1.0000
+  Nb  Nb2       1.0  0.74612241  0.7461224100000001  0.4922448300000001  1.0000
+  Nb  Nb3       1.0  0.25387759  0.25387759  0.5077551700000001  1.0000
+  Nb  Nb4       1.0  0.0  0.5  2.0615036962393998e-17  1.0000
+  N   N1        1.0  0.75  0.25  0.5  1.0000
+  N   N2        1.0  0.25  0.75  0.5  1.0000
+  N   N3        1.0  0.0  0.0  0.0  1.0000

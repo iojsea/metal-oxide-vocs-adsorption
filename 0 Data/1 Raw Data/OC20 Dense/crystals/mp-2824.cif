@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Al4Pd8
+_chemical_formula_sum              "Al4 Pd8"
+_cell_length_a       4.14756516
+_cell_length_b       5.514909
+_cell_length_c       7.90062528
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.7500000000000001  0.30323631  0.39529036  1.0000
+  Al  Al2       1.0  0.25  0.69676369  0.6047096399999999  1.0000
+  Al  Al3       1.0  0.7500000000000001  0.80323631  0.10470963999999999  1.0000
+  Al  Al4       1.0  0.25  0.19676369  0.89529036  1.0000
+  Pd  Pd1       1.0  0.7500000000000001  0.95924227  0.78865368  1.0000
+  Pd  Pd2       1.0  0.25  0.04075773  0.21134631999999998  1.0000
+  Pd  Pd3       1.0  0.7500000000000001  0.45924227  0.7113463199999999  1.0000
+  Pd  Pd4       1.0  0.25  0.54075773  0.28865368  1.0000
+  Pd  Pd5       1.0  0.7500000000000001  0.8342495700000001  0.43304065999999997  1.0000
+  Pd  Pd6       1.0  0.25  0.16575043  0.5669593399999999  1.0000
+  Pd  Pd7       1.0  0.7500000000000001  0.33424957  0.06695934  1.0000
+  Pd  Pd8       1.0  0.25  0.66575043  0.93304066  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Fe4As2P2
+_chemical_formula_sum              "Fe4 As2 P2"
+_cell_length_a       3.17253047
+_cell_length_b       5.32503822
+_cell_length_c       5.93913938
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.7500000000000001  0.49687549  0.70656988  1.0000
+  Fe  Fe2       1.0  0.7500000000000001  0.99687549  0.7934301200000001  1.0000
+  Fe  Fe3       1.0  0.25  0.49498486  0.30822587  1.0000
+  Fe  Fe4       1.0  0.25  0.99498486  0.19177413000000001  1.0000
+  As  As1       1.0  0.7500000000000001  0.30725392000000007  0.07072392000000001  1.0000
+  As  As2       1.0  0.7500000000000001  0.8072539200000001  0.42927608  1.0000
+  P   P1        1.0  0.25  0.70088574  0.9257345400000001  1.0000
+  P   P2        1.0  0.25  0.20088574  0.5742654600000001  1.0000

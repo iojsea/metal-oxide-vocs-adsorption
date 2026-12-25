@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sb4Te4Ru4
+_chemical_formula_sum              "Sb4 Te4 Ru4"
+_cell_length_a       6.62685085
+_cell_length_b       6.730881129156921
+_cell_length_c       6.795190850943329
+_cell_angle_alpha    114.39669653096713
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sb  Sb1       1.0  0.13946976  0.8590403900000001  0.11877902000000005  1.0000
+  Sb  Sb2       1.0  0.63946976  0.14095961  0.38122098  1.0000
+  Sb  Sb3       1.0  0.86053024  0.14095961  0.8812209799999999  1.0000
+  Sb  Sb4       1.0  0.36053024  0.8590403900000001  0.6187790200000001  1.0000
+  Te  Te1       1.0  0.86401702  0.6535595500000001  0.32080276  1.0000
+  Te  Te2       1.0  0.36401701999999997  0.34644045  0.17919724  1.0000
+  Te  Te3       1.0  0.13598298  0.34644045  0.67919724  1.0000
+  Te  Te4       1.0  0.6359829799999999  0.6535595500000001  0.82080276  1.0000
+  Ru  Ru1       1.0  0.49936327  0.72300914  0.20621993999999996  1.0000
+  Ru  Ru2       1.0  0.99936327  0.27699086000000006  0.29378006  1.0000
+  Ru  Ru3       1.0  0.50063673  0.27699086000000006  0.7937800599999999  1.0000
+  Ru  Ru4       1.0  0.00063673  0.72300914  0.70621994  1.0000

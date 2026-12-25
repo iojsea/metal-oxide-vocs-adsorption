@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       V6As2N2
+_chemical_formula_sum              "V6 As2 N2"
+_cell_length_a       3.13036273
+_cell_length_b       5.370392135277773
+_cell_length_c       7.58587125
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    106.94456879528109
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.04347951  0.08695903  0.25  1.0000
+  V   V2        1.0  0.9565204899999997  0.9130409699999998  0.75  1.0000
+  V   V3        1.0  0.37559856  0.75119712  0.45174419  1.0000
+  V   V4        1.0  0.62440144  0.24880288  0.54825581  1.0000
+  V   V5        1.0  0.37559856  0.75119712  0.04825581  1.0000
+  V   V6        1.0  0.62440144  0.24880288  0.95174419  1.0000
+  As  As1       1.0  0.74224753  0.48449506999999997  0.25  1.0000
+  As  As2       1.0  0.25775247  0.51550493  0.75  1.0000
+  N   N1        1.0  0.0  0.0  0.5  1.0000
+  N   N2        1.0  0.0  0.0  0.0  1.0000

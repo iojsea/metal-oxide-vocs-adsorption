@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Sr2Hg6
+_chemical_formula_sum              "Sr2 Hg6"
+_cell_length_a       5.49774621
+_cell_length_b       7.190186576708875
+_cell_length_c       7.190186576708875
+_cell_angle_alpha    120.64891521536207
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.7500000000000001  0.6665742700000001  0.33342573000000003  1.0000
+  Sr  Sr2       1.0  0.25  0.33342573000000014  0.6665742700000002  1.0000
+  Hg  Hg1       1.0  0.7500000000000001  0.15727466000000007  0.31441543000000005  1.0000
+  Hg  Hg2       1.0  0.7500000000000001  0.15743283  0.84256717  1.0000
+  Hg  Hg3       1.0  0.7500000000000001  0.6855845700000002  0.8427253400000002  1.0000
+  Hg  Hg4       1.0  0.25  0.8427253400000001  0.6855845700000001  1.0000
+  Hg  Hg5       1.0  0.25  0.84256717  0.15743283000000008  1.0000
+  Hg  Hg6       1.0  0.25  0.31441543  0.15727466000000004  1.0000

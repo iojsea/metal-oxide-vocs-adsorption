@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Nb2Se2S2
+_chemical_formula_sum              "Nb2 Se2 S2"
+_cell_length_a       3.451920846839895
+_cell_length_b       3.451998830018457
+_cell_length_c       13.538551373266355
+_cell_angle_alpha    89.99968044308012
+_cell_angle_beta     89.9973290513811
+_cell_angle_gamma    59.99905726750907
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  2.131999999999998e-05  0.9999890800000001  0.7395325300000001  1.0000
+  Nb  Nb2       1.0  0.99997868  1.0919999999955484e-05  0.26046747  1.0000
+  Se  Se1       1.0  0.66668774  0.6666551999999999  0.13152852  1.0000
+  Se  Se2       1.0  0.33331226  0.33334480000000005  0.86847148  1.0000
+  S   S1        1.0  0.33337066  0.33331434  0.62800019  1.0000
+  S   S2        1.0  0.66662934  0.6666856600000001  0.37199981  1.0000

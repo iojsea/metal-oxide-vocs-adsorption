@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       AlAu4
+_chemical_formula_sum              "Al1 Au4"
+_cell_length_a       2.9791730519769457
+_cell_length_b       2.9791730519769457
+_cell_length_c       10.9538640800275
+_cell_angle_alpha    85.8517548514733
+_cell_angle_beta     94.14824514852668
+_cell_angle_gamma    109.48494632553727
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.0  0.0  0.0  1.0000
+  Au  Au1       1.0  0.38694426999999987  0.6130557299999999  0.1780528  1.0000
+  Au  Au2       1.0  0.8012898400000001  0.19871016000000002  0.39405126  1.0000
+  Au  Au3       1.0  0.19871015999999944  0.80128984  0.6059487399999999  1.0000
+  Au  Au4       1.0  0.6130557299999995  0.38694426999999976  0.8219472  1.0000

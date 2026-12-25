@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       P2S6Hg2
+_chemical_formula_sum              "P2 S6 Hg2"
+_cell_length_a       6.43730902175856
+_cell_length_b       6.451080417171165
+_cell_length_c       7.854974377065489
+_cell_angle_alpha    95.10298424550446
+_cell_angle_beta     106.33658829042365
+_cell_angle_gamma    118.94557360978622
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.53994406  0.55792549  0.65589897  1.0000
+  P   P2        1.0  0.46005594  0.44207451000000003  0.34410103000000003  1.0000
+  S   S1        1.0  0.5066277  0.14749952999999996  0.30212835  1.0000
+  S   S2        1.0  0.4933723  0.85250047  0.6978716500000001  1.0000
+  S   S3        1.0  0.09461070999999999  0.34854943  0.20429287000000002  1.0000
+  S   S4        1.0  0.90538929  0.65145057  0.7957071300000002  1.0000
+  S   S5        1.0  0.28498075  0.25867693  0.7213959800000002  1.0000
+  S   S6        1.0  0.71501925  0.74132307  0.27860402  1.0000
+  Hg  Hg1       1.0  0.12659775000000006  0.7474170600000001  0.35363183  1.0000
+  Hg  Hg2       1.0  0.8734022499999999  0.2525829399999999  0.64636817  1.0000

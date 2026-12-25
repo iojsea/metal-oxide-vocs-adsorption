@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       YSi3Ir
+_chemical_formula_sum              "Y1 Si3 Ir1"
+_cell_length_a       4.21695849
+_cell_length_b       4.21695849
+_cell_length_c       5.760892121017221
+_cell_angle_alpha    111.46905415901608
+_cell_angle_beta     111.46905415901608
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.99844954  0.99844954  0.9968990899999999  1.0000
+  Si  Si1       1.0  0.41443738999999996  0.41443738999999996  0.8288747899999999  1.0000
+  Si  Si2       1.0  0.7644676199999999  0.26446762  0.52893524  1.0000
+  Si  Si3       1.0  0.26446762  0.7644676199999999  0.52893524  1.0000
+  Ir  Ir1       1.0  0.6521778200000001  0.6521778200000001  0.30435565  1.0000

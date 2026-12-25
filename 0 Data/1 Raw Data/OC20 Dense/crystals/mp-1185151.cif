@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       K2Sn6
+_chemical_formula_sum              "K2 Sn6"
+_cell_length_a       7.719607719352549
+_cell_length_b       7.720260052338225
+_cell_length_c       5.326979052784614
+_cell_angle_alpha    89.97927019038765
+_cell_angle_beta     90.02324331443448
+_cell_angle_gamma    120.02346831664023
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.3333275699999999  0.6666632399999999  0.75000244  1.0000
+  K   K2        1.0  0.6666780199999999  0.33335308  0.24998365  1.0000
+  Sn  Sn1       1.0  0.14094908  0.28197415  0.25001886  1.0000
+  Sn  Sn2       1.0  0.71764707  0.8589096800000001  0.24997627  1.0000
+  Sn  Sn3       1.0  0.14128618999999995  0.8588333499999999  0.25012432000000007  1.0000
+  Sn  Sn4       1.0  0.8590516299999997  0.7180392399999999  0.7499676100000001  1.0000
+  Sn  Sn5       1.0  0.28234039  0.14105105000000004  0.75005731  1.0000
+  Sn  Sn6       1.0  0.8587200499999998  0.1411742  0.7498695400000001  1.0000

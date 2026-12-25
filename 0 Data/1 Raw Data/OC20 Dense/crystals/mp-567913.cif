@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cs2Au2Se6
+_chemical_formula_sum              "Cs2 Au2 Se6"
+_cell_length_a       6.803578518526192
+_cell_length_b       7.903832361929704
+_cell_length_c       7.911045009131752
+_cell_angle_alpha    80.84821750320191
+_cell_angle_beta     68.29871759511134
+_cell_angle_gamma    64.49336772832824
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.8530075799999999  0.2940158  0.25000418  1.0000
+  Cs  Cs2       1.0  0.1469924199999999  0.7059842000000001  0.74999582  1.0000
+  Au  Au1       1.0  0.42332088  0.15343245  0.7499348399999999  1.0000
+  Au  Au2       1.0  0.5766791199999999  0.8465675500000001  0.25006515999999995  1.0000
+  Se  Se1       1.0  0.8055997100000001  0.82201721  0.44229304  1.0000
+  Se  Se2       1.0  0.6275122499999999  0.17809981  0.94220878  1.0000
+  Se  Se3       1.0  0.19440028999999998  0.17798279000000003  0.55770696  1.0000
+  Se  Se4       1.0  0.37248775  0.82190019  0.05779122  1.0000
+  Se  Se5       1.0  0.19289484000000004  0.61427596  0.24999251  1.0000
+  Se  Se6       1.0  0.8071051599999999  0.38572404  0.7500074900000001  1.0000

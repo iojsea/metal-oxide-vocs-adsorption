@@ -1,0 +1,43 @@
+data_image0
+_chemical_formula_structural       Ti10Fe2Sn6
+_chemical_formula_sum              "Ti10 Fe2 Sn6"
+_cell_length_a       5.4996943
+_cell_length_b       8.303617982060437
+_cell_length_c       8.303617982060437
+_cell_angle_alpha    120.0000059124014
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.75  0.75921399  0.75921399  1.0000
+  Ti  Ti2       1.0  0.25  0.24078601  0.24078601  1.0000
+  Ti  Ti3       1.0  0.75  0.0  0.24078601000000002  1.0000
+  Ti  Ti4       1.0  0.25  1.2351002551775027e-16  0.7592139900000001  1.0000
+  Ti  Ti5       1.0  0.75  0.24078601  0.0  1.0000
+  Ti  Ti6       1.0  0.25  0.75921399  0.0  1.0000
+  Ti  Ti7       1.0  0.0  0.666667  0.333333  1.0000
+  Ti  Ti8       1.0  0.0  0.33333299999999993  0.666667  1.0000
+  Ti  Ti9       1.0  0.5  0.33333299999999993  0.666667  1.0000
+  Ti  Ti10      1.0  0.5  0.666667  0.333333  1.0000
+  Fe  Fe1       1.0  0.0  0.0  0.0  1.0000
+  Fe  Fe2       1.0  0.5  0.0  0.0  1.0000
+  Sn  Sn1       1.0  0.75  0.39891635  0.39891635  1.0000
+  Sn  Sn2       1.0  0.25  0.60108365  0.60108365  1.0000
+  Sn  Sn3       1.0  0.75  0.0  0.60108365  1.0000
+  Sn  Sn4       1.0  0.25  0.0  0.39891635  1.0000
+  Sn  Sn5       1.0  0.75  0.60108365  0.0  1.0000
+  Sn  Sn6       1.0  0.25  0.39891635  0.0  1.0000

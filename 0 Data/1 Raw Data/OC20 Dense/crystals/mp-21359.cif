@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Rh8Sb4
+_chemical_formula_sum              "Rh8 Sb4"
+_cell_length_a       4.23487148
+_cell_length_b       5.86395039
+_cell_length_c       8.07465665
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rh  Rh1       1.0  0.7500000000000001  0.15901473  0.93040163  1.0000
+  Rh  Rh2       1.0  0.25  0.84098527  0.06959837  1.0000
+  Rh  Rh3       1.0  0.7500000000000001  0.65901473  0.56959837  1.0000
+  Rh  Rh4       1.0  0.25  0.34098527  0.4304016299999999  1.0000
+  Rh  Rh5       1.0  0.7500000000000001  0.03905821  0.30028534  1.0000
+  Rh  Rh6       1.0  0.25  0.9609417899999999  0.69971466  1.0000
+  Rh  Rh7       1.0  0.7500000000000001  0.53905821  0.19971466  1.0000
+  Rh  Rh8       1.0  0.25  0.46094179  0.80028534  1.0000
+  Sb  Sb1       1.0  0.7500000000000001  0.71612828  0.89244963  1.0000
+  Sb  Sb2       1.0  0.25  0.28387172  0.10755037  1.0000
+  Sb  Sb3       1.0  0.7500000000000001  0.21612827999999998  0.60755037  1.0000
+  Sb  Sb4       1.0  0.25  0.7838717199999999  0.39244963  1.0000

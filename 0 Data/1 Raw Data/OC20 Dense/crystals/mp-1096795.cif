@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       YAgS2
+_chemical_formula_sum              "Y1 Ag1 S2"
+_cell_length_a       4.027852822686965
+_cell_length_b       4.02785315
+_cell_length_c       7.429994221776749
+_cell_angle_alpha    74.2730326575644
+_cell_angle_beta     74.27303006352359
+_cell_angle_gamma    60.00000577098966
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0004391900000000266  0.00043919000000004706  0.9986824199999998  1.0000
+  Ag  Ag1       1.0  0.8512108600000002  0.8512108599999999  0.44636740999999996  1.0000
+  S   S1        1.0  0.73383774  0.7338377400000001  0.79848677  1.0000
+  S   S2        1.0  0.2555122  0.2555122000000001  0.23346341  1.0000

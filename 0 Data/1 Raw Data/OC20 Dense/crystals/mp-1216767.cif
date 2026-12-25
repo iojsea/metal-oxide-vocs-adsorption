@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       TiVN2
+_chemical_formula_sum              "Ti1 V1 N2"
+_cell_length_a       2.9818479982074213
+_cell_length_b       2.9818479982074217
+_cell_length_c       5.141417500634782
+_cell_angle_alpha    73.14304763140127
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.0  0.0  0.0  1.0000
+  V   V1        1.0  0.49999999999999994  2.1062005101998098e-16  0.49999999999999994  1.0000
+  N   N1        1.0  0.2488960500000001  0.4977921  0.25331185000000006  1.0000
+  N   N2        1.0  0.7511039500000001  0.5022078999999999  0.7466881500000001  1.0000

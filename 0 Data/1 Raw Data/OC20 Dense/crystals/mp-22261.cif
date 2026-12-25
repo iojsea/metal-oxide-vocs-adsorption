@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cu2In2Te4
+_chemical_formula_sum              "Cu2 In2 Te4"
+_cell_length_a       6.384945847105247
+_cell_length_b       6.3849458506713255
+_cell_length_c       7.8296059919389185
+_cell_angle_alpha    114.06317944383638
+_cell_angle_beta     114.06317943987204
+_cell_angle_gamma    90.00000002858899
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.0  0.0  0.0  1.0000
+  Cu  Cu2       1.0  0.25  0.75  0.49999999999999994  1.0000
+  In  In1       1.0  0.5  0.5  0.0  1.0000
+  In  In2       1.0  0.7500000000000001  0.25  0.5  1.0000
+  Te  Te1       1.0  0.3399838399999999  0.375  0.25  1.0000
+  Te  Te2       1.0  0.125  0.66001616  0.7499999999999999  1.0000
+  Te  Te3       1.0  0.625  0.08998383999999998  0.7499999999999999  1.0000
+  Te  Te4       1.0  0.9100161600000001  0.875  0.25000000000000017  1.0000

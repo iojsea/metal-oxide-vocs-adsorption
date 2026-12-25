@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Co2NiSe4
+_chemical_formula_sum              "Co2 Ni1 Se4"
+_cell_length_a       3.62599384
+_cell_length_b       6.211485592076699
+_cell_length_c       6.309041920300491
+_cell_angle_alpha    117.96444473205912
+_cell_angle_beta     106.70025935569099
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.26095327  0.2798602800000001  0.52190653  1.0000
+  Co  Co2       1.0  0.73904673  0.7201397200000001  0.4780934700000001  1.0000
+  Ni  Ni1       1.0  0.0  0.0  0.0  1.0000
+  Se  Se1       1.0  0.12463494  0.45996035  0.24926988  1.0000
+  Se  Se2       1.0  0.87536506  0.5400396500000001  0.75073012  1.0000
+  Se  Se3       1.0  0.3622091899999999  0.020737969999999935  0.7244183799999999  1.0000
+  Se  Se4       1.0  0.63779081  0.9792620300000001  0.27558162  1.0000

@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ca2Al2Ga2
+_chemical_formula_sum              "Ca2 Al2 Ga2"
+_cell_length_a       4.61461322
+_cell_length_b       5.8577684672174835
+_cell_length_c       6.000876098845615
+_cell_angle_alpha    95.80947672386958
+_cell_angle_beta     112.61238433655373
+_cell_angle_gamma    66.8033459573998
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.74707974  0.7064622299999999  0.2006217099999999  1.0000
+  Ca  Ca2       1.0  0.25292026  0.29353777000000003  0.79937829  1.0000
+  Al  Al1       1.0  0.56591837  0.27183221  0.4036689399999999  1.0000
+  Al  Al2       1.0  0.43408162999999994  0.72816779  0.5963310599999999  1.0000
+  Ga  Ga1       1.0  0.05838016000000001  0.10167022  0.21843053  1.0000
+  Ga  Ga2       1.0  0.94161984  0.8983297799999999  0.78156947  1.0000

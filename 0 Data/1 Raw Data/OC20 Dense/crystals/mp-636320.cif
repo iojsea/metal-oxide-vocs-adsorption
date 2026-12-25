@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       TiGaFe2
+_chemical_formula_sum              "Ti1 Ga1 Fe2"
+_cell_length_a       4.1455187881193405
+_cell_length_b       4.145566804783376
+_cell_length_c       4.14562028591139
+_cell_angle_alpha    59.993653233843105
+_cell_angle_beta     59.99572700202396
+_cell_angle_gamma    59.99510250725114
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.5000008  0.49999953  0.50000137  1.0000
+  Ga  Ga1       1.0  0.9999988900000001  1.2000000000000669e-07  4.699999998190618e-07  1.0000
+  Fe  Fe1       1.0  0.25000550000000005  0.25000593  0.25000714000000007  1.0000
+  Fe  Fe2       1.0  0.74999481  0.7499944200000002  0.7499910100000001  1.0000

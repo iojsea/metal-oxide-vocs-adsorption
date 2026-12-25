@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Zr2Mo4
+_chemical_formula_sum              "Zr2 Mo4"
+_cell_length_a       5.3962442700351065
+_cell_length_b       5.396244283407364
+_cell_length_c       5.39624428
+_cell_angle_alpha    60.00000002088761
+_cell_angle_beta     59.9999999389138
+_cell_angle_gamma    60.00000004124968
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.12500000000000003  0.12499999999999999  0.125  1.0000
+  Zr  Zr2       1.0  0.875  0.8749999999999999  0.8750000000000001  1.0000
+  Mo  Mo1       1.0  2.375680308179382e-17  0.49999999999999994  0.49999999999999994  1.0000
+  Mo  Mo2       1.0  0.49999999999999994  0.0  0.49999999999999994  1.0000
+  Mo  Mo3       1.0  0.5000000000000001  0.49999999999999994  0.0  1.0000
+  Mo  Mo4       1.0  0.5000000000000001  0.49999999999999994  0.5  1.0000

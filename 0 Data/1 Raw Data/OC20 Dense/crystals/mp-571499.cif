@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta6Ir6
+_chemical_formula_sum              "Ta6 Ir6"
+_cell_length_a       2.88456584
+_cell_length_b       4.87125886
+_cell_length_c       13.8710406
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.0  0.94879466  0.75  1.0000
+  Ta  Ta2       1.0  0.0  0.32543857  0.91447231  1.0000
+  Ta  Ta3       1.0  0.0  0.67456143  0.41447230999999995  1.0000
+  Ta  Ta4       1.0  0.0  0.67456143  0.08552769  1.0000
+  Ta  Ta5       1.0  0.0  0.05120534  0.25  1.0000
+  Ta  Ta6       1.0  0.0  0.32543857  0.58552769  1.0000
+  Ir  Ir1       1.0  0.5  0.45862793  0.75  1.0000
+  Ir  Ir2       1.0  0.5  0.54137207  0.25  1.0000
+  Ir  Ir3       1.0  0.5  0.8233286000000001  0.9180369899999999  1.0000
+  Ir  Ir4       1.0  0.5  0.8233286000000001  0.58196301  1.0000
+  Ir  Ir5       1.0  0.5  0.1766714  0.08196301  1.0000
+  Ir  Ir6       1.0  0.5  0.1766714  0.41803699  1.0000

@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Fe2Ge2Y
+_chemical_formula_sum              "Fe2 Ge2 Y1"
+_cell_length_a       4.005548497462997
+_cell_length_b       4.005548486699813
+_cell_length_c       5.85424171666067
+_cell_angle_alpha    110.00526655519502
+_cell_angle_beta     110.00526652051704
+_cell_angle_gamma    90.00000003784048
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.25  0.7499999999999999  0.49999999999999994  1.0000
+  Fe  Fe2       1.0  0.75  0.24999999999999997  0.5  1.0000
+  Ge  Ge1       1.0  0.62804275  0.6280427499999999  0.2560855  1.0000
+  Ge  Ge2       1.0  0.37195724999999996  0.37195724999999996  0.7439145000000001  1.0000
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000

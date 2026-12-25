@@ -1,0 +1,27 @@
+data_image0
+_chemical_formula_structural       Sn2
+_chemical_formula_sum              "Sn2"
+_cell_length_a       3.261101129101276
+_cell_length_b       4.5327480546002175
+_cell_length_c       4.532748054354023
+_cell_angle_alpha    82.56488680654824
+_cell_angle_beta     68.91658644254878
+_cell_angle_gamma    68.9165863688313
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sn  Sn1       1.0  0.37500000000000006  0.25  0.7500000000000001  1.0000
+  Sn  Sn2       1.0  0.625  0.75  0.24999999999999994  1.0000

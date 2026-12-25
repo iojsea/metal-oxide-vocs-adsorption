@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Ge2Sr2
+_chemical_formula_sum              "Ge2 Sr2"
+_cell_length_a       4.27793738
+_cell_length_b       4.9181631229573695
+_cell_length_c       6.313948022282163
+_cell_angle_alpha    112.92140926917995
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.75  0.42920624000000007  0.85841249  1.0000
+  Ge  Ge2       1.0  0.25  0.5707937600000001  0.14158751  1.0000
+  Sr  Sr1       1.0  0.75  0.1368473  0.27369459999999995  1.0000
+  Sr  Sr2       1.0  0.25  0.8631527  0.7263053999999999  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Al3GePd4
+_chemical_formula_sum              "Al3 Ge1 Pd4"
+_cell_length_a       4.964611482324481
+_cell_length_b       4.964744035223666
+_cell_length_c       4.963699340556154
+_cell_angle_alpha    89.8446667576148
+_cell_angle_beta     90.21011839627353
+_cell_angle_gamma    89.77633813739733
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.34827078  0.6578701299999999  0.15738977000000004  1.0000
+  Al  Al2       1.0  0.65748299  0.1515024  0.34240391  1.0000
+  Al  Al3       1.0  0.8423753999999999  0.8423551  0.8483713600000001  1.0000
+  Ge  Ge1       1.0  0.15424901  0.34592127999999994  0.6542699200000001  1.0000
+  Pd  Pd1       1.0  0.85156252  0.6481509199999999  0.35146626000000003  1.0000
+  Pd  Pd2       1.0  0.64537485  0.35205042  0.85295796  1.0000
+  Pd  Pd3       1.0  0.35288016  0.8547679499999999  0.64791984  1.0000
+  Pd  Pd4       1.0  0.14780428  0.14738178999999998  0.14522097  1.0000

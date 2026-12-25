@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Cr5Se8Rb
+_chemical_formula_sum              "Cr5 Se8 Rb1"
+_cell_length_a       3.6125546602253373
+_cell_length_b       8.932136108689697
+_cell_length_c       9.467071305229341
+_cell_angle_alpha    104.72406652394329
+_cell_angle_beta     100.99922903103129
+_cell_angle_gamma    90.00000004025499
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.0  0.0  0.0  1.0000
+  Cr  Cr2       1.0  0.29569367  0.66631964  0.5913873400000002  1.0000
+  Cr  Cr3       1.0  0.65887484  0.9791715  0.31774967000000004  1.0000
+  Cr  Cr4       1.0  0.3411251599999999  0.0208285  0.6822503300000001  1.0000
+  Cr  Cr5       1.0  0.70430633  0.33368035999999995  0.40861266000000007  1.0000
+  Se  Se1       1.0  0.23873318  0.15690954  0.47746636000000003  1.0000
+  Se  Se2       1.0  0.42463577  0.8473302599999999  0.8492715300000001  1.0000
+  Se  Se3       1.0  0.57536423  0.15266974  0.15072847000000003  1.0000
+  Se  Se4       1.0  0.9134598  0.16986927  0.82691961  1.0000
+  Se  Se5       1.0  0.0865402  0.83013073  0.17308039  1.0000
+  Se  Se6       1.0  0.82836577  0.51154402  0.65673154  1.0000
+  Se  Se7       1.0  0.17163423  0.48845598  0.34326846  1.0000
+  Se  Se8       1.0  0.76126682  0.84309046  0.5225336400000001  1.0000
+  Rb  Rb1       1.0  0.5  0.5  0.0  1.0000

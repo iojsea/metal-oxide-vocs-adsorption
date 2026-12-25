@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sr2Pd2In8
+_chemical_formula_sum              "Sr2 Pd2 In8"
+_cell_length_a       4.675944932083068
+_cell_length_b       7.71535322
+_cell_length_c       9.108086167161707
+_cell_angle_alpha    90.0
+_cell_angle_beta     104.87386467658017
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.8762732499999999  0.25  0.75254649  1.0000
+  Sr  Sr2       1.0  0.12372674999999998  0.75  0.24745350999999996  1.0000
+  Pd  Pd1       1.0  0.22584217999999998  0.25  0.45168436  1.0000
+  Pd  Pd2       1.0  0.77415782  0.75  0.54831564  1.0000
+  In  In1       1.0  0.68465817  0.05099509000000001  0.36931633  1.0000
+  In  In2       1.0  0.31534183  0.9490049100000001  0.63068367  1.0000
+  In  In3       1.0  0.31534183  0.5509950900000001  0.63068367  1.0000
+  In  In4       1.0  0.68465817  0.44900491000000003  0.36931633  1.0000
+  In  In5       1.0  0.06939389  0.25  0.13878779  1.0000
+  In  In6       1.0  0.93060611  0.75  0.86121221  1.0000
+  In  In7       1.0  0.5  0.0  0.0  1.0000
+  In  In8       1.0  0.5  0.5  0.0  1.0000

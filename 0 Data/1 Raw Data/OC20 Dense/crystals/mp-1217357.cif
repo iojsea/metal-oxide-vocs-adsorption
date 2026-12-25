@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Te8Ir3
+_chemical_formula_sum              "Te8 Ir3"
+_cell_length_a       6.556489990616799
+_cell_length_b       6.556489990616799
+_cell_length_c       6.556489990616799
+_cell_angle_alpha    90.87008351269121
+_cell_angle_beta     90.87008351269121
+_cell_angle_gamma    90.87008351269121
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.86813514  0.37005023  0.12348992  1.0000
+  Te  Te2       1.0  0.37005023000000004  0.12348992000000002  0.8681351399999999  1.0000
+  Te  Te3       1.0  0.12348992000000002  0.86813514  0.37005023  1.0000
+  Te  Te4       1.0  0.63161114  0.6316111400000001  0.63161114  1.0000
+  Te  Te5       1.0  0.13186486  0.62994977  0.87651008  1.0000
+  Te  Te6       1.0  0.62994977  0.8765100800000001  0.13186486000000003  1.0000
+  Te  Te7       1.0  0.87651008  0.13186486  0.62994977  1.0000
+  Te  Te8       1.0  0.36838886  0.36838886000000004  0.36838886000000004  1.0000
+  Ir  Ir1       1.0  0.5  1.0584474763909964e-18  0.5000000000000001  1.0000
+  Ir  Ir2       1.0  1.0583859770818652e-18  0.5  0.5000000000000001  1.0000
+  Ir  Ir3       1.0  0.5  0.5  0.0  1.0000

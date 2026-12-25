@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Fe2Se4Pd4
+_chemical_formula_sum              "Fe2 Se4 Pd4"
+_cell_length_a       5.127661645291129
+_cell_length_b       5.983160217149803
+_cell_length_c       6.671929961065158
+_cell_angle_alpha    116.6399874358763
+_cell_angle_beta     112.59850559291898
+_cell_angle_gamma    89.99999996203155
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.75  0.0  0.0  1.0000
+  Fe  Fe2       1.0  0.25  0.0  0.0  1.0000
+  Se  Se1       1.0  0.64393503  0.94212399  0.2878700699999999  1.0000
+  Se  Se2       1.0  0.35606497  0.05787601  0.71212993  1.0000
+  Se  Se3       1.0  0.14393503  0.34574608  0.28787007  1.0000
+  Se  Se4       1.0  0.85606497  0.65425392  0.71212993  1.0000
+  Pd  Pd1       1.0  0.8886901  0.26871085  0.77738021  1.0000
+  Pd  Pd2       1.0  0.11130989999999998  0.73128915  0.22261979000000007  1.0000
+  Pd  Pd3       1.0  0.6113098999999999  0.49133064  0.22261978999999998  1.0000
+  Pd  Pd4       1.0  0.3886901  0.50866936  0.77738021  1.0000

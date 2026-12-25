@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Na2Ru2N2
+_chemical_formula_sum              "Na2 Ru2 N2"
+_cell_length_a       3.24108858
+_cell_length_b       3.2410883321473145
+_cell_length_c       10.04892129
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000252967526
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.66667098  0.33334096  0.76344223  1.0000
+  Na  Na2       1.0  0.33332902000000003  0.6666590400000001  0.26344223  1.0000
+  Ru  Ru1       1.0  0.9999959700000002  0.9999909500000002  0.5169844400000001  1.0000
+  Ru  Ru2       1.0  4.03e-06  9.05e-06  0.01698444  1.0000
+  N   N1        1.0  0.33332995  0.6666599  0.56421433  1.0000
+  N   N2        1.0  0.6666700500000001  0.33334010000000003  0.06421433  1.0000

@@ -1,0 +1,17 @@
+data_image0
+_chemical_formula_structural       O4N2
+_chemical_formula_sum              "O4 N2"
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_Cartn_x
+  _atom_site_Cartn_y
+  _atom_site_Cartn_z
+  _atom_site_occupancy
+  O   O1        1.0  1.9184999999999999  1.6285  0.5  1.0000
+  O   O2        1.0  1.9184999999999999  -0.6285  0.5  1.0000
+  O   O3        1.0  -0.9184999999999999  -0.6285  0.5  1.0000
+  O   O4        1.0  -0.9184999999999999  1.6285  0.5  1.0000
+  N   N1        1.0  -0.2705000000000002  0.49949999999999994  0.5  1.0000
+  N   N2        1.0  1.2694999999999999  0.49949999999999994  0.5  1.0000

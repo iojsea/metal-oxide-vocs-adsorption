@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Ti6In8
+_chemical_formula_sum              "Ti6 In8"
+_cell_length_a       3.00760749
+_cell_length_b       10.09080185
+_cell_length_c       10.09080185
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.0  0.0  0.5  1.0000
+  Ti  Ti2       1.0  0.0  0.5  0.0  1.0000
+  Ti  Ti3       1.0  0.5  0.17610698  0.67610698  1.0000
+  Ti  Ti4       1.0  0.5  0.32389302  0.17610698  1.0000
+  Ti  Ti5       1.0  0.5  0.67610698  0.82389302  1.0000
+  Ti  Ti6       1.0  0.5  0.82389302  0.32389302  1.0000
+  In  In1       1.0  0.0  0.059955089999999996  0.2123071  1.0000
+  In  In2       1.0  0.0  0.7876929  0.059955089999999996  1.0000
+  In  In3       1.0  0.0  0.2123071  0.94004491  1.0000
+  In  In4       1.0  0.0  0.94004491  0.7876929  1.0000
+  In  In5       1.0  0.0  0.55995509  0.2876929  1.0000
+  In  In6       1.0  0.0  0.44004490999999996  0.7123071  1.0000
+  In  In7       1.0  0.0  0.7123071  0.55995509  1.0000
+  In  In8       1.0  0.0  0.2876929  0.44004490999999996  1.0000

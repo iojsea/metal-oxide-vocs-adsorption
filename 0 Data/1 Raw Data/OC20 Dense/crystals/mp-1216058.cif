@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Y2TeS2
+_chemical_formula_sum              "Y2 Te1 S2"
+_cell_length_a       4.25976021
+_cell_length_b       5.39016305
+_cell_length_c       7.639822401184229
+_cell_angle_alpha    69.34331472052806
+_cell_angle_beta     73.81220145926117
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.6651590200000002  0.16515902000000002  0.66968195  1.0000
+  Y   Y2        1.0  0.33484098000000007  0.8348409800000001  0.3303180499999999  1.0000
+  Te  Te1       1.0  0.0  0.0  0.0  1.0000
+  S   S1        1.0  0.29447426  0.29447426000000004  0.41105149  1.0000
+  S   S2        1.0  0.7055257400000002  0.70552574  0.5889485099999999  1.0000

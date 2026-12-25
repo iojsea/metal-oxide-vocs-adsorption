@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Nb2AgS4
+_chemical_formula_sum              "Nb2 Ag1 S4"
+_cell_length_a       3.4203952858962703
+_cell_length_b       3.4203908260483926
+_cell_length_c       14.668407643971953
+_cell_angle_alpha    90.00167168398734
+_cell_angle_beta     89.99735438400114
+_cell_angle_gamma    120.00208678732855
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.6666619199999999  0.33335094999999987  0.75788109  1.0000
+  Nb  Nb2       1.0  0.3333539299999998  0.6666573099999997  0.24648498000000002  1.0000
+  Ag  Ag1       1.0  0.6666863899999999  0.33332046999999987  0.52152082  1.0000
+  S   S1        1.0  0.66666718  0.33331786999999996  0.35405669  1.0000
+  S   S2        1.0  0.3333316799999998  0.6666714999999998  0.6496373200000001  1.0000
+  S   S3        1.0  0.33331131999999997  0.6666741499999999  0.86172106  1.0000
+  S   S4        1.0  0.6666875999999999  0.3333077399999999  0.14269803000000003  1.0000

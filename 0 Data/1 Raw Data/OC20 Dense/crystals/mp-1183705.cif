@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cr6Pt2
+_chemical_formula_sum              "Cr6 Pt2"
+_cell_length_a       5.37740859
+_cell_length_b       5.377406776405389
+_cell_length_c       4.13276741
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.9999991444034
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.15122282999999997  0.30244565999999995  0.25  1.0000
+  Cr  Cr2       1.0  0.6975533399999999  0.8487771699999999  0.25  1.0000
+  Cr  Cr3       1.0  0.15122382999999992  0.8487771699999999  0.25  1.0000
+  Cr  Cr4       1.0  0.84877717  0.6975553399999999  0.749999  1.0000
+  Cr  Cr5       1.0  0.3024446599999999  0.15122383  0.749999  1.0000
+  Cr  Cr6       1.0  0.84877717  0.15122383  0.749999  1.0000
+  Pt  Pt1       1.0  0.333334  0.666668  0.749999  1.0000
+  Pt  Pt2       1.0  0.666666  0.33333299999999993  0.25  1.0000

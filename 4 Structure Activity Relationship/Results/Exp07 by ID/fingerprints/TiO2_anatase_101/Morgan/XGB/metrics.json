@@ -1,0 +1,18 @@
+{
+  "source": "merged_adsorption_molecular_data.xlsx",
+  "target": "\u5438\u9644\u80fd (eV)",
+  "source_type": "Exp07_epoch154_by_id",
+  "fingerprint": "Morgan",
+  "model": "XGB",
+  "dimensions": 2048,
+  "train": 653,
+  "test": 163,
+  "best_params": {
+    "learning_rate": 0.1,
+    "max_depth": 6
+  },
+  "cv_rmse": 0.16358930274643038,
+  "r2": 0.8150277766447391,
+  "mae": 0.09565493702157142,
+  "rmse": 0.14410892925447255
+}

@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       S8V4Ge
+_chemical_formula_sum              "S8 V4 Ge1"
+_cell_length_a       6.8870156978676125
+_cell_length_b       6.887015700180668
+_cell_length_c       6.8870157
+_cell_angle_alpha    60.00000000086779
+_cell_angle_beta     59.999999989757704
+_cell_angle_gamma    59.99999994881927
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.86335805  0.40992585000000004  0.8633580499999999  1.0000
+  S   S2        1.0  0.40992585  0.86335805  0.86335805  1.0000
+  S   S3        1.0  0.86335805  0.86335805  0.4099258499999999  1.0000
+  S   S4        1.0  0.86335805  0.86335805  0.8633580499999998  1.0000
+  S   S5        1.0  0.37075089999999994  0.8877473100000001  0.3707509  1.0000
+  S   S6        1.0  0.3707509  0.3707509  0.3707508999999999  1.0000
+  S   S7        1.0  0.3707509  0.3707509  0.88774731  1.0000
+  S   S8        1.0  0.88774731  0.3707509  0.3707509  1.0000
+  V   V1        1.0  0.60367779  0.18896662000000003  0.6036777899999999  1.0000
+  V   V2        1.0  0.18896662  0.60367779  0.6036777899999999  1.0000
+  V   V3        1.0  0.60367779  0.60367779  0.18896661999999984  1.0000
+  V   V4        1.0  0.60367779  0.60367779  0.6036777899999998  1.0000
+  Ge  Ge1       1.0  0.0  0.0  0.0  1.0000

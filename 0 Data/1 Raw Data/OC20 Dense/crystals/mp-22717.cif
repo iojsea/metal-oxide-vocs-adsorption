@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ca2Pd2In4
+_chemical_formula_sum              "Ca2 Pd2 In4"
+_cell_length_a       4.56101572
+_cell_length_b       5.769818039002168
+_cell_length_c       8.01162143
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    113.28142943053528
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.06546836  0.13093672  0.75  1.0000
+  Ca  Ca2       1.0  0.93453164  0.86906328  0.25  1.0000
+  Pd  Pd1       1.0  0.78204346  0.56408692  0.75  1.0000
+  Pd  Pd2       1.0  0.21795654  0.43591308  0.25  1.0000
+  In  In1       1.0  0.35536967  0.71073934  0.94681457  1.0000
+  In  In2       1.0  0.64463033  0.28926066  0.05318543  1.0000
+  In  In3       1.0  0.64463033  0.28926066  0.44681457  1.0000
+  In  In4       1.0  0.35536967  0.71073934  0.55318543  1.0000

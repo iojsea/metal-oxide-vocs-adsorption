@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cs2Ta2S6
+_chemical_formula_sum              "Cs2 Ta2 S6"
+_cell_length_a       6.10613524
+_cell_length_b       7.54387199
+_cell_length_c       7.543947521959574
+_cell_angle_alpha    60.00033115847342
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.24963274  0.6666915499999999  0.6666169  1.0000
+  Cs  Cs2       1.0  0.74963274  0.3333084499999999  0.3333831  1.0000
+  Ta  Ta1       1.0  0.54463528  0.9999984899999999  3.02e-06  1.0000
+  Ta  Ta2       1.0  0.04463527999999999  1.5099999999566429e-06  0.99999698  1.0000
+  S   S1        1.0  0.74647743  0.84705593  0.84706187  1.0000
+  S   S2        1.0  0.74647712  0.8470615299999997  0.30587695  1.0000
+  S   S3        1.0  0.74647743  0.30588219999999994  0.84706187  1.0000
+  S   S4        1.0  0.24647742999999997  0.15294406999999996  0.15293813  1.0000
+  S   S5        1.0  0.24647712  0.15293847  0.69412305  1.0000
+  S   S6        1.0  0.24647742999999997  0.6941178  0.15293813  1.0000

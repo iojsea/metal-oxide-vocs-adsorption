@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Si4Ni2Pd2
+_chemical_formula_sum              "Si4 Ni2 Pd2"
+_cell_length_a       3.43140023
+_cell_length_b       5.45188379
+_cell_length_c       5.93458529
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.7500000000000001  0.32391197  0.05713694999999999  1.0000
+  Si  Si2       1.0  0.7500000000000001  0.82391197  0.4428630499999999  1.0000
+  Si  Si3       1.0  0.25  0.6787938  0.9014107099999998  1.0000
+  Si  Si4       1.0  0.25  0.1787938  0.5985892899999999  1.0000
+  Ni  Ni1       1.0  0.7500000000000001  0.49293205  0.6958049299999999  1.0000
+  Ni  Ni2       1.0  0.7500000000000001  0.9929320500000001  0.8041950699999999  1.0000
+  Pd  Pd1       1.0  0.25  0.50436218  0.31814393  1.0000
+  Pd  Pd2       1.0  0.25  0.00436218  0.18185607  1.0000

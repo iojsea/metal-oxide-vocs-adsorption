@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ga8Au4
+_chemical_formula_sum              "Ga8 Au4"
+_cell_length_a       3.67207378
+_cell_length_b       7.32869762
+_cell_length_c       8.50745421
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.75  0.6244824599999999  0.05960371  1.0000
+  Ga  Ga2       1.0  0.75  0.12448246  0.4403962900000001  1.0000
+  Ga  Ga3       1.0  0.24999999999999997  0.3755175399999999  0.9403962900000001  1.0000
+  Ga  Ga4       1.0  0.24999999999999997  0.87551754  0.55960371  1.0000
+  Ga  Ga5       1.0  0.75  0.053893109999999994  0.85829585  1.0000
+  Ga  Ga6       1.0  0.75  0.5538931099999999  0.64170415  1.0000
+  Ga  Ga7       1.0  0.24999999999999997  0.94610689  0.14170415  1.0000
+  Ga  Ga8       1.0  0.24999999999999997  0.44610689  0.35829585  1.0000
+  Au  Au1       1.0  0.75  0.24887690999999998  0.15247308  1.0000
+  Au  Au2       1.0  0.75  0.7488769099999999  0.34752692  1.0000
+  Au  Au3       1.0  0.24999999999999997  0.7511230899999999  0.84752692  1.0000
+  Au  Au4       1.0  0.24999999999999997  0.25112309  0.6524730800000001  1.0000

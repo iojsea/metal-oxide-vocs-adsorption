@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ta2Os6
+_chemical_formula_sum              "Ta2 Os6"
+_cell_length_a       5.62035031
+_cell_length_b       5.620350568099971
+_cell_length_c       4.47065024
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000510020637
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.333333  0.666667  0.75  1.0000
+  Ta  Ta2       1.0  0.666665  0.333332  0.249999  1.0000
+  Os  Os1       1.0  0.16550228  0.33100455  0.249999  1.0000
+  Os  Os2       1.0  0.66899745  0.8344997200000001  0.249999  1.0000
+  Os  Os3       1.0  0.1655022800000001  0.8344997200000001  0.249999  1.0000
+  Os  Os4       1.0  0.83449772  0.66899645  0.75  1.0000
+  Os  Os5       1.0  0.33100455  0.16550128  0.75  1.0000
+  Os  Os6       1.0  0.83449672  0.16550128  0.75  1.0000

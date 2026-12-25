@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Sr2Cd8Pt4
+_chemical_formula_sum              "Sr2 Cd8 Pt4"
+_cell_length_a       4.58164571
+_cell_length_b       8.48768255
+_cell_length_c       8.48768255
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.5  0.5  0.5  1.0000
+  Sr  Sr2       1.0  0.0  0.0  0.0  1.0000
+  Cd  Cd1       1.0  0.5  0.09136509  0.34388572  1.0000
+  Cd  Cd2       1.0  0.5  0.90863491  0.65611428  1.0000
+  Cd  Cd3       1.0  0.0  0.40863491  0.84388572  1.0000
+  Cd  Cd4       1.0  0.0  0.59136509  0.15611428  1.0000
+  Cd  Cd5       1.0  0.5  0.34388572  0.09136509  1.0000
+  Cd  Cd6       1.0  0.5  0.65611428  0.90863491  1.0000
+  Cd  Cd7       1.0  0.0  0.84388572  0.40863491  1.0000
+  Cd  Cd8       1.0  0.0  0.15611428  0.59136509  1.0000
+  Pt  Pt1       1.0  0.5  0.2192197  0.7807803  1.0000
+  Pt  Pt2       1.0  0.5  0.7807803  0.2192197  1.0000
+  Pt  Pt3       1.0  0.0  0.2807803  0.2807803  1.0000
+  Pt  Pt4       1.0  0.0  0.7192197  0.7192197  1.0000

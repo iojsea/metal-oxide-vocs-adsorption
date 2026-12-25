@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       CrAgTe2
+_chemical_formula_sum              "Cr1 Ag1 Te2"
+_cell_length_a       4.052484364042946
+_cell_length_b       4.05248446
+_cell_length_c       7.541926214124937
+_cell_angle_alpha    74.41523193859896
+_cell_angle_beta     74.41523206473354
+_cell_angle_gamma    59.999999216719054
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.9987516599999999  0.9987516600000003  0.00374502  1.0000
+  Ag  Ag1       1.0  0.14367488999999997  0.14367489  0.56897533  1.0000
+  Te  Te1       1.0  0.26832861999999996  0.26832862000000013  0.19501415000000002  1.0000
+  Te  Te2       1.0  0.73324483  0.7332448300000001  0.8002655000000001  1.0000

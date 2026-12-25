@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Zr2Ga3Ni
+_chemical_formula_sum              "Zr2 Ga3 Ni1"
+_cell_length_a       4.20205858
+_cell_length_b       5.439708792840953
+_cell_length_c       5.396177231164831
+_cell_angle_alpha    92.88472060036389
+_cell_angle_beta     112.91437456857875
+_cell_angle_gamma    67.27930650789214
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.7426588399999998  0.7186128  0.20393048000000003  1.0000
+  Zr  Zr2       1.0  0.24531315  0.2988634700000001  0.78948976  1.0000
+  Ga  Ga1       1.0  0.47124266999999986  0.6745729  0.61705824  1.0000
+  Ga  Ga2       1.0  0.04033040000000001  0.13703481  0.2176956  1.0000
+  Ga  Ga3       1.0  0.94415355  0.8950991200000001  0.78340623  1.0000
+  Ni  Ni1       1.0  0.5563013999999998  0.2758169  0.3884197  1.0000

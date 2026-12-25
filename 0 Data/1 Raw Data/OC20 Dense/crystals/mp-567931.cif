@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       In2Si2Te6
+_chemical_formula_sum              "In2 Si2 Te6"
+_cell_length_a       7.23562322
+_cell_length_b       7.235623603288645
+_cell_length_c       7.5681222
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000265541668
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.666667  0.33333299999999993  0.5002991  1.0000
+  In  In2       1.0  0.333333  0.666667  0.4997009  1.0000
+  Si  Si1       1.0  0.0  0.0  0.34476446999999993  1.0000
+  Si  Si2       1.0  0.0  0.0  0.65523553  1.0000
+  Te  Te1       1.0  0.99994523  0.66277631  0.24371359  1.0000
+  Te  Te2       1.0  0.33722369  0.33716891  0.24371359  1.0000
+  Te  Te3       1.0  5.476999999998179e-05  0.33722368999999996  0.75628641  1.0000
+  Te  Te4       1.0  0.33716891000000004  0.99994523  0.75628641  1.0000
+  Te  Te5       1.0  0.6628310900000001  5.4770000000000006e-05  0.24371359  1.0000
+  Te  Te6       1.0  0.66277631  0.66283109  0.75628641  1.0000

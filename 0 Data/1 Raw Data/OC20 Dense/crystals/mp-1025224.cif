@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       VCr2S4
+_chemical_formula_sum              "V1 Cr2 S4"
+_cell_length_a       3.35229866
+_cell_length_b       5.985648044594239
+_cell_length_c       6.345579117330187
+_cell_angle_alpha    117.72007740590576
+_cell_angle_beta     105.31612043700689
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.0  0.0  0.0  1.0000
+  Cr  Cr1       1.0  0.25853871  0.27569113  0.51707741  1.0000
+  Cr  Cr2       1.0  0.74146129  0.72430887  0.48292258999999993  1.0000
+  S   S1        1.0  0.12407274999999998  0.44724846  0.24814549  1.0000
+  S   S2        1.0  0.87592725  0.5527515400000002  0.7518545100000001  1.0000
+  S   S3        1.0  0.36728873999999995  0.028125750000000015  0.73457749  1.0000
+  S   S4        1.0  0.6327112599999999  0.9718742500000002  0.26542250999999994  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Zn6Co2
+_chemical_formula_sum              "Zn6 Co2"
+_cell_length_a       5.3690616803698585
+_cell_length_b       5.3689592200707414
+_cell_length_c       4.314562713791162
+_cell_angle_alpha    90.00407877108256
+_cell_angle_beta     89.9957644906535
+_cell_angle_gamma    120.0063643580076
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.17107259000000005  0.34214641000000007  0.24999684999999996  1.0000
+  Zn  Zn2       1.0  0.6578497900000001  0.8289210900000001  0.24999799999999997  1.0000
+  Zn  Zn3       1.0  0.17106774000000002  0.82891962  0.25000744  1.0000
+  Zn  Zn4       1.0  0.8289248200000001  0.6578498300000001  0.75000286  1.0000
+  Zn  Zn5       1.0  0.34213556  0.17106404999999997  0.75000206  1.0000
+  Zn  Zn6       1.0  0.8289255900000001  0.17106320000000003  0.7499928799999999  1.0000
+  Co  Co1       1.0  0.33333703  0.66669872  0.7500040999999998  1.0000
+  Co  Co2       1.0  0.6666838700000001  0.33333508000000006  0.24999579999999996  1.0000

@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Ca10Au4
+_chemical_formula_sum              "Ca10 Au4"
+_cell_length_a       6.974542260451291
+_cell_length_b       7.938951710581422
+_cell_length_c       9.233934954439201
+_cell_angle_alpha    97.14910722574658
+_cell_angle_beta     112.1887005474596
+_cell_angle_gamma    90.00000002420781
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.20138758  0.18309740000000002  0.56269872  1.0000
+  Ca  Ca2       1.0  0.63868885  0.31690260000000003  0.43730128000000007  1.0000
+  Ca  Ca3       1.0  0.79861242  0.8169026  0.43730128000000007  1.0000
+  Ca  Ca4       1.0  0.36131115  0.6830974000000001  0.56269872  1.0000
+  Ca  Ca5       1.0  0.58025863  0.75  0.0  1.0000
+  Ca  Ca6       1.0  0.41974137  0.25  0.0  1.0000
+  Ca  Ca7       1.0  0.01758064  0.57898731  0.81780457  1.0000
+  Ca  Ca8       1.0  0.19977607  0.9210126900000001  0.18219542999999996  1.0000
+  Ca  Ca9       1.0  0.9824193599999997  0.42101269  0.18219542999999996  1.0000
+  Ca  Ca10      1.0  0.80022393  0.07898731  0.81780457  1.0000
+  Au  Au1       1.0  0.59646595  0.41864510000000005  0.77968999  1.0000
+  Au  Au2       1.0  0.81677596  0.08135490000000001  0.22031001  1.0000
+  Au  Au3       1.0  0.40353405  0.5813549  0.22031001  1.0000
+  Au  Au4       1.0  0.18322404  0.9186451000000001  0.77968999  1.0000

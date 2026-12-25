@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       S4K4Co2
+_chemical_formula_sum              "S4 K4 Co2"
+_cell_length_a       5.9357017552168445
+_cell_length_b       6.81076850244856
+_cell_length_c       7.789336113647872
+_cell_angle_alpha    115.92443776341223
+_cell_angle_beta     112.39654423168292
+_cell_angle_gamma    90.00000001501454
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.40108114  0.7197159299999999  0.8021622800000001  1.0000
+  S   S2        1.0  0.59891886  0.28028407  0.19783772000000002  1.0000
+  S   S3        1.0  0.09891886  0.9175536599999999  0.19783772  1.0000
+  S   S4        1.0  0.9010811400000001  0.08244634  0.8021622800000002  1.0000
+  K   K1        1.0  0.353721  0.18696847999999996  0.7074420000000001  1.0000
+  K   K2        1.0  0.646279  0.8130315199999999  0.292558  1.0000
+  K   K3        1.0  0.853721  0.52047352  0.7074420000000001  1.0000
+  K   K4        1.0  0.146279  0.47952648  0.29255800000000004  1.0000
+  Co  Co1       1.0  0.7500000000000001  3.0669808800143177e-21  2.83400916571548e-17  1.0000
+  Co  Co2       1.0  0.25  0.0  0.0  1.0000

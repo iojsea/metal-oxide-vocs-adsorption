@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Ni4Mo
+_chemical_formula_sum              "Ni4 Mo1"
+_cell_length_a       3.5876864308018797
+_cell_length_b       4.457742159681036
+_cell_length_c       4.457742153860413
+_cell_angle_alpha    80.6808072821578
+_cell_angle_beta     66.27102934481147
+_cell_angle_gamma    66.27102930698362
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.80105991  0.79829735  0.5995828300000001  1.0000
+  Ni  Ni2       1.0  0.19894008999999999  0.20170265  0.40041717000000004  1.0000
+  Ni  Ni3       1.0  0.5993572599999999  0.59958283  0.2017026500000001  1.0000
+  Ni  Ni4       1.0  0.40064274  0.40041717  0.79829735  1.0000
+  Mo  Mo1       1.0  0.0  0.0  0.0  1.0000

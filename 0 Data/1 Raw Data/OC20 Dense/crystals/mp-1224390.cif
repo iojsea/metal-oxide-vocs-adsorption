@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       HfAu9
+_chemical_formula_sum              "Hf1 Au9"
+_cell_length_a       4.16635531
+_cell_length_b       5.1593384462136544
+_cell_length_c       9.436244513906967
+_cell_angle_alpha    89.49050654615398
+_cell_angle_beta     90.0
+_cell_angle_gamma    113.81396956824794
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.5  0.0  0.5  1.0000
+  Au  Au1       1.0  0.0  0.0  0.0  1.0000
+  Au  Au2       1.0  0.29799202  0.59598404  0.09923150000000001  1.0000
+  Au  Au3       1.0  0.7996293399999999  0.5992586799999999  0.59587573  1.0000
+  Au  Au4       1.0  0.2003706599999999  0.4007413199999998  0.40412427000000006  1.0000
+  Au  Au5       1.0  0.70200798  0.40401596000000006  0.9007685  1.0000
+  Au  Au6       1.0  0.59922859  0.19845718000000004  0.20325245  1.0000
+  Au  Au7       1.0  0.09446347000000006  0.18892695000000018  0.69848071  1.0000
+  Au  Au8       1.0  0.9055365299999998  0.8110730499999997  0.30151929000000005  1.0000
+  Au  Au9       1.0  0.4007714099999999  0.8015428199999998  0.7967475500000002  1.0000

@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       S3Ni3
+_chemical_formula_sum              "S3 Ni3"
+_cell_length_a       5.686275988875864
+_cell_length_b       5.686275976174674
+_cell_length_c       5.686275981973361
+_cell_angle_alpha    116.64275609207556
+_cell_angle_beta     116.64275598810289
+_cell_angle_gamma    116.64275593277793
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.78268061  0.11970352000000001  0.11970352000000004  1.0000
+  S   S2        1.0  0.11970351999999997  0.11970351999999998  0.78268061  1.0000
+  S   S3        1.0  0.11970351999999979  0.7826806099999998  0.11970351999999984  1.0000
+  Ni  Ni1       1.0  0.6603456500000001  0.39648335000000007  0.39648335  1.0000
+  Ni  Ni2       1.0  0.39648335  0.39648335  0.66034565  1.0000
+  Ni  Ni3       1.0  0.3964833500000001  0.6603456500000001  0.39648335000000007  1.0000

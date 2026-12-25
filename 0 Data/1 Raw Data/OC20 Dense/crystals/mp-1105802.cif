@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Ca4Ge8Pt4
+_chemical_formula_sum              "Ca4 Ge8 Pt4"
+_cell_length_a       4.52633325
+_cell_length_b       9.02664178
+_cell_length_c       9.577302608141409
+_cell_angle_alpha    118.11558292410942
+_cell_angle_beta     103.66857085537966
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.0  0.25866894  0.0  1.0000
+  Ca  Ca2       1.0  0.0  0.74133106  0.0  1.0000
+  Ca  Ca3       1.0  0.7963383799999998  0.29633838  0.59267676  1.0000
+  Ca  Ca4       1.0  0.20366161999999996  0.70366162  0.40732324  1.0000
+  Ge  Ge1       1.0  0.42110392  0.92110392  0.84220784  1.0000
+  Ge  Ge2       1.0  0.57889608  0.07889608  0.15779216  1.0000
+  Ge  Ge3       1.0  0.42447252  0.42447252  0.84894504  1.0000
+  Ge  Ge4       1.0  0.57552748  0.57552748  0.15105496  1.0000
+  Ge  Ge5       1.0  0.19494224  0.04663431  0.38988447  1.0000
+  Ge  Ge6       1.0  0.8050577599999998  0.95336569  0.61011553  1.0000
+  Ge  Ge7       1.0  0.19494224  0.34325017  0.38988447  1.0000
+  Ge  Ge8       1.0  0.8050577599999998  0.65674983  0.61011553  1.0000
+  Pt  Pt1       1.0  0.35128376000000006  0.10377846000000004  0.7025675300000002  1.0000
+  Pt  Pt2       1.0  0.64871624  0.89622154  0.29743247  1.0000
+  Pt  Pt3       1.0  0.35128376000000006  0.5987890700000001  0.7025675300000002  1.0000
+  Pt  Pt4       1.0  0.64871624  0.40121092999999997  0.29743247  1.0000

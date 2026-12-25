@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Al4Sc2Ni2
+_chemical_formula_sum              "Al4 Sc2 Ni2"
+_cell_length_a       4.04789669
+_cell_length_b       5.2239540817945205
+_cell_length_c       6.74697061
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    112.79505928778117
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.14594168  0.29188335  0.94926657  1.0000
+  Al  Al2       1.0  0.85405832  0.70811665  0.05073343  1.0000
+  Al  Al3       1.0  0.85405832  0.70811665  0.44926657  1.0000
+  Al  Al4       1.0  0.14594168  0.29188335  0.55073343  1.0000
+  Sc  Sc1       1.0  0.43287584  0.86575167  0.7500000000000001  1.0000
+  Sc  Sc2       1.0  0.56712416  0.13424833  0.25  1.0000
+  Ni  Ni1       1.0  0.71048257  0.42096515  0.7500000000000001  1.0000
+  Ni  Ni2       1.0  0.28951743  0.57903485  0.25  1.0000

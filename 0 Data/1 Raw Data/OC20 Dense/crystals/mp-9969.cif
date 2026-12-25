@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Si2Sc2
+_chemical_formula_sum              "Si2 Sc2"
+_cell_length_a       3.69516264
+_cell_length_b       4.0322610192392965
+_cell_length_c       5.381492673310788
+_cell_angle_alpha    112.00215732156269
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.24999999999999997  0.5812924500000001  0.16258491  1.0000
+  Si  Si2       1.0  0.75  0.41870755  0.8374150900000001  1.0000
+  Sc  Sc1       1.0  0.24999999999999997  0.8611194000000001  0.7222388  1.0000
+  Sc  Sc2       1.0  0.75  0.1388806  0.2777612  1.0000

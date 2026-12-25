@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Sr2Pd4Sb4
+_chemical_formula_sum              "Sr2 Pd4 Sb4"
+_cell_length_a       4.75782838
+_cell_length_b       4.75782838
+_cell_length_c       10.89469544
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.25  0.25  0.75907139  1.0000
+  Sr  Sr2       1.0  0.75  0.75  0.24092861  1.0000
+  Pd  Pd1       1.0  0.75  0.25  0.0  1.0000
+  Pd  Pd2       1.0  0.25  0.75  0.0  1.0000
+  Pd  Pd3       1.0  0.25  0.25  0.3715107100000001  1.0000
+  Pd  Pd4       1.0  0.75  0.75  0.62848929  1.0000
+  Sb  Sb1       1.0  0.75  0.25  0.5  1.0000
+  Sb  Sb2       1.0  0.25  0.75  0.5  1.0000
+  Sb  Sb3       1.0  0.25  0.25  0.12572972  1.0000
+  Sb  Sb4       1.0  0.75  0.75  0.8742702800000001  1.0000

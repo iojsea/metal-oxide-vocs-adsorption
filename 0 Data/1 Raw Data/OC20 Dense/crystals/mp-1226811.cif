@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cd4Te3Se
+_chemical_formula_sum              "Cd4 Te3 Se1"
+_cell_length_a       4.685459343835566
+_cell_length_b       4.685459336764498
+_cell_length_c       15.484030537537434
+_cell_angle_alpha    90.0
+_cell_angle_beta     81.29774701982431
+_cell_angle_gamma    120.00000004992233
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  0.9932382199999998  0.9966191099999999  0.010142670000000012  1.0000
+  Cd  Cd2       1.0  0.5070499900000002  0.25352500000000006  0.23942501  1.0000
+  Cd  Cd3       1.0  0.0020081999999996157  0.5010040999999998  0.49698770000000003  1.0000
+  Cd  Cd4       1.0  0.4978323300000003  0.7489161600000004  0.75325151  1.0000
+  Te  Te1       1.0  0.37984028000000014  0.18992014000000013  0.43023957999999995  1.0000
+  Te  Te2       1.0  0.8752730900000002  0.43763655  0.68709036  1.0000
+  Te  Te3       1.0  0.37106054  0.6855302699999998  0.94340919  1.0000
+  Se  Se1       1.0  0.87369735  0.9368486700000002  0.18945398000000002  1.0000

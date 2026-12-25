@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       HgPb4
+_chemical_formula_sum              "Hg1 Pb4"
+_cell_length_a       3.557991942572342
+_cell_length_b       3.557991942572342
+_cell_length_c       14.77020325405859
+_cell_angle_alpha    83.08221899592401
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hg  Hg1       1.0  0.0  0.0  0.0  1.0000
+  Pb  Pb1       1.0  0.6033471500000002  0.2066943100000001  0.18995854000000004  1.0000
+  Pb  Pb2       1.0  0.20107362000000015  0.4021472400000003  0.39677914000000003  1.0000
+  Pb  Pb3       1.0  0.7989263800000002  0.5978527600000002  0.60322086  1.0000
+  Pb  Pb4       1.0  0.39665285000000033  0.7933056900000004  0.8100414600000001  1.0000

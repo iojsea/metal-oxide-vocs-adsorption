@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       SrCo2Si2
+_chemical_formula_sum              "Sr1 Co2 Si2"
+_cell_length_a       3.96780501
+_cell_length_b       3.96780501
+_cell_length_c       6.136739808498313
+_cell_angle_alpha    108.86157216844488
+_cell_angle_beta     108.86157216844488
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.0  0.0  0.0  1.0000
+  Co  Co1       1.0  0.24999999999999997  0.75  0.49999999999999994  1.0000
+  Co  Co2       1.0  0.75  0.24999999999999997  0.49999999999999994  1.0000
+  Si  Si1       1.0  0.64653247  0.64653247  0.29306493  1.0000
+  Si  Si2       1.0  0.3534675299999999  0.3534675299999999  0.7069350699999999  1.0000

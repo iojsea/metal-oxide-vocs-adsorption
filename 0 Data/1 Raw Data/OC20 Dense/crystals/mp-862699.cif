@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       ScTaOs2
+_chemical_formula_sum              "Sc1 Ta1 Os2"
+_cell_length_a       4.532316964381463
+_cell_length_b       4.532318392738802
+_cell_length_c       4.5323263406185905
+_cell_angle_alpha    60.000005470481426
+_cell_angle_beta     60.00005088650087
+_cell_angle_gamma    60.00008629048106
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.2500026699999999  0.25000103000000007  0.24999968  1.0000
+  Ta  Ta1       1.0  0.7500004500000002  0.7500007500000001  0.75000133  1.0000
+  Os  Os1       1.0  0.9999994399999999  5.999999993429116e-08  4.600000000657087e-07  1.0000
+  Os  Os2       1.0  0.49999943000000013  0.5000001600000001  0.5000005299999999  1.0000

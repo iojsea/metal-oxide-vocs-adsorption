@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       N5Ta4
+_chemical_formula_sum              "N5 Ta4"
+_cell_length_a       4.305841670092542
+_cell_length_b       5.3437724437721945
+_cell_length_c       5.343772446044791
+_cell_angle_alpha    80.65867348096675
+_cell_angle_beta     66.24139955895797
+_cell_angle_gamma    66.241399603556
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.5  0.0  0.0  1.0000
+  N   N2        1.0  0.90841287  0.39877144  0.7844028200000001  1.0000
+  N   N3        1.0  0.69281569  0.21559718  0.3987714399999999  1.0000
+  N   N4        1.0  0.30718431  0.7844028199999998  0.60122856  1.0000
+  N   N5        1.0  0.09158712999999997  0.60122856  0.21559718  1.0000
+  Ta  Ta1       1.0  0.78378935  0.8213041399999998  0.61111716  1.0000
+  Ta  Ta2       1.0  0.39490651  0.38888284  0.82130414  1.0000
+  Ta  Ta3       1.0  0.60509349  0.61111716  0.17869585999999996  1.0000
+  Ta  Ta4       1.0  0.21621064999999998  0.17869586  0.38888284000000006  1.0000

@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Fe2Ni4S8
+_chemical_formula_sum              "Fe2 Ni4 S8"
+_cell_length_a       6.7026950450402305
+_cell_length_b       6.702694759220669
+_cell_length_c       6.66861722
+_cell_angle_alpha    60.16804036643062
+_cell_angle_beta     60.16804176749451
+_cell_angle_gamma    60.24318073783896
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.5  0.5  0.49999999999999994  1.0000
+  Fe  Fe2       1.0  0.5  0.5  0.0  1.0000
+  Ni  Ni1       1.0  0.12362721000000002  0.12362720999999999  0.12637279  1.0000
+  Ni  Ni2       1.0  0.0  0.5  0.49999999999999994  1.0000
+  Ni  Ni3       1.0  0.5  0.0  0.49999999999999994  1.0000
+  Ni  Ni4       1.0  0.8763727900000001  0.8763727900000001  0.87362721  1.0000
+  S   S1        1.0  0.26078402000000006  0.26078402  0.2525595199999999  1.0000
+  S   S2        1.0  0.26078402000000006  0.26078402  0.72587243  1.0000
+  S   S3        1.0  0.26568753  0.7234656599999999  0.2554234000000001  1.0000
+  S   S4        1.0  0.72346566  0.26568753  0.2554234  1.0000
+  S   S5        1.0  0.27653434  0.73431247  0.7445766  1.0000
+  S   S6        1.0  0.73431247  0.27653433999999993  0.7445766  1.0000
+  S   S7        1.0  0.73921598  0.73921598  0.27412757000000004  1.0000
+  S   S8        1.0  0.73921598  0.73921598  0.7474404800000001  1.0000

@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Al5CuS8
+_chemical_formula_sum              "Al5 Cu1 S8"
+_cell_length_a       7.13472287
+_cell_length_b       7.134723257269307
+_cell_length_c       7.134723560933404
+_cell_angle_alpha    59.99999680623323
+_cell_angle_beta     59.99999852066614
+_cell_angle_gamma    59.99999711274495
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.020443000000000006  0.493186  0.493186  1.0000
+  Al  Al2       1.0  0.4931859999999999  0.493186  0.020442999999999996  1.0000
+  Al  Al3       1.0  0.4931859999999999  0.020443000000000006  0.493186  1.0000
+  Al  Al4       1.0  0.4931859999999999  0.493186  0.493186  1.0000
+  Al  Al5       1.0  0.875  0.875  0.875  1.0000
+  Cu  Cu1       1.0  0.125  0.12499999999999999  0.125  1.0000
+  S   S1        1.0  0.25674  0.25673999999999997  0.25674  1.0000
+  S   S2        1.0  0.25674  0.7297790000000001  0.25674  1.0000
+  S   S3        1.0  0.25674  0.25674  0.7297789999999998  1.0000
+  S   S4        1.0  0.729779  0.25673999999999997  0.25674  1.0000
+  S   S5        1.0  0.27540099999999995  0.741533  0.741533  1.0000
+  S   S6        1.0  0.7415330000000001  0.741533  0.27540099999999995  1.0000
+  S   S7        1.0  0.741533  0.27540100000000006  0.741533  1.0000
+  S   S8        1.0  0.7415329999999999  0.741533  0.741533  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ti2Re2N6
+_chemical_formula_sum              "Ti2 Re2 N6"
+_cell_length_a       5.128780758791465
+_cell_length_b       5.128780717259074
+_cell_length_c       5.601822577391251
+_cell_angle_alpha    62.75618765886572
+_cell_angle_beta     62.756189070211214
+_cell_angle_gamma    59.999997233091364
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.99381091  0.99381091  0.018567259999999936  1.0000
+  Ti  Ti2       1.0  0.49381091000000005  0.49381090999999994  0.51856726  1.0000
+  Re  Re1       1.0  0.2983711499999999  0.29837115  0.10488653999999997  1.0000
+  Re  Re2       1.0  0.79837115  0.7983711499999999  0.6048865399999998  1.0000
+  N   N1        1.0  0.4120638799999999  0.07125018  0.81047206  1.0000
+  N   N2        1.0  0.70621388  0.41206388  0.81047206  1.0000
+  N   N3        1.0  0.91206388  0.20621388  0.3104720599999999  1.0000
+  N   N4        1.0  0.57125018  0.91206388  0.31047206  1.0000
+  N   N5        1.0  0.07125017999999989  0.70621388  0.81047206  1.0000
+  N   N6        1.0  0.20621388000000007  0.57125018  0.31047205999999994  1.0000

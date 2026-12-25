@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       NaTl2Pd
+_chemical_formula_sum              "Na1 Tl2 Pd1"
+_cell_length_a       5.086635513492247
+_cell_length_b       5.086652370898338
+_cell_length_c       5.086640689502854
+_cell_angle_alpha    59.99993111460978
+_cell_angle_beta     60.00007982980192
+_cell_angle_gamma    59.9998200147502
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.25000036  0.24999993  0.25000088  1.0000
+  Tl  Tl1       1.0  1.3e-07  1.0000000000000005e-08  0.0  1.0000
+  Tl  Tl2       1.0  0.50000025  0.5000007700000001  0.50000025  1.0000
+  Pd  Pd1       1.0  0.75000025  0.75000029  0.7499998800000001  1.0000

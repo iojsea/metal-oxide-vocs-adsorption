@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       SrPb3S4
+_chemical_formula_sum              "Sr1 Pb3 S4"
+_cell_length_a       4.312271485903847
+_cell_length_b       4.312271485903847
+_cell_length_c       14.229568639907143
+_cell_angle_alpha    90.0
+_cell_angle_beta     81.28468569717357
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.0  0.0  0.0  1.0000
+  Pb  Pb1       1.0  0.49961630999999995  0.24980815999999978  0.25057552999999994  1.0000
+  Pb  Pb2       1.0  0.9999999999999997  0.4999999999999996  0.4999999999999999  1.0000
+  Pb  Pb3       1.0  0.50038369  0.7501918400000004  0.74942447  1.0000
+  S   S1        1.0  0.25017979999999984  0.12508989999999987  0.6247302999999998  1.0000
+  S   S2        1.0  0.7496002899999997  0.3748001499999995  0.8755995599999999  1.0000
+  S   S3        1.0  0.25039971000000005  0.6251998500000001  0.12440043999999999  1.0000
+  S   S4        1.0  0.7498201999999999  0.8749101  0.37526969999999993  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sr3CaSi8
+_chemical_formula_sum              "Sr3 Ca1 Si8"
+_cell_length_a       6.57414403133164
+_cell_length_b       6.57414403133164
+_cell_length_c       6.57414403133164
+_cell_angle_alpha    90.3459281278113
+_cell_angle_beta     89.6540718721887
+_cell_angle_gamma    90.3459281278113
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.375  0.8738710399999997  0.62387104  1.0000
+  Sr  Sr2       1.0  0.6261289599999998  0.37612896  0.8750000000000001  1.0000
+  Sr  Sr3       1.0  0.12387104  0.12499999999999999  0.12612896  1.0000
+  Ca  Ca1       1.0  0.8749999999999999  0.6249999999999999  0.37500000000000006  1.0000
+  Si  Si1       1.0  0.1701303  0.32986969999999993  0.6701303  1.0000
+  Si  Si2       1.0  0.6750201699999999  0.17635163  0.32818512  1.0000
+  Si  Si3       1.0  0.32364837  0.67181488  0.17502017000000003  1.0000
+  Si  Si4       1.0  0.8281851199999999  0.8249798299999997  0.8236483700000001  1.0000
+  Si  Si5       1.0  0.5798697  0.9201302999999998  0.07986969999999999  1.0000
+  Si  Si6       1.0  0.92181488  0.07364836999999999  0.57497983  1.0000
+  Si  Si7       1.0  0.07497983  0.57818512  0.92635163  1.0000
+  Si  Si8       1.0  0.4263516299999999  0.42502017  0.42181488000000006  1.0000

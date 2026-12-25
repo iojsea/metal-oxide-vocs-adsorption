@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Tl6S
+_chemical_formula_sum              "Tl6 S1"
+_cell_length_a       6.713991483106195
+_cell_length_b       9.10284488784592
+_cell_length_c       9.110812494607188
+_cell_angle_alpha    79.32106589139441
+_cell_angle_beta     68.45792564684636
+_cell_angle_gamma    137.51171147794372
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Tl  Tl1       1.0  0.3345703899999999  0.005799539999999901  0.98641922  1.0000
+  Tl  Tl2       1.0  0.09198593999999984  0.7576569499999999  0.71875464  1.0000
+  Tl  Tl3       1.0  0.2442540599999999  0.5264693599999999  0.9492546500000001  1.0000
+  Tl  Tl4       1.0  0.34694746999999987  0.6619596599999998  0.33038511  1.0000
+  Tl  Tl5       1.0  0.08915380999999989  0.14094534999999989  0.3347636600000001  1.0000
+  Tl  Tl6       1.0  0.2931049299999999  0.30694732999999996  0.68509542  1.0000
+  S   S1        1.0  0.6959653999999998  0.36259580999999996  0.33424231  1.0000

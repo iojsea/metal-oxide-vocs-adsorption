@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ga2Hf4
+_chemical_formula_sum              "Ga2 Hf4"
+_cell_length_a       5.320247156839969
+_cell_length_b       5.463284127085224
+_cell_length_c       5.463284128993936
+_cell_angle_alpha    76.28570010347879
+_cell_angle_beta     60.862362782058455
+_cell_angle_gamma    60.86236280507871
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.25  0.0  0.0  1.0000
+  Ga  Ga2       1.0  0.75  0.0  0.0  1.0000
+  Hf  Hf1       1.0  0.15368784000000002  0.5  0.19262432000000004  1.0000
+  Hf  Hf2       1.0  0.34631216  0.8073756800000002  0.49999999999999994  1.0000
+  Hf  Hf3       1.0  0.65368784  0.19262432000000002  0.5000000000000002  1.0000
+  Hf  Hf4       1.0  0.8463121600000001  0.5  0.8073756800000002  1.0000

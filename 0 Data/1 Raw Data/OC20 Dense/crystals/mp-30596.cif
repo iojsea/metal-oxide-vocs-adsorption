@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Cu11Sb3
+_chemical_formula_sum              "Cu11 Sb3"
+_cell_length_a       4.38800412
+_cell_length_b       4.896337650220976
+_cell_length_c       10.077413969428545
+_cell_angle_alpha    104.05990324403432
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.0  0.80349819  0.0  1.0000
+  Cu  Cu2       1.0  0.0  0.27706595  0.8541074300000001  1.0000
+  Cu  Cu3       1.0  0.0  0.42295853  0.14589257  1.0000
+  Cu  Cu4       1.0  0.0  0.12563173  0.57210918  1.0000
+  Cu  Cu5       1.0  0.0  0.55352255  0.42789082  1.0000
+  Cu  Cu6       1.0  0.5  0.58108668  0.8533838299999998  1.0000
+  Cu  Cu7       1.0  0.5  0.7277028400000001  0.14661617  1.0000
+  Cu  Cu8       1.0  0.5  0.43285888000000006  0.5601718199999999  1.0000
+  Cu  Cu9       1.0  0.5  0.87268706  0.43982817999999996  1.0000
+  Cu  Cu10      1.0  0.5  0.04969405  0.70449949  1.0000
+  Cu  Cu11      1.0  0.5  0.34519456  0.29550051  1.0000
+  Sb  Sb1       1.0  0.5  0.16548501000000002  2.756076870180711e-18  1.0000
+  Sb  Sb2       1.0  0.0  0.69549293  0.70837188  1.0000
+  Sb  Sb3       1.0  0.0  0.98712105  0.29162812  1.0000

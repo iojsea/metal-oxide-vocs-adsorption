@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Al6CoCu3
+_chemical_formula_sum              "Al6 Co1 Cu3"
+_cell_length_a       4.142766786108963
+_cell_length_b       4.145589958420138
+_cell_length_c       10.039078268846868
+_cell_angle_alpha    89.99999999842545
+_cell_angle_beta     89.98593675143076
+_cell_angle_gamma    120.02255281546873
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.33347496999999976  0.6667374899999998  0.18824707  1.0000
+  Al  Al2       1.0  0.3334931999999999  0.6667465999999999  0.67267734  1.0000
+  Al  Al3       1.0  0.66652384  0.33326191999999993  0.32905422  1.0000
+  Al  Al4       1.0  0.66650668  0.33325334000000006  0.8226790600000001  1.0000
+  Al  Al5       1.0  0.99998747  0.9999937399999999  0.004611640000000001  1.0000
+  Al  Al6       1.0  2.4169999999999994e-05  1.2079999999999991e-05  0.4729112  1.0000
+  Co  Co1       1.0  0.33331712  0.66665856  0.42998992  1.0000
+  Cu  Cu1       1.0  0.33397608999999995  0.6669880399999999  0.92607023  1.0000
+  Cu  Cu2       1.0  0.6661528300000001  0.33307641999999993  0.07728603  1.0000
+  Cu  Cu3       1.0  0.6665436299999998  0.33327180999999984  0.57647328  1.0000

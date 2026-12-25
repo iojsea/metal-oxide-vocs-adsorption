@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Y8Pt4
+_chemical_formula_sum              "Y8 Pt4"
+_cell_length_a       4.82619323
+_cell_length_b       7.25414356
+_cell_length_c       8.88445713
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.7499999999999999  0.6449063199999999  0.58028648  1.0000
+  Y   Y2        1.0  0.7499999999999999  0.14490632  0.9197135199999998  1.0000
+  Y   Y3        1.0  0.25  0.35509368  0.41971351999999995  1.0000
+  Y   Y4        1.0  0.25  0.85509368  0.08028647999999998  1.0000
+  Y   Y5        1.0  0.7499999999999999  0.51173416  0.16846733999999997  1.0000
+  Y   Y6        1.0  0.7499999999999999  0.01173416  0.33153266  1.0000
+  Y   Y7        1.0  0.25  0.48826584  0.83153266  1.0000
+  Y   Y8        1.0  0.25  0.98826584  0.66846734  1.0000
+  Pt  Pt1       1.0  0.7499999999999999  0.24160806999999998  0.59401539  1.0000
+  Pt  Pt2       1.0  0.7499999999999999  0.74160807  0.90598461  1.0000
+  Pt  Pt3       1.0  0.25  0.75839193  0.40598460999999997  1.0000
+  Pt  Pt4       1.0  0.25  0.25839193  0.09401539  1.0000

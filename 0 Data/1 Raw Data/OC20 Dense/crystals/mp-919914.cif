@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ti4Mn8
+_chemical_formula_sum              "Ti4 Mn8"
+_cell_length_a       4.742837736273552
+_cell_length_b       4.742837736273552
+_cell_length_c       7.86225646
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99381722418505
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.66667958  0.33332042  0.06343673  1.0000
+  Ti  Ti2       1.0  0.33332042  0.66667958  0.9365632700000001  1.0000
+  Ti  Ti3       1.0  0.33332042  0.66667958  0.5634367300000002  1.0000
+  Ti  Ti4       1.0  0.66667958  0.33332042  0.43656327  1.0000
+  Mn  Mn1       1.0  0.8279117000000003  0.6558429800000001  0.75  1.0000
+  Mn  Mn2       1.0  0.8278583599999999  0.17214164000000004  0.75  1.0000
+  Mn  Mn3       1.0  0.34415702  0.1720883  0.75  1.0000
+  Mn  Mn4       1.0  0.17208829999999994  0.3441570199999999  0.25  1.0000
+  Mn  Mn5       1.0  0.17214164  0.82785836  0.25  1.0000
+  Mn  Mn6       1.0  0.65584298  0.8279117000000001  0.25  1.0000
+  Mn  Mn7       1.0  0.0  0.0  0.5  1.0000
+  Mn  Mn8       1.0  0.0  0.0  0.0  1.0000

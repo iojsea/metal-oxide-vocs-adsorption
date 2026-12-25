@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       YSn6Ru4
+_chemical_formula_sum              "Y1 Sn6 Ru4"
+_cell_length_a       6.939967472934261
+_cell_length_b       6.939967457023748
+_cell_length_c       6.984082597015526
+_cell_angle_alpha    119.79127254410095
+_cell_angle_beta     119.79127251616806
+_cell_angle_gamma    89.99999874648931
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000
+  Sn  Sn1       1.0  0.53061689  0.88299605  0.41361295000000003  1.0000
+  Sn  Sn2       1.0  0.88299605  0.53061689  0.41361295000000015  1.0000
+  Sn  Sn3       1.0  0.11700395  0.11700395  0.58638705  1.0000
+  Sn  Sn4       1.0  0.5  0.0  0.0  1.0000
+  Sn  Sn5       1.0  0.46938311  0.46938310999999994  0.58638705  1.0000
+  Sn  Sn6       1.0  0.0  0.5  3.177721481299754e-17  1.0000
+  Ru  Ru1       1.0  0.59575017  0.24969945  0.8454496200000001  1.0000
+  Ru  Ru2       1.0  0.40424983000000003  0.40424983000000003  0.15455038000000004  1.0000
+  Ru  Ru3       1.0  0.24969945  0.59575017  0.8454496200000001  1.0000
+  Ru  Ru4       1.0  0.75030055  0.75030055  0.1545503799999999  1.0000

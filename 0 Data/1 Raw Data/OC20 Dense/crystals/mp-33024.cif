@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       H8S4
+_chemical_formula_sum              "H8 S4"
+_cell_length_a       5.5087360261463
+_cell_length_b       6.221053009900342
+_cell_length_c       6.148479965459511
+_cell_angle_alpha    83.6590868791595
+_cell_angle_beta     92.54746334152335
+_cell_angle_gamma    91.7816975792938
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  H   H1        1.0  0.29718216  0.06898285  0.39522706  1.0000
+  H   H2        1.0  0.4159591000000001  0.21374287  0.11191407000000002  1.0000
+  H   H3        1.0  0.36959164999999994  0.60492125  0.69942338  1.0000
+  H   H4        1.0  0.61191393  0.06636389000000001  0.7645289099999999  1.0000
+  H   H5        1.0  0.88645194  0.21454142999999998  0.9126347800000001  1.0000
+  H   H6        1.0  0.92565056  0.9081786200000002  0.192199  1.0000
+  H   H7        1.0  0.90147456  0.59334714  0.18529493  1.0000
+  H   H8        1.0  0.05176219  0.7339296299999999  0.59977969  1.0000
+  S   S1        1.0  0.25715285  0.25810322  0.26423966000000004  1.0000
+  S   S2        1.0  0.22498966  0.75839056  0.7640352300000001  1.0000
+  S   S3        1.0  0.73796019  0.25890052  0.73024093  1.0000
+  S   S4        1.0  0.76191122  0.7465980200000001  0.25648237  1.0000

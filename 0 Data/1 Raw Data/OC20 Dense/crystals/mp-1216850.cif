@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       TiCuNi
+_chemical_formula_sum              "Ti1 Cu1 Ni1"
+_cell_length_a       3.16602878
+_cell_length_b       3.16602878
+_cell_length_c       4.574946688432176
+_cell_angle_alpha    69.75604284632867
+_cell_angle_beta     69.75604284632867
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.00599756  0.00599756  0.98800489  1.0000
+  Cu  Cu1       1.0  0.33195845999999996  0.33195845999999996  0.3360830899999999  1.0000
+  Ni  Ni1       1.0  0.66204399  0.66204399  0.6759120199999998  1.0000

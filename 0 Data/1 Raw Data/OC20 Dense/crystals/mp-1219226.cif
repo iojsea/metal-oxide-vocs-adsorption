@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si2Ni6W4
+_chemical_formula_sum              "Si2 Ni6 W4"
+_cell_length_a       4.766461423586991
+_cell_length_b       4.77223278
+_cell_length_c       7.57699402
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    59.959930502271796
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.0  0.0  0.5  1.0000
+  Si  Si2       1.0  0.0  0.0  0.0  1.0000
+  Ni  Ni1       1.0  0.8305839299999999  0.33876684000000007  0.75  1.0000
+  Ni  Ni2       1.0  0.33840554  0.83079723  0.75  1.0000
+  Ni  Ni3       1.0  0.8305839299999999  0.8306492200000001  0.75  1.0000
+  Ni  Ni4       1.0  0.16941606999999997  0.66123316  0.25  1.0000
+  Ni  Ni5       1.0  0.66159446  0.16920277000000003  0.25  1.0000
+  Ni  Ni6       1.0  0.16941606999999997  0.16935078  0.25  1.0000
+  W   W1        1.0  0.33322429  0.33338784999999993  0.5629853300000001  1.0000
+  W   W2        1.0  0.66677571  0.66661215  0.43701467  1.0000
+  W   W3        1.0  0.66677571  0.66661215  0.06298533000000002  1.0000
+  W   W4        1.0  0.33322429  0.33338784999999993  0.9370146700000002  1.0000

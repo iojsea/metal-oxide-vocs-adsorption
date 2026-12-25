@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta4Cr4Co4
+_chemical_formula_sum              "Ta4 Cr4 Co4"
+_cell_length_a       4.776954005058728
+_cell_length_b       4.837195229057827
+_cell_length_c       8.03537215
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.41382101990934
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.66182654  0.33089526  0.56637345  1.0000
+  Ta  Ta2       1.0  0.32887633999999993  0.66447045  0.43936208  1.0000
+  Ta  Ta3       1.0  0.32887633999999993  0.66447045  0.06063792  1.0000
+  Ta  Ta4       1.0  0.66182654  0.33089526  0.93362655  1.0000
+  Cr  Cr1       1.0  0.6607024999999999  0.8303273699999999  0.75  1.0000
+  Cr  Cr2       1.0  0.8282204099999998  0.6575576599999999  0.25  1.0000
+  Cr  Cr3       1.0  0.82820681  0.17068511999999997  0.25  1.0000
+  Cr  Cr4       1.0  0.3447256  0.17235949  0.25  1.0000
+  Co  Co1       1.0  0.0012083999999999999  0.0005898899999999998  0.5055831699999999  1.0000
+  Co  Co2       1.0  0.0012083999999999999  0.0005898899999999998  0.99441683  1.0000
+  Co  Co3       1.0  0.17717892  0.34187932  0.75  1.0000
+  Co  Co4       1.0  0.17714317999999987  0.8352798399999999  0.75  1.0000

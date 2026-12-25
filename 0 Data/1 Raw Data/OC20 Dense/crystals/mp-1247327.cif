@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       K4Fe4N4
+_chemical_formula_sum              "K4 Fe4 N4"
+_cell_length_a       9.94988869
+_cell_length_b       3.56169207
+_cell_length_c       6.72930993
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.68022442  0.25  0.04832519  1.0000
+  K   K2        1.0  0.18022442  0.25  0.45167481  1.0000
+  K   K3        1.0  0.31977558  0.75  0.9516748099999999  1.0000
+  K   K4        1.0  0.81977558  0.75  0.5483251899999999  1.0000
+  Fe  Fe1       1.0  0.52227377  0.25  0.60962573  1.0000
+  Fe  Fe2       1.0  0.02227377  0.25  0.89037427  1.0000
+  Fe  Fe3       1.0  0.47772623  0.75  0.39037426999999997  1.0000
+  Fe  Fe4       1.0  0.9777262299999999  0.75  0.10962573  1.0000
+  N   N1        1.0  0.96619924  0.25  0.15851511  1.0000
+  N   N2        1.0  0.46619924000000007  0.25  0.34148489  1.0000
+  N   N3        1.0  0.03380076  0.75  0.8414848899999999  1.0000
+  N   N4        1.0  0.53380076  0.75  0.6585151099999998  1.0000

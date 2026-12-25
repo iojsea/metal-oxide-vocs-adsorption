@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Sc2Au6
+_chemical_formula_sum              "Sc2 Au6"
+_cell_length_a       6.00261935
+_cell_length_b       6.002619355662695
+_cell_length_c       4.88149872
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000002390237
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.33333399999999996  0.6666679999999999  0.75  1.0000
+  Sc  Sc2       1.0  0.6666660000000001  0.333333  0.25  1.0000
+  Au  Au1       1.0  0.16739913000000003  0.33479826  0.25  1.0000
+  Au  Au2       1.0  0.66520174  0.8326018699999999  0.25  1.0000
+  Au  Au3       1.0  0.16739812999999995  0.8326018699999999  0.25  1.0000
+  Au  Au4       1.0  0.8326008700000002  0.66520274  0.75  1.0000
+  Au  Au5       1.0  0.33479926  0.16739913  0.75  1.0000
+  Au  Au6       1.0  0.83259987  0.16739913  0.75  1.0000

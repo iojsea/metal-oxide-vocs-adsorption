@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Sr8Ag8
+_chemical_formula_sum              "Sr8 Ag8"
+_cell_length_a       4.94999012
+_cell_length_b       6.5182472
+_cell_length_c       16.90912183
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.25  0.75409812  0.53477851  1.0000
+  Sr  Sr2       1.0  0.7500000000000001  0.24590188  0.46522149  1.0000
+  Sr  Sr3       1.0  0.7500000000000001  0.25409812  0.96522149  1.0000
+  Sr  Sr4       1.0  0.25  0.7459018800000001  0.03477851  1.0000
+  Sr  Sr5       1.0  0.25  0.98747385  0.7850473500000001  1.0000
+  Sr  Sr6       1.0  0.7500000000000001  0.01252615  0.21495265  1.0000
+  Sr  Sr7       1.0  0.7500000000000001  0.48747385  0.71495265  1.0000
+  Sr  Sr8       1.0  0.25  0.51252615  0.28504735  1.0000
+  Ag  Ag1       1.0  0.25  0.24357294  0.60762171  1.0000
+  Ag  Ag2       1.0  0.7500000000000001  0.75642706  0.3923782900000001  1.0000
+  Ag  Ag3       1.0  0.7500000000000001  0.74357294  0.89237829  1.0000
+  Ag  Ag4       1.0  0.25  0.25642706  0.10762171  1.0000
+  Ag  Ag5       1.0  0.25  0.49669452  0.8570764  1.0000
+  Ag  Ag6       1.0  0.7500000000000001  0.50330548  0.1429236  1.0000
+  Ag  Ag7       1.0  0.7500000000000001  0.99669452  0.6429236000000002  1.0000
+  Ag  Ag8       1.0  0.25  0.00330548  0.3570764  1.0000

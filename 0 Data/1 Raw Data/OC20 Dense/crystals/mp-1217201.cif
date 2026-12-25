@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ti4Mn5V3
+_chemical_formula_sum              "Ti4 Mn5 V3"
+_cell_length_a       4.866288657725727
+_cell_length_b       4.878365564943451
+_cell_length_c       7.91309932
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.04234342362341
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.33374366999999994  0.33256379  0.56065314  1.0000
+  Ti  Ti2       1.0  0.66607756  0.6678006900000001  0.43390203  1.0000
+  Ti  Ti3       1.0  0.66607756  0.6678006900000001  0.06609797  1.0000
+  Ti  Ti4       1.0  0.33374366999999994  0.33256379  0.9393468599999999  1.0000
+  Mn  Mn1       1.0  0.34086602  0.8329079799999999  0.75  1.0000
+  Mn  Mn2       1.0  0.82617282  0.8329343600000001  0.75  1.0000
+  Mn  Mn3       1.0  0.17212278999999997  0.6558024800000001  0.25  1.0000
+  Mn  Mn4       1.0  0.6525385299999998  0.17410814000000002  0.25  1.0000
+  Mn  Mn5       1.0  0.17338134  0.17411437000000002  0.25  1.0000
+  V   V1        1.0  0.0036603899999999995  0.9926590999999999  0.49377837  1.0000
+  V   V2        1.0  0.0036603899999999995  0.9926590999999999  0.00622163  1.0000
+  V   V3        1.0  0.8279552699999999  0.34408549000000005  0.75  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       As4Te6
+_chemical_formula_sum              "As4 Te6"
+_cell_length_a       4.10722488
+_cell_length_b       7.844362377953409
+_cell_length_c       10.235844876358478
+_cell_angle_alpha    95.38836827630774
+_cell_angle_beta     90.0
+_cell_angle_gamma    105.17657955919829
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.6253694599999999  0.25073893  0.43950521  1.0000
+  As  As2       1.0  0.37463053999999996  0.74926107  0.56049479  1.0000
+  As  As3       1.0  0.20525924  0.4105184800000001  0.14089864  1.0000
+  As  As4       1.0  0.79474076  0.58948152  0.85910136  1.0000
+  Te  Te1       1.0  0.042337929999999996  0.08467585  0.2878542  1.0000
+  Te  Te2       1.0  0.95766207  0.9153241500000001  0.7121458  1.0000
+  Te  Te3       1.0  0.78208349  0.56416698  0.3355939499999999  1.0000
+  Te  Te4       1.0  0.21791651  0.43583302  0.66440605  1.0000
+  Te  Te5       1.0  0.36979726  0.73959452  0.030672069999999992  1.0000
+  Te  Te6       1.0  0.63020274  0.26040548  0.9693279299999998  1.0000

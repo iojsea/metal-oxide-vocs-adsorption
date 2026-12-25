@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4Ge4Ir4
+_chemical_formula_sum              "Hf4 Ge4 Ir4"
+_cell_length_a       4.07288402
+_cell_length_b       6.57513257
+_cell_length_c       7.59895943
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.75  0.47967075000000003  0.18537282999999996  1.0000
+  Hf  Hf2       1.0  0.75  0.9796707500000001  0.31462717  1.0000
+  Hf  Hf3       1.0  0.25  0.52032925  0.8146271699999998  1.0000
+  Hf  Hf4       1.0  0.25  0.02032925  0.6853728299999999  1.0000
+  Ge  Ge1       1.0  0.75  0.23074994000000001  0.88093445  1.0000
+  Ge  Ge2       1.0  0.75  0.73074994  0.61906555  1.0000
+  Ge  Ge3       1.0  0.25  0.76925006  0.11906554999999999  1.0000
+  Ge  Ge4       1.0  0.25  0.26925006  0.38093445  1.0000
+  Ir  Ir1       1.0  0.75  0.34474792000000004  0.56461897  1.0000
+  Ir  Ir2       1.0  0.75  0.8447479200000001  0.93538103  1.0000
+  Ir  Ir3       1.0  0.25  0.6552520800000001  0.43538102999999995  1.0000
+  Ir  Ir4       1.0  0.25  0.15525208  0.06461897  1.0000

@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       YAl6Fe6
+_chemical_formula_sum              "Y1 Al6 Fe6"
+_cell_length_a       4.98136406
+_cell_length_b       6.519579231932919
+_cell_length_c       6.519579231932919
+_cell_angle_alpha    99.22519455453228
+_cell_angle_beta     112.45955058024381
+_cell_angle_gamma    67.5404494197562
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000
+  Al  Al1       1.0  0.6536512500000001  0.3463487499999998  0.6536512499999999  1.0000
+  Al  Al2       1.0  0.34634874999999987  0.6536512499999999  0.3463487499999999  1.0000
+  Al  Al3       1.0  0.0  0.33729315  0.33729315  1.0000
+  Al  Al4       1.0  0.0  0.66270685  0.66270685  1.0000
+  Al  Al5       1.0  0.6921428100000002  0.80785719  0.19214280999999997  1.0000
+  Al  Al6       1.0  0.30785719000000006  0.19214281  0.80785719  1.0000
+  Fe  Fe1       1.0  0.5  0.9999999999999999  0.49999999999999994  1.0000
+  Fe  Fe2       1.0  7.110688752905716e-18  0.9999999999999999  0.49999999999999994  1.0000
+  Fe  Fe3       1.0  0.49999999999999994  0.5  0.0  1.0000
+  Fe  Fe4       1.0  0.0  0.5  0.0  1.0000
+  Fe  Fe5       1.0  0.49999999999999994  0.75979709  0.75979709  1.0000
+  Fe  Fe6       1.0  0.5  0.24020290999999996  0.24020290999999996  1.0000

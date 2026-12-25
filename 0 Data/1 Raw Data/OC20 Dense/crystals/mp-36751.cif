@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       AgIn5S8
+_chemical_formula_sum              "Ag1 In5 S8"
+_cell_length_a       7.86490698
+_cell_length_b       7.864906197908449
+_cell_length_c       7.864906834126808
+_cell_angle_alpha    60.00000303269556
+_cell_angle_beta     59.99999938645854
+_cell_angle_gamma    59.999996710529025
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ag  Ag1       1.0  0.24999999999999994  0.25000000000000006  0.25  1.0000
+  In  In1       1.0  0.0  0.0  0.0  1.0000
+  In  In2       1.0  0.14351949999999997  0.61882683  0.61882683  1.0000
+  In  In3       1.0  0.61882683  0.14351950000000002  0.61882683  1.0000
+  In  In4       1.0  0.61882683  0.61882683  0.1435195  1.0000
+  In  In5       1.0  0.61882683  0.61882683  0.61882683  1.0000
+  S   S1        1.0  0.38245203000000005  0.38245203  0.38245203  1.0000
+  S   S2        1.0  0.38245203000000005  0.38245203  0.85264391  1.0000
+  S   S3        1.0  0.38245202999999994  0.85264391  0.38245203  1.0000
+  S   S4        1.0  0.85264391  0.38245203  0.38245203  1.0000
+  S   S5        1.0  0.4027710599999999  0.86574298  0.86574298  1.0000
+  S   S6        1.0  0.8657429799999999  0.86574298  0.40277106  1.0000
+  S   S7        1.0  0.86574298  0.40277106  0.86574298  1.0000
+  S   S8        1.0  0.8657429799999999  0.86574298  0.86574298  1.0000

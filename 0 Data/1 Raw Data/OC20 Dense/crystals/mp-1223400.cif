@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       KNbCl6
+_chemical_formula_sum              "K1 Nb1 Cl6"
+_cell_length_a       7.376188206324089
+_cell_length_b       7.3768480632170235
+_cell_length_c       7.562995113764067
+_cell_angle_alpha    90.00827876119307
+_cell_angle_beta     60.81376445077623
+_cell_angle_gamma    119.99704107164321
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.42551315999999983  0.7127873999999998  0.86176108  1.0000
+  Nb  Nb1       1.0  0.9962360599999999  0.9981857499999999  0.0057136299999999435  1.0000
+  Cl  Cl1       1.0  0.53956028  0.7698399999999999  0.23159034999999997  1.0000
+  Cl  Cl2       1.0  0.9986433699999998  0.22883499  0.23154825999999995  1.0000
+  Cl  Cl3       1.0  0.9986893699999999  0.7698399999999999  0.23159035000000003  1.0000
+  Cl  Cl4       1.0  0.45180938  0.22591206999999996  0.78535611  1.0000
+  Cl  Cl5       1.0  0.9888017999999998  0.7629877299999999  0.7853841199999999  1.0000
+  Cl  Cl6       1.0  0.98874658  0.22591206999999996  0.78535611  1.0000

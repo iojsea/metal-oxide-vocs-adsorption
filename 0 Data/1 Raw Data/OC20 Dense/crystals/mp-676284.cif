@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Y2Ag2Se4
+_chemical_formula_sum              "Y2 Ag2 Se4"
+_cell_length_a       8.18598758022097
+_cell_length_b       11.024520213078564
+_cell_length_c       7.375245482738846
+_cell_angle_alpha    28.849798314936173
+_cell_angle_beta     55.98268789200094
+_cell_angle_gamma    41.79738622565872
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.99579969  0.004537919999999764  0.9966214600000003  1.0000
+  Y   Y2        1.0  0.7524115299999999  0.49478411  0.008177589999999915  1.0000
+  Ag  Ag1       1.0  0.49919503  0.008858879999999876  0.98683315  1.0000
+  Ag  Ag2       1.0  0.24158327999999993  0.5027509500000001  0.0017509299999998711  1.0000
+  Se  Se1       1.0  0.23861789999999994  0.99634177  0.5298935099999998  1.0000
+  Se  Se2       1.0  0.7579965099999999  0.0027267799999998927  0.4741429800000002  1.0000
+  Se  Se3       1.0  0.50859062  0.5059520499999999  0.47178732  1.0000
+  Se  Se4       1.0  0.9843434399999998  0.5027875399999999  0.5248370700000003  1.0000

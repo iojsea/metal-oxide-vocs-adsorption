@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Ge2YRu2
+_chemical_formula_sum              "Ge2 Y1 Ru2"
+_cell_length_a       4.290766334454734
+_cell_length_b       4.290766341391034
+_cell_length_c       5.830075787982236
+_cell_angle_alpha    111.59142945111734
+_cell_angle_beta     111.5914295278647
+_cell_angle_gamma    89.99999993018552
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.6302068699999999  0.63020687  0.2604137499999999  1.0000
+  Ge  Ge2       1.0  0.36979313  0.36979313  0.7395862499999999  1.0000
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000
+  Ru  Ru1       1.0  0.25  0.75  0.49999999999999994  1.0000
+  Ru  Ru2       1.0  0.75  0.25  0.49999999999999994  1.0000

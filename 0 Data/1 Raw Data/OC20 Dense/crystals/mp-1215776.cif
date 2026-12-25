@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Zr2Ga3Co
+_chemical_formula_sum              "Zr2 Ga3 Co1"
+_cell_length_a       4.20194101
+_cell_length_b       5.438828809265226
+_cell_length_c       5.376663626637488
+_cell_angle_alpha    92.53640415444984
+_cell_angle_beta     113.00162831089811
+_cell_angle_gamma    67.27609083396467
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.7491446999999999  0.70968418  0.20797357  1.0000
+  Zr  Zr2       1.0  0.24892379999999997  0.29529780000000005  0.7931453999999999  1.0000
+  Ga  Ga1       1.0  0.4724751200000001  0.67505393  0.62000417  1.0000
+  Ga  Ga2       1.0  0.04373772  0.13390038  0.22137583  1.0000
+  Ga  Ga3       1.0  0.9383603899999999  0.8992602900000001  0.7759810599999999  1.0000
+  Co  Co1       1.0  0.5473582699999999  0.2868034300000001  0.38151996  1.0000

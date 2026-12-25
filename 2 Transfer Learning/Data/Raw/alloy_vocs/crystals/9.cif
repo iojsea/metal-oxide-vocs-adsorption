@@ -1,0 +1,60 @@
+data_Mo\(1\1\0)
+_audit_creation_date              2025-11-24
+_audit_creation_method            'Materials Studio'
+_symmetry_space_group_name_H-M    'P1'
+_symmetry_Int_Tables_number       1
+_symmetry_cell_setting            triclinic
+loop_
+_symmetry_equiv_pos_as_xyz
+  x,y,z
+_cell_length_a                    9.5029
+_cell_length_b                    8.9594
+_cell_length_c                    14.4797
+_cell_angle_alpha                 90.0000
+_cell_angle_beta                  90.0000
+_cell_angle_gamma                 90.0000
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_adp_type
+_atom_site_occupancy
+Mo1    Mo    0.00034   0.00112   0.03452   0.00000  Uiso   1.00
+Mo2    Mo    0.00034   0.25112   0.18921   0.00000  Uiso   1.00
+Mo3    Mo    0.00034   0.00112   0.34390   0.00000  Uiso   1.00
+Mo4    Mo    0.16700   0.25112   0.03452   0.00000  Uiso   1.00
+Mo5    Mo    0.16700   0.00112   0.18921   0.00000  Uiso   1.00
+Mo6    Mo    0.16700   0.25112   0.34390   0.00000  Uiso   1.00
+Mo7    Mo    0.33367   0.00112   0.03452   0.00000  Uiso   1.00
+Mo8    Mo    0.33367   0.25112   0.18921   0.00000  Uiso   1.00
+Mo9    Mo    0.33367   0.00112   0.34390   0.00000  Uiso   1.00
+Mo10   Mo    0.50034   0.25112   0.03452   0.00000  Uiso   1.00
+Mo11   Mo    0.50034   0.00112   0.18921   0.00000  Uiso   1.00
+Mo12   Mo    0.50034   0.25112   0.34390   0.00000  Uiso   1.00
+Mo13   Mo    0.66700   0.00112   0.03452   0.00000  Uiso   1.00
+Mo14   Mo    0.66700   0.25112   0.18921   0.00000  Uiso   1.00
+Mo15   Mo    0.66700   0.00112   0.34390   0.00000  Uiso   1.00
+Mo16   Mo    0.83367   0.25112   0.03452   0.00000  Uiso   1.00
+Mo17   Mo    0.83367   0.00112   0.18921   0.00000  Uiso   1.00
+Mo18   Mo    0.83367   0.25112   0.34390   0.00000  Uiso   1.00
+Mo19   Mo    0.00034   0.50112   0.03452   0.00000  Uiso   1.00
+Mo20   Mo    0.00034   0.75112   0.18921   0.00000  Uiso   1.00
+Mo21   Mo    0.00034   0.50112   0.34390   0.00000  Uiso   1.00
+Mo22   Mo    0.16700   0.75112   0.03452   0.00000  Uiso   1.00
+Mo23   Mo    0.16700   0.50112   0.18921   0.00000  Uiso   1.00
+Mo24   Mo    0.16700   0.75112   0.34390   0.00000  Uiso   1.00
+Mo25   Mo    0.33367   0.50112   0.03452   0.00000  Uiso   1.00
+Mo26   Mo    0.33367   0.75112   0.18921   0.00000  Uiso   1.00
+Mo27   Mo    0.33367   0.50112   0.34390   0.00000  Uiso   1.00
+Mo28   Mo    0.50034   0.75112   0.03452   0.00000  Uiso   1.00
+Mo29   Mo    0.50034   0.50112   0.18921   0.00000  Uiso   1.00
+Mo30   Mo    0.50034   0.75112   0.34390   0.00000  Uiso   1.00
+Mo31   Mo    0.66700   0.50112   0.03452   0.00000  Uiso   1.00
+Mo32   Mo    0.66700   0.75112   0.18921   0.00000  Uiso   1.00
+Mo33   Mo    0.66700   0.50112   0.34390   0.00000  Uiso   1.00
+Mo34   Mo    0.83367   0.75112   0.03452   0.00000  Uiso   1.00
+Mo35   Mo    0.83367   0.50112   0.18921   0.00000  Uiso   1.00
+Mo36   Mo    0.83367   0.75112   0.34390   0.00000  Uiso   1.00

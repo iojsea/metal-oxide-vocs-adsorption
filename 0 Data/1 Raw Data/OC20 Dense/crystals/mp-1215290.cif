@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr2Nb2Fe8
+_chemical_formula_sum              "Zr2 Nb2 Fe8"
+_cell_length_a       4.858083307089556
+_cell_length_b       4.858083307089555
+_cell_length_c       7.937943893991144
+_cell_angle_alpha    89.99681473251238
+_cell_angle_beta     90.00318526748762
+_cell_angle_gamma    120.00327475721117
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.33339011  0.66660989  0.06658007  1.0000
+  Zr  Zr2       1.0  0.6666098899999999  0.33339010999999996  0.93341993  1.0000
+  Nb  Nb1       1.0  0.6666664  0.3333336  0.55576474  1.0000
+  Nb  Nb2       1.0  0.3333336  0.6666664  0.4442352600000001  1.0000
+  Fe  Fe1       1.0  0.0  0.0  0.5  1.0000
+  Fe  Fe2       1.0  0.0  0.0  0.0  1.0000
+  Fe  Fe3       1.0  0.16772859  0.33559993  0.74459606  1.0000
+  Fe  Fe4       1.0  0.16778576  0.83221424  0.7444325900000001  1.0000
+  Fe  Fe5       1.0  0.66440007  0.83227141  0.74459606  1.0000
+  Fe  Fe6       1.0  0.83227141  0.66440007  0.25540394  1.0000
+  Fe  Fe7       1.0  0.83221424  0.16778575999999998  0.25556741  1.0000
+  Fe  Fe8       1.0  0.33559993  0.16772859  0.25540394  1.0000

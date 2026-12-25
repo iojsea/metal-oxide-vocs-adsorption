@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Co2Ni2S8
+_chemical_formula_sum              "Co2 Ni2 S8"
+_cell_length_a       5.59458935
+_cell_length_b       5.58686209103051
+_cell_length_c       5.613176464808736
+_cell_angle_alpha    90.35864981863745
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.5  0.0  0.5  1.0000
+  Co  Co2       1.0  0.0  0.5  0.5  1.0000
+  Ni  Ni1       1.0  0.5  0.5  0.0  1.0000
+  Ni  Ni2       1.0  0.0  0.0  0.0  1.0000
+  S   S1        1.0  0.8937116500000001  0.39376033  0.11389667999999999  1.0000
+  S   S2        1.0  0.3937116500000001  0.10623967000000001  0.8861033199999999  1.0000
+  S   S3        1.0  0.11460767  0.88526276  0.39440161  1.0000
+  S   S4        1.0  0.61460767  0.61473724  0.6055983899999999  1.0000
+  S   S5        1.0  0.10628835  0.6062396700000001  0.8861033199999999  1.0000
+  S   S6        1.0  0.60628835  0.89376033  0.11389667999999999  1.0000
+  S   S7        1.0  0.88539233  0.11473724  0.60559839  1.0000
+  S   S8        1.0  0.38539233000000006  0.38526276  0.39440161  1.0000

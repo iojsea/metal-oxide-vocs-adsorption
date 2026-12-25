@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       V4Fe2Ge2
+_chemical_formula_sum              "V4 Fe2 Ge2"
+_cell_length_a       4.6912803294411525
+_cell_length_b       4.6912803294411525
+_cell_length_c       4.64022369
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.13404069365114
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.99730041  0.4973004100000001  0.75  1.0000
+  V   V2        1.0  0.50595454  0.23932389000000004  0.0  1.0000
+  V   V3        1.0  0.73932389  0.005954540000000001  0.5  1.0000
+  V   V4        1.0  0.99730041  0.4973004100000001  0.25  1.0000
+  Fe  Fe1       1.0  0.50727014  0.74924486  0.0  1.0000
+  Fe  Fe2       1.0  0.24924486  0.00727014  0.5  1.0000
+  Ge  Ge1       1.0  0.49559124000000004  0.50801449  0.5  1.0000
+  Ge  Ge2       1.0  0.00801449  0.99559124  0.0  1.0000

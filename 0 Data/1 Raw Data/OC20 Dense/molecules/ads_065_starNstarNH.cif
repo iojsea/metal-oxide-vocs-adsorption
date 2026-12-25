@@ -1,0 +1,14 @@
+data_image0
+_chemical_formula_structural       N2H
+_chemical_formula_sum              "N2 H1"
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_Cartn_x
+  _atom_site_Cartn_y
+  _atom_site_Cartn_z
+  _atom_site_occupancy
+  N   N1        1.0  -0.546  0.5  0.5  1.0000
+  N   N2        1.0  0.5460000000000002  0.5  0.5  1.0000
+  H   H1        1.0  1.546  0.5  0.5  1.0000

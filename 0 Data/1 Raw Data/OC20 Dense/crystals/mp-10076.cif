@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Ni4Ge4Hf3
+_chemical_formula_sum              "Ni4 Ge4 Hf3"
+_cell_length_a       3.948098923124756
+_cell_length_b       6.573630321387555
+_cell_length_c       7.550260979781935
+_cell_angle_alpha    115.81198605285786
+_cell_angle_beta     105.15638260746871
+_cell_angle_gamma    90.00000007806939
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.3228551  0.12273028  0.6457102100000001  1.0000
+  Ni  Ni2       1.0  0.6771448999999999  0.8772697199999999  0.35428979  1.0000
+  Ni  Ni3       1.0  0.32284173999999993  0.52299076  0.6456834700000001  1.0000
+  Ni  Ni4       1.0  0.6771582599999999  0.47700923999999995  0.3543165300000001  1.0000
+  Ge  Ge1       1.0  0.21335928999999998  0.71335495  0.42671858  1.0000
+  Ge  Ge2       1.0  0.5000069199999999  0.200317  1.3830000000011779e-05  1.0000
+  Ge  Ge3       1.0  0.4999930799999999  0.799683  0.99998617  1.0000
+  Ge  Ge4       1.0  0.7866407099999999  0.28664505  0.57328142  1.0000
+  Hf  Hf1       1.0  0.12733924  0.12733221  0.25467847000000005  1.0000
+  Hf  Hf2       1.0  0.8726607599999999  0.8726677899999999  0.74532153  1.0000
+  Hf  Hf3       1.0  0.0  0.5  0.0  1.0000

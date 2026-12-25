@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Nb4Ga4Cu4
+_chemical_formula_sum              "Nb4 Ga4 Cu4"
+_cell_length_a       5.1166450740221805
+_cell_length_b       5.105997214445778
+_cell_length_c       8.02041408
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.93224385885667
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.6675567500000001  0.33376560000000005  0.5682126000000001  1.0000
+  Nb  Nb2       1.0  0.33107416  0.66555407  0.43513674  1.0000
+  Nb  Nb3       1.0  0.33107416  0.66555407  0.06486326  1.0000
+  Nb  Nb4       1.0  0.6675567500000001  0.33376560000000005  0.9317874  1.0000
+  Ga  Ga1       1.0  0.6576787699999999  0.8288229999999999  0.75  1.0000
+  Ga  Ga2       1.0  0.82860616  0.65849322  0.25  1.0000
+  Ga  Ga3       1.0  0.82861555  0.17012050999999997  0.25  1.0000
+  Ga  Ga4       1.0  0.34185088  0.17093762  0.25  1.0000
+  Cu  Cu1       1.0  0.0018432  0.00092086  0.50121556  1.0000
+  Cu  Cu2       1.0  0.0018432  0.00092086  0.9987844400000001  1.0000
+  Cu  Cu3       1.0  0.17115827  0.34119744  0.75  1.0000
+  Cu  Cu4       1.0  0.17114216000000018  0.8299471500000001  0.75  1.0000

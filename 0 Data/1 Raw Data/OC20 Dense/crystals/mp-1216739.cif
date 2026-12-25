@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       TiP4W3
+_chemical_formula_sum              "Ti1 P4 W3"
+_cell_length_a       3.28691584
+_cell_length_b       5.764077093020012
+_cell_length_c       6.311975683172837
+_cell_angle_alpha    89.81361395836893
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.7500000000000001  0.49080309  0.6906853299999999  1.0000
+  P   P1        1.0  0.7500000000000001  0.31060425  0.06921956  1.0000
+  P   P2        1.0  0.7500000000000001  0.8094304299999999  0.43402764  1.0000
+  P   P3        1.0  0.25  0.68959961  0.93300186  1.0000
+  P   P4        1.0  0.25  0.18598459999999997  0.56237349  1.0000
+  W   W1        1.0  0.7500000000000001  0.9923699  0.81046336  1.0000
+  W   W2        1.0  0.25  0.5111312  0.31170104  1.0000
+  W   W3        1.0  0.25  0.01007693  0.18852770999999993  1.0000

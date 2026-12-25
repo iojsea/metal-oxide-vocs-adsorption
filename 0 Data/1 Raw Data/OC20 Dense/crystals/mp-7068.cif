@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Al2Si2Sr3
+_chemical_formula_sum              "Al2 Si2 Sr3"
+_cell_length_a       4.245578651215719
+_cell_length_b       4.883044468858664
+_cell_length_c       10.259637998087463
+_cell_angle_alpha    103.7669670742651
+_cell_angle_beta     101.94114673844918
+_cell_angle_gamma    89.99999996347532
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.06696546  0.56696546  0.13393092000000006  1.0000
+  Al  Al2       1.0  0.9330345399999999  0.43303454  0.8660690800000002  1.0000
+  Si  Si1       1.0  0.6394303200000001  0.63943032  0.27886063000000005  1.0000
+  Si  Si2       1.0  0.36056968  0.36056968  0.7211393700000001  1.0000
+  Sr  Sr1       1.0  0.5  3.5592757754033605e-20  0.0  1.0000
+  Sr  Sr2       1.0  0.8149474100000001  0.81494741  0.62989482  1.0000
+  Sr  Sr3       1.0  0.18505258999999996  0.18505259  0.37010518000000003  1.0000

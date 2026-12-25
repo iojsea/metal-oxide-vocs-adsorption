@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Na2Mn3Te4
+_chemical_formula_sum              "Na2 Mn3 Te4"
+_cell_length_a       4.178116715079405
+_cell_length_b       8.244414618214115
+_cell_length_c       7.385535695843908
+_cell_angle_alpha    115.95521124975535
+_cell_angle_beta     90.01358146663347
+_cell_angle_gamma    104.67430740653639
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.76252903  0.5255999  0.76416498  1.0000
+  Na  Na2       1.0  0.25878358000000007  0.5176872100000001  0.25442152000000007  1.0000
+  Mn  Mn1       1.0  0.4268336200000001  0.8534199700000001  0.7722842900000001  1.0000
+  Mn  Mn2       1.0  0.061769250000000074  0.12348727000000001  0.71138713  1.0000
+  Mn  Mn3       1.0  0.55028658  0.10101836999999998  0.23432434000000005  1.0000
+  Te  Te1       1.0  0.1261369400000001  0.25210746000000006  0.45442202  1.0000
+  Te  Te2       1.0  0.6150499099999999  0.22960146000000003  0.9502270700000001  1.0000
+  Te  Te3       1.0  0.8835683099999999  0.7671558100000001  0.5437631900000001  1.0000
+  Te  Te4       1.0  0.3774427899999999  0.75462256  0.044005450000000085  1.0000

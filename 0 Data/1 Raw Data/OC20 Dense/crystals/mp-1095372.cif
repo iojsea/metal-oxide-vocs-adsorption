@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       MnBi4S7
+_chemical_formula_sum              "Mn1 Bi4 S7"
+_cell_length_a       3.97577638
+_cell_length_b       6.759201097591892
+_cell_length_c       11.961217292348726
+_cell_angle_alpha    104.22483454182468
+_cell_angle_beta     89.99999999997625
+_cell_angle_gamma    107.10363583449671
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.0  0.0  0.5  1.0000
+  Bi  Bi1       1.0  0.11969272999999998  0.23938544999999997  0.9243372099999999  1.0000
+  Bi  Bi2       1.0  0.88030727  0.76061455  0.07566279  1.0000
+  Bi  Bi3       1.0  0.31755851  0.63511702  0.6599633299999998  1.0000
+  Bi  Bi4       1.0  0.68244149  0.36488298  0.34003667  1.0000
+  S   S1        1.0  0.96811979  0.93623957  0.6933890399999999  1.0000
+  S   S2        1.0  0.03188020999999999  0.06376043  0.30661096  1.0000
+  S   S3        1.0  0.25716726  0.51433452  0.14208606999999998  1.0000
+  S   S4        1.0  0.74283274  0.48566548  0.85791393  1.0000
+  S   S5        1.0  0.35257647  0.70515294  0.45201383999999994  1.0000
+  S   S6        1.0  0.64742353  0.29484706  0.54798616  1.0000
+  S   S7        1.0  0.5  0.0  0.0  1.0000

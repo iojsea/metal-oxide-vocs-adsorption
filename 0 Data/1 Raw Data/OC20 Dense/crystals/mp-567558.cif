@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cs2Ag2Cl4
+_chemical_formula_sum              "Cs2 Ag2 Cl4"
+_cell_length_a       5.28761631
+_cell_length_b       5.28761631
+_cell_length_c       10.30088075
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.25  0.25  0.70113334  1.0000
+  Cs  Cs2       1.0  0.7499999999999999  0.7499999999999999  0.29886666  1.0000
+  Ag  Ag1       1.0  0.7499999999999999  0.7499999999999999  0.90144442  1.0000
+  Ag  Ag2       1.0  0.25  0.25  0.09855558000000002  1.0000
+  Cl  Cl1       1.0  0.7499999999999999  0.7499999999999999  0.64674431  1.0000
+  Cl  Cl2       1.0  0.25  0.25  0.35325569  1.0000
+  Cl  Cl3       1.0  0.25  0.7499999999999999  0.0  1.0000
+  Cl  Cl4       1.0  0.7499999999999999  0.25  0.0  1.0000

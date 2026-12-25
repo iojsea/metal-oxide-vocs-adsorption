@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       KNa4Cl5
+_chemical_formula_sum              "K1 Na4 Cl5"
+_cell_length_a       4.263382646311628
+_cell_length_b       15.152268697662679
+_cell_length_c       4.263382646311628
+_cell_angle_alpha    81.91253520993322
+_cell_angle_beta     90.0
+_cell_angle_gamma    81.91253520993322
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.0  0.0  0.0  1.0000
+  Na  Na1       1.0  0.3968966000000001  0.20620679  0.3968966000000001  1.0000
+  Na  Na2       1.0  0.7982975699999999  0.40340485  0.79829757  1.0000
+  Na  Na3       1.0  0.20170243  0.5965951500000001  0.20170243000000002  1.0000
+  Na  Na4       1.0  0.6031034000000002  0.79379321  0.6031034000000002  1.0000
+  Cl  Cl1       1.0  0.10541869  0.7891626200000001  0.10541869  1.0000
+  Cl  Cl2       1.0  0.49999999999999994  0.0  0.5  1.0000
+  Cl  Cl3       1.0  0.89458131  0.21083738  0.8945813100000001  1.0000
+  Cl  Cl4       1.0  0.2993267  0.40134661000000005  0.2993267  1.0000
+  Cl  Cl5       1.0  0.7006733000000003  0.59865339  0.7006733000000003  1.0000

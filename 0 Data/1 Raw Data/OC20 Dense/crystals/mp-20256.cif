@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       P4K6In2
+_chemical_formula_sum              "P4 K6 In2"
+_cell_length_a       7.0122818879068625
+_cell_length_b       7.8521941653561065
+_cell_length_c       9.113893670258275
+_cell_angle_alpha    115.51716838002935
+_cell_angle_beta     112.62529467231461
+_cell_angle_gamma    89.99999995353345
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.4028855800000001  0.09270245  0.8057711499999999  1.0000
+  P   P2        1.0  0.59711442  0.90729755  0.19422885  1.0000
+  P   P3        1.0  0.09711442  0.2869313  0.19422885  1.0000
+  P   P4        1.0  0.9028855800000001  0.7130687  0.8057711500000001  1.0000
+  K   K1        1.0  0.81558495  0.01655965  0.6311699  1.0000
+  K   K2        1.0  0.7500000000000001  0.5  4.872461471186605e-17  1.0000
+  K   K3        1.0  0.31558495  0.61461025  0.6311699  1.0000
+  K   K4        1.0  0.6844150500000001  0.38538975  0.36883009999999994  1.0000
+  K   K5        1.0  0.25  0.5  0.0  1.0000
+  K   K6        1.0  0.18441505  0.98344035  0.36883009999999994  1.0000
+  In  In1       1.0  0.25  0.0  1.2181153677966513e-17  1.0000
+  In  In2       1.0  0.7500000000000001  0.0  4.872461471186605e-17  1.0000

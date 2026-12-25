@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       S4Co2Rb4
+_chemical_formula_sum              "S4 Co2 Rb4"
+_cell_length_a       6.144491395339753
+_cell_length_b       7.002192431390828
+_cell_length_c       8.078775528623442
+_cell_angle_alpha    115.6815981934546
+_cell_angle_beta     112.35140289032482
+_cell_angle_gamma    89.99999999049679
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.40517333  0.7351220499999999  0.81034666  1.0000
+  S   S2        1.0  0.59482667  0.26487795  0.18965333999999998  1.0000
+  S   S3        1.0  0.09482666999999997  0.9247753899999999  0.18965333999999998  1.0000
+  S   S4        1.0  0.9051733300000001  0.07522461  0.81034666  1.0000
+  Co  Co1       1.0  0.25  0.0  0.0  1.0000
+  Co  Co2       1.0  0.75  0.0  0.0  1.0000
+  Rb  Rb1       1.0  0.64678985  0.81493268  0.29357969  1.0000
+  Rb  Rb2       1.0  0.35321015  0.18506732  0.70642031  1.0000
+  Rb  Rb3       1.0  0.85321015  0.52135299  0.70642031  1.0000
+  Rb  Rb4       1.0  0.14678985  0.47864700999999993  0.29357969  1.0000

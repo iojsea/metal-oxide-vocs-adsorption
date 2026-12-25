@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Y2Ni8As4
+_chemical_formula_sum              "Y2 Ni8 As4"
+_cell_length_a       3.82099496
+_cell_length_b       7.31796803
+_cell_length_c       7.31796803
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.5  0.5  1.0000
+  Y   Y2        1.0  0.5  0.0  0.0  1.0000
+  Ni  Ni1       1.0  0.5  0.15350959  0.5888568499999999  1.0000
+  Ni  Ni2       1.0  0.5  0.84649041  0.41114314999999996  1.0000
+  Ni  Ni3       1.0  0.0  0.34649041  0.08885685  1.0000
+  Ni  Ni4       1.0  0.0  0.6535095899999999  0.9111431499999999  1.0000
+  Ni  Ni5       1.0  0.5  0.5888568499999999  0.15350959  1.0000
+  Ni  Ni6       1.0  0.5  0.41114314999999996  0.84649041  1.0000
+  Ni  Ni7       1.0  0.0  0.08885685  0.34649041  1.0000
+  Ni  Ni8       1.0  0.0  0.9111431499999999  0.6535095899999999  1.0000
+  As  As1       1.0  0.5  0.71738879  0.71738879  1.0000
+  As  As2       1.0  0.5  0.28261120999999995  0.28261120999999995  1.0000
+  As  As3       1.0  0.0  0.78261121  0.21738878999999997  1.0000
+  As  As4       1.0  0.0  0.21738878999999997  0.78261121  1.0000

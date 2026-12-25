@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       GeSb4Te4
+_chemical_formula_sum              "Ge1 Sb4 Te4"
+_cell_length_a       4.376918068166538
+_cell_length_b       4.377084723896727
+_cell_length_c       17.53847524688492
+_cell_angle_alpha    89.99995655502856
+_cell_angle_beta     90.0027694514979
+_cell_angle_gamma    120.00236516185187
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.0  0.0  0.0  1.0000
+  Sb  Sb1       1.0  0.6666671000000001  0.3333253799999999  0.45548036  1.0000
+  Sb  Sb2       1.0  0.3333328999999997  0.6666746199999997  0.54451964  1.0000
+  Sb  Sb3       1.0  0.3333384899999998  0.6666669299999998  0.21421022  1.0000
+  Sb  Sb4       1.0  0.66666151  0.3333330699999999  0.78578978  1.0000
+  Te  Te1       1.0  0.6666658399999997  0.3333369399999998  0.09819957  1.0000
+  Te  Te2       1.0  0.3333341599999999  0.6666630599999998  0.90180043  1.0000
+  Te  Te3       1.0  0.9999911599999995  0.9999987299999995  0.31277897  1.0000
+  Te  Te4       1.0  8.84e-06  1.2700000000000027e-06  0.68722103  1.0000

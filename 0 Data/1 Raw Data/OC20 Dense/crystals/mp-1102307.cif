@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4V6Ru2
+_chemical_formula_sum              "Zr4 V6 Ru2"
+_cell_length_a       5.310635984534917
+_cell_length_b       5.310635984534917
+_cell_length_c       8.24845938
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00465004448576
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.66666345  0.33333654999999995  0.55957484  1.0000
+  Zr  Zr2       1.0  0.33333655  0.66666345  0.44042516  1.0000
+  Zr  Zr3       1.0  0.33333655  0.66666345  0.05957483999999999  1.0000
+  Zr  Zr4       1.0  0.66666345  0.33333654999999995  0.94042516  1.0000
+  V   V1        1.0  0.16944795  0.33887141  0.75  1.0000
+  V   V2        1.0  0.16945604  0.83054396  0.75  1.0000
+  V   V3        1.0  0.6611285899999999  0.8305520499999999  0.75  1.0000
+  V   V4        1.0  0.83055205  0.66112859  0.25  1.0000
+  V   V5        1.0  0.8305439600000001  0.16945603999999997  0.25  1.0000
+  V   V6        1.0  0.33887141  0.16944794999999999  0.25  1.0000
+  Ru  Ru1       1.0  0.0  0.0  0.5  1.0000
+  Ru  Ru2       1.0  0.0  0.0  0.0  1.0000

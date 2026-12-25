@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta2Ti2Fe8
+_chemical_formula_sum              "Ta2 Ti2 Fe8"
+_cell_length_a       4.729558839138346
+_cell_length_b       4.729558839138347
+_cell_length_c       7.823825841087523
+_cell_angle_alpha    90.00166024912683
+_cell_angle_beta     89.99833975087319
+_cell_angle_gamma    120.01321896676386
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.6666094299999998  0.33339057000000005  0.5702474099999999  1.0000
+  Ta  Ta2       1.0  0.33339057  0.66660943  0.42975259  1.0000
+  Ti  Ti1       1.0  0.33329028  0.66670972  0.062294569999999994  1.0000
+  Ti  Ti2       1.0  0.66670972  0.33329028  0.93770543  1.0000
+  Fe  Fe1       1.0  1.8755344427876613e-21  0.0  0.49999999999999994  1.0000
+  Fe  Fe2       1.0  0.0  0.0  0.0  1.0000
+  Fe  Fe3       1.0  0.17026731999999992  0.34061484999999997  0.7517450599999999  1.0000
+  Fe  Fe4       1.0  0.17035519999999996  0.8296448  0.75181572  1.0000
+  Fe  Fe5       1.0  0.6593851499999999  0.82973268  0.7517450599999999  1.0000
+  Fe  Fe6       1.0  0.8297326799999999  0.6593851499999999  0.24825493999999995  1.0000
+  Fe  Fe7       1.0  0.8296447999999998  0.1703552  0.24818427999999998  1.0000
+  Fe  Fe8       1.0  0.3406148499999999  0.17026731999999997  0.24825493999999995  1.0000

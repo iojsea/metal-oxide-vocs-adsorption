@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ti4Te6
+_chemical_formula_sum              "Ti4 Te6"
+_cell_length_a       6.830245805224951
+_cell_length_b       6.825627929895363
+_cell_length_c       7.4984929715849
+_cell_angle_alpha    62.90662055764725
+_cell_angle_beta     89.95379589613457
+_cell_angle_gamma    119.91893337153611
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.33333300000000005  0.666667  4.2500042911197926e-21  1.0000
+  Ti  Ti2       1.0  0.67405432  0.34755489999999994  0.9793356900000001  1.0000
+  Ti  Ti3       1.0  0.9926126800000001  0.9857781  0.020664310000000005  1.0000
+  Ti  Ti4       1.0  0.833333  0.6666669999999999  0.5000000000000001  1.0000
+  Te  Te1       1.0  0.9100877500000001  0.47907634  0.26188547  1.0000
+  Te  Te2       1.0  0.5691457199999999  0.8281145199999997  0.26189822000000007  1.0000
+  Te  Te3       1.0  0.25871316000000005  0.16865457000000003  0.26178251  1.0000
+  Te  Te4       1.0  0.40795384000000007  0.16467842999999996  0.7382174900000001  1.0000
+  Te  Te5       1.0  0.09752127999999997  0.5052184799999999  0.7381017800000002  1.0000
+  Te  Te6       1.0  0.75657825  0.8542576599999999  0.7381145300000002  1.0000

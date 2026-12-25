@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Y3Si2Ni2
+_chemical_formula_sum              "Y3 Si2 Ni2"
+_cell_length_a       4.08853507
+_cell_length_b       4.15028185
+_cell_length_c       9.037639958732646
+_cell_angle_alpha    103.2741636939158
+_cell_angle_beta     103.07314903220973
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.6806934300000002  0.18069343  0.36138687  1.0000
+  Y   Y2        1.0  0.31930656999999996  0.8193065699999998  0.6386131299999999  1.0000
+  Y   Y3        1.0  0.0  0.0  0.0  1.0000
+  Si  Si1       1.0  0.86225071  0.36225071  0.72450143  1.0000
+  Si  Si2       1.0  0.13774928999999997  0.63774929  0.27549857  1.0000
+  Ni  Ni1       1.0  0.43039587999999995  0.43039587999999995  0.8607917599999999  1.0000
+  Ni  Ni2       1.0  0.5696041199999999  0.5696041199999999  0.13920824  1.0000

@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       TeMo2Se3
+_chemical_formula_sum              "Te1 Mo2 Se3"
+_cell_length_a       3.3961921079080066
+_cell_length_b       3.396194656005619
+_cell_length_c       14.642325301920154
+_cell_angle_alpha    90.00169616025805
+_cell_angle_beta     89.99838210917201
+_cell_angle_gamma    119.99955802559418
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.6666740699999999  0.3333262299999999  0.1272538  1.0000
+  Mo  Mo1       1.0  0.66666946  0.33332474  0.74873256  1.0000
+  Mo  Mo2       1.0  0.3333302  0.66667086  0.25711426  1.0000
+  Se  Se1       1.0  0.33334004  0.66666264  0.8620994399999999  1.0000
+  Se  Se2       1.0  0.33333703  0.6666605  0.6351657499999999  1.0000
+  Se  Se3       1.0  0.66664921  0.33335502  0.3696342  1.0000

@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Cr3S4
+_chemical_formula_sum              "Cr3 S4"
+_cell_length_a       3.32578548
+_cell_length_b       5.8319034761555635
+_cell_length_c       6.298856353403657
+_cell_angle_alpha    115.91186876208754
+_cell_angle_beta     105.30748605813838
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.0  0.0  0.0  1.0000
+  Cr  Cr2       1.0  0.73632533  0.71886253  0.47265067  1.0000
+  Cr  Cr3       1.0  0.26367467  0.28113747  0.52734933  1.0000
+  S   S1        1.0  0.6343319100000001  0.9805865  0.26866381  1.0000
+  S   S2        1.0  0.36566809  0.019413499999999986  0.73133619  1.0000
+  S   S3        1.0  0.12529227  0.44948208  0.25058455  1.0000
+  S   S4        1.0  0.87470773  0.55051792  0.74941545  1.0000

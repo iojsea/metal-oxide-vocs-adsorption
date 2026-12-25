@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ta2P2S2
+_chemical_formula_sum              "Ta2 P2 S2"
+_cell_length_a       3.46787824
+_cell_length_b       4.76190469
+_cell_length_c       6.67361017504091
+_cell_angle_alpha    110.90204019513038
+_cell_angle_beta     105.05939709494136
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.8777640900000001  0.37776409  0.75552818  1.0000
+  Ta  Ta2       1.0  0.12223590999999999  0.62223591  0.24447181999999998  1.0000
+  P   P1        1.0  0.5  0.2360943  0.0  1.0000
+  P   P2        1.0  0.5  0.7639057  0.0  1.0000
+  S   S1        1.0  0.78681133  0.7868113299999999  0.57362266  1.0000
+  S   S2        1.0  0.21318867  0.21318867  0.42637734  1.0000

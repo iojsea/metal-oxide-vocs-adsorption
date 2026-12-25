@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ca2Zn4
+_chemical_formula_sum              "Ca2 Zn4"
+_cell_length_a       4.6584825686989415
+_cell_length_b       5.854468268967683
+_cell_length_c       5.854468262490372
+_cell_angle_alpha    79.59629417668168
+_cell_angle_beta     66.55572141122491
+_cell_angle_gamma    66.55572153485603
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.5503460099999999  0.6996539900000001  0.19965399  1.0000
+  Ca  Ca2       1.0  0.44965399  0.30034601  0.80034601  1.0000
+  Zn  Zn1       1.0  0.16404452  0.27444373  0.39746723  1.0000
+  Zn  Zn2       1.0  0.8359554799999999  0.7255562700000001  0.6025327699999999  1.0000
+  Zn  Zn3       1.0  0.16404451999999992  0.8974672300000001  0.77444373  1.0000
+  Zn  Zn4       1.0  0.83595548  0.10253277000000001  0.22555627000000003  1.0000

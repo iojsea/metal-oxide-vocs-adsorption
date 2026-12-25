@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       CaCdS2
+_chemical_formula_sum              "Ca1 Cd1 S2"
+_cell_length_a       4.052194486371462
+_cell_length_b       4.0521944934425305
+_cell_length_c       6.855749247785108
+_cell_angle_alpha    72.81053100535786
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000005772404
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.0  0.0  0.0  1.0000
+  Cd  Cd1       1.0  0.5  0.0  0.5  1.0000
+  S   S1        1.0  0.24693942  0.49387885000000004  0.25918173  1.0000
+  S   S2        1.0  0.7530605799999998  0.5061211499999998  0.7408182699999999  1.0000

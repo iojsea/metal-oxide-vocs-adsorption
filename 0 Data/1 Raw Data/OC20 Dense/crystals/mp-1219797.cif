@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Ni6SnTe2
+_chemical_formula_sum              "Ni6 Sn1 Te2"
+_cell_length_a       3.83381973
+_cell_length_b       3.83381973
+_cell_length_c       10.149200168681102
+_cell_angle_alpha    79.11297900049301
+_cell_angle_beta     79.11297900049301
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.49892515000000004  0.49892515000000004  0.0021497  1.0000
+  Ni  Ni2       1.0  0.5934438299999999  0.09344382999999994  0.8131123400000001  1.0000
+  Ni  Ni3       1.0  0.09344382999999994  0.5934438299999999  0.8131123400000001  1.0000
+  Ni  Ni4       1.0  0.40459129  0.90459129  0.19081742  1.0000
+  Ni  Ni5       1.0  0.90459129  0.40459129  0.19081742  1.0000
+  Ni  Ni6       1.0  0.19114692  0.19114692  0.61770617  1.0000
+  Sn  Sn1       1.0  0.9996494400000001  0.9996494400000001  0.00070113  1.0000
+  Te  Te1       1.0  0.6837752400000001  0.6837752400000001  0.63244952  1.0000
+  Te  Te2       1.0  0.3208330200000001  0.3208330200000001  0.35833396  1.0000

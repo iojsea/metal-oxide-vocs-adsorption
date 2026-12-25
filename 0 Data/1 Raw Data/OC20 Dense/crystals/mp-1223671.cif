@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       In2Ga2Se4
+_chemical_formula_sum              "In2 Ga2 Se4"
+_cell_length_a       6.40877263
+_cell_length_b       6.729517691797802
+_cell_length_c       6.729517691797802
+_cell_angle_alpha    103.10502893706777
+_cell_angle_beta     118.43548243033432
+_cell_angle_gamma    61.564517569665675
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.59840697  0.0  0.0  1.0000
+  In  In2       1.0  0.09840697000000001  0.0  0.0  1.0000
+  Ga  Ga1       1.0  0.24960128  0.5  0.5  1.0000
+  Ga  Ga2       1.0  0.74960128  0.5  0.5  1.0000
+  Se  Se1       1.0  0.16181474999999987  0.5000000000000001  0.8226377599999999  1.0000
+  Se  Se2       1.0  0.8391769999999998  0.5  0.17736224000000003  1.0000
+  Se  Se3       1.0  0.339177  0.82263776  0.5  1.0000
+  Se  Se4       1.0  0.6618147500000001  0.17736224000000006  0.5  1.0000

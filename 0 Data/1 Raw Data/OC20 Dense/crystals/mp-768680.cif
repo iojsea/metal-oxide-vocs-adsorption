@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       CrP2S7
+_chemical_formula_sum              "Cr1 P2 S7"
+_cell_length_a       6.413886830533632
+_cell_length_b       6.413886830533632
+_cell_length_c       6.556890375949904
+_cell_angle_alpha    85.15752696404192
+_cell_angle_beta     94.84247303595808
+_cell_angle_gamma    84.250657521703
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.49310873  0.49310872999999994  0.0  1.0000
+  P   P1        1.0  0.04484728000000008  0.6535384999999999  0.07664009000000001  1.0000
+  P   P2        1.0  0.6535384999999999  0.04484728000000003  0.9233599100000001  1.0000
+  S   S1        1.0  0.14805276000000003  0.51116445  0.8299316400000001  1.0000
+  S   S2        1.0  0.5269952500000001  0.8114672899999998  0.7811009900000002  1.0000
+  S   S3        1.0  0.31566236000000003  0.6302191  0.2714592800000001  1.0000
+  S   S4        1.0  0.9844442700000001  0.9844442700000001  0.0  1.0000
+  S   S5        1.0  0.6302191000000001  0.3156623599999999  0.7285407200000001  1.0000
+  S   S6        1.0  0.8114672900000002  0.5269952499999998  0.21889901000000003  1.0000
+  S   S7        1.0  0.51116445  0.14805276000000003  0.17006836  1.0000

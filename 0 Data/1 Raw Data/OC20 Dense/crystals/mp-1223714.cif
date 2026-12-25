@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       K5Sb4
+_chemical_formula_sum              "K5 Sb4"
+_cell_length_a       5.64400782
+_cell_length_b       6.990966479266153
+_cell_length_c       11.358136917743417
+_cell_angle_alpha    86.06206682454857
+_cell_angle_beta     75.61380038337526
+_cell_angle_gamma    113.80745521788457
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.78986755  0.6893293700000002  0.10959426000000003  1.0000
+  K   K2        1.0  0.2071384  0.3077421  0.8934653  1.0000
+  K   K3        1.0  0.91346507  0.16147252999999998  0.3345424  1.0000
+  K   K4        1.0  0.09143546999999991  0.8496235199999999  0.66675257  1.0000
+  K   K5        1.0  0.5077975800000001  0.52840209  0.51280692  1.0000
+  Sb  Sb1       1.0  0.21902593  0.76214773  0.32409588  1.0000
+  Sb  Sb2       1.0  0.7801627300000001  0.23555508000000003  0.67522962  1.0000
+  Sb  Sb3       1.0  0.49554700999999995  0.10040025000000002  0.10930622  1.0000
+  Sb  Sb4       1.0  0.5032602600000001  0.89802734  0.8915068299999999  1.0000

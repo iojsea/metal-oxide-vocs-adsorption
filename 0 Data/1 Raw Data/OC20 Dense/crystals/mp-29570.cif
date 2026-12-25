@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si6Ca4Ag2
+_chemical_formula_sum              "Si6 Ca4 Ag2"
+_cell_length_a       6.068132677105933
+_cell_length_b       6.068132680612102
+_cell_length_c       8.404677174315838
+_cell_angle_alpha    110.30047295813708
+_cell_angle_beta     110.30047296893407
+_cell_angle_gamma    92.23114352096843
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.32446531000000006  0.32446531  0.16170609000000002  1.0000
+  Si  Si2       1.0  0.16275922  0.16275922000000004  0.83829391  1.0000
+  Si  Si3       1.0  0.6755346900000001  0.67553469  0.8382939100000001  1.0000
+  Si  Si4       1.0  0.83724078  0.8372407800000001  0.1617060900000001  1.0000
+  Si  Si5       1.0  0.16158249  0.16158249  0.32316499000000004  1.0000
+  Si  Si6       1.0  0.8384175100000001  0.8384175099999999  0.6768350100000001  1.0000
+  Ca  Ca1       1.0  0.75  0.25000000000000006  0.5  1.0000
+  Ca  Ca2       1.0  0.24712446999999998  0.7528755299999998  0.0  1.0000
+  Ca  Ca3       1.0  0.25000000000000006  0.7500000000000001  0.5  1.0000
+  Ca  Ca4       1.0  0.7528755300000001  0.24712446999999998  0.0  1.0000
+  Ag  Ag1       1.0  0.6666193300000001  0.6666193300000001  0.33323867  1.0000
+  Ag  Ag2       1.0  0.33338067  0.33338067  0.6667613300000002  1.0000

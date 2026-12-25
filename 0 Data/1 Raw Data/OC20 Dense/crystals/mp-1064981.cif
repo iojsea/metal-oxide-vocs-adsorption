@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Hf2Co2
+_chemical_formula_sum              "Hf2 Co2"
+_cell_length_a       3.1819617900000003
+_cell_length_b       4.23069887
+_cell_length_c       5.029014762311611
+_cell_angle_alpha    90.0
+_cell_angle_beta     108.44296104609441
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.8600023699999999  0.75  0.72000473  1.0000
+  Hf  Hf2       1.0  0.13999762999999998  0.25  0.27999526999999996  1.0000
+  Co  Co1       1.0  0.58625483  0.75  0.17250965999999998  1.0000
+  Co  Co2       1.0  0.41374516999999994  0.25  0.82749034  1.0000

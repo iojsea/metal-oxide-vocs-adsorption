@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ta4Si2
+_chemical_formula_sum              "Ta4 Si2"
+_cell_length_a       5.076752592662891
+_cell_length_b       5.076752592662891
+_cell_length_c       5.076752592662891
+_cell_angle_alpha    104.61668028215257
+_cell_angle_beta     104.61668028215257
+_cell_angle_gamma    119.68939312237872
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.8366906500000001  0.3366906499999999  0.17338130999999993  1.0000
+  Ta  Ta2       1.0  0.16330935000000002  0.6633093499999999  0.8266186899999999  1.0000
+  Ta  Ta3       1.0  0.66330935  0.8366906500000001  0.4999999999999999  1.0000
+  Ta  Ta4       1.0  0.33669065  0.16330934999999996  0.4999999999999999  1.0000
+  Si  Si1       1.0  0.7499999999999999  0.75  0.0  1.0000
+  Si  Si2       1.0  0.25000000000000006  0.25000000000000006  0.0  1.0000

@@ -1,0 +1,27 @@
+data_image0
+_chemical_formula_structural       GaTc
+_chemical_formula_sum              "Ga1 Tc1"
+_cell_length_a       2.9091741205723256
+_cell_length_b       2.9003794595031724
+_cell_length_c       4.102213140000254
+_cell_angle_alpha    90.00002495228632
+_cell_angle_beta     90.00003395401714
+_cell_angle_gamma    119.99815108935387
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.66695639  0.33362080000000005  0.7499980000000002  1.0000
+  Tc  Tc1       1.0  0.3330416100000001  0.6663722000000001  0.25000000000000006  1.0000

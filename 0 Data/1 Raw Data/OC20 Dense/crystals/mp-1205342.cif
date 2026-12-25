@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       K2Ag6Te4
+_chemical_formula_sum              "K2 Ag6 Te4"
+_cell_length_a       4.71120968
+_cell_length_b       9.289230567021157
+_cell_length_c       9.408106114141306
+_cell_angle_alpha    113.32310894001523
+_cell_angle_beta     90.0
+_cell_angle_gamma    104.68972593559089
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.13389689  0.26779379  0.04829054000000001  1.0000
+  K   K2        1.0  0.8661031099999998  0.73220621  0.9517094599999999  1.0000
+  Ag  Ag1       1.0  0.58920052  0.17840103  0.6289616399999999  1.0000
+  Ag  Ag2       1.0  0.41079948  0.8215989700000002  0.37103836  1.0000
+  Ag  Ag3       1.0  0.6921332  0.38426641  0.45640441  1.0000
+  Ag  Ag4       1.0  0.3078668  0.61573359  0.54359559  1.0000
+  Ag  Ag5       1.0  0.06374549999999998  0.127491  0.40978995  1.0000
+  Ag  Ag6       1.0  0.9362545  0.872509  0.5902100499999999  1.0000
+  Te  Te1       1.0  0.20492677  0.40985355  0.7073201  1.0000
+  Te  Te2       1.0  0.7950732300000001  0.59014645  0.2926799  1.0000
+  Te  Te3       1.0  0.51804436  0.03608873  0.2208512  1.0000
+  Te  Te4       1.0  0.48195563999999996  0.96391127  0.7791487999999999  1.0000

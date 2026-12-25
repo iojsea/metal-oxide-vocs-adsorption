@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Al4Te6
+_chemical_formula_sum              "Al4 Te6"
+_cell_length_a       7.536292017880888
+_cell_length_b       7.464967649911019
+_cell_length_c       8.299197687362403
+_cell_angle_alpha    63.28129813426733
+_cell_angle_beta     88.44376126336157
+_cell_angle_gamma    119.68612537612037
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.83941426  0.32301919999999984  0.49741222000000007  1.0000
+  Al  Al2       1.0  0.5066553400000001  0.6828881200000001  0.50593763  1.0000
+  Al  Al3       1.0  0.33944831999999997  0.01903357999999989  0.9974101000000001  1.0000
+  Al  Al4       1.0  0.0067294200000000215  0.31791574000000006  0.00600981  1.0000
+  Te  Te1       1.0  0.9543705  0.59105517  0.1123229  1.0000
+  Te  Te2       1.0  0.6186449699999998  0.9006516899999999  0.12025989  1.0000
+  Te  Te3       1.0  0.2892844  0.24424298  0.13901796  1.0000
+  Te  Te4       1.0  0.45440272  0.2509693599999999  0.61229536  1.0000
+  Te  Te5       1.0  0.11852215  0.59752416  0.62033834  1.0000
+  Te  Te6       1.0  0.78919492  0.9060330000000001  0.63899579  1.0000

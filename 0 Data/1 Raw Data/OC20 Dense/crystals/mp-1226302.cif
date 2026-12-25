@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cr3FeAs4
+_chemical_formula_sum              "Cr3 Fe1 As4"
+_cell_length_a       3.36941511
+_cell_length_b       5.572978959597359
+_cell_length_c       6.132875456299078
+_cell_angle_alpha    90.17562369688963
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.75  0.99525803  0.80089294  1.0000
+  Cr  Cr2       1.0  0.25  0.50368838  0.30198467  1.0000
+  Cr  Cr3       1.0  0.25  0.00257251  0.19759032  1.0000
+  Fe  Fe1       1.0  0.75  0.4972237  0.69711781  1.0000
+  As  As1       1.0  0.75  0.29975288  0.07437001  1.0000
+  As  As2       1.0  0.75  0.79861154  0.42615724  1.0000
+  As  As3       1.0  0.25  0.69758332  0.9227497600000001  1.0000
+  As  As4       1.0  0.25  0.20530964  0.57913725  1.0000

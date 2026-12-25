@@ -1,0 +1,43 @@
+data_image0
+_chemical_formula_structural       Ga13Nb5
+_chemical_formula_sum              "Ga13 Nb5"
+_cell_length_a       3.8324887458955623
+_cell_length_b       3.81736815
+_cell_length_c       20.63369588426636
+_cell_angle_alpha    90.0
+_cell_angle_beta     95.32871830104578
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.44514246  0.5  0.8902849199999998  1.0000
+  Ga  Ga2       1.0  0.55485754  0.5  0.10971508  1.0000
+  Ga  Ga3       1.0  0.33565607000000003  0.5  0.6713121399999998  1.0000
+  Ga  Ga4       1.0  0.66434393  0.5  0.32868785999999994  1.0000
+  Ga  Ga5       1.0  0.22817861  0.5  0.45635721999999995  1.0000
+  Ga  Ga6       1.0  0.0  0.5  0.0  1.0000
+  Ga  Ga7       1.0  0.94538939  0.0  0.8907787799999998  1.0000
+  Ga  Ga8       1.0  0.05461061  0.0  0.10922121999999998  1.0000
+  Ga  Ga9       1.0  0.8350451100000001  0.0  0.6700902199999998  1.0000
+  Ga  Ga10      1.0  0.16495489  0.0  0.32990977999999993  1.0000
+  Ga  Ga11      1.0  0.6118929  0.0  0.22378580999999997  1.0000
+  Ga  Ga12      1.0  0.3881071  0.0  0.7762141899999999  1.0000
+  Ga  Ga13      1.0  0.77182139  0.5  0.5436427799999999  1.0000
+  Nb  Nb1       1.0  0.10797928  0.5  0.21595856999999996  1.0000
+  Nb  Nb2       1.0  0.8920207200000001  0.5  0.7840414299999999  1.0000
+  Nb  Nb3       1.0  0.28391547  0.0  0.5678309299999998  1.0000
+  Nb  Nb4       1.0  0.71608453  0.0  0.43216907  1.0000
+  Nb  Nb5       1.0  0.5  0.0  0.0  1.0000

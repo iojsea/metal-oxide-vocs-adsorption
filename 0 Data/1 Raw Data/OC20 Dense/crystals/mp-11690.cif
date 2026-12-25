@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       P6Tc4
+_chemical_formula_sum              "P6 Tc4"
+_cell_length_a       3.1224982044866
+_cell_length_b       6.413240437211376
+_cell_length_c       7.777920618409855
+_cell_angle_alpha    78.78412918882745
+_cell_angle_beta     78.42044637458143
+_cell_angle_gamma    75.91024797628866
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.09774349  0.43311143  0.37140160000000005  1.0000
+  P   P2        1.0  0.90225651  0.56688857  0.6285984  1.0000
+  P   P3        1.0  0.4113473600000001  0.85524243  0.3220628400000001  1.0000
+  P   P4        1.0  0.58865264  0.14475757  0.6779371600000001  1.0000
+  P   P5        1.0  0.88964155  0.18056849999999997  0.04014841000000002  1.0000
+  P   P6        1.0  0.11035845000000004  0.8194314999999999  0.9598515900000001  1.0000
+  Tc  Tc1       1.0  0.36552107  0.41351777999999995  0.8554400800000002  1.0000
+  Tc  Tc2       1.0  0.63447893  0.58648222  0.14455992000000006  1.0000
+  Tc  Tc3       1.0  0.25007081  0.86314812  0.63671027  1.0000
+  Tc  Tc4       1.0  0.74992919  0.13685188  0.36328973000000003  1.0000

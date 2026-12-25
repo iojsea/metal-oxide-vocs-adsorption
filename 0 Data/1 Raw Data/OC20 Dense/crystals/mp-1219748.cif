@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Pt2Cl4
+_chemical_formula_sum              "Pt2 Cl4"
+_cell_length_a       3.48347384
+_cell_length_b       8.283262183266165
+_cell_length_c       6.839065845417525
+_cell_angle_alpha    105.86337003140734
+_cell_angle_beta     75.24569051510417
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Pt  Pt1       1.0  0.47017649  0.75298517  0.059647019999999995  1.0000
+  Pt  Pt2       1.0  0.5298235100000002  0.24701483000000002  0.9403529799999999  1.0000
+  Cl  Cl1       1.0  0.8484899099999998  0.77742788  0.30302017  1.0000
+  Cl  Cl2       1.0  0.1515100900000001  0.22257212  0.6969798299999999  1.0000
+  Cl  Cl3       1.0  0.90819445  0.26946469  0.18361110999999997  1.0000
+  Cl  Cl4       1.0  0.09180555000000003  0.73053531  0.8163888899999999  1.0000

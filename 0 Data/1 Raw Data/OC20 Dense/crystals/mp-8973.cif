@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       N6Na2Si4
+_chemical_formula_sum              "N6 Na2 Si4"
+_cell_length_a       4.93312081
+_cell_length_b       5.530671498431224
+_cell_length_c       5.53067149490336
+_cell_angle_alpha    119.67211858016302
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.96910474  0.7736360799999998  0.7736360799999998  1.0000
+  N   N2        1.0  0.46910474  0.22636391999999997  0.22636392  1.0000
+  N   N3        1.0  0.35918829  0.6551878  0.09408262999999997  1.0000
+  N   N4        1.0  0.35918829  0.09408262999999999  0.6551878  1.0000
+  N   N5        1.0  0.8591882900000001  0.9059173699999999  0.3448122  1.0000
+  N   N6        1.0  0.8591882900000001  0.34481219999999996  0.90591737  1.0000
+  Na  Na1       1.0  0.4860746000000001  0.66275869  0.6627586899999999  1.0000
+  Na  Na2       1.0  0.9860746000000001  0.33724131  0.33724131  1.0000
+  Si  Si1       1.0  0.011722040000000001  0.01727446  0.6759652000000002  1.0000
+  Si  Si2       1.0  0.5117220400000001  0.9827255399999999  0.3240348  1.0000
+  Si  Si3       1.0  0.5117220400000001  0.3240348  0.98272554  1.0000
+  Si  Si4       1.0  0.011722040000000001  0.6759652  0.017274460000000005  1.0000

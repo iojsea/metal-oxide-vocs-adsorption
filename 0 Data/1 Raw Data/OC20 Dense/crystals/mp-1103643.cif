@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ni4S8
+_chemical_formula_sum              "Ni4 S8"
+_cell_length_a       3.60281648
+_cell_length_b       9.19352353
+_cell_length_c       5.82180731
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.7500000000000001  0.13371766  0.66736314  1.0000
+  Ni  Ni2       1.0  0.7500000000000001  0.6337176600000001  0.83263686  1.0000
+  Ni  Ni3       1.0  0.25  0.86628234  0.33263686  1.0000
+  Ni  Ni4       1.0  0.25  0.36628234  0.16736314  1.0000
+  S   S1        1.0  0.7500000000000001  0.21034353  0.05974171  1.0000
+  S   S2        1.0  0.7500000000000001  0.71034353  0.44025829  1.0000
+  S   S3        1.0  0.25  0.78965647  0.9402582899999999  1.0000
+  S   S4        1.0  0.25  0.28965647  0.55974171  1.0000
+  S   S5        1.0  0.25  0.46657648  0.7922699700000001  1.0000
+  S   S6        1.0  0.25  0.96657648  0.70773003  1.0000
+  S   S7        1.0  0.7500000000000001  0.53342352  0.20773003  1.0000
+  S   S8        1.0  0.7500000000000001  0.03342352  0.29226997  1.0000

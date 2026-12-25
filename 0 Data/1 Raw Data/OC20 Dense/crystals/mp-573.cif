@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Ni3Se4
+_chemical_formula_sum              "Ni3 Se4"
+_cell_length_a       3.7161816867990995
+_cell_length_b       6.267937860899931
+_cell_length_c       6.391029975205556
+_cell_angle_alpha    120.12290344094794
+_cell_angle_beta     106.90191519351625
+_cell_angle_gamma    90.00000008161382
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.0  0.0  0.0  1.0000
+  Ni  Ni2       1.0  0.25986481  0.24055407  0.5197296199999999  1.0000
+  Ni  Ni3       1.0  0.7401351900000002  0.75944593  0.48027037999999994  1.0000
+  Se  Se1       1.0  0.11836863  0.77887615  0.23673727000000003  1.0000
+  Se  Se2       1.0  0.8816313700000001  0.22112385  0.76326273  1.0000
+  Se  Se3       1.0  0.63551187  0.29381427  0.27102374  1.0000
+  Se  Se4       1.0  0.36448813  0.70618573  0.7289762599999999  1.0000

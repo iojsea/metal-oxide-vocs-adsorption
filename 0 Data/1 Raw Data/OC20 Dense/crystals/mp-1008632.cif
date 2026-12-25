@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       V2C
+_chemical_formula_sum              "V2 C1"
+_cell_length_a       2.901996950593186
+_cell_length_b       2.902430181938513
+_cell_length_c       4.546525003964087
+_cell_angle_alpha    89.99999997755465
+_cell_angle_beta     90.00410238613422
+_cell_angle_gamma    120.0049323070434
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.33337195  0.66668598  0.25310187  1.0000
+  V   V2        1.0  0.66662805  0.33331402000000004  0.74689813  1.0000
+  C   C1        1.0  0.0  0.0  0.0  1.0000

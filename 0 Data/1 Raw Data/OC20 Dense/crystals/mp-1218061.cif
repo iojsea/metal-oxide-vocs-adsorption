@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta3AlCr8
+_chemical_formula_sum              "Ta3 Al1 Cr8"
+_cell_length_a       4.872594485339405
+_cell_length_b       4.872953973634752
+_cell_length_c       8.005252551070797
+_cell_angle_alpha    89.99813277793305
+_cell_angle_beta     89.99920653417844
+_cell_angle_gamma    60.00157231826272
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.66666377  0.6666677000000001  0.4412849300000001  1.0000
+  Ta  Ta2       1.0  0.66667465  0.66666324  0.060856740000000006  1.0000
+  Ta  Ta3       1.0  0.33332245000000005  0.33333792  0.9366767900000001  1.0000
+  Al  Al1       1.0  0.33335101  0.3333231999999999  0.5633778  1.0000
+  Cr  Cr1       1.0  6.409000000000002e-05  0.9999782000000002  0.49974866000000007  1.0000
+  Cr  Cr2       1.0  3.0350000000000002e-05  0.9999942800000001  0.99909011  1.0000
+  Cr  Cr3       1.0  0.83070679  0.33853727  0.74835215  1.0000
+  Cr  Cr4       1.0  0.33852263  0.8307306300000001  0.7483733700000001  1.0000
+  Cr  Cr5       1.0  0.83071649  0.8307487000000001  0.7483469200000001  1.0000
+  Cr  Cr6       1.0  0.17056032  0.6588373700000001  0.25130305  1.0000
+  Cr  Cr7       1.0  0.6588329  0.17058395000000015  0.25128546000000007  1.0000
+  Cr  Cr8       1.0  0.17055453  0.17059753000000002  0.25130401  1.0000

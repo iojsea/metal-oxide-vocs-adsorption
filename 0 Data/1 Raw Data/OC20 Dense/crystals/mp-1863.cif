@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si6As6
+_chemical_formula_sum              "Si6 As6"
+_cell_length_a       3.72143791
+_cell_length_b       9.118568961566226
+_cell_length_c       10.297406315049873
+_cell_angle_alpha    111.8470315477937
+_cell_angle_beta     90.0
+_cell_angle_gamma    101.77437369588787
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.13687554  0.27375109  0.40979521  1.0000
+  Si  Si2       1.0  0.8631244599999999  0.72624891  0.59020479  1.0000
+  Si  Si3       1.0  0.23109366999999997  0.46218735  0.29926994  1.0000
+  Si  Si4       1.0  0.7689063299999999  0.53781265  0.70073006  1.0000
+  Si  Si5       1.0  0.56503578  0.13007155000000004  0.09181764  1.0000
+  Si  Si6       1.0  0.43496421999999996  0.86992845  0.9081823600000001  1.0000
+  As  As1       1.0  0.14239452  0.28478904  0.054474970000000004  1.0000
+  As  As2       1.0  0.85760548  0.71521096  0.94552503  1.0000
+  As  As3       1.0  0.17601381999999996  0.35202763  0.66196025  1.0000
+  As  As4       1.0  0.82398618  0.6479723700000001  0.3380397500000001  1.0000
+  As  As5       1.0  0.54520904  0.09041807  0.31413466  1.0000
+  As  As6       1.0  0.45479096  0.90958193  0.6858653399999999  1.0000

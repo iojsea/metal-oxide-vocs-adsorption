@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ag2Te8Au2
+_chemical_formula_sum              "Ag2 Te8 Au2"
+_cell_length_a       4.62296181
+_cell_length_b       9.156620587665284
+_cell_length_c       9.242837135594508
+_cell_angle_alpha    111.34417630102085
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ag  Ag1       1.0  0.5199878999999998  0.25  0.75  1.0000
+  Ag  Ag2       1.0  0.48001209999999994  0.75  0.25000000000000006  1.0000
+  Te  Te1       1.0  0.60046134  0.73854105  0.5452151600000001  1.0000
+  Te  Te2       1.0  0.60046134  0.76145895  0.9547848400000001  1.0000
+  Te  Te3       1.0  0.03111047  0.9981051599999999  0.29492710000000005  1.0000
+  Te  Te4       1.0  0.03111047  0.5018948399999998  0.2050729  1.0000
+  Te  Te5       1.0  0.96888953  0.0018948400000000014  0.7050729000000001  1.0000
+  Te  Te6       1.0  0.96888953  0.49810516  0.7949271000000001  1.0000
+  Te  Te7       1.0  0.39953865999999993  0.23854105  0.04521516000000001  1.0000
+  Te  Te8       1.0  0.39953865999999993  0.26145895  0.45478484  1.0000
+  Au  Au1       1.0  0.0  0.5  0.5  1.0000
+  Au  Au2       1.0  0.0  0.0  0.0  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ag2Au2Cl8
+_chemical_formula_sum              "Ag2 Au2 Cl8"
+_cell_length_a       4.445017453967742
+_cell_length_b       7.058708435826876
+_cell_length_c       12.168854119424145
+_cell_angle_alpha    83.6508229612192
+_cell_angle_beta     79.46953764424191
+_cell_angle_gamma    71.6575421094415
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ag  Ag1       1.0  0.50844686  0.74984374  0.24996703  1.0000
+  Ag  Ag2       1.0  0.49155314  0.25015626  0.7500329700000001  1.0000
+  Au  Au1       1.0  0.0  0.0  0.0  1.0000
+  Au  Au2       1.0  0.0  0.5  0.5  1.0000
+  Cl  Cl1       1.0  0.83210907  0.31608837  0.90520783  1.0000
+  Cl  Cl2       1.0  0.05360349  0.18387485000000003  0.5947642  1.0000
+  Cl  Cl3       1.0  0.18865362999999988  0.6008542100000002  0.6464244900000001  1.0000
+  Cl  Cl4       1.0  0.43543350999999997  0.8990474100000001  0.8533955700000001  1.0000
+  Cl  Cl5       1.0  0.81134637  0.39914579  0.35357551  1.0000
+  Cl  Cl6       1.0  0.16789092999999997  0.68391163  0.09479217000000001  1.0000
+  Cl  Cl7       1.0  0.94639651  0.81612515  0.40523580000000003  1.0000
+  Cl  Cl8       1.0  0.56456649  0.10095258999999998  0.14660443000000004  1.0000

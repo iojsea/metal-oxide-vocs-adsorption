@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Hg2TeSe
+_chemical_formula_sum              "Hg2 Te1 Se1"
+_cell_length_a       4.647733648495413
+_cell_length_b       4.647733655566481
+_cell_length_c       8.02999539658176
+_cell_angle_alpha    73.17806021386902
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000005032754
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hg  Hg1       1.0  0.9956169600000001  0.9912339100000002  0.013149130000000033  1.0000
+  Hg  Hg2       1.0  0.50411856  0.008237109999999999  0.48764433  1.0000
+  Te  Te1       1.0  0.37546373  0.75092746  0.87360881  1.0000
+  Se  Se1       1.0  0.87480076  0.7496015100000001  0.3755977300000001  1.0000

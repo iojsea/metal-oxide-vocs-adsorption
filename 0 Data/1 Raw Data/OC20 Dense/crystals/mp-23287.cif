@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Cl8Cu8
+_chemical_formula_sum              "Cl8 Cu8"
+_cell_length_a       6.71611709
+_cell_length_b       6.71611709
+_cell_length_c       6.71611709
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.15717017  0.34282983  0.6571701700000001  1.0000
+  Cl  Cl2       1.0  0.34282983  0.6571701700000001  0.15717017  1.0000
+  Cl  Cl3       1.0  0.6571701700000001  0.15717017  0.34282983  1.0000
+  Cl  Cl4       1.0  0.84282983  0.84282983  0.84282983  1.0000
+  Cl  Cl5       1.0  0.84282983  0.6571701700000001  0.34282983  1.0000
+  Cl  Cl6       1.0  0.6571701700000001  0.34282983  0.84282983  1.0000
+  Cl  Cl7       1.0  0.34282983  0.84282983  0.6571701700000001  1.0000
+  Cl  Cl8       1.0  0.15717017  0.15717017  0.15717017  1.0000
+  Cu  Cu1       1.0  0.61918564  0.88081436  0.11918564  1.0000
+  Cu  Cu2       1.0  0.88081436  0.11918564  0.61918564  1.0000
+  Cu  Cu3       1.0  0.11918564  0.61918564  0.88081436  1.0000
+  Cu  Cu4       1.0  0.38081436  0.38081436  0.38081436  1.0000
+  Cu  Cu5       1.0  0.38081436  0.11918564  0.88081436  1.0000
+  Cu  Cu6       1.0  0.11918564  0.88081436  0.38081436  1.0000
+  Cu  Cu7       1.0  0.88081436  0.38081436  0.11918564  1.0000
+  Cu  Cu8       1.0  0.61918564  0.61918564  0.61918564  1.0000

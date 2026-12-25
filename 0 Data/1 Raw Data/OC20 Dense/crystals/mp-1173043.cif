@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Na2Bi2S4
+_chemical_formula_sum              "Na2 Bi2 S4"
+_cell_length_a       8.117714532407932
+_cell_length_b       10.859695809323734
+_cell_length_c       7.213578940467157
+_cell_angle_alpha    29.007969979233888
+_cell_angle_beta     55.759420500854795
+_cell_angle_gamma    41.62499473869648
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.0  0.0  0.0  1.0000
+  Na  Na2       1.0  0.75  0.5000000000000001  0.0  1.0000
+  Bi  Bi1       1.0  0.24999999999999997  0.5000000000000001  0.9999999999999999  1.0000
+  Bi  Bi2       1.0  0.5  0.0  0.0  1.0000
+  S   S1        1.0  0.010641110000000004  0.5  0.47871778  1.0000
+  S   S2        1.0  0.4893588899999999  0.5000000000000001  0.5212822200000001  1.0000
+  S   S3        1.0  0.26064110999999995  6.080442616770417e-17  0.47871777999999987  1.0000
+  S   S4        1.0  0.73935889  6.080442616770417e-17  0.52128222  1.0000

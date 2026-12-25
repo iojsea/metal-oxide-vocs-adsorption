@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ca2Zn3Ag
+_chemical_formula_sum              "Ca2 Zn3 Ag1"
+_cell_length_a       4.74425864
+_cell_length_b       5.9177159008708555
+_cell_length_c       5.867681235907309
+_cell_angle_alpha    97.14206786462718
+_cell_angle_beta     113.84540917525713
+_cell_angle_gamma    66.3685368151715
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.7513174599999998  0.6991169300000001  0.20175184999999998  1.0000
+  Ca  Ca2       1.0  0.2501585799999999  0.2992905400000001  0.7996077099999999  1.0000
+  Zn  Zn1       1.0  0.4357156899999999  0.7346515000000001  0.6060828699999999  1.0000
+  Zn  Zn2       1.0  0.06119065999999994  0.09669969000000007  0.21908101999999993  1.0000
+  Zn  Zn3       1.0  0.94285626  0.8910097200000001  0.77672224  1.0000
+  Ag  Ag1       1.0  0.5587613499999999  0.2792316200000001  0.3967543099999999  1.0000

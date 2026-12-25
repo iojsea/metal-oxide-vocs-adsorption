@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Re6Tc2
+_chemical_formula_sum              "Re6 Tc2"
+_cell_length_a       5.54809088
+_cell_length_b       5.54809079327961
+_cell_length_c       4.48272157
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000659866943
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Re  Re1       1.0  0.16606238  0.33212477  0.25  1.0000
+  Re  Re2       1.0  0.6678742299999999  0.8339366199999999  0.25  1.0000
+  Re  Re3       1.0  0.16606338  0.8339366199999999  0.25  1.0000
+  Re  Re4       1.0  0.83393862  0.66787423  0.750001  1.0000
+  Re  Re5       1.0  0.33212677  0.16606238  0.750001  1.0000
+  Re  Re6       1.0  0.8339376199999999  0.16606238  0.750001  1.0000
+  Tc  Tc1       1.0  0.333333  0.666666  0.750001  1.0000
+  Tc  Tc2       1.0  0.666668  0.333333  0.25  1.0000

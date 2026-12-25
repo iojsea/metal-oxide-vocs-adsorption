@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Sr4Pd4In2
+_chemical_formula_sum              "Sr4 Pd4 In2"
+_cell_length_a       6.17839168
+_cell_length_b       6.192431011030891
+_cell_length_c       8.530775687360507
+_cell_angle_alpha    101.8755066900604
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.92503082405338
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.21182933999999992  0.7028431799999999  0.35212920999999997  1.0000
+  Sr  Sr2       1.0  0.50898616  0.29715682  0.14787078999999997  1.0000
+  Sr  Sr3       1.0  0.78817066  0.29715682  0.64787079  1.0000
+  Sr  Sr4       1.0  0.49101383999999987  0.7028431799999999  0.8521292099999999  1.0000
+  Pd  Pd1       1.0  0.9976049  0.26747146  0.0030292999999999987  1.0000
+  Pd  Pd2       1.0  0.73013344  0.7325285399999999  0.49697069999999993  1.0000
+  Pd  Pd3       1.0  0.002395099999999981  0.7325285399999999  0.9969706999999999  1.0000
+  Pd  Pd4       1.0  0.26986656  0.26747146  0.5030292999999999  1.0000
+  In  In1       1.0  0.8649201300000001  0.0  0.25  1.0000
+  In  In2       1.0  0.13507987  0.0  0.7499999999999999  1.0000

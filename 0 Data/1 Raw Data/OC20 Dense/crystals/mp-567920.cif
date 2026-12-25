@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Ti8P6
+_chemical_formula_sum              "Ti8 P6"
+_cell_length_a       6.466749465346562
+_cell_length_b       6.466749712370043
+_cell_length_c       6.46675004
+_cell_angle_alpha    109.47122479329644
+_cell_angle_beta     109.4712255670986
+_cell_angle_gamma    109.47121492808058
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.36103374  0.5  0.0  1.0000
+  Ti  Ti2       1.0  0.86103374  0.5  0.0  1.0000
+  Ti  Ti3       1.0  0.63896626  0.63896626  0.63896626  1.0000
+  Ti  Ti4       1.0  0.5  0.0  0.36103373999999994  1.0000
+  Ti  Ti5       1.0  0.13896626  0.13896626  0.13896626  1.0000
+  Ti  Ti6       1.0  0.0  0.86103374  0.5  1.0000
+  Ti  Ti7       1.0  0.5  0.0  0.86103374  1.0000
+  Ti  Ti8       1.0  0.0  0.36103374  0.5  1.0000
+  P   P1        1.0  0.875  0.125  0.7500000000000001  1.0000
+  P   P2        1.0  0.7500000000000001  0.875  0.12500000000000003  1.0000
+  P   P3        1.0  0.24999999999999997  0.6249999999999999  0.3749999999999999  1.0000
+  P   P4        1.0  0.625  0.375  0.25  1.0000
+  P   P5        1.0  0.12499999999999999  0.75  0.875  1.0000
+  P   P6        1.0  0.37500000000000006  0.25  0.625  1.0000

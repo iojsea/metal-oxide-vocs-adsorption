@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       P2S6Sn
+_chemical_formula_sum              "P2 S6 Sn1"
+_cell_length_a       7.864808708053309
+_cell_length_b       7.864808424547619
+_cell_length_c       7.864807940443628
+_cell_angle_alpha    46.24777163524644
+_cell_angle_beta     46.247773823406405
+_cell_angle_gamma    46.24777680717125
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.27982230000000013  0.2798223  0.27982229999999997  1.0000
+  P   P2        1.0  0.3873075600000002  0.3873075599999999  0.38730756  1.0000
+  S   S1        1.0  0.26871333999999986  0.5636226300000001  0.9253502300000002  1.0000
+  S   S2        1.0  0.92535023  0.26871333999999997  0.56362263  1.0000
+  S   S3        1.0  0.56362263  0.92535023  0.26871334  1.0000
+  S   S4        1.0  0.7238478200000003  0.43376078999999995  0.08529385  1.0000
+  S   S5        1.0  0.08529384999999999  0.7238478199999999  0.43376079000000006  1.0000
+  S   S6        1.0  0.4337607900000001  0.08529385000000002  0.7238478199999999  1.0000
+  Sn  Sn1       1.0  0.6663144800000002  0.66631448  0.66631448  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4In8
+_chemical_formula_sum              "Zr4 In8"
+_cell_length_a       4.4787455939103715
+_cell_length_b       4.478745593719202
+_cell_length_c       14.260771521283019
+_cell_angle_alpha    99.03456429938434
+_cell_angle_beta     99.03456425642247
+_cell_angle_gamma    89.99999992753405
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.7023774400000001  0.9523774400000001  0.90475488  1.0000
+  Zr  Zr2       1.0  0.4523774400000001  0.20237744  0.40475488  1.0000
+  Zr  Zr3       1.0  0.29762256  0.04762256  0.09524512  1.0000
+  Zr  Zr4       1.0  0.5476225599999999  0.79762256  0.59524512  1.0000
+  In  In1       1.0  0.87550893  0.12550893  0.25101786  1.0000
+  In  In2       1.0  0.62550893  0.37550893  0.7510178600000001  1.0000
+  In  In3       1.0  0.12449107  0.87449107  0.74898214  1.0000
+  In  In4       1.0  0.37449107  0.62449107  0.24898214000000002  1.0000
+  In  In5       1.0  0.03711994  0.28711994  0.57423989  1.0000
+  In  In6       1.0  0.78711994  0.5371199400000001  0.07423989  1.0000
+  In  In7       1.0  0.96288006  0.71288006  0.42576011  1.0000
+  In  In8       1.0  0.21288006  0.46288006  0.9257601099999999  1.0000

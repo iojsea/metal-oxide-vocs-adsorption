@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Cd2TeSe
+_chemical_formula_sum              "Cd2 Te1 Se1"
+_cell_length_a       4.6082143414494405
+_cell_length_b       4.6082143414494405
+_cell_length_c       7.963390023296566
+_cell_angle_alpha    106.81829590053037
+_cell_angle_beta     73.18170409946963
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  0.9950484299999999  0.004951569999999999  0.014854710000000004  1.0000
+  Cd  Cd2       1.0  0.50496545  0.49503454999999985  0.48510365  1.0000
+  Te  Te1       1.0  0.37581657999999984  0.6241834199999995  0.8725502699999999  1.0000
+  Se  Se1       1.0  0.87416954  0.1258304599999998  0.37749137  1.0000

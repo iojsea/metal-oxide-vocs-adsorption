@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ta4V4Ni4
+_chemical_formula_sum              "Ta4 V4 Ni4"
+_cell_length_a       4.937633745137399
+_cell_length_b       4.919083539201336
+_cell_length_c       8.0710527
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.96020336194672
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ta  Ta1       1.0  0.6494273599999999  0.3248366999999999  0.56588915  1.0000
+  Ta  Ta2       1.0  0.32054344  0.66028491  0.44373445  1.0000
+  Ta  Ta3       1.0  0.32054344  0.66028491  0.05626555  1.0000
+  Ta  Ta4       1.0  0.6494273599999999  0.3248366999999999  0.93411085  1.0000
+  V   V1        1.0  0.6820859999999999  0.8410460299999999  0.75  1.0000
+  V   V2        1.0  0.8298857399999998  0.6603219099999998  0.25  1.0000
+  V   V3        1.0  0.82997425  0.16955758  0.25  1.0000
+  V   V4        1.0  0.34670591  0.17349704  0.25  1.0000
+  Ni  Ni1       1.0  0.0006886999999999999  0.00018496999999999996  0.50451568  1.0000
+  Ni  Ni2       1.0  0.0006886999999999999  0.00018496999999999996  0.99548432  1.0000
+  Ni  Ni3       1.0  0.18512736999999993  0.3486443699999999  0.75  1.0000
+  Ni  Ni4       1.0  0.18490172999999985  0.8363199099999999  0.75  1.0000

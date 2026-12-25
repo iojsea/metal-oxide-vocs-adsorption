@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Te3Bi4
+_chemical_formula_sum              "Te3 Bi4"
+_cell_length_a       14.614884703192512
+_cell_length_b       14.614884704825545
+_cell_length_c       14.61488469919794
+_cell_angle_alpha    17.925822442463055
+_cell_angle_beta     17.925822450758844
+_cell_angle_gamma    17.92582241427409
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.0  0.0  0.0  1.0000
+  Te  Te2       1.0  0.5795402100000001  0.5795402099999999  0.5795402099999999  1.0000
+  Te  Te3       1.0  0.4204597900000001  0.42045979  0.4204597899999999  1.0000
+  Bi  Bi1       1.0  0.28612927999999993  0.28612928  0.28612928  1.0000
+  Bi  Bi2       1.0  0.7138707199999998  0.71387072  0.7138707199999998  1.0000
+  Bi  Bi3       1.0  0.14719548999999993  0.14719549  0.14719549000000004  1.0000
+  Bi  Bi4       1.0  0.8528045100000001  0.85280451  0.8528045099999996  1.0000

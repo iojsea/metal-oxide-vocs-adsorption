@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Ni6Bi4S4
+_chemical_formula_sum              "Ni6 Bi4 S4"
+_cell_length_a       7.032230100895849
+_cell_length_b       7.032230116285521
+_cell_length_c       7.03222986
+_cell_angle_alpha    109.47121989623189
+_cell_angle_beta     109.47121994056354
+_cell_angle_gamma    109.4712212433482
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.51768668  0.26768668  0.25  1.0000
+  Ni  Ni2       1.0  0.98231332  0.23231332  0.75  1.0000
+  Ni  Ni3       1.0  0.75  0.98231332  0.23231332000000016  1.0000
+  Ni  Ni4       1.0  0.23231331999999996  0.75  0.9823133200000002  1.0000
+  Ni  Ni5       1.0  0.25  0.51768668  0.2676866800000001  1.0000
+  Ni  Ni6       1.0  0.26768668  0.25  0.51768668  1.0000
+  Bi  Bi1       1.0  0.00835933  0.00835933  0.00835933  1.0000
+  Bi  Bi2       1.0  0.49164067  0.5  0.0  1.0000
+  Bi  Bi3       1.0  0.0  0.49164067  0.5000000000000001  1.0000
+  Bi  Bi4       1.0  0.5  0.0  0.49164067  1.0000
+  S   S1        1.0  0.0  0.9596896  0.5  1.0000
+  S   S2        1.0  0.9596896000000001  0.5  0.0  1.0000
+  S   S3        1.0  0.5  0.0  0.9596895999999999  1.0000
+  S   S4        1.0  0.5403104  0.5403104  0.5403104000000001  1.0000

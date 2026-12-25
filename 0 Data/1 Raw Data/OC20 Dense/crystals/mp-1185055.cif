@@ -1,0 +1,45 @@
+data_image0
+_chemical_formula_structural       Hf8In4Ni8
+_chemical_formula_sum              "Hf8 In4 Ni8"
+_cell_length_a       7.25283854
+_cell_length_b       7.25283854
+_cell_length_c       6.59736807
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.17455097  0.17455097  0.0  1.0000
+  Hf  Hf2       1.0  0.82545003  0.82545003  0.0  1.0000
+  Hf  Hf3       1.0  0.67454997  0.32544903  0.500001  1.0000
+  Hf  Hf4       1.0  0.32544903  0.67454997  0.500001  1.0000
+  Hf  Hf5       1.0  0.34201705  0.65798295  0.0  1.0000
+  Hf  Hf6       1.0  0.65798295  0.34201705  0.0  1.0000
+  Hf  Hf7       1.0  0.84201705  0.84201705  0.500001  1.0000
+  Hf  Hf8       1.0  0.15798395  0.15798395  0.500001  1.0000
+  In  In1       1.0  0.0  0.5  0.25  1.0000
+  In  In2       1.0  0.5  0.0  0.25  1.0000
+  In  In3       1.0  0.5  0.0  0.75  1.0000
+  In  In4       1.0  0.0  0.5  0.75  1.0000
+  Ni  Ni1       1.0  0.37399601  0.37399601  0.27038577  1.0000
+  Ni  Ni2       1.0  0.6260049899999999  0.6260049899999999  0.27038577  1.0000
+  Ni  Ni3       1.0  0.87399601  0.12600499  0.22961623  1.0000
+  Ni  Ni4       1.0  0.12600499  0.87399601  0.22961623  1.0000
+  Ni  Ni5       1.0  0.6260049899999999  0.6260049899999999  0.7296142300000001  1.0000
+  Ni  Ni6       1.0  0.37399601  0.37399601  0.7296142300000001  1.0000
+  Ni  Ni7       1.0  0.87399601  0.12600499  0.77038477  1.0000
+  Ni  Ni8       1.0  0.12600499  0.87399601  0.77038477  1.0000

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       NiAgSe2
+_chemical_formula_sum              "Ni1 Ag1 Se2"
+_cell_length_a       3.6872575439787276
+_cell_length_b       3.68725714
+_cell_length_c       7.323890873032789
+_cell_angle_alpha    75.42020872856023
+_cell_angle_beta     75.42020599082605
+_cell_angle_gamma    60.000003624240605
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.99714066  0.99714066  0.00857801  1.0000
+  Ag  Ag1       1.0  0.14892785000000003  0.14892785000000003  0.55321644  1.0000
+  Se  Se1       1.0  0.27231948  0.27231947999999995  0.18304155  1.0000
+  Se  Se2       1.0  0.7256119999999999  0.7256120000000003  0.823164  1.0000

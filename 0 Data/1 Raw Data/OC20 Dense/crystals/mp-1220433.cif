@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Nb4CoPt3
+_chemical_formula_sum              "Nb4 Co1 Pt3"
+_cell_length_a       2.82894035
+_cell_length_b       4.6291647
+_cell_length_c       9.9819377
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.0  0.75  0.40014457  1.0000
+  Nb  Nb2       1.0  0.0  0.75  0.91856335  1.0000
+  Nb  Nb3       1.0  0.0  0.25  0.09747311  1.0000
+  Nb  Nb4       1.0  0.0  0.25  0.58851375  1.0000
+  Co  Co1       1.0  0.5  0.75  0.159209  1.0000
+  Pt  Pt1       1.0  0.5  0.75  0.66247382  1.0000
+  Pt  Pt2       1.0  0.5  0.25  0.33491789000000005  1.0000
+  Pt  Pt3       1.0  0.5  0.25  0.83870451  1.0000

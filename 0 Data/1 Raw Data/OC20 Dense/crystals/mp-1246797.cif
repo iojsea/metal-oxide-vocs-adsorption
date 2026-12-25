@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Mn4Cr2N6
+_chemical_formula_sum              "Mn4 Cr2 N6"
+_cell_length_a       5.257613400904743
+_cell_length_b       5.041638257766777
+_cell_length_c       5.03656098
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    118.65018102001487
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.37569364  0.36535818000000003  0.47679719000000004  1.0000
+  Mn  Mn2       1.0  0.6243063599999998  0.9896635299999997  0.47679719000000004  1.0000
+  Mn  Mn3       1.0  0.62430636  0.63464182  0.97679719  1.0000
+  Mn  Mn4       1.0  0.37569364  0.01033647  0.97679719  1.0000
+  Cr  Cr1       1.0  0.0  0.65872669  0.53429823  1.0000
+  Cr  Cr2       1.0  0.0  0.34127331  0.03429823  1.0000
+  N   N1        1.0  0.29218860999999996  0.31242551  0.8397893900000001  1.0000
+  N   N2        1.0  0.70781139  0.020235900000000005  0.8397893900000001  1.0000
+  N   N3        1.0  0.7078113899999999  0.68757449  0.3397893900000001  1.0000
+  N   N4        1.0  0.29218860999999996  0.9797641  0.3397893900000001  1.0000
+  N   N5        1.0  0.0  0.68544522  0.9045286200000001  1.0000
+  N   N6        1.0  0.0  0.31455478  0.40452862000000006  1.0000

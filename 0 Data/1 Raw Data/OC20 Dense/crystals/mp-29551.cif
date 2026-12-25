@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Na3Hg
+_chemical_formula_sum              "Na3 Hg1"
+_cell_length_a       5.598929634957885
+_cell_length_b       5.598929864676527
+_cell_length_c       5.598929297882251
+_cell_angle_alpha    60.4681717696562
+_cell_angle_beta     60.46817027946192
+_cell_angle_gamma    60.46816659695064
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.5  0.4999999999999999  0.5  1.0000
+  Na  Na2       1.0  0.24657663  0.24657662999999996  0.24657663000000002  1.0000
+  Na  Na3       1.0  0.7534233699999999  0.75342337  0.7534233700000001  1.0000
+  Hg  Hg1       1.0  0.0  0.0  0.0  1.0000

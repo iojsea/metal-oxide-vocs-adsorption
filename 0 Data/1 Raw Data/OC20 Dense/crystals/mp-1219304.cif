@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Si6NiMo9
+_chemical_formula_sum              "Si6 Ni1 Mo9"
+_cell_length_a       4.93791755
+_cell_length_b       7.232974997503703
+_cell_length_c       7.232974997503702
+_cell_angle_alpha    96.69120000246689
+_cell_angle_beta     109.95899946543705
+_cell_angle_gamma    70.04100053456297
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.3609545899999999  0.5  0.17890869999999998  1.0000
+  Si  Si2       1.0  0.6820458800000001  0.5  0.8210913  1.0000
+  Si  Si3       1.0  0.81795412  0.8210913  0.5  1.0000
+  Si  Si4       1.0  0.13904541000000004  0.1789087  0.5  1.0000
+  Si  Si5       1.0  0.25  0.0  0.0  1.0000
+  Si  Si6       1.0  0.75  0.0  0.0  1.0000
+  Ni  Ni1       1.0  0.7500000000000001  0.5  0.5  1.0000
+  Mo  Mo1       1.0  0.42063044000000005  0.85344063  0.6975910899999999  1.0000
+  Mo  Mo2       1.0  0.57647997  0.14655937  0.30240891  1.0000
+  Mo  Mo3       1.0  0.9235200299999999  0.3024089099999999  0.14655936999999997  1.0000
+  Mo  Mo4       1.0  0.07936955999999999  0.6975910900000001  0.85344063  1.0000
+  Mo  Mo5       1.0  0.72592894  0.69759109  0.14655937000000002  1.0000
+  Mo  Mo6       1.0  0.27696065  0.30240891000000003  0.85344063  1.0000
+  Mo  Mo7       1.0  0.77407106  0.14655937000000002  0.69759109  1.0000
+  Mo  Mo8       1.0  0.22303935  0.85344063  0.30240891  1.0000
+  Mo  Mo9       1.0  0.25000000000000006  0.5  0.5  1.0000

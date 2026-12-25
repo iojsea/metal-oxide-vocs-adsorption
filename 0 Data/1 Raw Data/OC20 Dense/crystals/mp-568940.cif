@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       YNi2P2
+_chemical_formula_sum              "Y1 Ni2 P2"
+_cell_length_a       3.909182778189734
+_cell_length_b       3.909183293518675
+_cell_length_c       5.480798308657586
+_cell_angle_alpha    110.89308283484655
+_cell_angle_beta     110.89308557111069
+_cell_angle_gamma    90.00000113595001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000
+  Ni  Ni1       1.0  0.7500000000000001  0.25  0.5  1.0000
+  Ni  Ni2       1.0  0.25  0.75  0.5  1.0000
+  P   P1        1.0  0.37669654999999996  0.37669654999999996  0.7533931099999999  1.0000
+  P   P2        1.0  0.62330345  0.62330345  0.24660688999999997  1.0000

@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       CrTe4Au
+_chemical_formula_sum              "Cr1 Te4 Au1"
+_cell_length_a       4.05214249
+_cell_length_b       5.530278470286158
+_cell_length_c       7.5270649138935
+_cell_angle_alpha    90.33239453013793
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.5  0.0  0.5  1.0000
+  Te  Te1       1.0  0.5  0.7824148499999999  0.17648742999999997  1.0000
+  Te  Te2       1.0  0.0  0.70576041  0.61746553  1.0000
+  Te  Te3       1.0  0.5  0.21758515  0.82351257  1.0000
+  Te  Te4       1.0  0.0  0.29423959  0.38253447  1.0000
+  Au  Au1       1.0  0.0  0.0  0.0  1.0000

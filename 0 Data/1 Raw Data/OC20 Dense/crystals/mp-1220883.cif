@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       NaSbTe2
+_chemical_formula_sum              "Na1 Sb1 Te2"
+_cell_length_a       4.484219009580507
+_cell_length_b       4.484219009580507
+_cell_length_c       8.080752192071284
+_cell_angle_alpha    73.89114863441624
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.0  0.0  0.0  1.0000
+  Sb  Sb1       1.0  0.4999999999999999  1.4005493000461425e-16  0.49999999999999994  1.0000
+  Te  Te1       1.0  0.24368800999999998  0.4873760300000001  0.26893596  1.0000
+  Te  Te2       1.0  0.7563119899999999  0.51262397  0.73106404  1.0000

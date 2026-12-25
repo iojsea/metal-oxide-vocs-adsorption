@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Sr2SeS
+_chemical_formula_sum              "Sr2 Se1 S1"
+_cell_length_a       4.427498806823153
+_cell_length_b       4.427498806823153
+_cell_length_c       7.675992001495477
+_cell_angle_alpha    73.2378553418755
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.99712143  0.99424287  0.008635700000000034  1.0000
+  Sr  Sr2       1.0  0.5028785699999999  0.005757130000000174  0.4913642999999999  1.0000
+  Se  Se1       1.0  0.7500000000000002  0.4999999999999997  0.7500000000000001  1.0000
+  S   S1        1.0  0.24999999999999997  0.5  0.24999999999999997  1.0000

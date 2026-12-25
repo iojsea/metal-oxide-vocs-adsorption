@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       SrAg4Sb2
+_chemical_formula_sum              "Sr1 Ag4 Sb2"
+_cell_length_a       4.8650383586301995
+_cell_length_b       4.8650383586301995
+_cell_length_c       9.025797141392314
+_cell_angle_alpha    74.36504429670482
+_cell_angle_beta     74.36504429670482
+_cell_angle_gamma    60.00000654612931
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.0  0.0  0.0  1.0000
+  Ag  Ag1       1.0  0.14205816  0.14205816  0.57382553  1.0000
+  Ag  Ag2       1.0  0.8579418399999998  0.8579418400000001  0.42617447  1.0000
+  Ag  Ag3       1.0  0.43485846999999994  0.43485846999999994  0.6954246  1.0000
+  Ag  Ag4       1.0  0.56514153  0.5651415300000001  0.3045754  1.0000
+  Sb  Sb1       1.0  0.25416139  0.25416139000000004  0.23751582  1.0000
+  Sb  Sb2       1.0  0.7458386100000002  0.7458386100000001  0.76248418  1.0000

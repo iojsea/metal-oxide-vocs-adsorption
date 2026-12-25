@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Cr2FeTe4
+_chemical_formula_sum              "Cr2 Fe1 Te4"
+_cell_length_a       3.93311054
+_cell_length_b       6.709171821198333
+_cell_length_c       6.812309048311369
+_cell_angle_alpha    119.40749970540278
+_cell_angle_beta     106.77875185060032
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.2518295300000001  0.2647425000000001  0.5036590600000002  1.0000
+  Cr  Cr2       1.0  0.74817047  0.7352575  0.49634094000000006  1.0000
+  Fe  Fe1       1.0  0.0  0.0  0.0  1.0000
+  Te  Te1       1.0  0.12063056000000003  0.45724616000000007  0.24126112000000002  1.0000
+  Te  Te2       1.0  0.87936944  0.5427538400000002  0.7587388800000001  1.0000
+  Te  Te3       1.0  0.3737640300000001  0.038063020000000024  0.7475280500000001  1.0000
+  Te  Te4       1.0  0.62623597  0.9619369800000002  0.25247195  1.0000

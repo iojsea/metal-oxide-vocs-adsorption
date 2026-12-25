@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Zn2In4Se8
+_chemical_formula_sum              "Zn2 In4 Se8"
+_cell_length_a       8.087463622402035
+_cell_length_b       8.087463622402035
+_cell_length_c       8.087463622402035
+_cell_angle_alpha    59.99999999999999
+_cell_angle_beta     59.99999999999999
+_cell_angle_gamma    59.99999999999999
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.375  0.375  0.375  1.0000
+  Zn  Zn2       1.0  0.625  0.625  0.625  1.0000
+  In  In1       1.0  0.0  0.0  0.5  1.0000
+  In  In2       1.0  0.0  0.5  0.0  1.0000
+  In  In3       1.0  0.5  0.0  0.0  1.0000
+  In  In4       1.0  0.0  0.0  0.0  1.0000
+  Se  Se1       1.0  0.24541140000000003  0.24541139999999997  0.7637657999999999  1.0000
+  Se  Se2       1.0  0.24541140000000003  0.7637658  0.2454114  1.0000
+  Se  Se3       1.0  0.7637658  0.2454114  0.2454114  1.0000
+  Se  Se4       1.0  0.2454114  0.2454114  0.2454114  1.0000
+  Se  Se5       1.0  0.7545886  0.7545886  0.23623420000000006  1.0000
+  Se  Se6       1.0  0.7545886  0.23623420000000006  0.7545886  1.0000
+  Se  Se7       1.0  0.23623420000000006  0.7545886  0.7545886  1.0000
+  Se  Se8       1.0  0.7545886  0.7545886  0.7545886  1.0000

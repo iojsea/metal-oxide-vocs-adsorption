@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Sc3P3Ir3
+_chemical_formula_sum              "Sc3 P3 Ir3"
+_cell_length_a       3.96790755
+_cell_length_b       6.390687501463505
+_cell_length_c       6.389983652624291
+_cell_angle_alpha    120.00363868289686
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.5  0.58088335  0.0  1.0000
+  Sc  Sc2       1.0  0.5  0.41911693  0.41908835  1.0000
+  Sc  Sc3       1.0  0.5  2.8579999999848e-05  0.5809116499999999  1.0000
+  P   P1        1.0  0.0  0.6666782399999999  0.33336298999999997  1.0000
+  P   P2        1.0  0.0  0.33331525  0.66663701  1.0000
+  P   P3        1.0  0.5  3.496e-05  0.0  1.0000
+  Ir  Ir1       1.0  0.0  0.24975694  0.0  1.0000
+  Ir  Ir2       1.0  0.0  0.75027128  0.75025681  1.0000
+  Ir  Ir3       1.0  0.0  1.4470000000003648e-05  0.24974318999999998  1.0000

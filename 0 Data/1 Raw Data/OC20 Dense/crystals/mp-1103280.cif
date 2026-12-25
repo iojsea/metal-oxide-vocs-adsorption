@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Y4Ga4Ir4
+_chemical_formula_sum              "Y4 Ga4 Ir4"
+_cell_length_a       4.43232833
+_cell_length_b       6.87105436
+_cell_length_c       7.74799543
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.7499999999999999  0.5165890299999999  0.19279429999999997  1.0000
+  Y   Y2        1.0  0.7499999999999999  0.01658903  0.30720569999999997  1.0000
+  Y   Y3        1.0  0.25  0.48341097  0.8072057  1.0000
+  Y   Y4        1.0  0.25  0.9834109699999999  0.6927942999999999  1.0000
+  Ga  Ga1       1.0  0.7499999999999999  0.16522698  0.9251516099999999  1.0000
+  Ga  Ga2       1.0  0.7499999999999999  0.66522698  0.57484839  1.0000
+  Ga  Ga3       1.0  0.25  0.83477302  0.07484839  1.0000
+  Ga  Ga4       1.0  0.25  0.33477302  0.42515161  1.0000
+  Ir  Ir1       1.0  0.7499999999999999  0.2749436  0.60153317  1.0000
+  Ir  Ir2       1.0  0.7499999999999999  0.7749435999999998  0.89846683  1.0000
+  Ir  Ir3       1.0  0.25  0.7250563999999999  0.39846683  1.0000
+  Ir  Ir4       1.0  0.25  0.22505639999999996  0.10153316999999999  1.0000

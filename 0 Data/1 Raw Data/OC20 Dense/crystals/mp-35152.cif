@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       H5RhSr2
+_chemical_formula_sum              "H5 Rh1 Sr2"
+_cell_length_a       5.48753291057239
+_cell_length_b       5.487532981714059
+_cell_length_c       5.397913306747526
+_cell_angle_alpha    60.53877996148759
+_cell_angle_beta     60.538783589392274
+_cell_angle_gamma    58.92242968276129
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  H   H1        1.0  0.22782589999999997  0.78243153  0.21756847  1.0000
+  H   H2        1.0  0.7824315299999999  0.22782590000000008  0.21756847  1.0000
+  H   H3        1.0  0.22782590000000005  0.7824315300000001  0.7721741  1.0000
+  H   H4        1.0  0.7824315299999999  0.22782590000000003  0.7721741  1.0000
+  H   H5        1.0  0.7620475199999999  0.76204752  0.23795248  1.0000
+  Rh  Rh1       1.0  0.9919301100000002  0.9919301100000001  0.008069890000000007  1.0000
+  Sr  Sr1       1.0  0.25125374999999994  0.25125375000000005  0.24874625  1.0000
+  Sr  Sr2       1.0  0.7512537500000005  0.7512537499999999  0.7487462500000001  1.0000

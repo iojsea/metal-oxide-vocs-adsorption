@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       AlGaAs2
+_chemical_formula_sum              "Al1 Ga1 As2"
+_cell_length_a       4.098499076952615
+_cell_length_b       4.098499076952615
+_cell_length_c       7.095789556936917
+_cell_angle_alpha    73.21399476161555
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999999999999
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.00011529999999996293  0.00023058999999977297  0.9996541099999999  1.0000
+  Ga  Ga1       1.0  0.49993313000000006  0.99986625  0.50020062  1.0000
+  As  As1       1.0  0.87520333  0.7504066699999999  0.37438999999999995  1.0000
+  As  As2       1.0  0.37474824  0.74949649  0.87575527  1.0000

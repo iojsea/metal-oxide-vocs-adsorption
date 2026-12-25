@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cd2Au6
+_chemical_formula_sum              "Cd2 Au6"
+_cell_length_a       5.98252016
+_cell_length_b       5.982519630285886
+_cell_length_c       4.94838226
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.9999972890141
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  0.333333  0.666667  0.749998  1.0000
+  Cd  Cd2       1.0  0.666666  0.333332  0.249999  1.0000
+  Au  Au1       1.0  0.1663229  0.33264579  0.249999  1.0000
+  Au  Au2       1.0  0.6673532100000001  0.8336761000000001  0.249999  1.0000
+  Au  Au3       1.0  0.16632390000000005  0.8336761000000001  0.249999  1.0000
+  Au  Au4       1.0  0.8336771000000001  0.6673532100000001  0.749998  1.0000
+  Au  Au5       1.0  0.33264879  0.1663249  0.749998  1.0000
+  Au  Au6       1.0  0.8336781  0.1663249  0.749998  1.0000

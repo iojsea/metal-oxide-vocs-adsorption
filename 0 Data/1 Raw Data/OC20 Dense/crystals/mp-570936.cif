@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       K2Sn6Au6
+_chemical_formula_sum              "K2 Sn6 Au6"
+_cell_length_a       4.84006736
+_cell_length_b       7.90309461
+_cell_length_c       9.59502452
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.25  0.75  0.26057347  1.0000
+  K   K2        1.0  0.7500000000000001  0.25  0.73942653  1.0000
+  Sn  Sn1       1.0  0.7500000000000001  0.45271745  0.12191791000000002  1.0000
+  Sn  Sn2       1.0  0.7500000000000001  0.04728255  0.12191791000000002  1.0000
+  Sn  Sn3       1.0  0.25  0.95271745  0.8780820900000001  1.0000
+  Sn  Sn4       1.0  0.25  0.5472825499999999  0.8780820900000001  1.0000
+  Sn  Sn5       1.0  0.25  0.25  0.38521242  1.0000
+  Sn  Sn6       1.0  0.7500000000000001  0.75  0.61478758  1.0000
+  Au  Au1       1.0  0.7500000000000001  0.03888848999999999  0.41837269  1.0000
+  Au  Au2       1.0  0.25  0.25  0.07076561  1.0000
+  Au  Au3       1.0  0.7500000000000001  0.75  0.9292343900000001  1.0000
+  Au  Au4       1.0  0.25  0.9611115099999998  0.58162731  1.0000
+  Au  Au5       1.0  0.25  0.53888849  0.58162731  1.0000
+  Au  Au6       1.0  0.7500000000000001  0.46111150999999995  0.41837269  1.0000

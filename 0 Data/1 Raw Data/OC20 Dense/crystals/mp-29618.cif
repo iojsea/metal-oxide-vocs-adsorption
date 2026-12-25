@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       P6Ni2W4
+_chemical_formula_sum              "P6 Ni2 W4"
+_cell_length_a       3.26614659
+_cell_length_b       6.561717846768211
+_cell_length_c       8.565323794935825
+_cell_angle_alpha    104.54905945048469
+_cell_angle_beta     90.0
+_cell_angle_gamma    104.41118272096752
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.62598266  0.25196533  0.5651808499999998  1.0000
+  P   P2        1.0  0.37401734  0.74803467  0.43481915  1.0000
+  P   P3        1.0  0.31947345  0.63894689  0.8453316299999999  1.0000
+  P   P4        1.0  0.98124474  0.9624894899999998  0.19317701  1.0000
+  P   P5        1.0  0.01875526  0.03751051  0.80682299  1.0000
+  P   P6        1.0  0.6805265500000001  0.36105310999999995  0.15466837  1.0000
+  Ni  Ni1       1.0  0.0  0.0  0.5  1.0000
+  Ni  Ni2       1.0  0.5  0.0  0.0  1.0000
+  W   W1        1.0  0.17449434  0.34898869  0.37493584999999996  1.0000
+  W   W2        1.0  0.82550566  0.65101131  0.62506415  1.0000
+  W   W3        1.0  0.32326789  0.64653578  0.13190341  1.0000
+  W   W4        1.0  0.67673211  0.35346421999999994  0.86809659  1.0000

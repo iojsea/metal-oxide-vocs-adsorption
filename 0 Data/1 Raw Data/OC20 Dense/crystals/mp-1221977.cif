@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Mn4Te3Se
+_chemical_formula_sum              "Mn4 Te3 Se1"
+_cell_length_a       3.8303475520190613
+_cell_length_b       3.8331390100000005
+_cell_length_c       11.03365414
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    59.97589990355788
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.9998603899999999  6.980000000009961e-05  0.25999715  1.0000
+  Mn  Mn2       1.0  5.582999999999999e-05  0.9999720800000003  0.74934448  1.0000
+  Mn  Mn3       1.0  5.582999999999999e-05  0.9999720800000003  0.00065552  1.0000
+  Mn  Mn4       1.0  0.9998603899999999  6.980000000009961e-05  0.49000285  1.0000
+  Te  Te1       1.0  0.33334299999999994  0.33332850000000014  0.875  1.0000
+  Te  Te2       1.0  0.66670015  0.6666499300000002  0.12711143  1.0000
+  Te  Te3       1.0  0.66670015  0.6666499300000002  0.62288857  1.0000
+  Se  Se1       1.0  0.3334242599999999  0.3332878700000001  0.37500000000000006  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cl6Ni2Cs2
+_chemical_formula_sum              "Cl6 Ni2 Cs2"
+_cell_length_a       7.42926805
+_cell_length_b       7.429268045054276
+_cell_length_c       6.08394917
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999997749522
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.85017451  0.70034902  0.75  1.0000
+  Cl  Cl2       1.0  0.14982549000000006  0.8501745100000001  0.25  1.0000
+  Cl  Cl3       1.0  0.70034902  0.8501745100000001  0.25  1.0000
+  Cl  Cl4       1.0  0.29965098  0.14982549  0.75  1.0000
+  Cl  Cl5       1.0  0.14982549  0.29965098  0.25  1.0000
+  Cl  Cl6       1.0  0.85017451  0.14982549  0.75  1.0000
+  Ni  Ni1       1.0  0.0  0.0  0.5  1.0000
+  Ni  Ni2       1.0  0.0  0.0  0.0  1.0000
+  Cs  Cs1       1.0  0.66666667  0.33333333  0.25  1.0000
+  Cs  Cs2       1.0  0.33333333  0.66666667  0.75  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Na6Cl6
+_chemical_formula_sum              "Na6 Cl6"
+_cell_length_a       6.913490480000001
+_cell_length_b       6.913490629761522
+_cell_length_c       7.21363688
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000114698045
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.0  0.66919974  0.5  1.0000
+  Na  Na2       1.0  0.33080026  0.33080026  0.5  1.0000
+  Na  Na3       1.0  0.66919974  0.0  0.5  1.0000
+  Na  Na4       1.0  0.0  0.33657145  0.0  1.0000
+  Na  Na5       1.0  0.66342855  0.66342855  0.0  1.0000
+  Na  Na6       1.0  0.33657145  0.0  0.0  1.0000
+  Cl  Cl1       1.0  0.666667  0.33333300000000005  0.25044665  1.0000
+  Cl  Cl2       1.0  0.666667  0.33333300000000005  0.74955335  1.0000
+  Cl  Cl3       1.0  0.33333299999999993  0.666667  0.74955335  1.0000
+  Cl  Cl4       1.0  0.33333299999999993  0.666667  0.25044665  1.0000
+  Cl  Cl5       1.0  0.0  0.0  0.7509120800000001  1.0000
+  Cl  Cl6       1.0  0.0  0.0  0.24908792000000002  1.0000

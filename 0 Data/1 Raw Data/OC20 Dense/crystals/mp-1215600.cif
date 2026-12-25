@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Zr2CoNi
+_chemical_formula_sum              "Zr2 Co1 Ni1"
+_cell_length_a       3.32615786
+_cell_length_b       4.09970569
+_cell_length_c       5.232877639722712
+_cell_angle_alpha    90.0
+_cell_angle_beta     71.4692565770064
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.14110926000000001  0.75  0.71778149  1.0000
+  Zr  Zr2       1.0  0.8616295699999998  0.25  0.27674087  1.0000
+  Co  Co1       1.0  0.41444034  0.75  0.17111932  1.0000
+  Ni  Ni1       1.0  0.58282084  0.25  0.83435832  1.0000

@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Fe2As2Cs
+_chemical_formula_sum              "Fe2 As2 Cs1"
+_cell_length_a       3.8259942885595737
+_cell_length_b       3.8259942798229893
+_cell_length_c       8.233946567874355
+_cell_angle_alpha    103.43431867814415
+_cell_angle_beta     103.4343186067081
+_cell_angle_gamma    89.99999991370083
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Fe  Fe1       1.0  0.25  0.75  0.5  1.0000
+  Fe  Fe2       1.0  0.7500000000000001  0.25  0.5  1.0000
+  As  As1       1.0  0.6612502000000001  0.6612501999999999  0.3225004  1.0000
+  As  As2       1.0  0.33874980000000005  0.3387498  0.6774996  1.0000
+  Cs  Cs1       1.0  0.0  0.0  0.0  1.0000

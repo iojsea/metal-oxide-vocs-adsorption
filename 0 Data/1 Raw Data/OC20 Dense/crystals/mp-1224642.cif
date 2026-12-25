@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4Al4Fe4
+_chemical_formula_sum              "Hf4 Al4 Fe4"
+_cell_length_a       5.082385100772873
+_cell_length_b       5.079883173028472
+_cell_length_c       8.29462578
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.48621360264278
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.33513484000000004  0.335471  0.55232999  1.0000
+  Hf  Hf2       1.0  0.67100852  0.6709665  0.42745765  1.0000
+  Hf  Hf3       1.0  0.67100852  0.6709665  0.07254235  1.0000
+  Hf  Hf4       1.0  0.33513484000000004  0.335471  0.9476700099999998  1.0000
+  Al  Al1       1.0  0.9934089800000001  0.9934580499999999  0.49056512  1.0000
+  Al  Al2       1.0  0.9934089800000001  0.9934580499999999  0.00943488  1.0000
+  Al  Al3       1.0  0.83357344  0.34414329999999993  0.75  1.0000
+  Al  Al4       1.0  0.34493766  0.83357167  0.75  1.0000
+  Fe  Fe1       1.0  0.8343765900000001  0.8329127899999998  0.75  1.0000
+  Fe  Fe2       1.0  0.17004386000000002  0.6497029  0.25  1.0000
+  Fe  Fe3       1.0  0.64912329  0.1707671199999999  0.25  1.0000
+  Fe  Fe4       1.0  0.16884048000000001  0.16911112999999994  0.25  1.0000

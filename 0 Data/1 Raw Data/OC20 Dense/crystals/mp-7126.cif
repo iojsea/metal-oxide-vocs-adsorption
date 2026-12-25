@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ti4Sn4Sb4
+_chemical_formula_sum              "Ti4 Sn4 Sb4"
+_cell_length_a       5.543194361707269
+_cell_length_b       5.671687530264188
+_cell_length_c       10.226025576938337
+_cell_angle_alpha    82.38900092054737
+_cell_angle_beta     74.27421482737965
+_cell_angle_gamma    60.74664006035549
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.0014289800000000209  0.24999999999999997  0.9971420500000001  1.0000
+  Ti  Ti2       1.0  0.74857102  0.24999999999999997  0.50285795  1.0000
+  Ti  Ti3       1.0  0.99857102  0.75  0.002857949999999976  1.0000
+  Ti  Ti4       1.0  0.25142897999999997  0.75  0.49714205000000006  1.0000
+  Sn  Sn1       1.0  0.70776886  0.58446228  0.25000000000000006  1.0000
+  Sn  Sn2       1.0  0.042231139999999966  0.91553772  0.24999999999999997  1.0000
+  Sn  Sn3       1.0  0.29223114  0.41553772  0.7500000000000001  1.0000
+  Sn  Sn4       1.0  0.95776886  0.08446228  0.7500000000000001  1.0000
+  Sb  Sb1       1.0  0.45267970999999996  0.24999999999999997  0.09464059000000001  1.0000
+  Sb  Sb2       1.0  0.29732029000000004  0.24999999999999997  0.40535941  1.0000
+  Sb  Sb3       1.0  0.5473202900000002  0.75  0.9053594099999999  1.0000
+  Sb  Sb4       1.0  0.70267971  0.75  0.59464059  1.0000

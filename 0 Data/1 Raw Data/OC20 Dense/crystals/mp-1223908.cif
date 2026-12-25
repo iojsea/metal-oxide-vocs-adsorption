@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Hf2Ga3Cu
+_chemical_formula_sum              "Hf2 Ga3 Cu1"
+_cell_length_a       4.16803786
+_cell_length_b       5.398966654221743
+_cell_length_c       5.426288370421213
+_cell_angle_alpha    91.22263289704001
+_cell_angle_beta     112.58538050599708
+_cell_angle_gamma    67.2939596892181
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.74357682  0.7140613499999999  0.20121498999999998  1.0000
+  Hf  Hf2       1.0  0.24744233000000007  0.29718828  0.7920729400000001  1.0000
+  Ga  Ga1       1.0  0.46523387999999993  0.6843521199999999  0.61481989  1.0000
+  Ga  Ga2       1.0  0.03645416000000003  0.13684754999999998  0.20975586000000002  1.0000
+  Ga  Ga3       1.0  0.95493098  0.8859163699999999  0.79577832  1.0000
+  Cu  Cu1       1.0  0.5523618300000002  0.28163432999999993  0.386358  1.0000

@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       VCo2Se4
+_chemical_formula_sum              "V1 Co2 Se4"
+_cell_length_a       3.46379933
+_cell_length_b       6.086611545099637
+_cell_length_c       6.51690227712158
+_cell_angle_alpha    115.22553939130492
+_cell_angle_beta     74.58817323776806
+_cell_angle_gamma    90.00000000135157
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.7451587  0.31171871000000007  0.5096826  1.0000
+  Co  Co1       1.0  0.9920146699999998  0.007269280000000001  0.01597067  1.0000
+  Co  Co2       1.0  0.26314192999999997  0.68474612  0.47371615  1.0000
+  Se  Se1       1.0  0.36059949  0.97387464  0.27880101  1.0000
+  Se  Se2       1.0  0.63537401  0.010322010000000008  0.72925198  1.0000
+  Se  Se3       1.0  0.10732396999999995  0.56491127  0.78535206  1.0000
+  Se  Se4       1.0  0.8963872399999999  0.4471579600000001  0.20722552  1.0000

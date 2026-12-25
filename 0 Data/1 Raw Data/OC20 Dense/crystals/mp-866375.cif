@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       TiFe2Ge
+_chemical_formula_sum              "Ti1 Fe2 Ge1"
+_cell_length_a       4.1182859396175395
+_cell_length_b       4.118193804088505
+_cell_length_c       4.118231988021289
+_cell_angle_alpha    59.99355810823636
+_cell_angle_beta     59.99143015815478
+_cell_angle_gamma    59.99212200884256
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.74999722  0.74999971  0.74999621  1.0000
+  Fe  Fe1       1.0  0.9999899200000002  0.9999950900000002  0.9999848199999999  1.0000
+  Fe  Fe2       1.0  0.5000133400000001  0.50000816  0.5000152799999998  1.0000
+  Ge  Ge1       1.0  0.24999952000000009  0.24999704000000003  0.25000368999999995  1.0000

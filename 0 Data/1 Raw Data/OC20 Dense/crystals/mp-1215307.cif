@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4Al4Mo4
+_chemical_formula_sum              "Zr4 Al4 Mo4"
+_cell_length_a       5.332466532066436
+_cell_length_b       5.312030139055747
+_cell_length_c       8.91270378
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.87057209975755
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.66950548  0.33474081999999994  0.56388273  1.0000
+  Zr  Zr2       1.0  0.3396731200000001  0.6698480200000001  0.43525261000000004  1.0000
+  Zr  Zr3       1.0  0.3396731200000001  0.6698480200000001  0.06474739  1.0000
+  Zr  Zr4       1.0  0.66950548  0.33474081999999994  0.9361172700000001  1.0000
+  Al  Al1       1.0  0.9913548299999999  0.9956742199999999  0.50098383  1.0000
+  Al  Al2       1.0  0.9913548299999999  0.9956742199999999  0.99901617  1.0000
+  Al  Al3       1.0  0.17267594  0.34140983  0.75  1.0000
+  Al  Al4       1.0  0.1726631899999999  0.8312497299999999  0.75  1.0000
+  Mo  Mo1       1.0  0.66467376  0.83234268  0.75  1.0000
+  Mo  Mo2       1.0  0.82589129  0.65718683  0.25  1.0000
+  Mo  Mo3       1.0  0.8258821  0.16870531999999988  0.25  1.0000
+  Mo  Mo4       1.0  0.33714687  0.16857948999999997  0.25  1.0000

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       CN2Cd
+_chemical_formula_sum              "C1 N2 Cd1"
+_cell_length_a       5.347583160395393
+_cell_length_b       5.347583164372205
+_cell_length_c       5.34758315151681
+_cell_angle_alpha    39.79031192151978
+_cell_angle_beta     39.79031191837654
+_cell_angle_gamma    39.79031188406374
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  C   C1        1.0  0.5000000000000004  0.5  0.4999999999999998  1.0000
+  N   N1        1.0  0.5845440800000002  0.58454408  0.5845440799999999  1.0000
+  N   N2        1.0  0.4154559200000003  0.41545592  0.4154559199999997  1.0000
+  Cd  Cd1       1.0  0.0  0.0  0.0  1.0000

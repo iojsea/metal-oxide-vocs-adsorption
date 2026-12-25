@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Y2Al3Si2
+_chemical_formula_sum              "Y2 Al3 Si2"
+_cell_length_a       4.06261961
+_cell_length_b       5.527047936348069
+_cell_length_c       6.678333107350487
+_cell_angle_alpha    100.29739297075304
+_cell_angle_beta     90.0
+_cell_angle_gamma    111.56284666839397
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.37990981  0.75981961  0.6775639  1.0000
+  Y   Y2        1.0  0.62009019  0.24018039  0.3224361  1.0000
+  Al  Al1       1.0  0.69441635  0.3888327  0.86660678  1.0000
+  Al  Al2       1.0  0.0  0.0  0.0  1.0000
+  Al  Al3       1.0  0.30558365  0.6111673  0.13339322  1.0000
+  Si  Si1       1.0  0.90731049  0.8146199699999999  0.3594457999999999  1.0000
+  Si  Si2       1.0  0.09268951  0.18538003  0.6405542  1.0000

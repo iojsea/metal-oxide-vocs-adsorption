@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       CaCu4As2
+_chemical_formula_sum              "Ca1 Cu4 As2"
+_cell_length_a       8.018707812370709
+_cell_length_b       8.018707806768862
+_cell_length_c       8.01870780466702
+_cell_angle_alpha    30.541721125425354
+_cell_angle_beta     30.541721231496112
+_cell_angle_gamma    30.541721135757836
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.0  0.0  0.0  1.0000
+  Cu  Cu1       1.0  0.14423284000000003  0.14423284  0.14423283999999997  1.0000
+  Cu  Cu2       1.0  0.5631762100000001  0.56317621  0.5631762099999998  1.0000
+  Cu  Cu3       1.0  0.8557671600000001  0.8557671599999999  0.8557671599999999  1.0000
+  Cu  Cu4       1.0  0.4368237900000001  0.4368237899999999  0.43682379000000005  1.0000
+  As  As1       1.0  0.25318188  0.25318188  0.2531818800000001  1.0000
+  As  As2       1.0  0.7468181200000001  0.74681812  0.7468181199999999  1.0000

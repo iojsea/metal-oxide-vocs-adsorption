@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Hf2Ni2
+_chemical_formula_sum              "Hf2 Ni2"
+_cell_length_a       3.25345908
+_cell_length_b       4.10742815
+_cell_length_c       5.2129300854015765
+_cell_angle_alpha    90.0
+_cell_angle_beta     71.81678196188743
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.13970406000000005  0.75  0.72059187  1.0000
+  Hf  Hf2       1.0  0.8602959399999999  0.25  0.27940813  1.0000
+  Ni  Ni1       1.0  0.41622409000000005  0.75  0.16755182999999998  1.0000
+  Ni  Ni2       1.0  0.58377591  0.25  0.8324481699999999  1.0000

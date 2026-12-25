@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Sr2Rh2In3
+_chemical_formula_sum              "Sr2 Rh2 In3"
+_cell_length_a       4.370609273245523
+_cell_length_b       6.039749450667033
+_cell_length_c       7.941038021069067
+_cell_angle_alpha    69.18757180918816
+_cell_angle_beta     74.02658479770545
+_cell_angle_gamma    68.78796413747271
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.85617705  0.5112825699999999  0.7763633300000004  1.0000
+  Sr  Sr2       1.0  0.14382295000000006  0.48871742999999995  0.22363667  1.0000
+  Rh  Rh1       1.0  0.87181309  0.04976111  0.20661271000000003  1.0000
+  Rh  Rh2       1.0  0.12818691000000002  0.9502388899999998  0.79338729  1.0000
+  In  In1       1.0  0.5  0.0  0.0  1.0000
+  In  In2       1.0  0.6413978  0.16073444  0.5564699600000002  1.0000
+  In  In3       1.0  0.3586022  0.83926556  0.44353004  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       K4Sn8
+_chemical_formula_sum              "K4 Sn8"
+_cell_length_a       6.83778670645034
+_cell_length_b       6.83778670645034
+_cell_length_c       10.12157938
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.82109823067033
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.66672109  0.33327890999999993  0.56652755  1.0000
+  K   K2        1.0  0.33327891  0.66672109  0.43347244999999995  1.0000
+  K   K3        1.0  0.33327891  0.66672109  0.06652755  1.0000
+  K   K4        1.0  0.66672109  0.33327890999999993  0.93347245  1.0000
+  Sn  Sn1       1.0  0.0  0.0  0.5  1.0000
+  Sn  Sn2       1.0  0.0  0.0  0.0  1.0000
+  Sn  Sn3       1.0  0.1698256  0.34000892000000005  0.75  1.0000
+  Sn  Sn4       1.0  0.17025756  0.82974244  0.75  1.0000
+  Sn  Sn5       1.0  0.65999108  0.8301744  0.75  1.0000
+  Sn  Sn6       1.0  0.8301744  0.6599910800000001  0.25  1.0000
+  Sn  Sn7       1.0  0.82974244  0.17025755999999995  0.25  1.0000
+  Sn  Sn8       1.0  0.34000892000000005  0.1698256  0.25  1.0000

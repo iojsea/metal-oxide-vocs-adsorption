@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cs2Co2Cl6
+_chemical_formula_sum              "Cs2 Co2 Cl6"
+_cell_length_a       7.31221671
+_cell_length_b       7.312216024347069
+_cell_length_c       5.92674779
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000305658632
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.666667  0.333333  0.25  1.0000
+  Cs  Cs2       1.0  0.3333329999999999  0.6666669999999999  0.7500000000000001  1.0000
+  Co  Co1       1.0  0.0  0.0  0.0  1.0000
+  Co  Co2       1.0  0.0  0.0  0.5  1.0000
+  Cl  Cl1       1.0  0.84832011  0.69664022  0.7500000000000001  1.0000
+  Cl  Cl2       1.0  0.84832011  0.15167989  0.7500000000000001  1.0000
+  Cl  Cl3       1.0  0.15167989  0.84832011  0.25  1.0000
+  Cl  Cl4       1.0  0.69664022  0.84832011  0.25  1.0000
+  Cl  Cl5       1.0  0.30335978  0.15167989  0.7500000000000001  1.0000
+  Cl  Cl6       1.0  0.15167989  0.30335978  0.25  1.0000

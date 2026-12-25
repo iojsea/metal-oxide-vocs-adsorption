@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Si2P4Zn2
+_chemical_formula_sum              "Si2 P4 Zn2"
+_cell_length_a       5.461489803447207
+_cell_length_b       5.461489804282776
+_cell_length_c       6.563546819952769
+_cell_angle_alpha    114.58527745701589
+_cell_angle_beta     114.58527740834222
+_cell_angle_gamma    89.99999993669618
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.5  0.5  0.0  1.0000
+  Si  Si2       1.0  0.75  0.25  0.5  1.0000
+  P   P1        1.0  0.39307529  0.375  0.25  1.0000
+  P   P2        1.0  0.85692471  0.875  0.25  1.0000
+  P   P3        1.0  0.125  0.60692471  0.7499999999999999  1.0000
+  P   P4        1.0  0.625  0.14307529  0.7500000000000001  1.0000
+  Zn  Zn1       1.0  0.0  0.0  0.0  1.0000
+  Zn  Zn2       1.0  0.25  0.75  0.5  1.0000

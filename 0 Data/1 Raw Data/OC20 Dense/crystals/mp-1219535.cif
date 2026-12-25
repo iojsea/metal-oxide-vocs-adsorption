@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       ReIr3
+_chemical_formula_sum              "Re1 Ir3"
+_cell_length_a       2.7487891245201057
+_cell_length_b       2.7487891245201057
+_cell_length_c       9.154303758233375
+_cell_angle_alpha    90.0
+_cell_angle_beta     81.36516655666222
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Re  Re1       1.0  0.0  0.0  0.0  1.0000
+  Ir  Ir1       1.0  0.50244749  0.25122374000000014  0.24632877000000003  1.0000
+  Ir  Ir2       1.0  2.284776878194158e-16  0.5000000000000003  0.5000000000000001  1.0000
+  Ir  Ir3       1.0  0.49755251000000017  0.74877626  0.7536712300000001  1.0000

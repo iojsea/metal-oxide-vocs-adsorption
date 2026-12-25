@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       HfZrS6
+_chemical_formula_sum              "Hf1 Zr1 S6"
+_cell_length_a       3.65632289
+_cell_length_b       5.212382208538942
+_cell_length_c       9.294014163850658
+_cell_angle_alpha    83.6170969444803
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.7500000000000001  0.27805427  0.34881302  1.0000
+  Zr  Zr1       1.0  0.25  0.7222677900000001  0.6505061199999999  1.0000
+  S   S1        1.0  0.7500000000000001  0.48436823000000007  0.8211334699999999  1.0000
+  S   S2        1.0  0.25  0.5152306  0.18125988999999998  1.0000
+  S   S3        1.0  0.7500000000000001  0.8830174399999998  0.82560958  1.0000
+  S   S4        1.0  0.25  0.11464544  0.17733006999999998  1.0000
+  S   S5        1.0  0.7500000000000001  0.76078414  0.4443923799999999  1.0000
+  S   S6        1.0  0.25  0.24163206999999998  0.5509554799999999  1.0000

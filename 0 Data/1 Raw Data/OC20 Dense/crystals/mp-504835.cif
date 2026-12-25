@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Ni4Nb4As8
+_chemical_formula_sum              "Ni4 Nb4 As8"
+_cell_length_a       3.56431654
+_cell_length_b       5.67946936
+_cell_length_c       12.68522868
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.7500000000000001  0.9791457399999999  0.58742388  1.0000
+  Ni  Ni2       1.0  0.25  0.020854259999999996  0.41257611999999994  1.0000
+  Ni  Ni3       1.0  0.7500000000000001  0.47914573999999993  0.9125761199999999  1.0000
+  Ni  Ni4       1.0  0.25  0.52085426  0.08742388  1.0000
+  Nb  Nb1       1.0  0.7500000000000001  0.9904786  0.82836158  1.0000
+  Nb  Nb2       1.0  0.25  0.0095214  0.17163842  1.0000
+  Nb  Nb3       1.0  0.7500000000000001  0.4904786  0.67163842  1.0000
+  Nb  Nb4       1.0  0.25  0.5095214  0.32836158  1.0000
+  As  As1       1.0  0.7500000000000001  0.8544632699999999  0.30981479999999995  1.0000
+  As  As2       1.0  0.25  0.14553672999999998  0.6901852  1.0000
+  As  As3       1.0  0.7500000000000001  0.35446326999999994  0.1901852  1.0000
+  As  As4       1.0  0.25  0.64553673  0.8098148  1.0000
+  As  As5       1.0  0.7500000000000001  0.80390448  0.03701385  1.0000
+  As  As6       1.0  0.25  0.19609551999999997  0.96298615  1.0000
+  As  As7       1.0  0.7500000000000001  0.30390448  0.46298615  1.0000
+  As  As8       1.0  0.25  0.69609552  0.53701385  1.0000

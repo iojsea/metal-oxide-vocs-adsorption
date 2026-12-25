@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       CsSrCl3
+_chemical_formula_sum              "Cs1 Sr1 Cl3"
+_cell_length_a       5.853961665993105
+_cell_length_b       5.853698203467839
+_cell_length_c       5.854408665025565
+_cell_angle_alpha    90.04020126056781
+_cell_angle_beta     90.15441083695828
+_cell_angle_gamma    90.27593411395772
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.99528418  0.9958270300000001  0.9980121300000001  1.0000
+  Sr  Sr1       1.0  0.49741631  0.48721868000000007  0.49974919  1.0000
+  Cl  Cl1       1.0  0.49303719999999995  0.4827995400000001  0.9998887400000002  1.0000
+  Cl  Cl2       1.0  0.5065754999999998  0.98698302  0.50490957  1.0000
+  Cl  Cl3       1.0  0.99768581  0.4871697300000001  0.49744036999999997  1.0000

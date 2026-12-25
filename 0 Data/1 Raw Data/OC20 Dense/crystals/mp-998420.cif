@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       KCrCl3
+_chemical_formula_sum              "K1 Cr1 Cl3"
+_cell_length_a       4.904829052206692
+_cell_length_b       4.911643551343993
+_cell_length_c       4.912427635102808
+_cell_angle_alpha    89.87045905613351
+_cell_angle_beta     89.71352104415341
+_cell_angle_gamma    89.98703321256885
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.99675834  0.9990174100000002  0.9989727  1.0000
+  Cr  Cr1       1.0  0.48506982  0.5003839  0.49654213  1.0000
+  Cl  Cl1       1.0  0.48536450999999997  2.544000000000001e-05  0.4950308600000001  1.0000
+  Cl  Cl2       1.0  0.9850423499999998  0.50254611  0.50249022  1.0000
+  Cl  Cl3       1.0  0.4877659899999999  0.49802712999999993  0.9969640900000002  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Te4As4Ru4
+_chemical_formula_sum              "Te4 As4 Ru4"
+_cell_length_a       6.38803159
+_cell_length_b       6.466876503661471
+_cell_length_c       6.513466670025059
+_cell_angle_alpha    113.557710721658
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.12560502  0.8445898  0.13283822999999997  1.0000
+  Te  Te2       1.0  0.6256050199999998  0.1554102  0.36716177  1.0000
+  Te  Te3       1.0  0.87439498  0.1554102  0.8671617699999999  1.0000
+  Te  Te4       1.0  0.37439498  0.8445898  0.63283823  1.0000
+  As  As1       1.0  0.8554721499999999  0.64581014  0.3292920899999999  1.0000
+  As  As2       1.0  0.35547215  0.35418986  0.17070791  1.0000
+  As  As3       1.0  0.14452784999999999  0.35418986  0.67070791  1.0000
+  As  As4       1.0  0.64452785  0.64581014  0.82929209  1.0000
+  Ru  Ru1       1.0  0.50843867  0.7161083599999999  0.20532802  1.0000
+  Ru  Ru2       1.0  0.00843867  0.28389164  0.29467198000000006  1.0000
+  Ru  Ru3       1.0  0.49156132999999996  0.28389164  0.79467198  1.0000
+  Ru  Ru4       1.0  0.9915613299999999  0.7161083599999999  0.7053280199999999  1.0000

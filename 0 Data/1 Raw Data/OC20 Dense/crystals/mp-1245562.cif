@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cd2Si2N4
+_chemical_formula_sum              "Cd2 Si2 N4"
+_cell_length_a       5.401979907003925
+_cell_length_b       4.868851553072214
+_cell_length_c       8.325509510359936
+_cell_angle_alpha    90.00000461281498
+_cell_angle_beta     140.40761643097326
+_cell_angle_gamma    116.7856767054374
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  1.6457883673940005e-16  0.5  0.7500000000000001  1.0000
+  Cd  Cd2       1.0  0.0  0.0  0.5  1.0000
+  Si  Si1       1.0  0.0  0.5  0.25  1.0000
+  Si  Si2       1.0  0.0  0.0  0.0  1.0000
+  N   N1        1.0  0.5  0.094076  0.125  1.0000
+  N   N2        1.0  0.5000000000000002  0.9059240000000001  0.6250000000000001  1.0000
+  N   N3        1.0  0.31184800000000007  0.40592400000000006  0.280924  1.0000
+  N   N4        1.0  0.6881519999999998  0.594076  0.9690759999999999  1.0000

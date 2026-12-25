@@ -1,0 +1,49 @@
+#======================================================================
+
+# CRYSTAL DATA
+
+#----------------------------------------------------------------------
+
+data_VESTA_phase_1
+
+
+_chemical_name_common                  ''
+_cell_length_a                         7.71525
+_cell_length_b                         7.71525
+_cell_length_c                         7.71525
+_cell_angle_alpha                      90
+_cell_angle_beta                       90
+_cell_angle_gamma                      90
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   C1         1.0     0.572946      0.670779      0.500026     Biso  1.000000 C
+   C2         1.0     0.272801      0.497485      0.500026     Biso  1.000000 C
+   C3         1.0     0.572946      0.497485      0.500026     Biso  1.000000 C
+   C4         1.0     0.422867      0.757425      0.500026     Biso  1.000000 C
+   C5         1.0     0.422867      0.410839      0.500026     Biso  1.000000 C
+   C6         1.0     0.272801      0.670779      0.500026     Biso  1.000000 C
+   C7         1.0     0.740977      0.767794      0.500026     Biso  1.000000 C
+   N1         1.0     0.714381      0.415829      0.500026     Biso  1.000000 N
+   C8         1.0     0.700279      0.254681      0.500026     Biso  1.000000 C
+   O1         1.0     0.686747      0.100000      0.500026     Biso  1.000000 O
+   H1         1.0     0.149318      0.426198      0.500026     Biso  1.000000 H
+   H2         1.0     0.422867      0.900000      0.500026     Biso  1.000000 H
+   H3         1.0     0.422867      0.268264      0.500026     Biso  1.000000 H
+   H4         1.0     0.149318      0.742066      0.500026     Biso  1.000000 H
+   H5         1.0     0.850682      0.674110      0.500026     Biso  1.000000 H
+   H6         1.0     0.748599      0.850643      0.382181     Biso  1.000000 H
+   H7         1.0     0.748599      0.850721      0.617819     Biso  1.000000 H

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Al4S6
+_chemical_formula_sum              "Al4 S6"
+_cell_length_a       6.598008344833002
+_cell_length_b       6.553901998369328
+_cell_length_c       7.186574856086687
+_cell_angle_alpha    62.873974360740604
+_cell_angle_beta     89.01342701605266
+_cell_angle_gamma    119.78875683499425
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.83516744  0.32021362  0.4972229899999999  1.0000
+  Al  Al2       1.0  0.50358033  0.6780423200000002  0.51164526  1.0000
+  Al  Al3       1.0  0.33525140000000003  0.017784320000000152  0.9972776699999999  1.0000
+  Al  Al4       1.0  0.0035395700000000006  0.31384718  0.011676199999999998  1.0000
+  S   S1        1.0  0.96942538  0.59052211  0.11399834  1.0000
+  S   S2        1.0  0.6148359600000001  0.9162769200000003  0.12665779999999996  1.0000
+  S   S3        1.0  0.28520921  0.24393398000000002  0.12543312  1.0000
+  S   S4        1.0  0.46945489000000007  0.2649052200000001  0.61403731  1.0000
+  S   S5        1.0  0.11489376000000007  0.5718441500000001  0.6267029  1.0000
+  S   S6        1.0  0.7853090700000002  0.9159631700000004  0.6253484099999999  1.0000

@@ -1,0 +1,43 @@
+data_image0
+_chemical_formula_structural       K6H10Pt2
+_chemical_formula_sum              "K6 H10 Pt2"
+_cell_length_a       7.56535269
+_cell_length_b       7.56535269
+_cell_length_c       5.86301072
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.5  0.5  0.0  1.0000
+  K   K2        1.0  0.0  0.0  0.0  1.0000
+  K   K3        1.0  0.6852299600000001  0.18522996  0.5  1.0000
+  K   K4        1.0  0.31477004  0.8147700400000001  0.5  1.0000
+  K   K5        1.0  0.8147700400000001  0.6852299600000001  0.5  1.0000
+  K   K6        1.0  0.18522996  0.31477004  0.5  1.0000
+  H   H1        1.0  0.5  0.5  0.5  1.0000
+  H   H2        1.0  0.0  0.0  0.5  1.0000
+  H   H3        1.0  0.11324199  0.61324199  0.7999454700000002  1.0000
+  H   H4        1.0  0.88675801  0.38675801  0.7999454700000002  1.0000
+  H   H5        1.0  0.38675801  0.11324199  0.7999454700000002  1.0000
+  H   H6        1.0  0.61324199  0.88675801  0.7999454700000002  1.0000
+  H   H7        1.0  0.88675801  0.38675801  0.20005453  1.0000
+  H   H8        1.0  0.11324199  0.61324199  0.20005453  1.0000
+  H   H9        1.0  0.61324199  0.88675801  0.20005453  1.0000
+  H   H10       1.0  0.38675801  0.11324199  0.20005453  1.0000
+  Pt  Pt1       1.0  0.0  0.5  0.0  1.0000
+  Pt  Pt2       1.0  0.5  0.0  0.0  1.0000

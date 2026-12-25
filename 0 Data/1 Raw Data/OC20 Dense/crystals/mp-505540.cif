@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Rh4Ti4As4
+_chemical_formula_sum              "Rh4 Ti4 As4"
+_cell_length_a       3.86347555
+_cell_length_b       6.41065398
+_cell_length_c       7.48498724
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rh  Rh1       1.0  0.75  0.14400339  0.93616855  1.0000
+  Rh  Rh2       1.0  0.25  0.8559966100000002  0.06383145  1.0000
+  Rh  Rh3       1.0  0.75  0.64400339  0.56383145  1.0000
+  Rh  Rh4       1.0  0.25  0.35599661  0.43616854999999993  1.0000
+  Ti  Ti1       1.0  0.75  0.030935460000000005  0.31846348  1.0000
+  Ti  Ti2       1.0  0.25  0.96906454  0.6815365199999999  1.0000
+  Ti  Ti3       1.0  0.75  0.53093546  0.18153652  1.0000
+  Ti  Ti4       1.0  0.25  0.46906454000000003  0.8184634799999999  1.0000
+  As  As1       1.0  0.75  0.7492926200000001  0.8780673  1.0000
+  As  As2       1.0  0.25  0.25070738  0.12193269999999999  1.0000
+  As  As3       1.0  0.75  0.24929262  0.6219327  1.0000
+  As  As4       1.0  0.25  0.75070738  0.37806729999999994  1.0000

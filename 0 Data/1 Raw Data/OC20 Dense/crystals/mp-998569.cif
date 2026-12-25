@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       In2Ge2Cl6
+_chemical_formula_sum              "In2 Ge2 Cl6"
+_cell_length_a       7.969007985509361
+_cell_length_b       7.96900763357584
+_cell_length_c       7.969007961724168
+_cell_angle_alpha    60.53104492112513
+_cell_angle_beta     60.53104629041163
+_cell_angle_gamma    60.53104363274418
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.28984948  0.28984947999999994  0.28984948000000005  1.0000
+  In  In2       1.0  0.78984948  0.7898494799999999  0.7898484800000002  1.0000
+  Ge  Ge1       1.0  0.98685354  0.9868535399999999  0.9868515399999999  1.0000
+  Ge  Ge2       1.0  0.48685353999999986  0.48685354000000003  0.4868545400000001  1.0000
+  Cl  Cl1       1.0  0.19319516999999997  0.86763122  0.6909705900000002  1.0000
+  Cl  Cl2       1.0  0.86763122  0.69097159  0.19319517000000022  1.0000
+  Cl  Cl3       1.0  0.69097159  0.19319416999999997  0.86763122  1.0000
+  Cl  Cl4       1.0  0.19097159  0.36763021999999995  0.69319417  1.0000
+  Cl  Cl5       1.0  0.6931951699999999  0.19097259000000003  0.36763122000000015  1.0000
+  Cl  Cl6       1.0  0.36763222000000007  0.69319417  0.19097158999999994  1.0000

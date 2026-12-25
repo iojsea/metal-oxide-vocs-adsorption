@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ca2In8Ni2
+_chemical_formula_sum              "Ca2 In8 Ni2"
+_cell_length_a       4.502452490800199
+_cell_length_b       7.433403088391936
+_cell_length_c       8.88324328684983
+_cell_angle_alpha    89.39427829905279
+_cell_angle_beta     104.48004677720606
+_cell_angle_gamma    89.96202395086023
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.88218323  0.25089688999999993  0.75820452  1.0000
+  Ca  Ca2       1.0  0.12193273999999998  0.75250901  0.24630869999999996  1.0000
+  In  In1       1.0  0.3160157  0.5442049499999999  0.6311910499999999  1.0000
+  In  In2       1.0  0.07018756  0.24832814999999997  0.1438062  1.0000
+  In  In3       1.0  0.68532948  0.04487796  0.37453808999999993  1.0000
+  In  In4       1.0  0.50139401  0.00159855  0.0005315400000000074  1.0000
+  In  In5       1.0  0.9259774999999999  0.7518073900000001  0.8565786299999998  1.0000
+  In  In6       1.0  0.67997986  0.45568449  0.37092284999999997  1.0000
+  In  In7       1.0  0.31596418  0.9560041100000001  0.6302422699999999  1.0000
+  In  In8       1.0  0.49470547000000004  0.5006892  0.0010785199999999967  1.0000
+  Ni  Ni1       1.0  0.22491595000000003  0.25160536999999994  0.45478891  1.0000
+  Ni  Ni2       1.0  0.77175232  0.74871092  0.54828472  1.0000

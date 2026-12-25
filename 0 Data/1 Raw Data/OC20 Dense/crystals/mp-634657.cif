@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Na2H2S2
+_chemical_formula_sum              "Na2 H2 S2"
+_cell_length_a       4.012641908614543
+_cell_length_b       4.54948973
+_cell_length_c       6.0963446304251
+_cell_angle_alpha    90.0
+_cell_angle_beta     100.02317039390081
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.22770645  0.25  0.7682791499999999  1.0000
+  Na  Na2       1.0  0.7722935500000001  0.75  0.23172085  1.0000
+  H   H1        1.0  0.53999864  0.25  0.39462174  1.0000
+  H   H2        1.0  0.46000136  0.75  0.6053782599999998  1.0000
+  S   S1        1.0  0.24074828  0.25  0.24840896999999998  1.0000
+  S   S2        1.0  0.75925172  0.75  0.75159103  1.0000

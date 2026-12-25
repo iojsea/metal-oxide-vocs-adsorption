@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Os6W2
+_chemical_formula_sum              "Os6 W2"
+_cell_length_a       5.569548700338966
+_cell_length_b       5.569571735876449
+_cell_length_c       4.409171680307502
+_cell_angle_alpha    89.99998694667691
+_cell_angle_beta     89.99883770483318
+_cell_angle_gamma    120.00035627805862
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Os  Os1       1.0  0.16658529  0.33314385  0.24996076999999997  1.0000
+  Os  Os2       1.0  0.6668563999999999  0.8334171  0.24996181  1.0000
+  Os  Os3       1.0  0.16657782999999984  0.8334263599999998  0.2500619  1.0000
+  Os  Os4       1.0  0.8334276699999998  0.66686953  0.75003813  1.0000
+  Os  Os5       1.0  0.33312984999999995  0.16657266  0.75003718  1.0000
+  Os  Os6       1.0  0.83343315  0.16656874999999996  0.74993725  1.0000
+  W   W1        1.0  0.3333253  0.6666771500000002  0.75002095  1.0000
+  W   W2        1.0  0.6666654999999999  0.33332760999999994  0.24997801000000003  1.0000

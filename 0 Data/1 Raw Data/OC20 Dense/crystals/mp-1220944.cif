@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Nb12Al3In
+_chemical_formula_sum              "Nb12 Al3 In1"
+_cell_length_a       5.29855842
+_cell_length_b       5.28462347
+_cell_length_c       10.50401334
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.0  0.5  0.36909893000000005  1.0000
+  Nb  Nb2       1.0  0.0  0.5  0.8749143400000001  1.0000
+  Nb  Nb3       1.0  0.5  0.24144217999999998  0.0  1.0000
+  Nb  Nb4       1.0  0.5  0.2614679  0.5  1.0000
+  Nb  Nb5       1.0  0.7436598600000001  0.0  0.24296980000000004  1.0000
+  Nb  Nb6       1.0  0.7436598600000001  0.0  0.7570302  1.0000
+  Nb  Nb7       1.0  0.0  0.5  0.12508566000000002  1.0000
+  Nb  Nb8       1.0  0.0  0.5  0.63090107  1.0000
+  Nb  Nb9       1.0  0.5  0.75855782  0.0  1.0000
+  Nb  Nb10      1.0  0.5  0.7385320999999999  0.5  1.0000
+  Nb  Nb11      1.0  0.25634014000000005  0.0  0.24296980000000004  1.0000
+  Nb  Nb12      1.0  0.25634014000000005  0.0  0.7570302  1.0000
+  Al  Al1       1.0  0.5  0.5  0.25028438  1.0000
+  Al  Al2       1.0  0.5  0.5  0.7497156200000001  1.0000
+  Al  Al3       1.0  0.0  0.0  0.0  1.0000
+  In  In1       1.0  0.0  0.0  0.5  1.0000

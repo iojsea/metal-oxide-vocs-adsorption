@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       KSnS2
+_chemical_formula_sum              "K1 Sn1 S2"
+_cell_length_a       7.93220545337025
+_cell_length_b       7.932205483263004
+_cell_length_c       7.932204949075767
+_cell_angle_alpha    29.829652624738557
+_cell_angle_beta     29.82965217017495
+_cell_angle_gamma    29.82965313793673
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.5  0.5  0.5  1.0000
+  Sn  Sn1       1.0  0.0  0.0  0.0  1.0000
+  S   S1        1.0  0.2660455999999999  0.2660456  0.26604560000000005  1.0000
+  S   S2        1.0  0.7339544000000002  0.7339544  0.7339543999999998  1.0000

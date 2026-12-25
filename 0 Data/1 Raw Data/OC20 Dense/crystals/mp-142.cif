@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Ga4
+_chemical_formula_sum              "Ga4"
+_cell_length_a       4.558594028189569
+_cell_length_b       4.5585940282667154
+_cell_length_c       4.66766583
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    118.89723015209644
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.15625786000000005  0.8437421400000001  0.91819589  1.0000
+  Ga  Ga2       1.0  0.3437421400000001  0.6562578600000001  0.41819589  1.0000
+  Ga  Ga3       1.0  0.8437421400000001  0.15625786000000003  0.08180411  1.0000
+  Ga  Ga4       1.0  0.65625786  0.34374214000000003  0.58180411  1.0000

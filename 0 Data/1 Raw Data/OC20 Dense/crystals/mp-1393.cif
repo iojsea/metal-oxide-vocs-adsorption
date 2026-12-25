@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Sn8Au2
+_chemical_formula_sum              "Sn8 Au2"
+_cell_length_a       6.65792401
+_cell_length_b       6.693382013893541
+_cell_length_c       6.917362591032131
+_cell_angle_alpha    118.93455894174208
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sn  Sn1       1.0  0.16803513000000003  0.52565573  0.72231321  1.0000
+  Sn  Sn2       1.0  0.16506373  0.45976455  0.24388654000000004  1.0000
+  Sn  Sn3       1.0  0.33196487  0.02565573  0.7223132100000001  1.0000
+  Sn  Sn4       1.0  0.8319648700000001  0.19665746999999997  0.72231321  1.0000
+  Sn  Sn5       1.0  0.66506373  0.28412199  0.24388654  1.0000
+  Sn  Sn6       1.0  0.8349362700000001  0.78412199  0.24388653999999996  1.0000
+  Sn  Sn7       1.0  0.66803513  0.6966574700000001  0.72231321  1.0000
+  Sn  Sn8       1.0  0.33493627000000004  0.95976455  0.24388653999999993  1.0000
+  Au  Au1       1.0  0.0  0.9936002600000001  0.98720051  1.0000
+  Au  Au2       1.0  0.5  0.49360026  0.98720051  1.0000

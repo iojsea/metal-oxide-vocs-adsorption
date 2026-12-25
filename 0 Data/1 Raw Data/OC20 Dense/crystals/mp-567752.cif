@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cs4In6
+_chemical_formula_sum              "Cs4 In6"
+_cell_length_a       7.261190147880379
+_cell_length_b       7.2611895638535096
+_cell_length_c       10.072922690972648
+_cell_angle_alpha    111.12667995473701
+_cell_angle_beta     111.12667814283994
+_cell_angle_gamma    89.99999409705347
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.38808715999999993  0.38808716000000004  0.77617432  1.0000
+  Cs  Cs2       1.0  0.61191284  0.61191284  0.22382567999999997  1.0000
+  Cs  Cs3       1.0  0.25  0.7500000000000001  0.5  1.0000
+  Cs  Cs4       1.0  0.75  0.25  0.5  1.0000
+  In  In1       1.0  0.005690990000000014  0.7115436800000001  0.01138199000000001  1.0000
+  In  In2       1.0  0.1405588  0.1405588  0.28111759999999997  1.0000
+  In  In3       1.0  0.8594412  0.8594412  0.7188824000000001  1.0000
+  In  In4       1.0  0.005690990000000006  0.29983831000000005  0.01138199000000001  1.0000
+  In  In5       1.0  0.28845632  0.9943090100000002  0.9886180100000002  1.0000
+  In  In6       1.0  0.70016169  0.9943090100000002  0.9886180100000002  1.0000

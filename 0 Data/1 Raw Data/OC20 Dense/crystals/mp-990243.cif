@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Ti2Cu3
+_chemical_formula_sum              "Ti2 Cu3"
+_cell_length_a       3.17247964
+_cell_length_b       3.17247964
+_cell_length_c       7.464497490603037
+_cell_angle_alpha    102.26916688308728
+_cell_angle_beta     102.26916688308728
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.6048686700000001  0.6048686700000001  0.20973734  1.0000
+  Ti  Ti2       1.0  0.39513133  0.39513133  0.79026266  1.0000
+  Cu  Cu1       1.0  0.0  0.0  0.0  1.0000
+  Cu  Cu2       1.0  0.79500805  0.79500805  0.5900161000000002  1.0000
+  Cu  Cu3       1.0  0.20499195  0.20499195  0.4099839  1.0000

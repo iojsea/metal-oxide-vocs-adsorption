@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       In3GaN4
+_chemical_formula_sum              "In3 Ga1 N4"
+_cell_length_a       3.552133696782305
+_cell_length_b       3.552133696782305
+_cell_length_c       11.547485860896984
+_cell_angle_alpha    90.00127092645963
+_cell_angle_beta     89.99872907354037
+_cell_angle_gamma    120.00052591714285
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.33334184999999983  0.6666581499999998  0.7495551100000001  1.0000
+  In  In2       1.0  0.6666616399999999  0.33333836  0.00844045  1.0000
+  In  In3       1.0  0.6666696899999999  0.33333031  0.49052434999999994  1.0000
+  Ga  Ga1       1.0  0.3333336799999997  0.6666663199999998  0.24674143  1.0000
+  N   N1        1.0  0.3333264899999999  0.6666735099999999  0.07471843  1.0000
+  N   N2        1.0  0.3333351399999998  0.6666648599999998  0.55810034  1.0000
+  N   N3        1.0  0.6666647799999997  0.3333352199999999  0.29641239  1.0000
+  N   N4        1.0  0.66666674  0.33333326  0.8163075099999999  1.0000

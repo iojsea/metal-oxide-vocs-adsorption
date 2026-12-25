@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       P2K4Hg
+_chemical_formula_sum              "P2 K4 Hg1"
+_cell_length_a       9.871040016063963
+_cell_length_b       9.871040016392735
+_cell_length_c       9.871040018538517
+_cell_angle_alpha    34.23804647631608
+_cell_angle_beta     34.23804647592599
+_cell_angle_gamma    34.238046457123815
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.08862424  0.08862424  0.08862424000000002  1.0000
+  P   P2        1.0  0.9113757599999998  0.9113757600000003  0.9113757599999998  1.0000
+  K   K1        1.0  0.20746050999999996  0.20746051000000001  0.20746051000000001  1.0000
+  K   K2        1.0  0.7925394900000001  0.7925394900000001  0.7925394899999999  1.0000
+  K   K3        1.0  0.3913064900000001  0.39130649  0.39130648999999995  1.0000
+  K   K4        1.0  0.6086935100000005  0.60869351  0.6086935099999998  1.0000
+  Hg  Hg1       1.0  0.0  0.0  0.0  1.0000

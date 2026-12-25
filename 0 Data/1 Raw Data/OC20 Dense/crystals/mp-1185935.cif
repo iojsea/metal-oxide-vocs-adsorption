@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Mn6Os2
+_chemical_formula_sum              "Mn6 Os2"
+_cell_length_a       5.15274609
+_cell_length_b       5.152747254448121
+_cell_length_c       4.10321398
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.0000128236866
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.8379605100000002  0.16203849000000003  0.75  1.0000
+  Mn  Mn2       1.0  0.32407699  0.16203849  0.75  1.0000
+  Mn  Mn3       1.0  0.83795851  0.67592001  0.75  1.0000
+  Mn  Mn4       1.0  0.1620404900000001  0.8379615100000001  0.25  1.0000
+  Mn  Mn5       1.0  0.67592101  0.83796151  0.25  1.0000
+  Mn  Mn6       1.0  0.16203949000000004  0.32407999  0.25  1.0000
+  Os  Os1       1.0  0.666667  0.333334  0.25  1.0000
+  Os  Os2       1.0  0.333334  0.666668  0.75  1.0000

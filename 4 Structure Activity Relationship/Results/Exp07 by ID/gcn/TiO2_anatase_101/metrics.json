@@ -1,0 +1,11 @@
+{
+  "surface": "TiO2_anatase_101",
+  "target_source": "Exp07_prediction",
+  "best_epoch": 159,
+  "train": 571,
+  "val": 82,
+  "test": 163,
+  "r2": 0.8766053263057504,
+  "mae": 0.082980765155488,
+  "rmse": 0.11770254133680078
+}

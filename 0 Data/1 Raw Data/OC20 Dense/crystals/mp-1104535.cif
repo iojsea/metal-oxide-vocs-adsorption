@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Hf4Cu2Si8
+_chemical_formula_sum              "Hf4 Cu2 Si8"
+_cell_length_a       3.68998903
+_cell_length_b       3.70857418
+_cell_length_c       16.49012828091217
+_cell_angle_alpha    96.45647107523564
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.7500000000000001  0.04709785  0.09419571  1.0000
+  Hf  Hf2       1.0  0.25  0.95290215  0.90580429  1.0000
+  Hf  Hf3       1.0  0.7500000000000001  0.32340442999999996  0.64680886  1.0000
+  Hf  Hf4       1.0  0.25  0.6765955699999999  0.35319114  1.0000
+  Cu  Cu1       1.0  0.7500000000000001  0.74994578  0.4998915500000001  1.0000
+  Cu  Cu2       1.0  0.25  0.25005422  0.50010845  1.0000
+  Si  Si1       1.0  0.7500000000000001  0.47563401  0.9512680100000002  1.0000
+  Si  Si2       1.0  0.25  0.52436599  0.04873199  1.0000
+  Si  Si3       1.0  0.7500000000000001  0.61257366  0.22514733  1.0000
+  Si  Si4       1.0  0.25  0.38742634  0.77485267  1.0000
+  Si  Si5       1.0  0.7500000000000001  0.88711635  0.7742327  1.0000
+  Si  Si6       1.0  0.25  0.11288365  0.2257673  1.0000
+  Si  Si7       1.0  0.7500000000000001  0.20209691  0.40419381  1.0000
+  Si  Si8       1.0  0.25  0.79790309  0.5958061900000001  1.0000

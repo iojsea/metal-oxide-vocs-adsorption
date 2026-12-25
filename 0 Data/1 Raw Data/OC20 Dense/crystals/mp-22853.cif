@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cl6Mo2
+_chemical_formula_sum              "Cl6 Mo2"
+_cell_length_a       5.889092251323364
+_cell_length_b       5.889092258967172
+_cell_length_c       6.923297602148188
+_cell_angle_alpha    99.19981630537315
+_cell_angle_beta     99.19981635658002
+_cell_angle_gamma    115.90891368346145
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.23184653999999993  0.23184653999999996  0.24912346  1.0000
+  Cl  Cl2       1.0  0.7681534600000001  0.7681534600000001  0.75087654  1.0000
+  Cl  Cl3       1.0  0.09224808  0.43310148000000004  0.8014684200000001  1.0000
+  Cl  Cl4       1.0  0.56689852  0.90775192  0.19853158  1.0000
+  Cl  Cl5       1.0  0.9077519199999999  0.56689852  0.19853157999999999  1.0000
+  Cl  Cl6       1.0  0.4331014799999999  0.09224808  0.8014684200000001  1.0000
+  Mo  Mo1       1.0  0.14631761000000004  0.8536823900000001  0.0  1.0000
+  Mo  Mo2       1.0  0.85368239  0.14631761000000001  0.0  1.0000

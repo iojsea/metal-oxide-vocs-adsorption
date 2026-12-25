@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Cs2Sn2Se6
+_chemical_formula_sum              "Cs2 Sn2 Se6"
+_cell_length_a       7.315546138418996
+_cell_length_b       7.7375670076870655
+_cell_length_c       8.306598001073485
+_cell_angle_alpha    97.41780142616476
+_cell_angle_beta     115.03052862710703
+_cell_angle_gamma    107.84796298622472
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.22932703  0.19113564  0.8618391599999999  1.0000
+  Cs  Cs2       1.0  0.77067297  0.80886436  0.13816083999999995  1.0000
+  Sn  Sn1       1.0  0.22127666999999998  0.51066509  0.42634394999999997  1.0000
+  Sn  Sn2       1.0  0.7787233300000002  0.48933491000000007  0.5736560499999999  1.0000
+  Se  Se1       1.0  0.6606487499999999  0.77533286  0.55847841  1.0000
+  Se  Se2       1.0  0.18340219999999993  0.6139990199999998  0.12099345999999993  1.0000
+  Se  Se3       1.0  0.33935125  0.22466714  0.4415215899999999  1.0000
+  Se  Se4       1.0  0.22461536000000001  0.6979796300000001  0.7151847999999998  1.0000
+  Se  Se5       1.0  0.7753846399999998  0.30202037  0.28481519999999994  1.0000
+  Se  Se6       1.0  0.8165977999999999  0.38600098  0.8790065399999999  1.0000

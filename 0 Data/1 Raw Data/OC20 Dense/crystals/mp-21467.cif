@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       TiCo2Sn
+_chemical_formula_sum              "Ti1 Co2 Sn1"
+_cell_length_a       4.315601659849057
+_cell_length_b       4.31560165995382
+_cell_length_c       4.31560166
+_cell_angle_alpha    59.99999999964602
+_cell_angle_beta     59.99999999884301
+_cell_angle_gamma    60.00000000003168
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.49999999999999994  0.5  0.5  1.0000
+  Co  Co1       1.0  0.7499999999999998  0.7500000000000001  0.75  1.0000
+  Co  Co2       1.0  0.24999999999999997  0.25  0.25  1.0000
+  Sn  Sn1       1.0  0.0  0.0  0.0  1.0000

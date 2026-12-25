@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       Al8Cu4Y
+_chemical_formula_sum              "Al8 Cu4 Y1"
+_cell_length_a       5.189058583470195
+_cell_length_b       6.800013617521735
+_cell_length_c       6.800013612531449
+_cell_angle_alpha    81.62921291341945
+_cell_angle_beta     67.57041866044368
+_cell_angle_gamma    67.57041861060203
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.34807197999999995  0.65192802  0.6519280200000002  1.0000
+  Al  Al2       1.0  0.0  0.34807198  0.6519280199999999  1.0000
+  Al  Al3       1.0  0.0  0.65192802  0.34807198  1.0000
+  Al  Al4       1.0  0.65192802  0.34807198  0.34807197999999995  1.0000
+  Al  Al5       1.0  0.28087675000000006  0.21912325  0.21912325  1.0000
+  Al  Al6       1.0  0.5  0.7808767499999999  0.21912325  1.0000
+  Al  Al7       1.0  0.5  0.21912325  0.78087675  1.0000
+  Al  Al8       1.0  0.71912325  0.7808767499999999  0.7808767499999999  1.0000
+  Cu  Cu1       1.0  0.5  0.0  0.5  1.0000
+  Cu  Cu2       1.0  4.6385833148907926e-17  0.49999999999999994  0.0  1.0000
+  Cu  Cu3       1.0  0.5  0.49999999999999994  0.0  1.0000
+  Cu  Cu4       1.0  0.0  0.0  0.49999999999999994  1.0000
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000

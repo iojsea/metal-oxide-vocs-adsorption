@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       CNa2N2
+_chemical_formula_sum              "C1 Na2 N2"
+_cell_length_a       3.5809401474676217
+_cell_length_b       3.580940606988779
+_cell_length_c       5.622157451989207
+_cell_angle_alpha    75.94450499355456
+_cell_angle_beta     75.94450311005377
+_cell_angle_gamma    89.50060587085106
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  C   C1        1.0  0.0  0.0  0.0  1.0000
+  Na  Na1       1.0  0.32549679  0.32549679000000004  0.30922157999999994  1.0000
+  Na  Na2       1.0  0.67450321  0.6745032100000001  0.69077842  1.0000
+  N   N1        1.0  0.15553425000000004  0.15553425000000004  0.7723612700000001  1.0000
+  N   N2        1.0  0.84446575  0.8444657500000001  0.22763873  1.0000

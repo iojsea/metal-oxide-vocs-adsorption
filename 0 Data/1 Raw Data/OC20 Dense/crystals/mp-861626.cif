@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Tc6Rh2
+_chemical_formula_sum              "Tc6 Rh2"
+_cell_length_a       5.515836791743056
+_cell_length_b       5.5157558190723055
+_cell_length_c       4.355256396889948
+_cell_angle_alpha    89.98009712267387
+_cell_angle_beta     90.01973227665292
+_cell_angle_gamma    120.0006426986449
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Tc  Tc1       1.0  0.16077276  0.32155546  0.25000222  1.0000
+  Tc  Tc2       1.0  0.67844448  0.83923002  0.24999933000000002  1.0000
+  Tc  Tc3       1.0  0.16078891000000003  0.83921698  0.24999085999999998  1.0000
+  Tc  Tc4       1.0  0.8392289299999999  0.6784444299999999  0.75000352  1.0000
+  Tc  Tc5       1.0  0.32155366  0.16076954999999998  0.7500011599999998  1.0000
+  Tc  Tc6       1.0  0.83921351  0.16078648000000004  0.7500122899999999  1.0000
+  Rh  Rh1       1.0  0.33332426  0.66667369  0.7500047  1.0000
+  Rh  Rh2       1.0  0.6666724800000001  0.33332340000000005  0.24999791999999998  1.0000

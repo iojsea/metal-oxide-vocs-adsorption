@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       K2Fe2Se4
+_chemical_formula_sum              "K2 Fe2 Se4"
+_cell_length_a       5.547111426451826
+_cell_length_b       6.820111296924936
+_cell_length_c       6.820111310540781
+_cell_angle_alpha    116.00384266961713
+_cell_angle_beta     101.6955619490084
+_cell_angle_gamma    101.69556182936158
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.24999999999999994  0.3619262899999999  0.6380737099999999  1.0000
+  K   K2        1.0  0.75  0.63807371  0.36192628999999993  1.0000
+  Fe  Fe1       1.0  0.25000000000000006  0.9980970700000001  0.0019029300000000563  1.0000
+  Fe  Fe2       1.0  0.75  0.0019029299999999993  0.9980970699999999  1.0000
+  Se  Se1       1.0  0.9005438899999999  0.69099584  0.9165911799999997  1.0000
+  Se  Se2       1.0  0.59945611  0.08340881999999998  0.30900416  1.0000
+  Se  Se3       1.0  0.09945611  0.30900416  0.08340882  1.0000
+  Se  Se4       1.0  0.40054388999999996  0.9165911799999998  0.69099584  1.0000

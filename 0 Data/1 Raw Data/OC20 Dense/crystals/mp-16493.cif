@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Al4Co2Y2
+_chemical_formula_sum              "Al4 Co2 Y2"
+_cell_length_a       4.05836119
+_cell_length_b       5.468287530016958
+_cell_length_c       7.06849919
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    111.78233448720474
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.33821609  0.67643217  0.9435787299999999  1.0000
+  Al  Al2       1.0  0.6617839099999999  0.32356783  0.056421269999999996  1.0000
+  Al  Al3       1.0  0.6617839099999999  0.32356783  0.4435787299999999  1.0000
+  Al  Al4       1.0  0.33821609  0.67643217  0.55642127  1.0000
+  Co  Co1       1.0  0.78326325  0.5665265  0.7499999999999999  1.0000
+  Co  Co2       1.0  0.21673674999999998  0.4334735  0.24999999999999997  1.0000
+  Y   Y1        1.0  0.05926229  0.11852458  0.7499999999999999  1.0000
+  Y   Y2        1.0  0.94073771  0.88147542  0.24999999999999997  1.0000

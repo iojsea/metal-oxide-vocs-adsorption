@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cr4Ge2C2
+_chemical_formula_sum              "Cr4 Ge2 C2"
+_cell_length_a       2.954678158491363
+_cell_length_b       2.954678158491363
+_cell_length_c       12.0876891
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99703352748077
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.66669252  0.33330748  0.58531903  1.0000
+  Cr  Cr2       1.0  0.33330748000000004  0.66669252  0.41468097  1.0000
+  Cr  Cr3       1.0  0.33330748000000004  0.66669252  0.08531903  1.0000
+  Cr  Cr4       1.0  0.66669252  0.33330748  0.91468097  1.0000
+  Ge  Ge1       1.0  0.6666918900000001  0.33330811000000005  0.25  1.0000
+  Ge  Ge2       1.0  0.33330811000000016  0.6666918900000001  0.75  1.0000
+  C   C1        1.0  0.0  0.0  0.5  1.0000
+  C   C2        1.0  0.0  0.0  0.0  1.0000

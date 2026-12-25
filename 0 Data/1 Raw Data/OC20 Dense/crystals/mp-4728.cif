@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Cu2GeSe3
+_chemical_formula_sum              "Cu2 Ge1 Se3"
+_cell_length_a       4.10346488460564
+_cell_length_b       5.662831819539013
+_cell_length_c       6.959047283242681
+_cell_angle_alpha    114.00825911845747
+_cell_angle_beta     107.14731377312438
+_cell_angle_gamma    90.00000006588506
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.83273054  0.57003537  0.6654610799999999  1.0000
+  Cu  Cu2       1.0  0.16726945999999998  0.9045742899999999  0.3345389200000001  1.0000
+  Ge  Ge1       1.0  0.5  0.26662748  0.0  1.0000
+  Se  Se1       1.0  0.67078207  0.67368409  0.34156414000000007  1.0000
+  Se  Se2       1.0  0.32921793  0.33211994  0.65843586  1.0000
+  Se  Se3       1.0  0.0  0.99095884  0.0  1.0000

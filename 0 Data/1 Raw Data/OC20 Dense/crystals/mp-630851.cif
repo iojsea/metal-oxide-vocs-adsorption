@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Cs6Na2Pb8
+_chemical_formula_sum              "Cs6 Na2 Pb8"
+_cell_length_a       7.53289618
+_cell_length_b       9.819720005153707
+_cell_length_c       11.58341585
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    112.55434888300337
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.38797907  0.7759581499999999  0.55418263  1.0000
+  Cs  Cs2       1.0  0.38797907  0.7759581499999999  0.94581737  1.0000
+  Cs  Cs3       1.0  0.61202093  0.22404184999999996  0.44581737  1.0000
+  Cs  Cs4       1.0  0.61202093  0.22404184999999996  0.05418263000000001  1.0000
+  Cs  Cs5       1.0  0.23271265  0.46542531  0.25  1.0000
+  Cs  Cs6       1.0  0.76728735  0.53457469  0.75  1.0000
+  Na  Na1       1.0  0.0  0.0  0.5  1.0000
+  Na  Na2       1.0  0.0  0.0  0.0  1.0000
+  Pb  Pb1       1.0  0.17727675  0.90437873  0.25  1.0000
+  Pb  Pb2       1.0  0.17228188999999997  0.34456377999999993  0.88553426  1.0000
+  Pb  Pb3       1.0  0.17228188999999997  0.34456377999999993  0.61446574  1.0000
+  Pb  Pb4       1.0  0.27289803  0.09562127  0.75  1.0000
+  Pb  Pb5       1.0  0.82272325  0.09562127  0.75  1.0000
+  Pb  Pb6       1.0  0.82771811  0.6554362199999999  0.38553426  1.0000
+  Pb  Pb7       1.0  0.72710197  0.90437873  0.25  1.0000
+  Pb  Pb8       1.0  0.82771811  0.6554362199999999  0.11446574000000001  1.0000

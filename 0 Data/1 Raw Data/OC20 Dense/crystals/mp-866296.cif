@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       AlCuPd2
+_chemical_formula_sum              "Al1 Cu1 Pd2"
+_cell_length_a       4.329698422440124
+_cell_length_b       4.3297026226570186
+_cell_length_c       4.329703407545222
+_cell_angle_alpha    59.999900649354274
+_cell_angle_beta     60.00001334398475
+_cell_angle_gamma    60.00000021609516
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.25000066000000004  0.24999977  0.24999558000000002  1.0000
+  Cu  Cu1       1.0  0.7500028700000004  0.7500076899999998  0.7500217300000003  1.0000
+  Pd  Pd1       1.0  0.99999983  0.99999843  0.9999876600000002  1.0000
+  Pd  Pd2       1.0  0.49999464999999993  0.49999210999999993  0.4999930200000002  1.0000

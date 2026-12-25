@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Y2Hg6
+_chemical_formula_sum              "Y2 Hg6"
+_cell_length_a       5.10564834
+_cell_length_b       6.7493833225752615
+_cell_length_c       6.7493833225752615
+_cell_angle_alpha    120.01048624677543
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.75  0.6666840499999999  0.33331594999999997  1.0000
+  Y   Y2        1.0  0.25  0.33331594999999997  0.66668405  1.0000
+  Hg  Hg1       1.0  0.75  0.16608613  0.33218416  1.0000
+  Hg  Hg2       1.0  0.75  0.16609997000000004  0.83390003  1.0000
+  Hg  Hg3       1.0  0.75  0.6678158399999999  0.8339138699999998  1.0000
+  Hg  Hg4       1.0  0.25  0.8339138699999998  0.66781584  1.0000
+  Hg  Hg5       1.0  0.25  0.83390003  0.16609996999999993  1.0000
+  Hg  Hg6       1.0  0.25  0.33218416  0.16608613  1.0000

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Sc2ZnOs
+_chemical_formula_sum              "Sc2 Zn1 Os1"
+_cell_length_a       4.664169539533569
+_cell_length_b       4.664169341533563
+_cell_length_c       4.664154548865379
+_cell_angle_alpha    59.99992016061871
+_cell_angle_beta     60.000104011449984
+_cell_angle_gamma    59.99993951887438
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  6.099999999205298e-07  0.9999997900000002  0.9999999599999999  1.0000
+  Sc  Sc2       1.0  0.49999999000000006  0.50000094  0.50000123  1.0000
+  Zn  Zn1       1.0  0.7500001100000001  0.75000022  0.7499999500000001  1.0000
+  Os  Os1       1.0  0.25000027999999996  0.25000004000000003  0.2499998599999999  1.0000

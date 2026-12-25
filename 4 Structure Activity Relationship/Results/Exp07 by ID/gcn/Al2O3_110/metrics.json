@@ -1,0 +1,11 @@
+{
+  "surface": "Al2O3_110",
+  "target_source": "Exp07_prediction",
+  "best_epoch": 145,
+  "train": 571,
+  "val": 82,
+  "test": 163,
+  "r2": 0.8792986871457916,
+  "mae": 0.09699512259360471,
+  "rmse": 0.12453174865982093
+}

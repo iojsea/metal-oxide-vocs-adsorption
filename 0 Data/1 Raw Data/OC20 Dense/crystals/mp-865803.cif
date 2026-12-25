@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Ti2MoPt
+_chemical_formula_sum              "Ti2 Mo1 Pt1"
+_cell_length_a       4.4587056706068235
+_cell_length_b       4.458703443221731
+_cell_length_c       4.458700586510196
+_cell_angle_alpha    59.99992099334692
+_cell_angle_beta     59.99993804325321
+_cell_angle_gamma    59.99989229713069
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.9999999000000002  2.3999999987803263e-07  0.9999999300000001  1.0000
+  Ti  Ti2       1.0  0.50000063  0.50000083  0.50000068  1.0000
+  Mo  Mo1       1.0  0.25000007  0.24999974000000005  0.24999997000000002  1.0000
+  Pt  Pt1       1.0  0.7499994  0.7499991999999999  0.74999942  1.0000

@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       In2SrTe4
+_chemical_formula_sum              "In2 Sr1 Te4"
+_cell_length_a       7.301365185355886
+_cell_length_b       7.301365347183784
+_cell_length_c       7.301364965611362
+_cell_angle_alpha    104.54872460307038
+_cell_angle_beta     104.54872806298195
+_cell_angle_gamma    119.84091025554288
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.25  0.75  0.5  1.0000
+  In  In2       1.0  0.7500000000000001  0.25  0.5  1.0000
+  Sr  Sr1       1.0  0.5  0.5  0.0  1.0000
+  Te  Te1       1.0  0.16933459000000012  0.3161852300000001  0.4855198200000001  1.0000
+  Te  Te2       1.0  0.31618523  0.83066541  0.14685064  1.0000
+  Te  Te3       1.0  0.68381477  0.16933459000000006  0.8531493600000001  1.0000
+  Te  Te4       1.0  0.8306654100000002  0.68381477  0.5144801800000001  1.0000

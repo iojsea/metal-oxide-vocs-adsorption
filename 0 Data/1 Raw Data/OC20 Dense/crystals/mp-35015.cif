@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Bi2Na2Se4
+_chemical_formula_sum              "Bi2 Na2 Se4"
+_cell_length_a       8.47143707
+_cell_length_b       11.329214723108954
+_cell_length_c       7.521076770058541
+_cell_angle_alpha    29.008645097355952
+_cell_angle_beta     55.724011215891466
+_cell_angle_gamma    41.604022302178066
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Bi  Bi1       1.0  0.49999108  0.0  0.0  1.0000
+  Bi  Bi2       1.0  0.25000892  0.5  0.0  1.0000
+  Na  Na1       1.0  0.99999754  0.0  0.0  1.0000
+  Na  Na2       1.0  0.75000246  0.5  0.0  1.0000
+  Se  Se1       1.0  0.25989724  0.9999294200000001  0.48033513  1.0000
+  Se  Se2       1.0  0.009908779999999938  0.4999294300000001  0.48033511999999995  1.0000
+  Se  Se3       1.0  0.7400912100000001  7.057999999998403e-05  0.51966487  1.0000
+  Se  Se4       1.0  0.49010276999999997  0.50007057  0.51966488  1.0000

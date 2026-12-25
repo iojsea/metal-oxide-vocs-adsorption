@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       ZnNi9Ge2
+_chemical_formula_sum              "Zn1 Ni9 Ge2"
+_cell_length_a       3.69644735
+_cell_length_b       3.69644735
+_cell_length_c       10.683294981845066
+_cell_angle_alpha    80.03763430781035
+_cell_angle_beta     80.03763430781035
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.5  0.5  0.0  1.0000
+  Ni  Ni1       1.0  0.9158984  0.41589839999999995  0.1682042  1.0000
+  Ni  Ni2       1.0  0.25  0.75  0.5  1.0000
+  Ni  Ni3       1.0  0.5841015999999998  0.08410159999999996  0.8317958  1.0000
+  Ni  Ni4       1.0  0.41589839999999995  0.9158984  0.1682042  1.0000
+  Ni  Ni5       1.0  0.75  0.25  0.5  1.0000
+  Ni  Ni6       1.0  0.08410159999999996  0.5841015999999998  0.8317958  1.0000
+  Ni  Ni7       1.0  0.0  0.0  0.0  1.0000
+  Ni  Ni8       1.0  0.33416679  0.33416679  0.33166541  1.0000
+  Ni  Ni9       1.0  0.66583321  0.66583321  0.66833459  1.0000
+  Ge  Ge1       1.0  0.83260607  0.83260607  0.33478686  1.0000
+  Ge  Ge2       1.0  0.16739393  0.16739393  0.66521314  1.0000

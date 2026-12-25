@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Zn8S8
+_chemical_formula_sum              "Zn8 S8"
+_cell_length_a       3.89777643
+_cell_length_b       3.8977763870979945
+_cell_length_c       25.50056839
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000027923348
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.33333300000000005  0.6666670000000001  0.12504077  1.0000
+  Zn  Zn2       1.0  0.0  0.0  5.7e-05  1.0000
+  Zn  Zn3       1.0  0.666667  0.333333  0.62504013  1.0000
+  Zn  Zn4       1.0  0.666667  0.333333  0.87505042  1.0000
+  Zn  Zn5       1.0  0.0  0.0  0.7500308600000001  1.0000
+  Zn  Zn6       1.0  0.33333300000000005  0.6666670000000001  0.50004295  1.0000
+  Zn  Zn7       1.0  0.0  0.0  0.37504176  1.0000
+  Zn  Zn8       1.0  0.666667  0.333333  0.25004083  1.0000
+  S   S1        1.0  0.666667  0.333333  0.34376025  1.0000
+  S   S2        1.0  0.666667  0.333333  0.7187206700000001  1.0000
+  S   S3        1.0  0.33333300000000005  0.6666670000000001  0.21876234000000003  1.0000
+  S   S4        1.0  0.0  0.0  0.8437555000000001  1.0000
+  S   S5        1.0  0.666667  0.333333  0.9687941800000001  1.0000
+  S   S6        1.0  0.0  0.0  0.09375023  1.0000
+  S   S7        1.0  0.33333300000000005  0.6666670000000001  0.59375916  1.0000
+  S   S8        1.0  0.0  0.0  0.46875294  1.0000

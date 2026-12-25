@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sb4Ru4Se4
+_chemical_formula_sum              "Sb4 Ru4 Se4"
+_cell_length_a       6.4003753
+_cell_length_b       6.465120571998952
+_cell_length_c       6.504421034416686
+_cell_angle_alpha    113.02712064431901
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sb  Sb1       1.0  0.13474058  0.85551627  0.12328709999999994  1.0000
+  Sb  Sb2       1.0  0.6347405799999999  0.14448373  0.37671289999999996  1.0000
+  Sb  Sb3       1.0  0.86525942  0.14448373  0.8767129  1.0000
+  Sb  Sb4       1.0  0.36525942  0.85551627  0.6232871  1.0000
+  Ru  Ru1       1.0  0.50462042  0.71261649  0.20002661999999996  1.0000
+  Ru  Ru2       1.0  0.00462042  0.28738351  0.29997337999999996  1.0000
+  Ru  Ru3       1.0  0.49537958  0.28738351  0.79997338  1.0000
+  Ru  Ru4       1.0  0.99537958  0.71261649  0.70002662  1.0000
+  Se  Se1       1.0  0.86509789  0.6511992  0.31938632  1.0000
+  Se  Se2       1.0  0.36509789  0.3488008000000001  0.18061368  1.0000
+  Se  Se3       1.0  0.13490211  0.3488008000000001  0.68061368  1.0000
+  Se  Se4       1.0  0.63490211  0.6511992  0.81938632  1.0000

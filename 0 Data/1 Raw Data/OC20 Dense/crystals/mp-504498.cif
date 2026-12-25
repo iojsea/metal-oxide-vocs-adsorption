@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       K4Cd2Pb2
+_chemical_formula_sum              "K4 Cd2 Pb2"
+_cell_length_a       6.81353199
+_cell_length_b       7.2498647260633655
+_cell_length_c       7.24986535887673
+_cell_angle_alpha    103.9651549979169
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.25  0.32121949999999994  0.97890404  1.0000
+  K   K2        1.0  0.75  0.02109596  0.6787805  1.0000
+  K   K3        1.0  0.25  0.9618653299999999  0.32277857  1.0000
+  K   K4        1.0  0.75  0.67722143  0.03813467000000001  1.0000
+  Cd  Cd1       1.0  0.0  0.49191345999999997  0.50808654  1.0000
+  Cd  Cd2       1.0  0.5  0.49191345999999997  0.50808654  1.0000
+  Pb  Pb1       1.0  0.25  0.7706532299999999  0.77688237  1.0000
+  Pb  Pb2       1.0  0.75  0.22311762999999998  0.22934677  1.0000

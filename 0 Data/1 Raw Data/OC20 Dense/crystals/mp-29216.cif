@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Cl8Cs4Pt2
+_chemical_formula_sum              "Cl8 Cs4 Pt2"
+_cell_length_a       7.648811654171911
+_cell_length_b       7.648811653859787
+_cell_length_c       9.80106582
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    89.9368580002748
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.78124718  0.78124718  0.4924246  1.0000
+  Cl  Cl2       1.0  0.78124718  0.78124718  0.0075754  1.0000
+  Cl  Cl3       1.0  0.21914849000000003  0.78085151  0.0  1.0000
+  Cl  Cl4       1.0  0.78085151  0.21914848999999997  0.5  1.0000
+  Cl  Cl5       1.0  0.78085151  0.21914848999999997  0.0  1.0000
+  Cl  Cl6       1.0  0.21875282  0.21875281999999996  0.5075754  1.0000
+  Cl  Cl7       1.0  0.21875282  0.21875281999999996  0.9924246  1.0000
+  Cl  Cl8       1.0  0.21914849000000003  0.78085151  0.5  1.0000
+  Cs  Cs1       1.0  0.50520357  0.9943113599999999  0.7500000000000001  1.0000
+  Cs  Cs2       1.0  0.00568864  0.49479643  0.25  1.0000
+  Cs  Cs3       1.0  0.49479643  0.00568864  0.25  1.0000
+  Cs  Cs4       1.0  0.99431136  0.5052035699999999  0.7500000000000001  1.0000
+  Pt  Pt1       1.0  0.0  0.0  0.5  1.0000
+  Pt  Pt2       1.0  0.0  0.0  0.0  1.0000

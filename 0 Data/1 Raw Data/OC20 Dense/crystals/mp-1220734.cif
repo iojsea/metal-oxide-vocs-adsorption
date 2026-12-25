@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Nb2FeS4
+_chemical_formula_sum              "Nb2 Fe1 S4"
+_cell_length_a       3.3635609132187545
+_cell_length_b       3.3635610153554723
+_cell_length_c       11.894372532380578
+_cell_angle_alpha    90.00205372623951
+_cell_angle_beta     89.99832800125432
+_cell_angle_gamma    119.99727308965416
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.9999769799999999  2.5009999999915608e-05  0.7434539799999997  1.0000
+  Nb  Nb2       1.0  2.3020000000115054e-05  0.9999749900000001  0.25654602  1.0000
+  Fe  Fe1       1.0  6.235525017393517e-22  0.0  0.49999999999999994  1.0000
+  S   S1        1.0  0.66668993  0.33330379  0.12387681  1.0000
+  S   S2        1.0  0.3333100700000002  0.6666962100000001  0.8761231899999999  1.0000
+  S   S3        1.0  0.33332165  0.66667883  0.6044820799999999  1.0000
+  S   S4        1.0  0.66667835  0.33332117  0.3955179199999999  1.0000

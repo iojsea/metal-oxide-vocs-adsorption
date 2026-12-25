@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       P2Cu6Se8
+_chemical_formula_sum              "P2 Cu6 Se8"
+_cell_length_a       6.52119154
+_cell_length_b       6.82400952
+_cell_length_c       7.862475
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.49985761  0.6719873000000001  0.0  1.0000
+  P   P2        1.0  0.9998576099999998  0.3280127  0.5  1.0000
+  Cu  Cu1       1.0  0.009261359999999998  0.8235037600000001  0.74608346  1.0000
+  Cu  Cu2       1.0  0.5092613599999999  0.17649624  0.75391654  1.0000
+  Cu  Cu3       1.0  0.5092613599999999  0.17649624  0.24608346  1.0000
+  Cu  Cu4       1.0  0.009261359999999998  0.8235037600000001  0.25391654  1.0000
+  Cu  Cu5       1.0  0.9970901799999999  0.34652659  0.0  1.0000
+  Cu  Cu6       1.0  0.49709018  0.65347341  0.5  1.0000
+  Se  Se1       1.0  0.3582587  0.3205981  0.5  1.0000
+  Se  Se2       1.0  0.8582586999999999  0.6794019  0.0  1.0000
+  Se  Se3       1.0  0.87474045  0.6467011300000001  0.5  1.0000
+  Se  Se4       1.0  0.37474044999999995  0.35329887000000004  0.0  1.0000
+  Se  Se5       1.0  0.38240516999999996  0.83660262  0.75667837  1.0000
+  Se  Se6       1.0  0.8824051699999998  0.16339738  0.74332163  1.0000
+  Se  Se7       1.0  0.8824051699999998  0.16339738  0.25667837  1.0000
+  Se  Se8       1.0  0.38240516999999996  0.83660262  0.24332163  1.0000

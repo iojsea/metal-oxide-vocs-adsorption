@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Na6Hg2
+_chemical_formula_sum              "Na6 Hg2"
+_cell_length_a       7.22609852
+_cell_length_b       7.226097551886752
+_cell_length_c       5.58325593
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999413504723
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.17305259  0.3461051700000001  0.25  1.0000
+  Na  Na2       1.0  0.65389583  0.82694841  0.25  1.0000
+  Na  Na3       1.0  0.17305158999999998  0.82694841  0.25  1.0000
+  Na  Na4       1.0  0.8269484099999999  0.6538958300000001  0.75  1.0000
+  Na  Na5       1.0  0.34610416999999993  0.17305058999999998  0.75  1.0000
+  Na  Na6       1.0  0.8269484099999999  0.17305059000000003  0.75  1.0000
+  Hg  Hg1       1.0  0.33333299999999993  0.666667  0.75  1.0000
+  Hg  Hg2       1.0  0.666667  0.33333199999999996  0.25  1.0000

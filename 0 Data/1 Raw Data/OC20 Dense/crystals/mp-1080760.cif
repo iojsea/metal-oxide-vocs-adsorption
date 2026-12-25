@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Zr3Al3Pt3
+_chemical_formula_sum              "Zr3 Al3 Pt3"
+_cell_length_a       3.67782762
+_cell_length_b       7.187150593651548
+_cell_length_c       7.1845911282814585
+_cell_angle_alpha    120.01178428413166
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.49999999999999994  0.59863394  6.181868247366044e-17  1.0000
+  Zr  Zr2       1.0  0.49999999999999994  0.40136111  0.40139602  1.0000
+  Zr  Zr3       1.0  0.49999999999999994  0.9999650899999999  0.59860398  1.0000
+  Al  Al1       1.0  0.0  0.25695876  1.545467061841511e-17  1.0000
+  Al  Al2       1.0  0.0  0.74298387  0.74303316  1.0000
+  Al  Al3       1.0  0.0  0.9999506999999999  0.25696684  1.0000
+  Pt  Pt1       1.0  0.0  0.33336748999999993  0.6667077299999999  1.0000
+  Pt  Pt2       1.0  0.0  0.66665976  0.33329227  1.0000
+  Pt  Pt3       1.0  0.49999999999999994  1.928e-05  0.0  1.0000

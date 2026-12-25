@@ -1,0 +1,50 @@
+data_image0
+_chemical_formula_structural       Ni17Ge4Se4
+_chemical_formula_sum              "Ni17 Ge4 Se4"
+_cell_length_a       3.64911518
+_cell_length_b       3.64911518
+_cell_length_c       25.77169478
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ni  Ni1       1.0  0.0  0.5  0.5003888  1.0000
+  Ni  Ni2       1.0  0.5  0.0  4.184e-05  1.0000
+  Ni  Ni3       1.0  0.5  0.0  0.5003888  1.0000
+  Ni  Ni4       1.0  0.0  0.5  4.184e-05  1.0000
+  Ni  Ni5       1.0  0.0  0.5  0.36250119  1.0000
+  Ni  Ni6       1.0  0.5  0.0  0.8608682200000001  1.0000
+  Ni  Ni7       1.0  0.5  0.0  0.36250119  1.0000
+  Ni  Ni8       1.0  0.0  0.5  0.8608682200000001  1.0000
+  Ni  Ni9       1.0  0.5  0.0  0.13917218000000003  1.0000
+  Ni  Ni10      1.0  0.0  0.5  0.63918221  1.0000
+  Ni  Ni11      1.0  0.0  0.5  0.13917218000000003  1.0000
+  Ni  Ni12      1.0  0.5  0.0  0.63918221  1.0000
+  Ni  Ni13      1.0  0.0  0.0  0.43233505000000005  1.0000
+  Ni  Ni14      1.0  0.5  0.5  0.93123482  1.0000
+  Ni  Ni15      1.0  0.5  0.5  0.06873927  1.0000
+  Ni  Ni16      1.0  0.0  0.0  0.56907416  1.0000
+  Ni  Ni17      1.0  0.5  0.5  0.28635118000000004  1.0000
+  Ge  Ge1       1.0  0.5  0.5  0.42971193  1.0000
+  Ge  Ge2       1.0  0.0  0.0  0.9292341200000002  1.0000
+  Ge  Ge3       1.0  0.0  0.0  0.07048481  1.0000
+  Ge  Ge4       1.0  0.5  0.5  0.57006179  1.0000
+  Se  Se1       1.0  0.0  0.0  0.29843847  1.0000
+  Se  Se2       1.0  0.5  0.5  0.80278925  1.0000
+  Se  Se3       1.0  0.5  0.5  0.19665035  1.0000
+  Se  Se4       1.0  0.0  0.0  0.6971859200000001  1.0000

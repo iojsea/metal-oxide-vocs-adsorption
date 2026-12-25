@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Cd5S4Cl2
+_chemical_formula_sum              "Cd5 S4 Cl2"
+_cell_length_a       4.32818934
+_cell_length_b       7.698885667083816
+_cell_length_c       9.983095293348994
+_cell_angle_alpha    99.10178867721629
+_cell_angle_beta     90.0
+_cell_angle_gamma    106.32538553217368
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  0.54981474  0.09962949000000014  0.9227121999999999  1.0000
+  Cd  Cd2       1.0  0.8394625200000002  0.6789250500000001  0.99524901  1.0000
+  Cd  Cd3       1.0  0.83548643  0.67097285  0.61975136  1.0000
+  Cd  Cd4       1.0  0.45439707  0.90879414  0.3364549600000001  1.0000
+  Cd  Cd5       1.0  0.18473248000000006  0.36946496000000006  0.26532797  1.0000
+  S   S1        1.0  0.96107453  0.92214905  0.8369722299999999  1.0000
+  S   S2        1.0  0.59505521  0.19011042000000003  0.18505218  1.0000
+  S   S3        1.0  0.3249732900000001  0.64994658  0.12501941000000003  1.0000
+  S   S4        1.0  0.31051772000000005  0.62103544  0.4854285400000001  1.0000
+  Cl  Cl1       1.0  0.6956809900000003  0.3913619900000001  0.7952882599999999  1.0000
+  Cl  Cl2       1.0  0.026885020000000027  0.05377003000000005  0.46441387  1.0000

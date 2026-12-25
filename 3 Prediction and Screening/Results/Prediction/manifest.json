@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-12-25T12:47:57.097950+00:00",
+  "device": "cuda",
+  "torch": "2.7.1+cu128",
+  "checkpoint": "2 Transfer Learning/Results/20261225_203548_088977/exp07_ads0929_freezemol_from_exp06/best_model.pt",
+  "epoch": 154,
+  "checkpoint_sha256": "29a6787ddcdf518a5e020e2706b9853f3d7d41bd12d6900b8090631aa8731d62",
+  "surfaces": [
+    "Al2O3_110",
+    "CeO2_100",
+    "CeO2_111",
+    "Co3O4_100",
+    "CuO_111",
+    "Fe2O3_110",
+    "MnO2_110",
+    "TiO2_anatase_101",
+    "TiO2_brookite_210",
+    "TiO2_rutile_110",
+    "ZnO_100"
+  ],
+  "voc_count": 816,
+  "rows": 8976,
+  "energy_column": "predicted_adsorption_energy_eV",
+  "value_type": "model_prediction",
+  "unit": "eV",
+  "note": "Predictions only, not measured or DFT labels. Names and SMILES joined by VOC ID only."
+}

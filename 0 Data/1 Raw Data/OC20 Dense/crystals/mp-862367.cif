@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Sc2NiRu
+_chemical_formula_sum              "Sc2 Ni1 Ru1"
+_cell_length_a       4.55368766879087
+_cell_length_b       4.553707595061212
+_cell_length_c       4.553687541515394
+_cell_angle_alpha    60.000033901670875
+_cell_angle_beta     60.00021491926118
+_cell_angle_gamma    60.00009780210285
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.99999922  0.99999982  0.9999992800000002  1.0000
+  Sc  Sc2       1.0  0.50000077  0.49999963  0.4999996400000001  1.0000
+  Ni  Ni1       1.0  0.24999869999999996  0.24999909999999997  0.25000042000000006  1.0000
+  Ru  Ru1       1.0  0.74999931  0.74999945  0.7499986699999999  1.0000

@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Nb2Ru6
+_chemical_formula_sum              "Nb2 Ru6"
+_cell_length_a       5.61473522
+_cell_length_b       5.614734459792205
+_cell_length_c       4.39872688
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999791182356
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Nb  Nb1       1.0  0.6666660000000001  0.333332  0.250001  1.0000
+  Nb  Nb2       1.0  0.3333330000000001  0.6666670000000001  0.750001  1.0000
+  Ru  Ru1       1.0  0.8340186100000001  0.16598039  0.750001  1.0000
+  Ru  Ru2       1.0  0.33196179  0.16598039  0.750001  1.0000
+  Ru  Ru3       1.0  0.8340176100000001  0.66803521  0.750001  1.0000
+  Ru  Ru4       1.0  0.16598039  0.83401861  0.250001  1.0000
+  Ru  Ru5       1.0  0.6680352100000001  0.83401861  0.250001  1.0000
+  Ru  Ru6       1.0  0.16598039  0.33196179  0.250001  1.0000

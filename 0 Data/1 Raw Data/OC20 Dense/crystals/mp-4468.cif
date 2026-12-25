@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       S8Cu4Sb4
+_chemical_formula_sum              "S8 Cu4 Sb4"
+_cell_length_a       3.86911113
+_cell_length_b       6.19029125
+_cell_length_c       14.61687484
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.25  0.12677244  0.40317137  1.0000
+  S   S2        1.0  0.75  0.87322756  0.59682863  1.0000
+  S   S3        1.0  0.25  0.62677244  0.09682863  1.0000
+  S   S4        1.0  0.75  0.37322756  0.90317137  1.0000
+  S   S5        1.0  0.75  0.62606088  0.32265979  1.0000
+  S   S6        1.0  0.25  0.8739391199999998  0.82265979  1.0000
+  S   S7        1.0  0.75  0.12606088  0.17734021  1.0000
+  S   S8        1.0  0.25  0.37393911999999996  0.67734021  1.0000
+  Cu  Cu1       1.0  0.25  0.24885157999999996  0.82808364  1.0000
+  Cu  Cu2       1.0  0.25  0.74885158  0.6719163600000001  1.0000
+  Cu  Cu3       1.0  0.75  0.7511484199999999  0.17191636  1.0000
+  Cu  Cu4       1.0  0.75  0.25114842  0.32808364  1.0000
+  Sb  Sb1       1.0  0.25  0.7292776899999999  0.4380037  1.0000
+  Sb  Sb2       1.0  0.75  0.27072230999999997  0.5619963  1.0000
+  Sb  Sb3       1.0  0.25  0.22927768999999998  0.0619963  1.0000
+  Sb  Sb4       1.0  0.75  0.77072231  0.9380037  1.0000

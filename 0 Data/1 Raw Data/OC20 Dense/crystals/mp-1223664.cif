@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       K2H4Pt
+_chemical_formula_sum              "K2 H4 Pt1"
+_cell_length_a       5.7318116028179515
+_cell_length_b       5.874191014021947
+_cell_length_c       5.874191014021947
+_cell_angle_alpha    90.0
+_cell_angle_beta     59.17483335985691
+_cell_angle_gamma    120.8251666401431
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.5  0.25  0.25  1.0000
+  K   K2        1.0  0.5000000000000001  0.75  0.75  1.0000
+  H   H1        1.0  1.0691463419802978e-16  0.7970374800000001  0.79703748  1.0000
+  H   H2        1.0  0.9999999999999999  0.20296251999999998  0.79703748  1.0000
+  H   H3        1.0  0.0  0.20296252  0.20296252  1.0000
+  H   H4        1.0  1.0691463419802978e-16  0.7970374800000001  0.20296252  1.0000
+  Pt  Pt1       1.0  0.0  0.0  0.0  1.0000

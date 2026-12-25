@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sc4Co4Sn4
+_chemical_formula_sum              "Sc4 Co4 Sn4"
+_cell_length_a       4.48847825
+_cell_length_b       6.96156733
+_cell_length_c       7.22941049
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.75  0.5200653400000002  0.71080212  1.0000
+  Sc  Sc2       1.0  0.75  0.02006534  0.78919788  1.0000
+  Sc  Sc3       1.0  0.25  0.47993466000000007  0.28919788  1.0000
+  Sc  Sc4       1.0  0.25  0.9799346600000001  0.21080211999999998  1.0000
+  Co  Co1       1.0  0.75  0.35098682000000003  0.049492749999999995  1.0000
+  Co  Co2       1.0  0.75  0.8509868200000001  0.45050724999999997  1.0000
+  Co  Co3       1.0  0.25  0.6490131800000001  0.95050725  1.0000
+  Co  Co4       1.0  0.25  0.14901318  0.54949275  1.0000
+  Sn  Sn1       1.0  0.75  0.7167389300000001  0.11299787999999998  1.0000
+  Sn  Sn2       1.0  0.75  0.21673893000000002  0.38700211999999995  1.0000
+  Sn  Sn3       1.0  0.25  0.28326107000000006  0.88700212  1.0000
+  Sn  Sn4       1.0  0.25  0.78326107  0.6129978799999999  1.0000

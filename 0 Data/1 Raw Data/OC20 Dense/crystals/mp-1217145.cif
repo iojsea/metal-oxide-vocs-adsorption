@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Ti2As4W3
+_chemical_formula_sum              "Ti2 As4 W3"
+_cell_length_a       3.37255035
+_cell_length_b       7.0483347394385225
+_cell_length_c       7.022926998228636
+_cell_angle_alpha    92.70139703224298
+_cell_angle_beta     103.89303423989715
+_cell_angle_gamma    76.15804673424883
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.9990132499999999  0.00252265  0.0005491400000000002  1.0000
+  Ti  Ti2       1.0  0.6971904800000001  0.6697642799999999  0.06414523000000005  1.0000
+  As  As1       1.0  0.94518171  0.34114013  0.23150354999999997  1.0000
+  As  As2       1.0  0.053992849999999995  0.66605269  0.7740384  1.0000
+  As  As3       1.0  0.7126306099999999  0.23323464000000005  0.6584958599999999  1.0000
+  As  As4       1.0  0.28223249999999994  0.7720625000000001  0.33652750000000003  1.0000
+  W   W1        1.0  0.30757106  0.31905234000000005  0.93419446  1.0000
+  W   W2        1.0  0.6316937800000001  0.06307474999999997  0.32646230000000004  1.0000
+  W   W3        1.0  0.37049377999999994  0.93309602  0.67408357  1.0000

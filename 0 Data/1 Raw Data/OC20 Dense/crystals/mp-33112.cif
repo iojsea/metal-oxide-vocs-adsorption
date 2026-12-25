@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       H10Sc4
+_chemical_formula_sum              "H10 Sc4"
+_cell_length_a       3.37912766
+_cell_length_b       6.725300443209233
+_cell_length_c       6.08845907
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.16222795983708
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  H   H1        1.0  0.005087260000000003  0.50508726  0.75  1.0000
+  H   H2        1.0  0.35554878999999984  0.8555487899999998  0.9093640200000002  1.0000
+  H   H3        1.0  0.35554878999999984  0.8555487899999998  0.59063598  1.0000
+  H   H4        1.0  0.64445121  0.64445121  0.09063598  1.0000
+  H   H5        1.0  0.64445121  0.64445121  0.40936402000000005  1.0000
+  H   H6        1.0  0.31151762999999993  0.31151763  0.90757923  1.0000
+  H   H7        1.0  0.31151762999999993  0.31151763  0.59242077  1.0000
+  H   H8        1.0  0.9949127399999997  0.9949127399999999  0.25  1.0000
+  H   H9        1.0  0.68848237  0.18848237  0.09242077  1.0000
+  H   H10       1.0  0.68848237  0.18848237  0.40757923  1.0000
+  Sc  Sc1       1.0  0.33989753  0.83989753  0.25  1.0000
+  Sc  Sc2       1.0  0.32552083  0.32552083  0.25  1.0000
+  Sc  Sc3       1.0  0.6601024699999999  0.66010247  0.75  1.0000
+  Sc  Sc4       1.0  0.6744791699999999  0.17447917  0.75  1.0000

@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Bi2Te2S
+_chemical_formula_sum              "Bi2 Te2 S1"
+_cell_length_a       4.362309133412913
+_cell_length_b       4.362309133412913
+_cell_length_c       10.469604842993983
+_cell_angle_alpha    77.97537304555581
+_cell_angle_beta     77.97537304555581
+_cell_angle_gamma    59.99999100020649
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Bi  Bi1       1.0  0.4009460100000001  0.40094600999999996  0.79716196  1.0000
+  Bi  Bi2       1.0  0.59363464  0.59363464  0.21909608  1.0000
+  Te  Te1       1.0  0.9953656499999998  0.9953656500000001  0.013903040000000002  1.0000
+  Te  Te2       1.0  0.79301982  0.79301982  0.62094053  1.0000
+  S   S1        1.0  0.21703387000000002  0.21703387000000002  0.34889839  1.0000

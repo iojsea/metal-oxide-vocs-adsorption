@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ga9Rb3
+_chemical_formula_sum              "Ga9 Rb3"
+_cell_length_a       6.546964499390283
+_cell_length_b       6.546964500361824
+_cell_length_c       9.022269468301502
+_cell_angle_alpha    111.27363618092433
+_cell_angle_beta     111.27363610660018
+_cell_angle_gamma    90.00000000324088
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.5  0.5  0.0  1.0000
+  Ga  Ga2       1.0  0.4307273200000001  0.22324283  0.44648566  1.0000
+  Ga  Ga3       1.0  0.77675717  0.56927268  0.5535143400000001  1.0000
+  Ga  Ga4       1.0  0.77675717  0.98424165  0.55351434  1.0000
+  Ga  Ga5       1.0  0.01575835  0.22324283  0.44648566  1.0000
+  Ga  Ga6       1.0  0.6972968000000002  0.39122837  0.78245674  1.0000
+  Ga  Ga7       1.0  0.60877163  0.3027032  0.21754326  1.0000
+  Ga  Ga8       1.0  0.6087716300000001  0.91484006  0.21754326  1.0000
+  Ga  Ga9       1.0  0.08515994000000002  0.39122837  0.78245674  1.0000
+  Rb  Rb1       1.0  0.0  0.0  0.0  1.0000
+  Rb  Rb2       1.0  0.37208940000000007  0.8720894000000001  0.7441788  1.0000
+  Rb  Rb3       1.0  0.12791060000000004  0.6279106  0.2558212000000001  1.0000

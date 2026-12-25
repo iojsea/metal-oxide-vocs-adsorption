@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Cs3Ga9
+_chemical_formula_sum              "Cs3 Ga9"
+_cell_length_a       6.6084156476724125
+_cell_length_b       6.608415900162023
+_cell_length_c       9.216691728731881
+_cell_angle_alpha    111.0082611338954
+_cell_angle_beta     111.00826191210592
+_cell_angle_gamma    89.99999886256546
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cs  Cs1       1.0  0.0  0.0  0.0  1.0000
+  Cs  Cs2       1.0  0.12982249  0.62982249  0.25964498  1.0000
+  Cs  Cs3       1.0  0.37017751  0.8701775099999999  0.74035502  1.0000
+  Ga  Ga1       1.0  0.7760001499999998  0.5624503399999999  0.5520002999999998  1.0000
+  Ga  Ga2       1.0  0.08547663  0.39424558  0.78849117  1.0000
+  Ga  Ga3       1.0  0.70301454  0.39424558  0.78849117  1.0000
+  Ga  Ga4       1.0  0.77600015  0.9895499699999999  0.5520003  1.0000
+  Ga  Ga5       1.0  0.010450029999999994  0.22399984999999997  0.44799969999999995  1.0000
+  Ga  Ga6       1.0  0.43754966  0.22399984999999997  0.44799969999999995  1.0000
+  Ga  Ga7       1.0  0.60575442  0.2969854599999999  0.21150883  1.0000
+  Ga  Ga8       1.0  0.60575442  0.91452337  0.21150883  1.0000
+  Ga  Ga9       1.0  0.49999999999999994  0.5  0.0  1.0000

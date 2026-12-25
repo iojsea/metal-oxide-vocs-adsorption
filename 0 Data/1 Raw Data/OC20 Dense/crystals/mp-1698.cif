@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Sr2Sn2
+_chemical_formula_sum              "Sr2 Sn2"
+_cell_length_a       4.59819415
+_cell_length_b       5.162198337974061
+_cell_length_c       6.715085897252387
+_cell_angle_alpha    112.60483419858485
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.25  0.8637338399999999  0.7274676899999999  1.0000
+  Sr  Sr2       1.0  0.7499999999999999  0.13626616000000003  0.27253231  1.0000
+  Sn  Sn1       1.0  0.25  0.57959148  0.15918295  1.0000
+  Sn  Sn2       1.0  0.7499999999999999  0.42040852000000006  0.8408170500000001  1.0000

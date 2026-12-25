@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       In4S4
+_chemical_formula_sum              "In4 S4"
+_cell_length_a       4.125245857475218
+_cell_length_b       4.15657468251372
+_cell_length_c       11.30579494
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    92.33641760908606
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.04375513  0.93437692  0.87677989  1.0000
+  In  In2       1.0  0.54375513  0.43437691999999994  0.62322011  1.0000
+  In  In3       1.0  0.95624487  0.06562308  0.12322011  1.0000
+  In  In4       1.0  0.45624487  0.5656230799999998  0.37677989  1.0000
+  S   S1        1.0  0.00374657  0.0005466199999999999  0.3490658  1.0000
+  S   S2        1.0  0.49625343  0.49945337999999995  0.8490658  1.0000
+  S   S3        1.0  0.9962534300000001  0.9994533799999996  0.6509342  1.0000
+  S   S4        1.0  0.50374657  0.50054662  0.1509342  1.0000

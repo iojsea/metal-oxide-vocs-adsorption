@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Y2Al4N6
+_chemical_formula_sum              "Y2 Al4 N6"
+_cell_length_a       5.883208785154101
+_cell_length_b       5.8094637323607445
+_cell_length_c       5.18519545
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.5862157265173
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.9999999999999999  0.6924249999999998  0.46526399999999996  1.0000
+  Y   Y2        1.0  0.0  0.307575  0.965264  1.0000
+  Al  Al1       1.0  0.35084  0.34058099999999997  0.489752  1.0000
+  Al  Al2       1.0  0.64916  0.9897409999999999  0.489752  1.0000
+  Al  Al3       1.0  0.64916  0.659419  0.989752  1.0000
+  Al  Al4       1.0  0.35084  0.010258999999999999  0.989752  1.0000
+  N   N1        1.0  0.387668  0.331717  0.8547180000000001  1.0000
+  N   N2        1.0  0.612332  0.9440489999999999  0.8547180000000001  1.0000
+  N   N3        1.0  0.612332  0.6682829999999998  0.354718  1.0000
+  N   N4        1.0  0.387668  0.05595099999999999  0.354718  1.0000
+  N   N5        1.0  0.0  0.710163  0.933797  1.0000
+  N   N6        1.0  0.0  0.289837  0.43379700000000004  1.0000

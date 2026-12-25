@@ -1,0 +1,13 @@
+{
+  "best_epoch": 141,
+  "batch_size": 256,
+  "residual": "predicted - actual (eV)",
+  "max_saved_prediction_difference_eV": 0.0,
+  "test_seen_in_train": 6505,
+  "overlap_fraction": 0.999539028887523,
+  "shuffle_seed": 42,
+  "changed_over_1e_5_eV": 6507,
+  "mean_change_eV": 0.06843246988718614,
+  "max_change_eV": 0.640388011932373,
+  "shuffled_test_r2": 0.8884984464653829
+}

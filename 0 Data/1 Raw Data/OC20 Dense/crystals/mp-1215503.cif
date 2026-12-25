@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       ZnSnAs2
+_chemical_formula_sum              "Zn1 Sn1 As2"
+_cell_length_a       4.255539092625587
+_cell_length_b       4.255539092625587
+_cell_length_c       7.35259140652793
+_cell_angle_alpha    73.17853480727094
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.36511294000000005  0.7302258700000003  0.9046611900000001  1.0000
+  Sn  Sn1       1.0  0.88304635  0.76609269  0.35086096  1.0000
+  As  As1       1.0  0.009620480000000162  0.019240970000000183  0.9711385500000002  1.0000
+  As  As2       1.0  0.49222023  0.98444047  0.5233393  1.0000

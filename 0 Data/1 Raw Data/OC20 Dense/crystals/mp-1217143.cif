@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ti3AgS6
+_chemical_formula_sum              "Ti3 Ag1 S6"
+_cell_length_a       5.984805549627789
+_cell_length_b       7.3638860491404055
+_cell_length_c       5.985118605555852
+_cell_angle_alpha    66.04655098995008
+_cell_angle_beta     59.975232171207104
+_cell_angle_gamma    89.99159520670717
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.666667  1.667041991356398e-20  0.6666670000000001  1.0000
+  Ti  Ti2       1.0  0.33398697  0.0017916200000000003  0.33195840000000004  1.0000
+  Ti  Ti3       1.0  0.9993460300000001  0.9982083799999999  0.00137460000000018  1.0000
+  Ag  Ag1       1.0  0.16666700000000004  0.5  0.666667  1.0000
+  S   S1        1.0  0.73672447  0.22294151  0.18908918  1.0000
+  S   S2        1.0  0.07429298  0.22297196999999996  0.51385319  1.0000
+  S   S3        1.0  0.411852  0.2230992  0.8512599800000001  1.0000
+  S   S4        1.0  0.921482  0.7769007999999998  0.4820740200000001  1.0000
+  S   S5        1.0  0.2590400199999999  0.7770280299999999  0.81947981  1.0000
+  S   S6        1.0  0.59660853  0.77705849  0.14424381999999988  1.0000

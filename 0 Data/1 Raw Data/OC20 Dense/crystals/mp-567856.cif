@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Mn3As3Rh3
+_chemical_formula_sum              "Mn3 As3 Rh3"
+_cell_length_a       6.38733166
+_cell_length_b       6.387331945825946
+_cell_length_c       3.60148819
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.999998519719
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.40505634  0.40505634  0.5  1.0000
+  Mn  Mn2       1.0  0.0  0.59494366  0.5  1.0000
+  Mn  Mn3       1.0  0.59494366  0.0  0.5  1.0000
+  As  As1       1.0  0.0  0.0  0.5  1.0000
+  As  As2       1.0  0.666667  0.333333  0.0  1.0000
+  As  As3       1.0  0.333333  0.666667  0.0  1.0000
+  Rh  Rh1       1.0  0.26314773  0.0  0.0  1.0000
+  Rh  Rh2       1.0  0.7368522699999999  0.73685227  0.0  1.0000
+  Rh  Rh3       1.0  0.0  0.26314773  0.0  1.0000

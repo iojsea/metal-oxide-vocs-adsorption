@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Rb4In6
+_chemical_formula_sum              "Rb4 In6"
+_cell_length_a       7.178271920221548
+_cell_length_b       7.17827212414298
+_cell_length_c       9.697740487808002
+_cell_angle_alpha    111.72179754457954
+_cell_angle_beta     111.7217982199989
+_cell_angle_gamma    89.99999669222342
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rb  Rb1       1.0  0.61001201  0.6100120100000002  0.22002401000000002  1.0000
+  Rb  Rb2       1.0  0.38998799  0.38998798999999995  0.77997599  1.0000
+  Rb  Rb3       1.0  0.75  0.25  0.5  1.0000
+  Rb  Rb4       1.0  0.25  0.75  0.5  1.0000
+  In  In1       1.0  0.0  0.70446546  0.0  1.0000
+  In  In2       1.0  0.85275466  0.85275466  0.7055093200000001  1.0000
+  In  In3       1.0  0.14724534  0.14724534  0.29449068000000006  1.0000
+  In  In4       1.0  0.70446546  0.0  0.0  1.0000
+  In  In5       1.0  8.320326451371644e-18  0.29553454000000007  1.1461302690140346e-17  1.0000
+  In  In6       1.0  0.29553454  0.0  0.0  1.0000

@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       CN2K2
+_chemical_formula_sum              "C1 N2 K2"
+_cell_length_a       4.152184160598675
+_cell_length_b       4.152184150801636
+_cell_length_c       5.997250788056185
+_cell_angle_alpha    76.25821282540363
+_cell_angle_beta     76.25821282624763
+_cell_angle_gamma    89.51483116661457
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  C   C1        1.0  0.0  0.0  0.0  1.0000
+  N   N1        1.0  0.84760994  0.8476099400000002  0.2064525299999999  1.0000
+  N   N2        1.0  0.15239006  0.15239006000000005  0.7935474699999999  1.0000
+  K   K1        1.0  0.67526553  0.6752655300000002  0.7080932700000001  1.0000
+  K   K2        1.0  0.32473447  0.32473447  0.29190673  1.0000

@@ -1,0 +1,15 @@
+data_image0
+_chemical_formula_structural       C2H2
+_chemical_formula_sum              "C2 H2"
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_Cartn_x
+  _atom_site_Cartn_y
+  _atom_site_Cartn_z
+  _atom_site_occupancy
+  C   C1        1.0  -0.13529999999999998  -0.2880999999999996  -0.2381000000000002  1.0000
+  C   C2        1.0  0.3582000000000001  0.5772000000000004  0.7302999999999997  1.0000
+  H   H1        1.0  1.3049000000000008  0.36590000000000034  1.2380999999999993  1.0000
+  H   H2        1.0  -0.30489999999999995  1.2881  1.2334999999999994  1.0000

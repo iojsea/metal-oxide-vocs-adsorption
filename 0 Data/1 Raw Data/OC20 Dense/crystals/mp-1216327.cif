@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       VFe3Si4
+_chemical_formula_sum              "V1 Fe3 Si4"
+_cell_length_a       4.5475394853742035
+_cell_length_b       4.5475394853742035
+_cell_length_c       4.5475394853742035
+_cell_angle_alpha    90.51183616889516
+_cell_angle_beta     89.48816383110483
+_cell_angle_gamma    90.51183616889516
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.86388636  0.63611364  0.36388635999999996  1.0000
+  Fe  Fe1       1.0  0.64676341  0.37044544  0.8619593799999999  1.0000
+  Fe  Fe2       1.0  0.36195938  0.8532365899999999  0.62955456  1.0000
+  Fe  Fe3       1.0  0.12955456  0.13804062000000003  0.14676341  1.0000
+  Si  Si1       1.0  0.16604488  0.33395512000000005  0.66604488  1.0000
+  Si  Si2       1.0  0.34924566  0.6607393800000001  0.14328513999999998  1.0000
+  Si  Si3       1.0  0.64328514  0.15075433999999996  0.33926061999999996  1.0000
+  Si  Si4       1.0  0.83926062  0.85671486  0.8492456599999999  1.0000

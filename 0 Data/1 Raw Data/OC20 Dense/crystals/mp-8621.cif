@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       K2Se2Pt
+_chemical_formula_sum              "K2 Se2 Pt1"
+_cell_length_a       3.864280672237321
+_cell_length_b       6.570656263689009
+_cell_length_c       6.570656253304547
+_cell_angle_alpha    70.09813372152627
+_cell_angle_beta     72.89906547506493
+_cell_angle_gamma    72.89906555809756
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.20059197000000004  0.29940803  0.29940803000000005  1.0000
+  K   K2        1.0  0.79940803  0.70059197  0.7005919700000001  1.0000
+  Se  Se1       1.0  0.5  0.78031519  0.21968481000000004  1.0000
+  Se  Se2       1.0  0.5000000000000001  0.21968481  0.78031519  1.0000
+  Pt  Pt1       1.0  0.0  0.0  0.0  1.0000

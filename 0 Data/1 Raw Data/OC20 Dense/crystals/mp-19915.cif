@@ -1,0 +1,53 @@
+data_image0
+_chemical_formula_structural       Sr16In8N4
+_chemical_formula_sum              "Sr16 In8 N4"
+_cell_length_a       5.3498809
+_cell_length_b       5.3498809
+_cell_length_c       31.34833233
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.5  0.0  0.66794585  1.0000
+  Sr  Sr2       1.0  0.5  0.0  0.50002466  1.0000
+  Sr  Sr3       1.0  0.5  0.0  0.8320294099999999  1.0000
+  Sr  Sr4       1.0  0.5  0.5  0.41795928999999993  1.0000
+  Sr  Sr5       1.0  0.5  0.5  0.5820407099999999  1.0000
+  Sr  Sr6       1.0  0.0  0.5  0.49997533999999993  1.0000
+  Sr  Sr7       1.0  0.5  0.5  0.74997025  1.0000
+  Sr  Sr8       1.0  0.0  0.0  0.75001119  1.0000
+  Sr  Sr9       1.0  0.0  0.5  0.16797058999999998  1.0000
+  Sr  Sr10      1.0  0.0  0.5  1.768e-05  1.0000
+  Sr  Sr11      1.0  0.0  0.5  0.33205415  1.0000
+  Sr  Sr12      1.0  0.0  0.0  0.91797062  1.0000
+  Sr  Sr13      1.0  0.0  0.0  0.08202938  1.0000
+  Sr  Sr14      1.0  0.5  0.0  0.99998232  1.0000
+  Sr  Sr15      1.0  0.0  0.0  0.24998880999999998  1.0000
+  Sr  Sr16      1.0  0.5  0.5  0.25002975  1.0000
+  In  In1       1.0  0.0  0.0  0.40945673999999993  1.0000
+  In  In2       1.0  0.0  0.5  0.65944633  1.0000
+  In  In3       1.0  0.0  0.0  0.59054326  1.0000
+  In  In4       1.0  0.0  0.5  0.8405432199999999  1.0000
+  In  In5       1.0  0.5  0.5  0.9094550699999999  1.0000
+  In  In6       1.0  0.5  0.0  0.15945678  1.0000
+  In  In7       1.0  0.5  0.5  0.09054493  1.0000
+  In  In8       1.0  0.5  0.0  0.34055367  1.0000
+  N   N1        1.0  0.5  0.0  0.74999814  1.0000
+  N   N2        1.0  0.5  0.5  0.5  1.0000
+  N   N3        1.0  0.0  0.5  0.25000186  1.0000
+  N   N4        1.0  0.0  0.0  0.0  1.0000

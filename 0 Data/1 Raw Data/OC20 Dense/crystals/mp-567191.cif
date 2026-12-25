@@ -1,0 +1,40 @@
+data_image0
+_chemical_formula_structural       Ca5Al5Si5
+_chemical_formula_sum              "Ca5 Al5 Si5"
+_cell_length_a       4.24240968
+_cell_length_b       4.242410099034183
+_cell_length_c       21.96791444
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999673262634
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.0  0.0  0.99954078  1.0000
+  Ca  Ca2       1.0  0.0  0.0  0.60149341  1.0000
+  Ca  Ca3       1.0  0.0  0.0  0.39928691  1.0000
+  Ca  Ca4       1.0  0.0  0.0  0.20154427  1.0000
+  Ca  Ca5       1.0  0.0  0.0  0.80048327  1.0000
+  Al  Al1       1.0  0.333333  0.666667  0.8885526000000001  1.0000
+  Al  Al2       1.0  0.333333  0.666667  0.71230076  1.0000
+  Al  Al3       1.0  0.6666670000000001  0.333333  0.49156024  1.0000
+  Al  Al4       1.0  0.6666670000000001  0.333333  0.29993352  1.0000
+  Al  Al5       1.0  0.6666670000000001  0.333333  0.10925749  1.0000
+  Si  Si1       1.0  0.6666670000000001  0.333333  0.6942239100000002  1.0000
+  Si  Si2       1.0  0.333333  0.666667  0.5078111900000001  1.0000
+  Si  Si3       1.0  0.333333  0.666667  0.09305122000000002  1.0000
+  Si  Si4       1.0  0.6666670000000001  0.333333  0.9067368500000001  1.0000
+  Si  Si5       1.0  0.333333  0.666667  0.30058357  1.0000

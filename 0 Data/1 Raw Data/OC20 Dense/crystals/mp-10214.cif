@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       GeY2Rh3
+_chemical_formula_sum              "Ge1 Y2 Rh3"
+_cell_length_a       5.159938016931575
+_cell_length_b       5.159938021058047
+_cell_length_c       5.159938023662109
+_cell_angle_alpha    66.28516042947018
+_cell_angle_beta     66.28516044627682
+_cell_angle_gamma    66.28516038234535
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.0  0.0  0.0  1.0000
+  Y   Y1        1.0  0.62926858  0.62926858  0.62926858  1.0000
+  Y   Y2        1.0  0.37073142  0.3707314199999999  0.37073142000000003  1.0000
+  Rh  Rh1       1.0  0.0  0.0  0.5  1.0000
+  Rh  Rh2       1.0  0.0  0.5  0.0  1.0000
+  Rh  Rh3       1.0  0.5  0.0  0.0  1.0000

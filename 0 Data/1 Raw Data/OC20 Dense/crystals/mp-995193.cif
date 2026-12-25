@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Si6H2
+_chemical_formula_sum              "Si6 H2"
+_cell_length_a       3.8837395431999453
+_cell_length_b       3.8837912355241477
+_cell_length_c       11.366510510035289
+_cell_angle_alpha    89.99974978346552
+_cell_angle_beta     89.99999998950454
+_cell_angle_gamma    119.99955214397994
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.66666736  0.33333472  0.46503890000000003  1.0000
+  Si  Si2       1.0  0.33333263999999996  0.66666528  0.5349611  1.0000
+  Si  Si3       1.0  0.6666693300000001  0.33333865000000007  0.25333515000000006  1.0000
+  Si  Si4       1.0  0.3333306700000001  0.6666613500000002  0.74666485  1.0000
+  Si  Si5       1.0  0.33333047  0.66666093  0.18525103  1.0000
+  Si  Si6       1.0  0.66666953  0.33333907  0.8147489699999999  1.0000
+  H   H1        1.0  0.33332936999999996  0.66665875  0.05272232000000001  1.0000
+  H   H2        1.0  0.6666706299999999  0.33334125  0.94727768  1.0000

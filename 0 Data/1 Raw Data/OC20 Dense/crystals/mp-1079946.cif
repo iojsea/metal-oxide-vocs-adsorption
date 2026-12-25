@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Co6W2
+_chemical_formula_sum              "Co6 W2"
+_cell_length_a       4.1048648
+_cell_length_b       5.128848080825765
+_cell_length_c       5.128333105715575
+_cell_angle_alpha    120.0002243852601
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.75  0.16174759  0.32343621  1.0000
+  Co  Co2       1.0  0.75  0.16174036000000014  0.8382326500000001  1.0000
+  Co  Co3       1.0  0.75  0.6764987600000001  0.8382645400000001  1.0000
+  Co  Co4       1.0  0.25  0.83825241  0.67656379  1.0000
+  Co  Co5       1.0  0.25  0.83825964  0.16176735000000003  1.0000
+  Co  Co6       1.0  0.25  0.32350124  0.16173546000000003  1.0000
+  W   W1        1.0  0.75  0.6666636400000001  0.33336069000000007  1.0000
+  W   W2        1.0  0.25  0.33333636000000005  0.66663931  1.0000

@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       N2Mn3
+_chemical_formula_sum              "N2 Mn3"
+_cell_length_a       2.7908811882807565
+_cell_length_b       2.7908811958339927
+_cell_length_c       6.197017960051417
+_cell_angle_alpha    103.01342612443142
+_cell_angle_beta     103.0134260809234
+_cell_angle_gamma    89.99999986907717
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.84006534  0.8400653399999999  0.68013069  1.0000
+  N   N2        1.0  0.15993465999999998  0.15993466  0.31986931  1.0000
+  Mn  Mn1       1.0  0.6688511099999999  0.66885111  0.33770221  1.0000
+  Mn  Mn2       1.0  0.3311488899999999  0.33114889  0.66229779  1.0000
+  Mn  Mn3       1.0  0.0  0.0  0.0  1.0000

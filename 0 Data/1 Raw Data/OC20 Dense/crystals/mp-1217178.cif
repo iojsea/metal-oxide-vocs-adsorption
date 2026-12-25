@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ti3FeS6
+_chemical_formula_sum              "Ti3 Fe1 S6"
+_cell_length_a       5.864575935710795
+_cell_length_b       5.866368599871948
+_cell_length_c       6.546856066771773
+_cell_angle_alpha    63.38515250828258
+_cell_angle_beta     90.00144876757953
+_cell_angle_gamma    60.01501160251304
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.666667  0.6666669999999999  0.0  1.0000
+  Ti  Ti2       1.0  0.33678078000000006  0.32648899  0.010197510000000002  1.0000
+  Ti  Ti3       1.0  0.99655222  0.00684401000000002  0.98980249  1.0000
+  Fe  Fe1       1.0  0.16666700000000007  0.6666669999999999  0.5  1.0000
+  S   S1        1.0  0.41665477000000006  0.4972726099999999  0.26557971  1.0000
+  S   S2        1.0  0.7628676  0.82049119  0.26564293  1.0000
+  S   S3        1.0  0.08612839000000004  0.15101798999999996  0.26561456  1.0000
+  S   S4        1.0  0.24720461000000005  0.18231500999999992  0.7343854400000001  1.0000
+  S   S5        1.0  0.5704654000000001  0.5128418099999998  0.73435707  1.0000
+  S   S6        1.0  0.9166792300000002  0.8360613899999997  0.7344202900000001  1.0000

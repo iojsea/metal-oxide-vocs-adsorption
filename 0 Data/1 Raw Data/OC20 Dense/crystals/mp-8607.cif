@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       NaCu4Sb2
+_chemical_formula_sum              "Na1 Cu4 Sb2"
+_cell_length_a       8.905147132557577
+_cell_length_b       8.905147135410642
+_cell_length_c       8.905147127224344
+_cell_angle_alpha    28.237131959135727
+_cell_angle_beta     28.23713191539297
+_cell_angle_gamma    28.237131933464987
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.0  0.0  0.0  1.0000
+  Cu  Cu1       1.0  0.14250875000000002  0.14250874999999996  0.14250875000000002  1.0000
+  Cu  Cu2       1.0  0.8574912500000006  0.8574912499999999  0.8574912499999997  1.0000
+  Cu  Cu3       1.0  0.4494326499999998  0.44943265  0.4494326500000001  1.0000
+  Cu  Cu4       1.0  0.5505673499999999  0.5505673499999999  0.5505673500000002  1.0000
+  Sb  Sb1       1.0  0.24936968  0.24936967999999998  0.2493696800000001  1.0000
+  Sb  Sb2       1.0  0.7506303200000002  0.75063032  0.7506303199999999  1.0000

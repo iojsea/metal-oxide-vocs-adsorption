@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       PdPtAu
+_chemical_formula_sum              "Pd1 Pt1 Au1"
+_cell_length_a       2.862174234284522
+_cell_length_b       2.862174234284522
+_cell_length_c       7.0174104806198985
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000000001
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Pd  Pd1       1.0  0.6666670000000001  0.33333300000000027  0.33795460000000005  1.0000
+  Pt  Pt1       1.0  0.33333300000000016  0.6666670000000003  0.6590913900000002  1.0000
+  Au  Au1       1.0  8.571349141875912e-19  1.7142698283751825e-18  0.0029540100000000004  1.0000

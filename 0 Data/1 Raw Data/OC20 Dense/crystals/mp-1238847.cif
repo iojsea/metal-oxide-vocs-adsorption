@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Na2Cr4S8
+_chemical_formula_sum              "Na2 Cr4 S8"
+_cell_length_a       14.321352304957541
+_cell_length_b       3.36525671
+_cell_length_c       5.608144223664834
+_cell_angle_alpha    90.0
+_cell_angle_beta     108.08995265185173
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.0  0.5  0.5  1.0000
+  Na  Na2       1.0  0.5  0.0  0.5  1.0000
+  Cr  Cr1       1.0  0.24688748  0.0  0.20347299999999996  1.0000
+  Cr  Cr2       1.0  0.75311252  0.0  0.796527  1.0000
+  Cr  Cr3       1.0  0.74688748  0.5  0.20347300000000004  1.0000
+  Cr  Cr4       1.0  0.25311252  0.5  0.796527  1.0000
+  S   S1        1.0  0.14077063  0.5  0.000596719999999988  1.0000
+  S   S2        1.0  0.85922937  0.5  0.99940328  1.0000
+  S   S3        1.0  0.6407706299999999  0.0  0.0005967200000000272  1.0000
+  S   S4        1.0  0.35922937  0.0  0.99940328  1.0000
+  S   S5        1.0  0.16311307  0.0  0.51583726  1.0000
+  S   S6        1.0  0.83688693  0.0  0.48416274000000004  1.0000
+  S   S7        1.0  0.66311307  0.5  0.51583726  1.0000
+  S   S8        1.0  0.33688693  0.5  0.48416274000000004  1.0000

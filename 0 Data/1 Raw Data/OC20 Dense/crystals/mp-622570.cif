@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ti4Cu6
+_chemical_formula_sum              "Ti4 Cu6"
+_cell_length_a       3.1775341100050567
+_cell_length_b       3.1775095400064517
+_cell_length_c       14.120326010043192
+_cell_angle_alpha    89.99978083307799
+_cell_angle_beta     90.00019220716936
+_cell_angle_gamma    90.00005157053107
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.24999892  0.25000114999999995  0.43952832  1.0000
+  Ti  Ti2       1.0  0.25000127000000005  0.25000021  0.85452352  1.0000
+  Ti  Ti3       1.0  0.74999925  0.74999655  0.5604343700000001  1.0000
+  Ti  Ti4       1.0  0.7500028100000001  0.7499965999999999  0.14546928000000003  1.0000
+  Cu  Cu1       1.0  0.24998222000000003  0.25000189  0.04484069000000001  1.0000
+  Cu  Cu2       1.0  0.24999986  0.25000594  0.24415949000000003  1.0000
+  Cu  Cu3       1.0  0.25000294000000006  0.24999354999999995  0.6641214700000001  1.0000
+  Cu  Cu4       1.0  0.7499869400000001  0.7499950699999999  0.7558878800000001  1.0000
+  Cu  Cu5       1.0  0.7500213700000001  0.7500037499999999  0.9551168600000001  1.0000
+  Cu  Cu6       1.0  0.7500044200000001  0.7500052899999999  0.33591813000000004  1.0000

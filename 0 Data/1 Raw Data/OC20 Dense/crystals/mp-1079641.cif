@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Ti3Cr3As3
+_chemical_formula_sum              "Ti3 Cr3 As3"
+_cell_length_a       3.35428201
+_cell_length_b       6.668951023016642
+_cell_length_c       6.669826416390014
+_cell_angle_alpha    119.99566153363378
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.5  0.5950901200000001  0.0  1.0000
+  Ti  Ti2       1.0  0.5  0.40467005999999994  0.40460815999999994  1.0000
+  Ti  Ti3       1.0  0.5  6.190000000001159e-05  0.59539184  1.0000
+  Cr  Cr1       1.0  0.0  0.25725945  0.0  1.0000
+  Cr  Cr2       1.0  0.0  0.7427689699999999  0.7428171199999999  1.0000
+  Cr  Cr3       1.0  0.0  0.9999518599999999  0.25718287999999984  1.0000
+  As  As1       1.0  0.0  0.3332965499999999  0.6666748399999999  1.0000
+  As  As2       1.0  0.0  0.6666217099999999  0.33332515999999984  1.0000
+  As  As3       1.0  0.5  0.00017939000000000003  0.0  1.0000

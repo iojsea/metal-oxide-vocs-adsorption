@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Hf6Co4Si6
+_chemical_formula_sum              "Hf6 Co4 Si6"
+_cell_length_a       3.85796543
+_cell_length_b       5.343808147422981
+_cell_length_c       12.82807884
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    111.16010416626635
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.0751066  0.15021321  0.38260226999999997  1.0000
+  Hf  Hf2       1.0  0.9248934000000001  0.84978679  0.61739773  1.0000
+  Hf  Hf3       1.0  0.0751066  0.15021321  0.11739773  1.0000
+  Hf  Hf4       1.0  0.9248934000000001  0.84978679  0.88260227  1.0000
+  Hf  Hf5       1.0  0.36490553  0.72981105  0.25  1.0000
+  Hf  Hf6       1.0  0.63509447  0.27018894999999993  0.7499999999999999  1.0000
+  Co  Co1       1.0  0.21794527  0.43589054  0.9173798899999999  1.0000
+  Co  Co2       1.0  0.78205473  0.56410946  0.08262010999999998  1.0000
+  Co  Co3       1.0  0.21794527  0.43589054  0.58262011  1.0000
+  Co  Co4       1.0  0.78205473  0.56410946  0.4173798899999999  1.0000
+  Si  Si1       1.0  0.38894765  0.7778953  0.45910139  1.0000
+  Si  Si2       1.0  0.61105235  0.2221047  0.54089861  1.0000
+  Si  Si3       1.0  0.38894765  0.7778953  0.04089861  1.0000
+  Si  Si4       1.0  0.61105235  0.2221047  0.95910139  1.0000
+  Si  Si5       1.0  0.66477602  0.32955204  0.25  1.0000
+  Si  Si6       1.0  0.33522398  0.67044796  0.7499999999999999  1.0000

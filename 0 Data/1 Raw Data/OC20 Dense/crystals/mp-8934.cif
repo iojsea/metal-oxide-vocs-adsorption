@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       As4Sn2Cs4
+_chemical_formula_sum              "As4 Sn2 Cs4"
+_cell_length_a       7.1871597821185595
+_cell_length_b       8.022559489394055
+_cell_length_c       9.292345505175966
+_cell_angle_alpha    115.57395128106467
+_cell_angle_beta     112.75085594840424
+_cell_angle_gamma    89.99999999915873
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  As  As1       1.0  0.40100797999999993  0.22836220000000002  0.8020159699999999  1.0000
+  As  As2       1.0  0.59899202  0.7716378000000002  0.19798403000000006  1.0000
+  As  As3       1.0  0.09899201999999999  0.42634623  0.19798402999999998  1.0000
+  As  As4       1.0  0.9010079799999999  0.57365377  0.8020159699999999  1.0000
+  Sn  Sn1       1.0  0.24999999999999997  0.5  4.782900373540465e-17  1.0000
+  Sn  Sn2       1.0  0.7499999999999999  0.5  0.0  1.0000
+  Cs  Cs1       1.0  0.14519502  0.98123011  0.29039004000000007  1.0000
+  Cs  Cs2       1.0  0.8548049799999999  0.01876989  0.7096099599999999  1.0000
+  Cs  Cs3       1.0  0.35480498000000005  0.6908400700000001  0.7096099599999999  1.0000
+  Cs  Cs4       1.0  0.6451950199999998  0.30915993  0.29039004  1.0000

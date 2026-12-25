@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Sr2RuN2
+_chemical_formula_sum              "Sr2 Ru1 N2"
+_cell_length_a       3.94327471
+_cell_length_b       3.96170742
+_cell_length_c       6.964920816691019
+_cell_angle_alpha    106.52324214916517
+_cell_angle_beta     106.44418004601754
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.14224772000000002  0.14224772  0.78449643  1.0000
+  Sr  Sr2       1.0  0.8577522799999999  0.85775228  0.21550356999999998  1.0000
+  Ru  Ru1       1.0  0.5  0.5  0.5  1.0000
+  N   N1        1.0  0.6445007099999999  0.64450071  0.78900043  1.0000
+  N   N2        1.0  0.35549928999999997  0.3554992900000001  0.21099957  1.0000

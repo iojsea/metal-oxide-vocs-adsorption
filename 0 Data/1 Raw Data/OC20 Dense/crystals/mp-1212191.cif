@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4Ni4As4
+_chemical_formula_sum              "Hf4 Ni4 As4"
+_cell_length_a       3.89205751
+_cell_length_b       6.50667597
+_cell_length_c       7.34656068
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.7499999999999999  0.01156018  0.3110935799999999  1.0000
+  Hf  Hf2       1.0  0.25  0.9884398199999999  0.6889064199999999  1.0000
+  Hf  Hf3       1.0  0.25  0.48843981999999997  0.8110935799999999  1.0000
+  Hf  Hf4       1.0  0.7499999999999999  0.51156018  0.18890641999999996  1.0000
+  Ni  Ni1       1.0  0.7499999999999999  0.67082356  0.5774747199999999  1.0000
+  Ni  Ni2       1.0  0.25  0.32917644  0.42252527999999995  1.0000
+  Ni  Ni3       1.0  0.25  0.8291764399999999  0.07747472  1.0000
+  Ni  Ni4       1.0  0.7499999999999999  0.17082356  0.9225252799999999  1.0000
+  As  As1       1.0  0.7499999999999999  0.78544386  0.8968788399999998  1.0000
+  As  As2       1.0  0.25  0.21455614  0.10312115999999999  1.0000
+  As  As3       1.0  0.25  0.7145561399999999  0.39687883999999995  1.0000
+  As  As4       1.0  0.7499999999999999  0.28544385999999994  0.60312116  1.0000

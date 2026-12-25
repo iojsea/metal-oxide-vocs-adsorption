@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Cl2Hg2
+_chemical_formula_sum              "Cl2 Hg2"
+_cell_length_a       4.83825437598953
+_cell_length_b       4.838254373467918
+_cell_length_c       6.622248817182653
+_cell_angle_alpha    111.42622941401805
+_cell_angle_beta     111.42622935824177
+_cell_angle_gamma    90.00000010293098
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.6631986500000001  0.6631986500000001  0.32639730000000006  1.0000
+  Cl  Cl2       1.0  0.33680135000000005  0.33680134999999994  0.6736027  1.0000
+  Hg  Hg1       1.0  0.88274643  0.88274643  0.76549287  1.0000
+  Hg  Hg2       1.0  0.11725357000000002  0.11725357  0.23450713  1.0000

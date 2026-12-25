@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Zr3CoSe6
+_chemical_formula_sum              "Zr3 Co1 Se6"
+_cell_length_a       6.488513610415919
+_cell_length_b       7.165552488477209
+_cell_length_c       6.488289866566626
+_cell_angle_alpha    63.06796760862827
+_cell_angle_beta     59.99967160573333
+_cell_angle_gamma    90.01069216314413
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.6666670000000001  0.0  0.666667  1.0000
+  Zr  Zr2       1.0  0.33446656  0.0037182999999999995  0.33086604  1.0000
+  Zr  Zr3       1.0  0.9988664400000001  0.9962816999999999  0.002466960000000036  1.0000
+  Co  Co1       1.0  0.166667  0.49999999999999994  0.6666669999999999  1.0000
+  Se  Se1       1.0  0.75997694  0.27188805999999993  0.15073051000000004  1.0000
+  Se  Se2       1.0  0.08923668  0.27190503999999993  0.48818219  1.0000
+  Se  Se3       1.0  0.42267909  0.27201951999999996  0.8174231100000001  1.0000
+  Se  Se4       1.0  0.91065391  0.72798048  0.5159098900000001  1.0000
+  Se  Se5       1.0  0.24409632  0.72809496  0.84515081  1.0000
+  Se  Se6       1.0  0.5733570600000001  0.7281119400000001  0.18260348999999984  1.0000

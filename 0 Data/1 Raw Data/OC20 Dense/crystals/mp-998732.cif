@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       TlInCl3
+_chemical_formula_sum              "Tl1 In1 Cl3"
+_cell_length_a       5.528346532206171
+_cell_length_b       5.529253520357124
+_cell_length_c       5.522751861798021
+_cell_angle_alpha    90.00682652654854
+_cell_angle_beta     90.06446008342316
+_cell_angle_gamma    90.05411008454828
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Tl  Tl1       1.0  0.011714050000000002  0.00585698  0.98998027  1.0000
+  In  In1       1.0  0.50104077  0.4999945  0.51314192  1.0000
+  Cl  Cl1       1.0  0.50249429  0.9991724999999999  0.52183318  1.0000
+  Cl  Cl2       1.0  0.49385424  0.49439939999999993  0.01567462  1.0000
+  Cl  Cl3       1.0  0.0009016399999999999  0.50057663  0.519372  1.0000

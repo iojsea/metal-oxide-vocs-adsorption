@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       In5Pt11
+_chemical_formula_sum              "In5 Pt11"
+_cell_length_a       4.13086107
+_cell_length_b       5.777047612393422
+_cell_length_c       11.608127524651897
+_cell_angle_alpha    92.46860218204317
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.5  0.25362922000000016  0.37448332000000006  1.0000
+  In  In2       1.0  0.5  0.2750422700000001  0.8607738300000001  1.0000
+  In  In3       1.0  0.5  0.72495773  0.13922617  1.0000
+  In  In4       1.0  0.5  0.7463707800000001  0.6255166800000002  1.0000
+  In  In5       1.0  0.0  0.0  0.0  1.0000
+  Pt  Pt1       1.0  0.0  0.9991327400000001  0.24789266000000001  1.0000
+  Pt  Pt2       1.0  0.0  0.0008672600000001079  0.75210734  1.0000
+  Pt  Pt3       1.0  0.0  0.5  0.0  1.0000
+  Pt  Pt4       1.0  0.0  0.5  0.5  1.0000
+  Pt  Pt5       1.0  0.0  0.4936961799999999  0.25256429999999996  1.0000
+  Pt  Pt6       1.0  0.0  0.50630382  0.7474357  1.0000
+  Pt  Pt7       1.0  0.5  0.75763146  0.37942568  1.0000
+  Pt  Pt8       1.0  0.5  0.7640321500000001  0.88237353  1.0000
+  Pt  Pt9       1.0  0.5  0.23596784999999998  0.11762646999999998  1.0000
+  Pt  Pt10      1.0  0.5  0.24236853999999994  0.6205743199999999  1.0000
+  Pt  Pt11      1.0  0.0  0.0  0.5  1.0000

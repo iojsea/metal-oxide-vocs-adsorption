@@ -1,0 +1,11 @@
+{
+  "surface": "TiO2_rutile_110",
+  "target_source": "Exp07_prediction",
+  "best_epoch": 33,
+  "train": 234,
+  "val": 34,
+  "test": 68,
+  "r2": 0.8910687291894205,
+  "mae": 0.12381393703467705,
+  "rmse": 0.18903387891765686
+}

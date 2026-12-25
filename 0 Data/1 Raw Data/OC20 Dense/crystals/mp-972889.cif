@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Sc2Sn6
+_chemical_formula_sum              "Sc2 Sn6"
+_cell_length_a       6.41859968
+_cell_length_b       6.418599144555722
+_cell_length_c       5.80284547
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999760580478
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.333334  0.666668  0.75  1.0000
+  Sc  Sc2       1.0  0.666666  0.333333  0.249999  1.0000
+  Sn  Sn1       1.0  0.16791052  0.33582102999999996  0.249999  1.0000
+  Sn  Sn2       1.0  0.6641779700000001  0.8320884799999999  0.249999  1.0000
+  Sn  Sn3       1.0  0.16791051999999995  0.8320884799999999  0.249999  1.0000
+  Sn  Sn4       1.0  0.83208848  0.66417797  0.75  1.0000
+  Sn  Sn5       1.0  0.33582403000000005  0.16791251999999998  0.75  1.0000
+  Sn  Sn6       1.0  0.83208948  0.16791251999999998  0.75  1.0000

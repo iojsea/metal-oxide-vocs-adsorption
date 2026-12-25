@@ -1,0 +1,45 @@
+data_image0
+_chemical_formula_structural       Cl12Cu4Rb4
+_chemical_formula_sum              "Cl12 Cu4 Rb4"
+_cell_length_a       6.5625922
+_cell_length_b       7.31964348
+_cell_length_c       12.22478436
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.75  0.5  0.64422746  1.0000
+  Cl  Cl2       1.0  0.25  0.0  0.8557725400000001  1.0000
+  Cl  Cl3       1.0  0.25  0.5  0.3557725400000001  1.0000
+  Cl  Cl4       1.0  0.75  0.0  0.14422746  1.0000
+  Cl  Cl5       1.0  0.67489878  0.7592774500000001  0.9140487600000001  1.0000
+  Cl  Cl6       1.0  0.17489878000000003  0.74072255  0.58595124  1.0000
+  Cl  Cl7       1.0  0.32510122  0.25927745  0.58595124  1.0000
+  Cl  Cl8       1.0  0.82510122  0.24072255000000004  0.9140487600000001  1.0000
+  Cl  Cl9       1.0  0.17489878000000003  0.7592774500000001  0.08595124000000001  1.0000
+  Cl  Cl10      1.0  0.67489878  0.74072255  0.41404876  1.0000
+  Cl  Cl11      1.0  0.82510122  0.25927745  0.41404876  1.0000
+  Cl  Cl12      1.0  0.32510122  0.24072255000000004  0.08595124000000001  1.0000
+  Cu  Cu1       1.0  0.5  0.0  0.0  1.0000
+  Cu  Cu2       1.0  0.0  0.5  0.5  1.0000
+  Cu  Cu3       1.0  0.5  0.5  0.5  1.0000
+  Cu  Cu4       1.0  0.0  0.0  0.0  1.0000
+  Rb  Rb1       1.0  0.25  0.5  0.83823758  1.0000
+  Rb  Rb2       1.0  0.75  0.0  0.6617624200000001  1.0000
+  Rb  Rb3       1.0  0.75  0.5  0.16176242000000002  1.0000
+  Rb  Rb4       1.0  0.25  0.0  0.33823758  1.0000

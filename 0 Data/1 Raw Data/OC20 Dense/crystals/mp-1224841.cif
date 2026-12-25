@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Ga2Si4Mo3
+_chemical_formula_sum              "Ga2 Si4 Mo3"
+_cell_length_a       4.7562833783004255
+_cell_length_b       4.756094428235471
+_cell_length_c       6.597363178684849
+_cell_angle_alpha    89.80897932995265
+_cell_angle_beta     90.18922169563346
+_cell_angle_gamma    59.932641191311724
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.16291205000000003  0.66930281  0.67020169  1.0000
+  Ga  Ga2       1.0  0.6693134  0.16291869000000012  0.9964586799999999  1.0000
+  Si  Si1       1.0  0.1594946  0.15962274  0.3333589699999999  1.0000
+  Si  Si2       1.0  0.8412735200000001  0.32430919999999996  0.6651690199999999  1.0000
+  Si  Si3       1.0  0.32442063  0.8413202599999997  0.0014953500000000003  1.0000
+  Si  Si4       1.0  0.8403899200000001  0.8403672999999998  0.33335446  1.0000
+  Mo  Mo1       1.0  0.49676396  0.9973847899999998  0.6576406400000001  1.0000
+  Mo  Mo2       1.0  0.99731237  0.4968413999999999  0.00900145  1.0000
+  Mo  Mo3       1.0  0.5035195500000001  0.5035328099999999  0.33331976  1.0000

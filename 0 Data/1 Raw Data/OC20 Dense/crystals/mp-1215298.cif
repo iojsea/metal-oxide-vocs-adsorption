@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr2Ta2Fe8
+_chemical_formula_sum              "Zr2 Ta2 Fe8"
+_cell_length_a       4.854831482372925
+_cell_length_b       4.85841385
+_cell_length_c       7.894925550129561
+_cell_angle_alpha    90.00000000000067
+_cell_angle_beta     90.00047220334635
+_cell_angle_gamma    59.975593903144976
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.66660124  0.66669938  0.06624136  1.0000
+  Zr  Zr2       1.0  0.33339876000000007  0.33330062  0.9337586399999999  1.0000
+  Ta  Ta1       1.0  0.33341175  0.33329413  0.5569446099999998  1.0000
+  Ta  Ta2       1.0  0.66658825  0.66670587  0.44305538999999994  1.0000
+  Fe  Fe1       1.0  0.0  3.486870301350979e-22  0.49999999999999994  1.0000
+  Fe  Fe2       1.0  0.0  0.0  0.0  1.0000
+  Fe  Fe3       1.0  0.83198599  0.33590993000000013  0.7425630599999999  1.0000
+  Fe  Fe4       1.0  0.33593827  0.8320308700000001  0.7424383999999999  1.0000
+  Fe  Fe5       1.0  0.83198599  0.83210408  0.7425630599999999  1.0000
+  Fe  Fe6       1.0  0.16801401  0.66409007  0.25743694  1.0000
+  Fe  Fe7       1.0  0.66406173  0.16796913000000005  0.2575616  1.0000
+  Fe  Fe8       1.0  0.16801401  0.16789592  0.25743694  1.0000

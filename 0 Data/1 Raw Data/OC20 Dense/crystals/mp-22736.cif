@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       S4Cu2In2
+_chemical_formula_sum              "S4 Cu2 In2"
+_cell_length_a       5.654196668904399
+_cell_length_b       5.654196669412245
+_cell_length_c       6.972271889982661
+_cell_angle_alpha    113.92104391364859
+_cell_angle_beta     113.92104387268921
+_cell_angle_gamma    90.00000002867729
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.9046020000000001  0.875  0.24999999999999994  1.0000
+  S   S2        1.0  0.625  0.095398  0.75  1.0000
+  S   S3        1.0  0.345398  0.37500000000000006  0.25  1.0000
+  S   S4        1.0  0.125  0.654602  0.75  1.0000
+  Cu  Cu1       1.0  0.25000000000000006  0.7500000000000001  0.5  1.0000
+  Cu  Cu2       1.0  0.0  0.0  0.0  1.0000
+  In  In1       1.0  0.5  0.5  6.362008988608148e-17  1.0000
+  In  In2       1.0  0.75  0.25  0.5  1.0000

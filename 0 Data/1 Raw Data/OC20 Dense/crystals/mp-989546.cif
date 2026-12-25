@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Sr2Tc2N6
+_chemical_formula_sum              "Sr2 Tc2 N6"
+_cell_length_a       4.234122688244208
+_cell_length_b       5.8000158
+_cell_length_c       6.689610428680605
+_cell_angle_alpha    90.0
+_cell_angle_beta     71.5504237921945
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.37077669  0.25  0.25844663  1.0000
+  Sr  Sr2       1.0  0.62922331  0.7499999999999999  0.74155337  1.0000
+  Tc  Tc1       1.0  0.9048835700000001  0.7499999999999999  0.19023284999999998  1.0000
+  Tc  Tc2       1.0  0.09511643  0.25  0.80976715  1.0000
+  N   N1        1.0  0.8476797  0.25  0.6063247599999999  1.0000
+  N   N2        1.0  0.54599555  0.25  0.6063247599999999  1.0000
+  N   N3        1.0  0.0  0.5  0.0  1.0000
+  N   N4        1.0  0.1523203  0.7499999999999999  0.39367524  1.0000
+  N   N5        1.0  0.45400445000000006  0.7499999999999999  0.39367524  1.0000
+  N   N6        1.0  0.0  0.0  0.0  1.0000

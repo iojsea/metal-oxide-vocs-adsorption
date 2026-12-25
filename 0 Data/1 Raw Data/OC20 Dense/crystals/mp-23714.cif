@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       H8Sr4
+_chemical_formula_sum              "H8 Sr4"
+_cell_length_a       3.91497873
+_cell_length_b       6.45369849
+_cell_length_c       7.40336517
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  H   H1        1.0  0.24999999999999997  0.52635111  0.32177867  1.0000
+  H   H2        1.0  0.75  0.47364889  0.67822133  1.0000
+  H   H3        1.0  0.24999999999999997  0.02635111  0.17822133  1.0000
+  H   H4        1.0  0.75  0.9736488900000001  0.8217786699999999  1.0000
+  H   H5        1.0  0.75  0.35514836  0.07242171  1.0000
+  H   H6        1.0  0.24999999999999997  0.64485164  0.92757829  1.0000
+  H   H7        1.0  0.75  0.85514836  0.42757829  1.0000
+  H   H8        1.0  0.24999999999999997  0.14485164  0.57242171  1.0000
+  Sr  Sr1       1.0  0.24999999999999997  0.7608038300000001  0.61074474  1.0000
+  Sr  Sr2       1.0  0.75  0.23919617  0.38925525999999994  1.0000
+  Sr  Sr3       1.0  0.24999999999999997  0.26080383  0.88925526  1.0000
+  Sr  Sr4       1.0  0.75  0.7391961700000002  0.11074474  1.0000

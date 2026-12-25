@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Rb2CrCl4
+_chemical_formula_sum              "Rb2 Cr1 Cl4"
+_cell_length_a       5.058178670062982
+_cell_length_b       5.058178857044257
+_cell_length_c       8.809897797796275
+_cell_angle_alpha    106.68284218356617
+_cell_angle_beta     106.6828430114472
+_cell_angle_gamma    90.00000137937481
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rb  Rb1       1.0  0.64276945  0.64276945  0.28553889000000005  1.0000
+  Rb  Rb2       1.0  0.3572305499999999  0.35723055  0.71446111  1.0000
+  Cr  Cr1       1.0  0.0  0.0  0.0  1.0000
+  Cl  Cl1       1.0  0.15235082  0.15235082000000003  0.30470164000000005  1.0000
+  Cl  Cl2       1.0  0.84764918  0.84764918  0.69529836  1.0000
+  Cl  Cl3       1.0  0.5  0.0  0.0  1.0000
+  Cl  Cl4       1.0  0.0  0.5  1.2516318045160163e-17  1.0000

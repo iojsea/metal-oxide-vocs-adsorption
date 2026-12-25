@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       P4Ge2Cd2
+_chemical_formula_sum              "P4 Ge2 Cd2"
+_cell_length_a       5.875633056449371
+_cell_length_b       5.875633059815643
+_cell_length_c       6.93050457271955
+_cell_angle_alpha    115.08083450097931
+_cell_angle_beta     115.08083453846105
+_cell_angle_gamma    89.99999995499812
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.84237322  0.875  0.25000000000000006  1.0000
+  P   P2        1.0  0.625  0.15762678  0.7500000000000001  1.0000
+  P   P3        1.0  0.4076267800000001  0.375  0.25  1.0000
+  P   P4        1.0  0.12499999999999999  0.5923732199999999  0.7500000000000001  1.0000
+  Ge  Ge1       1.0  0.5  0.49999999999999994  0.0  1.0000
+  Ge  Ge2       1.0  0.75  0.24999999999999997  0.49999999999999994  1.0000
+  Cd  Cd1       1.0  0.25  0.75  0.49999999999999994  1.0000
+  Cd  Cd2       1.0  0.0  0.0  0.0  1.0000

@@ -1,0 +1,13 @@
+index,split,pair_id,crystal,molecule,miller,actual_eV,predicted_eV,residual_eV,absolute_error_eV
+90,val,16-6,2 Transfer Learning/Data/Raw/alloy_vocs/crystals/16.cif,2 Transfer Learning/Data/Raw/alloy_vocs/molecules/6-CH3NH2.cif,"[1, 0, 0]",-4.704498767852783,-4.041934490203857,0.6625642776489258,0.6625642776489258
+13,val,3-7,2 Transfer Learning/Data/Raw/alloy_vocs/crystals/3.cif,2 Transfer Learning/Data/Raw/alloy_vocs/molecules/7-CH3CN.cif,"[1, 1, 1]",0.12023700028657913,0.3429426848888397,0.2227056846022606,0.2227056846022606
+20,val,4-8,2 Transfer Learning/Data/Raw/alloy_vocs/crystals/4.cif,2 Transfer Learning/Data/Raw/alloy_vocs/molecules/8-CH3SH.cif,"[1, 0, 0]",-1.3842209577560425,-2.177178144454956,-0.7929571866989136,0.7929571866989136
+56,val,10-8,2 Transfer Learning/Data/Raw/alloy_vocs/crystals/10.cif,2 Transfer Learning/Data/Raw/alloy_vocs/molecules/8-CH3SH.cif,"[1, 1, 1]",-0.9837809801101685,-1.263434886932373,-0.2796539068222046,0.2796539068222046
+110,val,19-8,2 Transfer Learning/Data/Raw/alloy_vocs/crystals/19.cif,2 Transfer Learning/Data/Raw/alloy_vocs/molecules/8-CH3SH.cif,"[1, 0, 0]",-0.3681910037994385,-0.37370914220809937,-0.005518138408660889,0.005518138408660889
+83,val,14-12,2 Transfer Learning/Data/Raw/alloy_vocs/crystals/14.cif,2 Transfer Learning/Data/Raw/alloy_vocs/molecules/12-C6H5Cl.cif,"[1, 1, 1]",-4.903721809387207,-3.1491167545318604,1.7546050548553467,1.7546050548553467
+45,val,8-10,2 Transfer Learning/Data/Raw/alloy_vocs/crystals/8.cif,2 Transfer Learning/Data/Raw/alloy_vocs/molecules/10-c4h4s.cif,"[1, 1, 1]",-0.13570700585842133,-0.1524515151977539,-0.01674450933933258,0.01674450933933258
+55,val,10-7,2 Transfer Learning/Data/Raw/alloy_vocs/crystals/10.cif,2 Transfer Learning/Data/Raw/alloy_vocs/molecules/7-CH3CN.cif,"[1, 1, 1]",-0.9901430010795593,-1.0466428995132446,-0.0564998984336853,0.0564998984336853
+8,val,2-8,2 Transfer Learning/Data/Raw/alloy_vocs/crystals/2.cif,2 Transfer Learning/Data/Raw/alloy_vocs/molecules/8-CH3SH.cif,"[1, 1, 1]",-0.9248210191726685,-1.0768963098526,-0.15207529067993164,0.15207529067993164
+34,val,6-11,2 Transfer Learning/Data/Raw/alloy_vocs/crystals/6.cif,2 Transfer Learning/Data/Raw/alloy_vocs/molecules/11-CH2Cl2.cif,"[1, 1, 1]",0.1419290006160736,0.2703417241573334,0.12841272354125977,0.12841272354125977
+101,val,17-12,2 Transfer Learning/Data/Raw/alloy_vocs/crystals/17.cif,2 Transfer Learning/Data/Raw/alloy_vocs/molecules/12-C6H5Cl.cif,"[1, 0, 1]",-0.19600200653076172,0.018510252237319946,0.21451225876808167,0.21451225876808167
+57,val,10-10,2 Transfer Learning/Data/Raw/alloy_vocs/crystals/10.cif,2 Transfer Learning/Data/Raw/alloy_vocs/molecules/10-c4h4s.cif,"[1, 1, 1]",-0.6639469861984253,-0.7500927448272705,-0.08614575862884521,0.08614575862884521

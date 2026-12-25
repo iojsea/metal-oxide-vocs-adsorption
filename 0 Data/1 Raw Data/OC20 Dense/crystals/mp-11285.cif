@@ -1,0 +1,36 @@
+data_image0
+_chemical_formula_structural       Ca3Ni4Ga4
+_chemical_formula_sum              "Ca3 Ni4 Ga4"
+_cell_length_a       6.485216584990879
+_cell_length_b       6.485216590884677
+_cell_length_c       6.48521659
+_cell_angle_alpha    109.471220694199
+_cell_angle_beta     109.47122071260878
+_cell_angle_gamma    109.47122058213698
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.0  0.5  0.5  1.0000
+  Ca  Ca2       1.0  0.5  0.0  0.5  1.0000
+  Ca  Ca3       1.0  0.5  0.5  0.0  1.0000
+  Ni  Ni1       1.0  0.0  0.24539388  0.0  1.0000
+  Ni  Ni2       1.0  0.24539388000000004  0.0  0.0  1.0000
+  Ni  Ni3       1.0  0.0  0.0  0.24539388  1.0000
+  Ni  Ni4       1.0  0.75460612  0.75460612  0.7546061199999999  1.0000
+  Ga  Ga1       1.0  0.0  0.0  0.6100166  1.0000
+  Ga  Ga2       1.0  0.6100166  0.0  0.0  1.0000
+  Ga  Ga3       1.0  0.3899834  0.3899834  0.3899833999999999  1.0000
+  Ga  Ga4       1.0  0.0  0.6100166  3.423857967479715e-17  1.0000

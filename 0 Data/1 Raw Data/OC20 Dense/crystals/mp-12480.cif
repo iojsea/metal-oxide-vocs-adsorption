@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       P4Sc4Pt4
+_chemical_formula_sum              "P4 Sc4 Pt4"
+_cell_length_a       3.8803644
+_cell_length_b       6.68957412
+_cell_length_c       7.51914581
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.25  0.75517064  0.37447199  1.0000
+  P   P2        1.0  0.25  0.25517064  0.12552801  1.0000
+  P   P3        1.0  0.75  0.24482935999999997  0.62552801  1.0000
+  P   P4        1.0  0.75  0.7448293599999999  0.8744719899999999  1.0000
+  Sc  Sc1       1.0  0.75  0.53110725  0.18074466999999997  1.0000
+  Sc  Sc2       1.0  0.25  0.9688927499999999  0.6807446699999999  1.0000
+  Sc  Sc3       1.0  0.75  0.031107249999999996  0.31925532999999995  1.0000
+  Sc  Sc4       1.0  0.25  0.46889274999999997  0.8192553299999998  1.0000
+  Pt  Pt1       1.0  0.25  0.8467226399999999  0.06092409  1.0000
+  Pt  Pt2       1.0  0.25  0.34672264  0.43907590999999996  1.0000
+  Pt  Pt3       1.0  0.75  0.65327736  0.56092409  1.0000
+  Pt  Pt4       1.0  0.75  0.15327735999999997  0.9390759099999999  1.0000

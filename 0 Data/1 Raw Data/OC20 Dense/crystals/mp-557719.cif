@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Pb4S4
+_chemical_formula_sum              "Pb4 S4"
+_cell_length_a       4.281714138501759
+_cell_length_b       4.281713784771681
+_cell_length_c       33.09714953
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    89.97385013560765
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Pb  Pb1       1.0  0.41665608  0.4166560799999999  0.00360405  1.0000
+  Pb  Pb2       1.0  0.09068007  0.09068007  0.59015703  1.0000
+  Pb  Pb3       1.0  0.90931993  0.90931993  0.09015703  1.0000
+  Pb  Pb4       1.0  0.58334392  0.5833439199999999  0.50360405  1.0000
+  S   S1        1.0  0.0926141  0.09261409999999999  0.50814575  1.0000
+  S   S2        1.0  0.4104605499999999  0.4104605499999999  0.08559317  1.0000
+  S   S3        1.0  0.58953945  0.5895394500000001  0.58559317  1.0000
+  S   S4        1.0  0.9073859  0.9073858999999999  0.00814575  1.0000

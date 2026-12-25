@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ga10Pd2
+_chemical_formula_sum              "Ga10 Pd2"
+_cell_length_a       6.572662881105841
+_cell_length_b       6.572662879261783
+_cell_length_c       6.897856629235487
+_cell_angle_alpha    118.45236213615969
+_cell_angle_beta     118.452362140754
+_cell_angle_gamma    90.00000002181564
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ga  Ga1       1.0  0.0  0.0  0.0  1.0000
+  Ga  Ga2       1.0  0.49999999999999994  0.5  0.9999999999999999  1.0000
+  Ga  Ga3       1.0  0.28526926999999996  0.78526927  0.2788826599999999  1.0000
+  Ga  Ga4       1.0  0.49361338999999993  0.28526927  0.27888265999999995  1.0000
+  Ga  Ga5       1.0  0.78526927  0.99361339  0.27888266000000006  1.0000
+  Ga  Ga6       1.0  0.50638661  0.71473073  0.7211173399999999  1.0000
+  Ga  Ga7       1.0  0.21473072999999998  0.00638661  0.72111734  1.0000
+  Ga  Ga8       1.0  0.006386609999999994  0.50638661  0.7211173399999999  1.0000
+  Ga  Ga9       1.0  0.71473073  0.21473072999999998  0.72111734  1.0000
+  Ga  Ga10      1.0  0.99361339  0.49361338999999993  0.27888266000000006  1.0000
+  Pd  Pd1       1.0  0.24999999999999997  0.25  0.49999999999999994  1.0000
+  Pd  Pd2       1.0  0.7499999999999999  0.75  0.49999999999999983  1.0000

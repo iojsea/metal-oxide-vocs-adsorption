@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ti4Ga8
+_chemical_formula_sum              "Ti4 Ga8"
+_cell_length_a       3.9712862458925007
+_cell_length_b       3.971286637031733
+_cell_length_c       12.648245177884291
+_cell_angle_alpha    99.03220736674841
+_cell_angle_beta     99.03220827491383
+_cell_angle_gamma    89.99999896844588
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.20110242  0.45110242  0.90220484  1.0000
+  Ti  Ti2       1.0  0.04889758  0.29889757999999994  0.59779516  1.0000
+  Ti  Ti3       1.0  0.95110242  0.70110242  0.40220484  1.0000
+  Ti  Ti4       1.0  0.79889758  0.5488975799999999  0.09779515999999999  1.0000
+  Ga  Ga1       1.0  0.4632314  0.2132314  0.42646279  1.0000
+  Ga  Ga2       1.0  0.5367686  0.7867685999999999  0.57353721  1.0000
+  Ga  Ga3       1.0  0.2867686  0.0367686  0.07353721  1.0000
+  Ga  Ga4       1.0  0.7132314  0.9632314  0.92646279  1.0000
+  Ga  Ga5       1.0  0.12536386  0.87536386  0.75072773  1.0000
+  Ga  Ga6       1.0  0.37536386000000005  0.62536386  0.25072773  1.0000
+  Ga  Ga7       1.0  0.87463614  0.12463614  0.24927227  1.0000
+  Ga  Ga8       1.0  0.62463614  0.37463614  0.7492722700000001  1.0000

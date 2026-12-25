@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Cl2Rh2Te2
+_chemical_formula_sum              "Cl2 Rh2 Te2"
+_cell_length_a       3.7490316009035523
+_cell_length_b       6.81032946830193
+_cell_length_c       7.110687156416786
+_cell_angle_alpha    116.59590610480568
+_cell_angle_beta     105.28493951543815
+_cell_angle_gamma    89.99999995190848
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cl  Cl1       1.0  0.36243619  0.03181515  0.72487238  1.0000
+  Cl  Cl2       1.0  0.63756381  0.96818485  0.27512762000000013  1.0000
+  Rh  Rh1       1.0  0.25077481000000007  0.24684651000000002  0.50154962  1.0000
+  Rh  Rh2       1.0  0.7492251900000001  0.75315349  0.49845038  1.0000
+  Te  Te1       1.0  0.85979847  0.52737352  0.71959693  1.0000
+  Te  Te2       1.0  0.14020153000000002  0.47262648  0.28040307  1.0000

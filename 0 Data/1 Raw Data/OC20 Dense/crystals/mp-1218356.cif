@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       SrAlGa
+_chemical_formula_sum              "Sr1 Al1 Ga1"
+_cell_length_a       4.468247890879896
+_cell_length_b       4.468306231686048
+_cell_length_c       4.9026709
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    59.99641252615233
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.99998417  0.99999434  0.0  1.0000
+  Al  Al1       1.0  0.6666137799999999  0.6666578400000001  0.5  1.0000
+  Ga  Ga1       1.0  0.33330204999999996  0.33334782  0.5  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Co4Sb4S4
+_chemical_formula_sum              "Co4 Sb4 S4"
+_cell_length_a       5.88860948
+_cell_length_b       5.88860948
+_cell_length_c       5.88860948
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Co  Co1       1.0  0.48047832999999995  0.9804783299999998  0.5195216699999999  1.0000
+  Co  Co2       1.0  0.9804783299999998  0.5195216699999999  0.48047832999999995  1.0000
+  Co  Co3       1.0  0.5195216699999999  0.48047832999999995  0.9804783299999998  1.0000
+  Co  Co4       1.0  0.01952167  0.01952167  0.01952167  1.0000
+  Sb  Sb1       1.0  0.12781566999999996  0.62781567  0.87218433  1.0000
+  Sb  Sb2       1.0  0.62781567  0.87218433  0.12781566999999996  1.0000
+  Sb  Sb3       1.0  0.87218433  0.12781566999999996  0.62781567  1.0000
+  Sb  Sb4       1.0  0.37218432999999995  0.37218432999999995  0.37218432999999995  1.0000
+  S   S1        1.0  0.8774896  0.3774895999999999  0.12251039999999999  1.0000
+  S   S2        1.0  0.3774895999999999  0.12251039999999999  0.8774896  1.0000
+  S   S3        1.0  0.12251039999999999  0.8774896  0.3774895999999999  1.0000
+  S   S4        1.0  0.6225104  0.6225104  0.6225104  1.0000

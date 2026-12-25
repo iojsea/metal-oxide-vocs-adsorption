@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Tl2Co2Cl6
+_chemical_formula_sum              "Tl2 Co2 Cl6"
+_cell_length_a       6.92366802
+_cell_length_b       6.923668433362672
+_cell_length_c       5.81719207
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.99999802504595
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Tl  Tl1       1.0  0.6666670000000001  0.333333  0.75  1.0000
+  Tl  Tl2       1.0  0.333333  0.666667  0.25  1.0000
+  Co  Co1       1.0  0.0  0.0  0.0  1.0000
+  Co  Co2       1.0  0.0  0.0  0.5  1.0000
+  Cl  Cl1       1.0  0.15942404000000002  0.84057596  0.75  1.0000
+  Cl  Cl2       1.0  0.68115192  0.84057596  0.75  1.0000
+  Cl  Cl3       1.0  0.8405759600000001  0.6811519199999999  0.25  1.0000
+  Cl  Cl4       1.0  0.8405759600000001  0.15942404  0.25  1.0000
+  Cl  Cl5       1.0  0.15942404000000002  0.31884808  0.75  1.0000
+  Cl  Cl6       1.0  0.31884808000000003  0.15942404  0.25  1.0000

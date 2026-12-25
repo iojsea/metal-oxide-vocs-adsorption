@@ -1,0 +1,11 @@
+{
+  "surface": "Fe2O3_110",
+  "target_source": "Exp07_prediction",
+  "best_epoch": 159,
+  "train": 571,
+  "val": 82,
+  "test": 163,
+  "r2": 0.8992333657686978,
+  "mae": 0.10182088814630098,
+  "rmse": 0.13524039937508406
+}

@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       GeSbTe3
+_chemical_formula_sum              "Ge1 Sb1 Te3"
+_cell_length_a       4.251487546073088
+_cell_length_b       4.2514882
+_cell_length_c       10.27348734609213
+_cell_angle_alpha    90.0
+_cell_angle_beta     78.05834411295075
+_cell_angle_gamma    120.00000508803764
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.19564511999999998  0.5978225599999999  0.20653233  1.0000
+  Sb  Sb1       1.0  0.79540021  0.3977001  0.80689969  1.0000
+  Te  Te1       1.0  0.99671948  0.9983597399999999  0.00492078  1.0000
+  Te  Te2       1.0  0.5851501299999999  0.7925750699999999  0.6222748000000001  1.0000
+  Te  Te3       1.0  0.42708505999999996  0.21354252999999998  0.35937241000000003  1.0000

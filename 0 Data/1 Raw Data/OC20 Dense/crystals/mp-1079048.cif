@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       V6P2N2
+_chemical_formula_sum              "V6 P2 N2"
+_cell_length_a       3.13271557
+_cell_length_b       5.107152429746478
+_cell_length_c       7.42577749
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    107.86040005943991
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.06590559  0.13181118  0.25  1.0000
+  V   V2        1.0  0.93409441  0.86818882  0.7499999999999999  1.0000
+  V   V3        1.0  0.36557476999999994  0.7311495399999999  0.44900718  1.0000
+  V   V4        1.0  0.6344252299999998  0.26885046  0.5509928199999999  1.0000
+  V   V5        1.0  0.36557476999999994  0.7311495399999999  0.050992819999999994  1.0000
+  V   V6        1.0  0.6344252299999998  0.26885046  0.94900718  1.0000
+  P   P1        1.0  0.7483833999999999  0.49676678999999996  0.25  1.0000
+  P   P2        1.0  0.2516166  0.50323321  0.7499999999999999  1.0000
+  N   N1        1.0  0.0  0.0  0.5  1.0000
+  N   N2        1.0  0.0  0.0  0.0  1.0000

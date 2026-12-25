@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ca2Sn2Au2
+_chemical_formula_sum              "Ca2 Sn2 Au2"
+_cell_length_a       4.86180889
+_cell_length_b       6.12187426837514
+_cell_length_c       6.12187426837514
+_cell_angle_alpha    75.06950527772592
+_cell_angle_beta     66.60392010281203
+_cell_angle_gamma    66.60392010281203
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.6870304299999999  0.31296957000000003  0.3129695699999999  1.0000
+  Ca  Ca2       1.0  0.6188639300000001  0.88113607  0.8811360699999998  1.0000
+  Sn  Sn1       1.0  0.9870608600000003  0.30780626000000005  0.7180720199999998  1.0000
+  Sn  Sn2       1.0  0.9870608600000002  0.7180720199999999  0.3078062599999999  1.0000
+  Au  Au1       1.0  0.31770196000000034  0.9040110299999999  0.4605850599999999  1.0000
+  Au  Au2       1.0  0.31770196000000006  0.46058505999999994  0.9040110299999999  1.0000

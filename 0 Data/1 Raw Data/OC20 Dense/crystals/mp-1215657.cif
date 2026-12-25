@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Zn9Ga3Mo2
+_chemical_formula_sum              "Zn9 Ga3 Mo2"
+_cell_length_a       5.531927991510855
+_cell_length_b       5.531569511600105
+_cell_length_c       8.882035947595586
+_cell_angle_alpha    90.00432972368803
+_cell_angle_beta     90.00360772975802
+_cell_angle_gamma    59.98709368685922
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.5  0.0  0.0  1.0000
+  Zn  Zn2       1.0  0.0  0.5  0.0  1.0000
+  Zn  Zn3       1.0  0.5  0.49999999999999994  0.0  1.0000
+  Zn  Zn4       1.0  0.15984519  0.68030186  0.75525354  1.0000
+  Zn  Zn5       1.0  0.68026654  0.15987021000000004  0.7552711500000001  1.0000
+  Zn  Zn6       1.0  0.15983939  0.15984921  0.7551550600000001  1.0000
+  Zn  Zn7       1.0  0.84015481  0.3196981400000001  0.24474646  1.0000
+  Zn  Zn8       1.0  0.31973346  0.8401297900000001  0.24472885000000003  1.0000
+  Zn  Zn9       1.0  0.8401606100000001  0.8401507899999998  0.24484494000000004  1.0000
+  Ga  Ga1       1.0  0.5  0.0  0.5000000000000001  1.0000
+  Ga  Ga2       1.0  0.0  0.5000000000000001  0.5  1.0000
+  Ga  Ga3       1.0  0.5  0.49999999999999994  0.5  1.0000
+  Mo  Mo1       1.0  0.33340682  0.33334861000000005  0.25993567000000006  1.0000
+  Mo  Mo2       1.0  0.66659318  0.66665139  0.74006433  1.0000

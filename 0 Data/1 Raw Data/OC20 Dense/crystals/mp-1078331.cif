@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Sb4Te6
+_chemical_formula_sum              "Sb4 Te6"
+_cell_length_a       4.3444256
+_cell_length_b       8.404848645589892
+_cell_length_c       9.979815134750751
+_cell_angle_alpha    94.93732366018152
+_cell_angle_beta     90.0
+_cell_angle_gamma    104.97796700692014
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sb  Sb1       1.0  0.9742065900000001  0.94841317  0.20911135  1.0000
+  Sb  Sb2       1.0  0.025793409999999996  0.05158682999999999  0.7908886499999999  1.0000
+  Sb  Sb3       1.0  0.23616395  0.4723279  0.19389572  1.0000
+  Sb  Sb4       1.0  0.76383605  0.5276721  0.80610428  1.0000
+  Te  Te1       1.0  0.8319091  0.6638182  0.36768537  1.0000
+  Te  Te2       1.0  0.1680909  0.3361818  0.6323146300000001  1.0000
+  Te  Te3       1.0  0.4332803  0.86656059  0.64323858  1.0000
+  Te  Te4       1.0  0.5667197  0.13343941  0.35676142  1.0000
+  Te  Te5       1.0  0.6421769400000001  0.28435389000000005  0.002774050000000002  1.0000
+  Te  Te6       1.0  0.35782306  0.71564611  0.99722595  1.0000

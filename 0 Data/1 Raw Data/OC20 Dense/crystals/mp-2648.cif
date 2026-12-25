@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       S2Nb
+_chemical_formula_sum              "S2 Nb1"
+_cell_length_a       3.3740138013082195
+_cell_length_b       3.3752563976306122
+_cell_length_c       11.67546610106431
+_cell_angle_alpha    85.85853873747723
+_cell_angle_beta     81.69215944982923
+_cell_angle_gamma    60.012177403612185
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.8124840600000001  0.51151183  0.8635200599999999  1.0000
+  S   S2        1.0  0.67600412  0.51151183  0.13647994  1.0000
+  Nb  Nb1       1.0  0.07756183  0.84487634  0.0  1.0000

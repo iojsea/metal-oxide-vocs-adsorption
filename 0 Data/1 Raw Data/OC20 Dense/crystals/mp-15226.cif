@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       N2CrW
+_chemical_formula_sum              "N2 Cr1 W1"
+_cell_length_a       5.590585540122824
+_cell_length_b       5.590585534525058
+_cell_length_c       5.59058554248775
+_cell_angle_alpha    29.670894615284848
+_cell_angle_beta     29.670894792551056
+_cell_angle_gamma    29.67089460018599
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.41695102  0.4169510200000001  0.4169510199999998  1.0000
+  N   N2        1.0  0.24736768000000012  0.24736768000000003  0.24736767999999995  1.0000
+  Cr  Cr1       1.0  0.8320935100000003  0.8320935099999999  0.8320935099999995  1.0000
+  W   W1        1.0  0.9983877899999996  0.9983877899999999  0.9983877900000002  1.0000

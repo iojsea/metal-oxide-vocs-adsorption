@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       K2Sb4
+_chemical_formula_sum              "K2 Sb4"
+_cell_length_a       4.36274372326393
+_cell_length_b       7.282401642479609
+_cell_length_c       7.6068232395383655
+_cell_angle_alpha    93.41331072272953
+_cell_angle_beta     106.66438948136748
+_cell_angle_gamma    89.99999995183201
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  K   K1        1.0  0.63426237  0.62961016  0.26852475  1.0000
+  K   K2        1.0  0.36573763  0.37038984  0.7314752499999999  1.0000
+  Sb  Sb1       1.0  0.31454378  0.8718721800000001  0.62908757  1.0000
+  Sb  Sb2       1.0  0.68545622  0.12812782  0.37091243  1.0000
+  Sb  Sb3       1.0  0.05218267  0.18059661  0.10436534  1.0000
+  Sb  Sb4       1.0  0.94781733  0.81940339  0.89563466  1.0000

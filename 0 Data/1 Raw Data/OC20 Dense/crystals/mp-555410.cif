@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Zn4S4
+_chemical_formula_sum              "Zn4 S4"
+_cell_length_a       12.947206696786807
+_cell_length_b       12.947206835446066
+_cell_length_c       12.947207060846837
+_cell_angle_alpha    17.318692278275854
+_cell_angle_beta     17.318690316862043
+_cell_angle_gamma    17.31869318320048
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.4166563399999998  0.41665634000000007  0.4166563400000002  1.0000
+  Zn  Zn2       1.0  3.2789999999999996e-05  3.279e-05  3.279000000000001e-05  1.0000
+  Zn  Zn3       1.0  0.5833726899999997  0.5833726899999999  0.5833726900000005  1.0000
+  Zn  Zn4       1.0  0.8333218799999997  0.8333218800000001  0.83332188  1.0000
+  S   S1        1.0  0.6459137599999998  0.6459137600000001  0.6459137600000001  1.0000
+  S   S2        1.0  0.89584225  0.8958422500000001  0.8958422499999994  1.0000
+  S   S3        1.0  0.47912074  0.47912074  0.47912074  1.0000
+  S   S4        1.0  0.06250553999999998  0.06250553999999998  0.06250554000000003  1.0000

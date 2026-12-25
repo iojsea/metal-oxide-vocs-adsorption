@@ -1,0 +1,39 @@
+data_image0
+_chemical_formula_structural       Al12Re2
+_chemical_formula_sum              "Al12 Re2"
+_cell_length_a       5.080717381639172
+_cell_length_b       5.080717370796543
+_cell_length_c       9.10397713
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    98.13535305477431
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.3244805599999999  0.6755194399999999  0.0  1.0000
+  Al  Al2       1.0  0.67551944  0.3244805599999999  0.5  1.0000
+  Al  Al3       1.0  0.67551944  0.3244805599999999  0.0  1.0000
+  Al  Al4       1.0  0.3244805599999999  0.6755194399999999  0.5  1.0000
+  Al  Al5       1.0  0.13113115  0.13113115  0.60043325  1.0000
+  Al  Al6       1.0  0.86886885  0.86886885  0.10043325  1.0000
+  Al  Al7       1.0  0.13113115  0.13113115  0.8995667499999999  1.0000
+  Al  Al8       1.0  0.86886885  0.86886885  0.39956675  1.0000
+  Al  Al9       1.0  0.38866992  0.028683119999999996  0.25  1.0000
+  Al  Al10      1.0  0.6113300799999999  0.97131688  0.75  1.0000
+  Al  Al11      1.0  0.02868311999999999  0.38866991999999995  0.25  1.0000
+  Al  Al12      1.0  0.97131688  0.61133008  0.75  1.0000
+  Re  Re1       1.0  0.54419385  0.54419385  0.25  1.0000
+  Re  Re2       1.0  0.45580614999999997  0.45580615  0.75  1.0000

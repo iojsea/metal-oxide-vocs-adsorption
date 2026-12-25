@@ -1,0 +1,28 @@
+data_image0
+_chemical_formula_structural       Zn3
+_chemical_formula_sum              "Zn3"
+_cell_length_a       2.7054087741784123
+_cell_length_b       2.7054087741784123
+_cell_length_c       7.7159793510943375
+_cell_angle_alpha    80.09211590160058
+_cell_angle_beta     99.90788409839942
+_cell_angle_gamma    119.95515694293604
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.0  0.0  0.0  1.0000
+  Zn  Zn2       1.0  0.77818366  0.22181634  0.33401294  1.0000
+  Zn  Zn3       1.0  0.22181633999999997  0.77818366  0.6659860599999999  1.0000

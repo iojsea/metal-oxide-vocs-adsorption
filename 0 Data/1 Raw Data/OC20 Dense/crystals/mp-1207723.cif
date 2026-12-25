@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       YGa6Co6
+_chemical_formula_sum              "Y1 Ga6 Co6"
+_cell_length_a       5.06681704
+_cell_length_b       6.50385240398715
+_cell_length_c       6.50385240398715
+_cell_angle_alpha    83.75659177735865
+_cell_angle_beta     67.07510130110026
+_cell_angle_gamma    67.07510130110026
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.0  0.0  0.0  1.0000
+  Ga  Ga1       1.0  0.49999999999999994  0.18877216000000005  0.8112278400000001  1.0000
+  Ga  Ga2       1.0  0.49999999999999994  0.8112278400000001  0.18877216000000005  1.0000
+  Ga  Ga3       1.0  0.34120377  0.6587962300000001  0.6587962300000001  1.0000
+  Ga  Ga4       1.0  0.65879623  0.3412037700000001  0.3412037700000001  1.0000
+  Ga  Ga5       1.0  2.1911646224059367e-17  0.34587021999999995  0.65412978  1.0000
+  Ga  Ga6       1.0  0.9999999999999999  0.6541297800000001  0.34587022000000006  1.0000
+  Co  Co1       1.0  0.5  0.0  0.5  1.0000
+  Co  Co2       1.0  0.5  0.5  0.0  1.0000
+  Co  Co3       1.0  0.0  0.5  0.0  1.0000
+  Co  Co4       1.0  0.0  0.0  0.5  1.0000
+  Co  Co5       1.0  0.26144030000000007  0.23855970000000004  0.23855970000000004  1.0000
+  Co  Co6       1.0  0.7385596999999998  0.7614403000000001  0.7614403000000001  1.0000

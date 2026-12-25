@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       HfCu3
+_chemical_formula_sum              "Hf1 Cu3"
+_cell_length_a       4.363627018009002
+_cell_length_b       4.363627378630787
+_cell_length_c       4.363619918653092
+_cell_angle_alpha    60.00002942873784
+_cell_angle_beta     60.000087589398696
+_cell_angle_gamma    59.99997925511551
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.7500003499999999  0.7500009800000003  0.7499998199999998  1.0000
+  Cu  Cu1       1.0  3.7899999997151336e-06  0.9999924100000003  0.9999983999999997  1.0000
+  Cu  Cu2       1.0  0.49999850999999995  0.5000064700000001  0.5000023699999999  1.0000
+  Cu  Cu3       1.0  0.24999835000000004  0.25000113  0.25000040999999995  1.0000

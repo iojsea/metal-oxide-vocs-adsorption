@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Mn2Cu2Se8
+_chemical_formula_sum              "Mn2 Cu2 Se8"
+_cell_length_a       6.0961318
+_cell_length_b       6.110445069965736
+_cell_length_c       6.039745489688802
+_cell_angle_alpha    89.56801996433705
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.5  0.5  0.0  1.0000
+  Mn  Mn2       1.0  0.0  0.0  0.0  1.0000
+  Cu  Cu1       1.0  0.5  0.0  0.5  1.0000
+  Cu  Cu2       1.0  0.0  0.5  0.49999999999999994  1.0000
+  Se  Se1       1.0  0.8868387700000001  0.38923475999999996  0.11454765  1.0000
+  Se  Se2       1.0  0.38683877  0.11076524  0.88545235  1.0000
+  Se  Se3       1.0  0.11017604000000002  0.88755325  0.38733878  1.0000
+  Se  Se4       1.0  0.61017604  0.61244675  0.61266122  1.0000
+  Se  Se5       1.0  0.11316123000000002  0.61076524  0.8854523499999999  1.0000
+  Se  Se6       1.0  0.61316123  0.88923476  0.11454765  1.0000
+  Se  Se7       1.0  0.8898239600000001  0.11244675  0.6126612199999999  1.0000
+  Se  Se8       1.0  0.38982396  0.38755325  0.38733877999999994  1.0000

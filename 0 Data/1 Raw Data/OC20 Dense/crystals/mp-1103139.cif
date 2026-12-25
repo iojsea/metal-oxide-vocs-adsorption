@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ca8Hg4
+_chemical_formula_sum              "Ca8 Hg4"
+_cell_length_a       5.22244473
+_cell_length_b       7.57507295
+_cell_length_c       10.09677277
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.75  0.47057026999999996  0.68864716  1.0000
+  Ca  Ca2       1.0  0.75  0.97057027  0.81135284  1.0000
+  Ca  Ca3       1.0  0.25  0.52942973  0.31135284  1.0000
+  Ca  Ca4       1.0  0.25  0.029429729999999998  0.18864716000000004  1.0000
+  Ca  Ca5       1.0  0.75  0.34083072999999997  0.06789521  1.0000
+  Ca  Ca6       1.0  0.75  0.84083073  0.43210479  1.0000
+  Ca  Ca7       1.0  0.25  0.65916927  0.93210479  1.0000
+  Ca  Ca8       1.0  0.25  0.15916927  0.56789521  1.0000
+  Hg  Hg1       1.0  0.75  0.76887804  0.11385049000000001  1.0000
+  Hg  Hg2       1.0  0.75  0.26887803999999993  0.38614951000000003  1.0000
+  Hg  Hg3       1.0  0.25  0.23112196  0.8861495100000001  1.0000
+  Hg  Hg4       1.0  0.25  0.73112196  0.61385049  1.0000

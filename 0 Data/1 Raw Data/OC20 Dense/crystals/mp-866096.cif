@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       HfZnCo2
+_chemical_formula_sum              "Hf1 Zn1 Co2"
+_cell_length_a       4.270059268753463
+_cell_length_b       4.270059374818413
+_cell_length_c       4.270059990001837
+_cell_angle_alpha    59.99986113554116
+_cell_angle_beta     59.999837854526916
+_cell_angle_gamma    59.999867161196924
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.24999969999999994  0.24999969  0.24999944000000004  1.0000
+  Zn  Zn1       1.0  0.74999925  0.7499992700000003  0.7499993299999999  1.0000
+  Co  Co1       1.0  0.9999998199999998  0.9999997499999999  0.9999999200000004  1.0000
+  Co  Co2       1.0  0.49999922  0.49999929  0.49999931  1.0000

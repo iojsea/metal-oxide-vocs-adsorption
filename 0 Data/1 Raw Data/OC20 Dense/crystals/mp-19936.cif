@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       ScMn6Ge6
+_chemical_formula_sum              "Sc1 Mn6 Ge6"
+_cell_length_a       5.09569319
+_cell_length_b       5.095693185394377
+_cell_length_c       8.03772704
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    119.9999999649813
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.0  0.0  0.5  1.0000
+  Mn  Mn1       1.0  0.5  0.5  0.25061876  1.0000
+  Mn  Mn2       1.0  0.0  0.5  0.25061876  1.0000
+  Mn  Mn3       1.0  0.5  0.0  0.74938124  1.0000
+  Mn  Mn4       1.0  0.5  0.5  0.74938124  1.0000
+  Mn  Mn5       1.0  0.0  0.5  0.74938124  1.0000
+  Mn  Mn6       1.0  0.5  0.0  0.25061876  1.0000
+  Ge  Ge1       1.0  0.0  0.0  0.83857215  1.0000
+  Ge  Ge2       1.0  0.33333333  0.66666667  0.5  1.0000
+  Ge  Ge3       1.0  0.66666667  0.33333333  0.5  1.0000
+  Ge  Ge4       1.0  0.33333333  0.66666667  0.0  1.0000
+  Ge  Ge5       1.0  0.66666667  0.33333333  0.0  1.0000
+  Ge  Ge6       1.0  0.0  0.0  0.16142784999999998  1.0000

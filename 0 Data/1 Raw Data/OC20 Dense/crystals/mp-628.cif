@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Zr4Co2
+_chemical_formula_sum              "Zr4 Co2"
+_cell_length_a       5.2990869064667265
+_cell_length_b       5.2990869064667265
+_cell_length_c       5.2990869064667265
+_cell_angle_alpha    105.95943028832046
+_cell_angle_beta     105.95943028832046
+_cell_angle_gamma    116.74924777708833
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.8275758600000002  0.32757586000000005  0.15515172000000002  1.0000
+  Zr  Zr2       1.0  0.17242414000000014  0.6724241400000002  0.8448482800000001  1.0000
+  Zr  Zr3       1.0  0.6724241399999998  0.82757586  0.5000000000000001  1.0000
+  Zr  Zr4       1.0  0.3275758600000001  0.17242414  0.5  1.0000
+  Co  Co1       1.0  0.7500000000000001  0.7500000000000001  0.0  1.0000
+  Co  Co2       1.0  0.25  0.25  0.0  1.0000

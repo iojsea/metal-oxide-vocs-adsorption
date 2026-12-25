@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Al3Os2
+_chemical_formula_sum              "Al3 Os2"
+_cell_length_a       3.1419520677538193
+_cell_length_b       3.1419520639771483
+_cell_length_c       7.499242511550692
+_cell_angle_alpha    102.09215194006295
+_cell_angle_beta     102.09215188866422
+_cell_angle_gamma    90.00000007733523
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.0  0.0  0.0  1.0000
+  Al  Al2       1.0  0.19625972  0.19625971999999997  0.39251942999999995  1.0000
+  Al  Al3       1.0  0.80374028  0.8037402799999999  0.6074805699999999  1.0000
+  Os  Os1       1.0  0.3935246  0.39352459999999995  0.7870492  1.0000
+  Os  Os2       1.0  0.6064754  0.6064754  0.21295079999999997  1.0000

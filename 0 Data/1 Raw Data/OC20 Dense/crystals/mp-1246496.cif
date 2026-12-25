@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Sr2CuN2
+_chemical_formula_sum              "Sr2 Cu1 N2"
+_cell_length_a       3.86357555
+_cell_length_b       3.87380794
+_cell_length_c       6.987408656831545
+_cell_angle_alpha    106.0931140740269
+_cell_angle_beta     106.0494557733161
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.15239719000000004  0.15239718999999996  0.80479337  1.0000
+  Sr  Sr2       1.0  0.84760281  0.84760281  0.19520663  1.0000
+  Cu  Cu1       1.0  0.5  0.5  0.5  1.0000
+  N   N1        1.0  0.64247467  0.64247467  0.78495035  1.0000
+  N   N2        1.0  0.35752533000000003  0.35752533  0.21504965  1.0000

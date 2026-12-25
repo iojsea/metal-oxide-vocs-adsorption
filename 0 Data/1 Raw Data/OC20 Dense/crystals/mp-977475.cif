@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       ZrInPd2
+_chemical_formula_sum              "Zr1 In1 Pd2"
+_cell_length_a       4.719985594429915
+_cell_length_b       4.721187281895284
+_cell_length_c       4.7228103359791165
+_cell_angle_alpha    60.05514215118724
+_cell_angle_beta     60.07295063395456
+_cell_angle_gamma    60.07429539178881
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.75005067  0.75004721  0.7499665799999999  1.0000
+  In  In1       1.0  0.24995517000000003  0.24998807999999997  0.25003344  1.0000
+  Pd  Pd1       1.0  0.9999815800000001  0.9999877000000001  3.242999999990511e-05  1.0000
+  Pd  Pd2       1.0  0.50001158  0.49997600000000003  0.49996654999999995  1.0000

@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       S4MnGa2
+_chemical_formula_sum              "S4 Mn1 Ga2"
+_cell_length_a       5.486880177567205
+_cell_length_b       5.486880173364343
+_cell_length_c       6.46521969468791
+_cell_angle_alpha    115.108784710929
+_cell_angle_beta     115.10878480104236
+_cell_angle_gamma    89.99999999841621
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  S   S1        1.0  0.8815483900000001  0.8654357  0.24220070999999999  1.0000
+  S   S2        1.0  0.62323499  0.11845161000000001  0.75779929  1.0000
+  S   S3        1.0  0.1345643  0.63934768  0.7577992899999998  1.0000
+  S   S4        1.0  0.3606523200000001  0.37676501  0.24220070999999999  1.0000
+  Mn  Mn1       1.0  0.75  0.24999999999999994  0.4999999999999999  1.0000
+  Ga  Ga1       1.0  0.25  0.75  0.49999999999999994  1.0000
+  Ga  Ga2       1.0  0.0  0.0  0.0  1.0000

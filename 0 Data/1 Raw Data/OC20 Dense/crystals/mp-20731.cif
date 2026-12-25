@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Se4In2Hg
+_chemical_formula_sum              "Se4 In2 Hg1"
+_cell_length_a       6.089998744097175
+_cell_length_b       6.089998733051679
+_cell_length_c       7.383820940562122
+_cell_angle_alpha    114.35493569557603
+_cell_angle_beta     114.35493566132128
+_cell_angle_gamma    89.99999995924911
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Se  Se1       1.0  0.86224592  0.9008934600000001  0.2757203700000001  1.0000
+  Se  Se2       1.0  0.6251730899999999  0.13775408000000003  0.7242796299999998  1.0000
+  Se  Se3       1.0  0.09910653999999999  0.58652556  0.7242796299999998  1.0000
+  Se  Se4       1.0  0.41347443999999994  0.37482691000000007  0.27572037  1.0000
+  In  In1       1.0  0.25  0.75  0.5  1.0000
+  In  In2       1.0  0.5  0.5  0.0  1.0000
+  Hg  Hg1       1.0  0.0  0.0  0.0  1.0000

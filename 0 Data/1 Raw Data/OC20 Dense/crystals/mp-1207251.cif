@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Rb6Bi4
+_chemical_formula_sum              "Rb6 Bi4"
+_cell_length_a       7.321085021207981
+_cell_length_b       7.321085021207981
+_cell_length_c       10.198762500751197
+_cell_angle_alpha    101.19858779336857
+_cell_angle_beta     101.19858779336857
+_cell_angle_gamma    91.92147146145436
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rb  Rb1       1.0  0.6603178299999999  0.7546457599999999  0.9753758400000001  1.0000
+  Rb  Rb2       1.0  0.33968217  0.24535424  0.024624159999999992  1.0000
+  Rb  Rb3       1.0  0.24535424000000003  0.33968217000000006  0.5246241600000001  1.0000
+  Rb  Rb4       1.0  0.75464576  0.66031783  0.47537584  1.0000
+  Rb  Rb5       1.0  0.8326069999999999  0.16739299999999996  0.75  1.0000
+  Rb  Rb6       1.0  0.16739299999999996  0.832607  0.25  1.0000
+  Bi  Bi1       1.0  0.30774432000000007  0.88243913  0.65768262  1.0000
+  Bi  Bi2       1.0  0.6922556799999999  0.11756087  0.34231738  1.0000
+  Bi  Bi3       1.0  0.11756086999999994  0.6922556799999999  0.84231738  1.0000
+  Bi  Bi4       1.0  0.88243913  0.30774432000000007  0.15768262  1.0000

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       VFeRu2
+_chemical_formula_sum              "V1 Fe1 Ru2"
+_cell_length_a       4.196723880968385
+_cell_length_b       4.196723626410038
+_cell_length_c       4.1967235132729925
+_cell_angle_alpha    59.999953739027475
+_cell_angle_beta     59.99995752908404
+_cell_angle_gamma    59.999957863501514
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  V   V1        1.0  0.7499980499999999  0.74999805  0.7499979800000002  1.0000
+  Fe  Fe1       1.0  0.24999894000000006  0.24999898999999992  0.2499990700000001  1.0000
+  Ru  Ru1       1.0  1.9999999900560493e-08  1.0000000099439529e-08  0.99999999  1.0000
+  Ru  Ru2       1.0  0.5000009900000002  0.5000009399999997  0.5000009700000001  1.0000

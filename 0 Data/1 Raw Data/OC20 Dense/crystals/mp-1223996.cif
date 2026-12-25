@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       InCuS2
+_chemical_formula_sum              "In1 Cu1 S2"
+_cell_length_a       3.9969254304578317
+_cell_length_b       3.99768868
+_cell_length_c       6.630883099334136
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.01475901485084
+_cell_angle_gamma    59.99368308614089
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.33327214  0.33336393  0.97253874  1.0000
+  Cu  Cu1       1.0  0.6665804699999999  0.66670976  0.52012543  1.0000
+  S   S1        1.0  0.6666943899999999  0.6666528000000002  0.15685944  1.0000
+  S   S2        1.0  0.333453  0.3332735  0.6004764  1.0000

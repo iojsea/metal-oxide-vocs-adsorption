@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Sb2TeSe2
+_chemical_formula_sum              "Sb2 Te1 Se2"
+_cell_length_a       10.615233635964527
+_cell_length_b       10.615233451413566
+_cell_length_c       10.615234386831123
+_cell_angle_alpha    22.80635009834932
+_cell_angle_beta     22.806352281729243
+_cell_angle_gamma    22.806352932903295
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sb  Sb1       1.0  0.59919541  0.5991954099999998  0.5991954100000003  1.0000
+  Sb  Sb2       1.0  0.4008045900000002  0.4008045899999999  0.40080459000000007  1.0000
+  Te  Te1       1.0  0.0  0.0  0.0  1.0000
+  Se  Se1       1.0  0.21671612000000007  0.21671611999999998  0.21671612  1.0000
+  Se  Se2       1.0  0.7832838799999998  0.7832838799999999  0.7832838800000006  1.0000

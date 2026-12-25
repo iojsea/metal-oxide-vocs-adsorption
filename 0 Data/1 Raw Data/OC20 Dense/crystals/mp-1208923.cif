@@ -1,0 +1,45 @@
+data_image0
+_chemical_formula_structural       Sr4Tl8Hg8
+_chemical_formula_sum              "Sr4 Tl8 Hg8"
+_cell_length_a       5.15241255
+_cell_length_b       11.21041903
+_cell_length_c       11.21041903
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sr  Sr1       1.0  0.0  0.35350729  0.35350729  1.0000
+  Sr  Sr2       1.0  0.0  0.64649271  0.64649271  1.0000
+  Sr  Sr3       1.0  0.5  0.14649271  0.85350729  1.0000
+  Sr  Sr4       1.0  0.5  0.85350729  0.14649271  1.0000
+  Tl  Tl1       1.0  0.0  0.028084000000000005  0.64331438  1.0000
+  Tl  Tl2       1.0  0.0  0.971916  0.35668562  1.0000
+  Tl  Tl3       1.0  0.5  0.85668562  0.528084  1.0000
+  Tl  Tl4       1.0  0.5  0.47191600000000006  0.14331438  1.0000
+  Tl  Tl5       1.0  0.5  0.14331438  0.47191600000000006  1.0000
+  Tl  Tl6       1.0  0.5  0.528084  0.85668562  1.0000
+  Tl  Tl7       1.0  0.0  0.64331438  0.028084000000000005  1.0000
+  Tl  Tl8       1.0  0.0  0.35668562  0.971916  1.0000
+  Hg  Hg1       1.0  0.0  0.31104981  0.68895019  1.0000
+  Hg  Hg2       1.0  0.0  0.68895019  0.31104981  1.0000
+  Hg  Hg3       1.0  0.5  0.81104981  0.81104981  1.0000
+  Hg  Hg4       1.0  0.5  0.18895019  0.18895019  1.0000
+  Hg  Hg5       1.0  0.0  0.09431326  0.09431326  1.0000
+  Hg  Hg6       1.0  0.0  0.9056867400000002  0.9056867400000002  1.0000
+  Hg  Hg7       1.0  0.5  0.40568674000000005  0.59431326  1.0000
+  Hg  Hg8       1.0  0.5  0.59431326  0.40568674000000005  1.0000

@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       P2S6Mn2
+_chemical_formula_sum              "P2 S6 Mn2"
+_cell_length_a       5.9121852708656135
+_cell_length_b       5.912185270259156
+_cell_length_c       7.2624196945433654
+_cell_angle_alpha    97.69688993473343
+_cell_angle_beta     97.69688987484689
+_cell_angle_gamma    120.01761603518355
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  P   P1        1.0  0.05070742000000001  0.050707419999999996  0.15333861999999998  1.0000
+  P   P2        1.0  0.9492925799999999  0.9492925799999999  0.8466613799999999  1.0000
+  S   S1        1.0  0.39920791000000005  0.07432441  0.22529069000000002  1.0000
+  S   S2        1.0  0.9256755900000001  0.6007920899999999  0.77470931  1.0000
+  S   S3        1.0  0.2507725900000001  0.25077259  0.77480607  1.0000
+  S   S4        1.0  0.74922741  0.7492274099999999  0.22519393000000001  1.0000
+  S   S5        1.0  0.60079209  0.92567559  0.77470931  1.0000
+  S   S6        1.0  0.07432441000000004  0.39920791000000005  0.22529069  1.0000
+  Mn  Mn1       1.0  0.33323684  0.66676316  0.0  1.0000
+  Mn  Mn2       1.0  0.6667631600000001  0.33323684  0.0  1.0000

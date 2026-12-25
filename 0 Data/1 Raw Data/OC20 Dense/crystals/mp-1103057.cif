@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ge2Pd10
+_chemical_formula_sum              "Ge2 Pd10"
+_cell_length_a       4.848236504338967
+_cell_length_b       4.848236504338967
+_cell_length_c       8.578549499781067
+_cell_angle_alpha    94.58438911960168
+_cell_angle_beta     94.58438911960168
+_cell_angle_gamma    108.91724504800163
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.79899865  0.7532295  0.29176536  1.0000
+  Ge  Ge2       1.0  0.24677049999999995  0.20100134999999997  0.70823464  1.0000
+  Pd  Pd1       1.0  0.8339695799999999  0.16603042000000004  0.49999999999999994  1.0000
+  Pd  Pd2       1.0  0.21106040000000004  0.7889396  0.5  1.0000
+  Pd  Pd3       1.0  0.29907516999999995  0.77158793  0.17388906999999998  1.0000
+  Pd  Pd4       1.0  0.22841206999999997  0.70092483  0.82611093  1.0000
+  Pd  Pd5       1.0  0.8173960499999999  0.25330769000000003  0.17392834  1.0000
+  Pd  Pd6       1.0  0.74669231  0.18260394999999996  0.82607166  1.0000
+  Pd  Pd7       1.0  0.36781302999999993  0.3224978  0.35250624  1.0000
+  Pd  Pd8       1.0  0.6775021999999999  0.63218697  0.64749376  1.0000
+  Pd  Pd9       1.0  0.27945219999999993  0.23314217999999998  0.0073704899999999934  1.0000
+  Pd  Pd10      1.0  0.7668578199999999  0.7205478  0.99262951  1.0000

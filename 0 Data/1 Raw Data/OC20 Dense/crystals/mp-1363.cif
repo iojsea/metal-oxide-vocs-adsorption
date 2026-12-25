@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Na4Au2
+_chemical_formula_sum              "Na4 Au2"
+_cell_length_a       5.6918324587084514
+_cell_length_b       6.046537311428859
+_cell_length_c       6.046537307885873
+_cell_angle_alpha    77.20114079103425
+_cell_angle_beta     61.922284025432745
+_cell_angle_gamma    61.92228395785263
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Na  Na1       1.0  0.8297403300000001  0.49999999999999994  0.84051934  1.0000
+  Na  Na2       1.0  0.67025967  0.15948066  0.49999999999999994  1.0000
+  Na  Na3       1.0  0.17025966999999995  0.49999999999999994  0.15948066000000002  1.0000
+  Na  Na4       1.0  0.3297403300000001  0.8405193399999998  0.49999999999999994  1.0000
+  Au  Au1       1.0  0.75  0.0  3.6829199131698424e-17  1.0000
+  Au  Au2       1.0  0.25  0.0  0.0  1.0000

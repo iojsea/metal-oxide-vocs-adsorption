@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zr4V4Cu4
+_chemical_formula_sum              "Zr4 V4 Cu4"
+_cell_length_a       5.196298825893007
+_cell_length_b       5.196460985707381
+_cell_length_c       8.46610481
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    58.88134487209042
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.32834634  0.3283390400000001  0.56516992  1.0000
+  Zr  Zr2       1.0  0.66447678  0.66450192  0.43878547999999995  1.0000
+  Zr  Zr3       1.0  0.66447678  0.66450192  0.06121452  1.0000
+  Zr  Zr4       1.0  0.32834634  0.3283390400000001  0.93483008  1.0000
+  V   V1        1.0  0.8353822300000001  0.83537418  0.75  1.0000
+  V   V2        1.0  0.17633293000000003  0.65355636  0.25  1.0000
+  V   V3        1.0  0.65357187  0.17631932999999994  0.25  1.0000
+  V   V4        1.0  0.17731478  0.17730599999999996  0.25  1.0000
+  Cu  Cu1       1.0  0.00021549000000000004  0.0002163  0.5029331499999999  1.0000
+  Cu  Cu2       1.0  0.00021549000000000004  0.0002163  0.9970668499999998  1.0000
+  Cu  Cu3       1.0  0.8321947100000001  0.33912853999999987  0.75  1.0000
+  Cu  Cu4       1.0  0.33912626000000007  0.8322010699999999  0.75  1.0000

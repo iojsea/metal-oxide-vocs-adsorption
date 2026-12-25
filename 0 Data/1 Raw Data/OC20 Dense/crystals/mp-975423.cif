@@ -1,0 +1,34 @@
+data_image0
+_chemical_formula_structural       Mn3Ni3P3
+_chemical_formula_sum              "Mn3 Ni3 P3"
+_cell_length_a       5.8041529
+_cell_length_b       5.8038164852742335
+_cell_length_c       3.43439808
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00190585312566
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mn  Mn1       1.0  0.60038448  1.6457519723256815e-25  0.499999  1.0000
+  Mn  Mn2       1.0  0.99993922  0.60034168  0.499999  1.0000
+  Mn  Mn3       1.0  0.3995965399999999  0.39965831999999996  0.499999  1.0000
+  Ni  Ni1       1.0  0.25762094  0.0  0.0  1.0000
+  Ni  Ni2       1.0  0.99996352  0.25759396999999995  0.0  1.0000
+  Ni  Ni3       1.0  0.74237054  0.74240803  0.0  1.0000
+  P   P1        1.0  1.379e-05  0.0  0.499999  1.0000
+  P   P2        1.0  0.33333688999999994  0.6666678199999999  0.0  1.0000
+  P   P3        1.0  0.66667007  0.3333341799999999  0.0  1.0000

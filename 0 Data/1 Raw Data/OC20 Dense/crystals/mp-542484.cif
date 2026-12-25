@@ -1,0 +1,41 @@
+data_image0
+_chemical_formula_structural       Cd6Sr10
+_chemical_formula_sum              "Cd6 Sr10"
+_cell_length_a       8.925316622731776
+_cell_length_b       8.925316357386182
+_cell_length_c       10.575866166793043
+_cell_angle_alpha    114.95878831492693
+_cell_angle_beta     114.95878748344033
+_cell_angle_gamma    89.99999901339285
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  0.25  0.25  0.5  1.0000
+  Cd  Cd2       1.0  0.7499999999999999  0.7499999999999999  0.49999999999999994  1.0000
+  Cd  Cd3       1.0  0.37830193  0.87830193  8.402562262778728e-17  1.0000
+  Cd  Cd4       1.0  0.12169807  0.37830193  0.0  1.0000
+  Cd  Cd5       1.0  0.87830193  0.62169807  0.0  1.0000
+  Cd  Cd6       1.0  0.62169807  0.12169807  0.0  1.0000
+  Sr  Sr1       1.0  0.0  0.0  0.0  1.0000
+  Sr  Sr2       1.0  0.5  0.5  0.0  1.0000
+  Sr  Sr3       1.0  0.31626594999999996  0.81626595  0.29472453000000004  1.0000
+  Sr  Sr4       1.0  0.47845857999999997  0.31626595  0.29472453000000004  1.0000
+  Sr  Sr5       1.0  0.81626595  0.97845858  0.29472453000000004  1.0000
+  Sr  Sr6       1.0  0.52154142  0.68373405  0.70527547  1.0000
+  Sr  Sr7       1.0  0.18373405  0.02154142  0.70527547  1.0000
+  Sr  Sr8       1.0  0.02154142  0.52154142  0.70527547  1.0000
+  Sr  Sr9       1.0  0.68373405  0.18373405  0.70527547  1.0000
+  Sr  Sr10      1.0  0.97845858  0.47845858  0.29472453000000004  1.0000

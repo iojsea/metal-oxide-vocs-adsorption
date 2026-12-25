@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ti4Si2C2
+_chemical_formula_sum              "Ti4 Si2 C2"
+_cell_length_a       3.066181215554037
+_cell_length_b       3.066181215554037
+_cell_length_c       12.95831944
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00622395262657
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.66667732  0.3333226799999999  0.59165746  1.0000
+  Ti  Ti2       1.0  0.33332267999999987  0.6666773199999999  0.40834254  1.0000
+  Ti  Ti3       1.0  0.33332267999999987  0.6666773199999999  0.09165745999999998  1.0000
+  Ti  Ti4       1.0  0.66667732  0.3333226799999999  0.9083425399999999  1.0000
+  Si  Si1       1.0  0.66668225  0.33331774999999997  0.24999999999999997  1.0000
+  Si  Si2       1.0  0.33331774999999997  0.6666822499999999  0.75  1.0000
+  C   C1        1.0  0.0  0.0  0.49999999999999994  1.0000
+  C   C2        1.0  0.0  0.0  0.0  1.0000

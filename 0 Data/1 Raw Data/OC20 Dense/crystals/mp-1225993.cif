@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Cu4S2
+_chemical_formula_sum              "Cu4 S2"
+_cell_length_a       6.006300880330617
+_cell_length_b       5.504054636921391
+_cell_length_c       5.700398127711341
+_cell_angle_alpha    89.5220874059687
+_cell_angle_beta     89.99950389273246
+_cell_angle_gamma    56.91443000581911
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cu  Cu1       1.0  0.5  4.690825585212016e-17  0.5000000000000001  1.0000
+  Cu  Cu2       1.0  0.0  0.5  0.5  1.0000
+  Cu  Cu3       1.0  0.5000000000000001  0.49999999999999983  0.5  1.0000
+  Cu  Cu4       1.0  0.5  0.0  0.0  1.0000
+  S   S1        1.0  0.31754230999999994  0.3649905800000001  0.75514844  1.0000
+  S   S2        1.0  0.68245769  0.63500942  0.24485156  1.0000

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Si4Cl8
+_chemical_formula_sum              "Si4 Cl8"
+_cell_length_a       4.0583164
+_cell_length_b       7.24514355
+_cell_length_c       13.90321016
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.47548824000000006  0.3362279  0.51075405  1.0000
+  Si  Si2       1.0  0.97548824  0.1637721  0.48924595  1.0000
+  Si  Si3       1.0  0.52451176  0.8362279  0.9892459500000002  1.0000
+  Si  Si4       1.0  0.02451176  0.6637721  0.01075405  1.0000
+  Cl  Cl1       1.0  0.47339178000000004  0.55103849  0.41177428000000005  1.0000
+  Cl  Cl2       1.0  0.97339178  0.9489615100000001  0.58822572  1.0000
+  Cl  Cl3       1.0  0.52660822  0.051038490000000006  0.08822572000000001  1.0000
+  Cl  Cl4       1.0  0.02660822  0.44896151  0.9117742800000002  1.0000
+  Cl  Cl5       1.0  0.47370582000000006  0.4424145500000001  0.6496697  1.0000
+  Cl  Cl6       1.0  0.97370582  0.05758545000000001  0.3503303  1.0000
+  Cl  Cl7       1.0  0.52629418  0.94241455  0.8503303000000001  1.0000
+  Cl  Cl8       1.0  0.02629418  0.5575854500000001  0.14966970000000002  1.0000

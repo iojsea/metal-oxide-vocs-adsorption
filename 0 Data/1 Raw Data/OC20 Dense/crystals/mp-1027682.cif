@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Te2Mo4Se6
+_chemical_formula_sum              "Te2 Mo4 Se6"
+_cell_length_a       3.39401487
+_cell_length_b       3.393849317294062
+_cell_length_c       38.65621183002921
+_cell_angle_alpha    89.99987653943225
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00161374717783
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Te  Te1       1.0  0.66664375  0.3332865  0.42078019999999994  1.0000
+  Te  Te2       1.0  0.6666483899999999  0.33329578  0.51852157  1.0000
+  Mo  Mo1       1.0  0.33331083999999994  0.66662168  0.09392151  1.0000
+  Mo  Mo2       1.0  0.33331113999999995  0.66662228  0.46967919  1.0000
+  Mo  Mo3       1.0  0.6666852599999998  0.33337053  0.28178391  1.0000
+  Mo  Mo4       1.0  0.6666865799999999  0.33337316  0.65755395  1.0000
+  Se  Se1       1.0  0.33334364999999994  0.66668831  0.32481441  1.0000
+  Se  Se2       1.0  0.33336868  0.66673835  0.7005272100000001  1.0000
+  Se  Se3       1.0  0.66664515  0.3332893  0.05094672  1.0000
+  Se  Se4       1.0  0.6666456599999999  0.33329033  0.13691892  1.0000
+  Se  Se5       1.0  0.33335581999999997  0.66671264  0.23878085000000004  1.0000
+  Se  Se6       1.0  0.33335507  0.66671114  0.6145195800000001  1.0000

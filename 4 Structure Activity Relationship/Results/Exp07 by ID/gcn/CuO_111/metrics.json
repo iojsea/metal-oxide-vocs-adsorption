@@ -1,0 +1,11 @@
+{
+  "surface": "CuO_111",
+  "target_source": "Exp07_prediction",
+  "best_epoch": 169,
+  "train": 571,
+  "val": 82,
+  "test": 163,
+  "r2": 0.8570805381302063,
+  "mae": 0.10775169007982945,
+  "rmse": 0.1582174120784547
+}

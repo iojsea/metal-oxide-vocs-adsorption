@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Pb2Cl8
+_chemical_formula_sum              "Pb2 Cl8"
+_cell_length_a       5.92884731322837
+_cell_length_b       7.248932831812896
+_cell_length_c       10.944685946185365
+_cell_angle_alpha    76.63822528670228
+_cell_angle_beta     74.28417902818845
+_cell_angle_gamma    65.86163681727707
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Pb  Pb1       1.0  0.26115765999999996  0.7500021500000001  0.25000192999999993  1.0000
+  Pb  Pb2       1.0  0.73884234  0.24999785000000002  0.7499980700000001  1.0000
+  Cl  Cl1       1.0  0.14384283  0.44807307  0.30822855  1.0000
+  Cl  Cl2       1.0  0.8561571700000001  0.55192693  0.6917714499999998  1.0000
+  Cl  Cl3       1.0  0.6270168600000001  0.18920727000000007  0.56684312  1.0000
+  Cl  Cl4       1.0  0.3830685  0.3107954700000001  0.93315631  1.0000
+  Cl  Cl5       1.0  0.9001476400000001  0.05192426  0.19177241  1.0000
+  Cl  Cl6       1.0  0.09985235999999996  0.9480757400000002  0.80822759  1.0000
+  Cl  Cl7       1.0  0.37298314000000005  0.81079273  0.43315688  1.0000
+  Cl  Cl8       1.0  0.6169315  0.68920453  0.06684368999999994  1.0000

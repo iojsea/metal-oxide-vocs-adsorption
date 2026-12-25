@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       In3Ni6Sn3
+_chemical_formula_sum              "In3 Ni6 Sn3"
+_cell_length_a       4.46960593
+_cell_length_b       5.266841130399896
+_cell_length_c       9.213569262485066
+_cell_angle_alpha    89.99880059452698
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.5  0.99998428  0.33290583  1.0000
+  In  In2       1.0  0.5  0.5000217900000001  0.8350922700000001  1.0000
+  In  In3       1.0  0.5  0.4999829499999999  0.16606543000000004  1.0000
+  Ni  Ni1       1.0  0.0  0.99997528  0.50088364  1.0000
+  Ni  Ni2       1.0  0.0  0.49996802  0.00024932000000003164  1.0000
+  Ni  Ni3       1.0  0.0  0.24978970000000003  0.25034234000000005  1.0000
+  Ni  Ni4       1.0  0.0  0.7515953600000002  0.7491092900000001  1.0000
+  Ni  Ni5       1.0  0.0  0.7501767700000002  0.25043072000000005  1.0000
+  Ni  Ni6       1.0  0.0  0.24835819  0.74897106  1.0000
+  Sn  Sn1       1.0  0.5  0.99998874  0.6663695800000001  1.0000
+  Sn  Sn2       1.0  0.0  0.9999520600000001  0.0017051299999999666  1.0000
+  Sn  Sn3       1.0  0.0  0.50000686  0.49787538000000003  1.0000

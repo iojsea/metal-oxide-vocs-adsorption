@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Zn4Cr2N6
+_chemical_formula_sum              "Zn4 Cr2 N6"
+_cell_length_a       5.579775029520624
+_cell_length_b       5.612956034014536
+_cell_length_c       5.28475
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.19690594319741
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zn  Zn1       1.0  0.33006051000000014  0.8316432600000002  0.47300559999999997  1.0000
+  Zn  Zn2       1.0  0.66993949  0.5015827500000001  0.47300559999999997  1.0000
+  Zn  Zn3       1.0  0.66993949  0.16835674  0.9730056  1.0000
+  Zn  Zn4       1.0  0.33006051  0.49841725  0.9730056  1.0000
+  Cr  Cr1       1.0  0.0  0.83675972  0.95961335  1.0000
+  Cr  Cr2       1.0  1.9897295499175028e-17  0.16324028000000002  0.45961335  1.0000
+  N   N1        1.0  0.30394168000000005  0.8342347500000001  0.8628252999999999  1.0000
+  N   N2        1.0  0.69605832  0.53029307  0.8628252999999999  1.0000
+  N   N3        1.0  0.69605832  0.16576525  0.3628253  1.0000
+  N   N4        1.0  0.30394168  0.4697069300000001  0.3628253  1.0000
+  N   N5        1.0  0.0  0.86076698  0.31310386  1.0000
+  N   N6        1.0  9.948647749587514e-18  0.13923302000000004  0.81310386  1.0000

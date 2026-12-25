@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       CaCu2Sn2
+_chemical_formula_sum              "Ca1 Cu2 Sn2"
+_cell_length_a       4.303101926165391
+_cell_length_b       4.937359090099532
+_cell_length_c       5.96721862624273
+_cell_angle_alpha    106.56398399972969
+_cell_angle_beta     111.09488376251049
+_cell_angle_gamma    90.0160100238044
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.0  0.0  0.0  1.0000
+  Cu  Cu1       1.0  0.7367523  0.13327385000000003  0.47349080000000004  1.0000
+  Cu  Cu2       1.0  0.2632477  0.8667261500000001  0.5265092  1.0000
+  Sn  Sn1       1.0  0.35699463000000003  0.43182400000000004  0.7139709299999999  1.0000
+  Sn  Sn2       1.0  0.64300537  0.5681760000000001  0.28602907  1.0000

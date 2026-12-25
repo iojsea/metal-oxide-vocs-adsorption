@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       RbCaCl3
+_chemical_formula_sum              "Rb1 Ca1 Cl3"
+_cell_length_a       5.542468642939543
+_cell_length_b       5.544138544810998
+_cell_length_c       5.54425683
+_cell_angle_alpha    90.05201705352376
+_cell_angle_beta     90.12973347907243
+_cell_angle_gamma    90.00718117635176
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Rb  Rb1       1.0  0.996572  0.9981599999999998  0.9969870000000001  1.0000
+  Ca  Ca1       1.0  0.48529900000000004  0.49904899999999996  0.49552099999999993  1.0000
+  Cl  Cl1       1.0  0.484499  0.9994799999999999  0.49463700000000005  1.0000
+  Cl  Cl2       1.0  0.985503  0.5056189999999999  0.506483  1.0000
+  Cl  Cl3       1.0  0.48813100000000004  0.497692  0.996371  1.0000

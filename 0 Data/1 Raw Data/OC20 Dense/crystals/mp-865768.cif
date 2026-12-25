@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Ti2MnOs
+_chemical_formula_sum              "Ti2 Mn1 Os1"
+_cell_length_a       4.319180074720889
+_cell_length_b       4.319177635202142
+_cell_length_c       4.319178059465875
+_cell_angle_alpha    59.999950176574664
+_cell_angle_beta     59.99995824581888
+_cell_angle_gamma    60.00005453498211
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.9999998399999999  0.99999971  0.9999999800000001  1.0000
+  Ti  Ti2       1.0  0.5000000300000002  0.49999871  0.4999997299999999  1.0000
+  Mn  Mn1       1.0  0.24999852000000006  0.25000096  0.25000013  1.0000
+  Os  Os1       1.0  0.7500006000000002  0.7499996200000002  0.7499991699999998  1.0000

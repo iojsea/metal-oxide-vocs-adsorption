@@ -1,0 +1,38 @@
+data_image0
+_chemical_formula_structural       HfAl6Fe6
+_chemical_formula_sum              "Hf1 Al6 Fe6"
+_cell_length_a       4.92340774
+_cell_length_b       6.4451901622119285
+_cell_length_c       6.4451901622119285
+_cell_angle_alpha    99.10092856154215
+_cell_angle_beta     112.45417625289454
+_cell_angle_gamma    67.54582374710547
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.0  0.0  0.0  1.0000
+  Al  Al1       1.0  0.65626934  0.34373066  0.65626934  1.0000
+  Al  Al2       1.0  0.3437306599999999  0.65626934  0.34373066  1.0000
+  Al  Al3       1.0  0.0  0.33498861  0.33498861  1.0000
+  Al  Al4       1.0  0.0  0.66501139  0.66501139  1.0000
+  Al  Al5       1.0  0.6839936499999999  0.81600635  0.18399365000000004  1.0000
+  Al  Al6       1.0  0.31600635000000005  0.18399364999999995  0.81600635  1.0000
+  Fe  Fe1       1.0  0.5  0.0  0.5  1.0000
+  Fe  Fe2       1.0  0.0  0.0  0.5  1.0000
+  Fe  Fe3       1.0  0.5  0.5  0.0  1.0000
+  Fe  Fe4       1.0  0.0  0.5  0.0  1.0000
+  Fe  Fe5       1.0  0.5  0.7612504  0.7612504  1.0000
+  Fe  Fe6       1.0  0.5  0.2387496  0.2387496  1.0000

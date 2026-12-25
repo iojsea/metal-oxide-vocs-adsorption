@@ -1,0 +1,47 @@
+#======================================================================
+
+# CRYSTAL DATA
+
+#----------------------------------------------------------------------
+
+data_VESTA_phase_1
+
+
+_chemical_name_common                  ''
+_cell_length_a                         5.68375
+_cell_length_b                         5.68375
+_cell_length_c                         5.68375
+_cell_angle_alpha                      90
+_cell_angle_beta                       90
+_cell_angle_gamma                      90
+_space_group_name_H-M_alt              'P 1'
+_space_group_IT_number                 1
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   O1         1.0     0.589166      0.422182      0.337414     Biso  1.000000 O
+   C1         1.0     0.465815      0.493244      0.538865     Biso  1.000000 C
+   C2         1.0     0.222402      0.381188      0.538865     Biso  1.000000 C
+   C3         1.0     0.441148      0.760057      0.538865     Biso  1.000000 C
+   F1         1.0     0.588269      0.422375      0.738768     Biso  1.000000 F
+   F2         1.0     0.244693      0.137299      0.538865     Biso  1.000000 F
+   F3         1.0     0.100123      0.451863      0.738944     Biso  1.000000 F
+   F4         1.0     0.100000      0.451933      0.338874     Biso  1.000000 F
+   F5         1.0     0.663519      0.862701      0.538865     Biso  1.000000 F
+   F6         1.0     0.318799      0.830627      0.738944     Biso  1.000000 F
+   F7         1.0     0.318676      0.830697      0.338874     Biso  1.000000 F
+   C4         1.0     0.791779      0.305146      0.415478     Biso  1.000000 C
+   H1         1.0     0.896129      0.245027      0.261056     Biso  1.000000 H
+   H2         1.0     0.900000      0.427302      0.523717     Biso  1.000000 H
+   H3         1.0     0.740088      0.150266      0.523576     Biso  1.000000 H

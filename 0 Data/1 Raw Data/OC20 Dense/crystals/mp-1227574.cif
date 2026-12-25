@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ca4Cd3Au5
+_chemical_formula_sum              "Ca4 Cd3 Au5"
+_cell_length_a       4.439258
+_cell_length_b       7.51861363212755
+_cell_length_c       8.949628354834445
+_cell_angle_alpha    89.83354410606724
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.75  0.45751203  0.18564037999999997  1.0000
+  Ca  Ca2       1.0  0.75  0.96314547  0.32237298  1.0000
+  Ca  Ca3       1.0  0.25  0.53554123  0.81055097  1.0000
+  Ca  Ca4       1.0  0.25  0.051285870000000004  0.67781957  1.0000
+  Cd  Cd1       1.0  0.75  0.8570331  0.9390024199999998  1.0000
+  Cd  Cd2       1.0  0.25  0.6378466  0.44025157  1.0000
+  Cd  Cd3       1.0  0.25  0.14127045  0.06091468  1.0000
+  Au  Au1       1.0  0.75  0.25029985  0.87562122  1.0000
+  Au  Au2       1.0  0.75  0.75092363  0.6279431499999999  1.0000
+  Au  Au3       1.0  0.25  0.75017364  0.12877795  1.0000
+  Au  Au4       1.0  0.25  0.25061114  0.3682530299999999  1.0000
+  Au  Au5       1.0  0.75  0.354357  0.56285208  1.0000

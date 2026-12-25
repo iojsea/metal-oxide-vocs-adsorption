@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       PdPb4Au
+_chemical_formula_sum              "Pd1 Pb4 Au1"
+_cell_length_a       5.963806791257834
+_cell_length_b       5.963806791257834
+_cell_length_c       5.963806791257834
+_cell_angle_alpha    59.38511037329716
+_cell_angle_beta     75.79644955941446
+_cell_angle_gamma    104.20355044058554
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Pd  Pd1       1.0  0.0  0.7499999999999999  0.25000000000000006  1.0000
+  Pb  Pb1       1.0  0.4999999999999999  0.3407325700000002  0.8407325699999999  1.0000
+  Pb  Pb2       1.0  0.5000000000000001  0.6592674300000001  0.15926742999999996  1.0000
+  Pb  Pb3       1.0  0.18146514  0.84073257  0.65926743  1.0000
+  Pb  Pb4       1.0  0.81853486  0.1592674300000001  0.34073257  1.0000
+  Au  Au1       1.0  3.0306368390228774e-17  0.2500000000000001  0.7499999999999999  1.0000

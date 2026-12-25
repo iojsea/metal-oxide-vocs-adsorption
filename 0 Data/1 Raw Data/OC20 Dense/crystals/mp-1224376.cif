@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ge4Se2S2
+_chemical_formula_sum              "Ge4 Se2 S2"
+_cell_length_a       3.83577883
+_cell_length_b       4.54327834
+_cell_length_c       11.05991361
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.25  0.39568515  0.62799111  1.0000
+  Ge  Ge2       1.0  0.25  0.10431485  0.12799111  1.0000
+  Ge  Ge3       1.0  0.75  0.64128353  0.37843523000000007  1.0000
+  Ge  Ge4       1.0  0.75  0.85871647  0.87843523  1.0000
+  Se  Se1       1.0  0.75  0.4928214  0.14682521  1.0000
+  Se  Se2       1.0  0.75  0.007178600000000001  0.6468252100000002  1.0000
+  S   S1        1.0  0.25  0.50885066  0.8467484400000002  1.0000
+  S   S2        1.0  0.25  0.9911493399999999  0.34674844  1.0000

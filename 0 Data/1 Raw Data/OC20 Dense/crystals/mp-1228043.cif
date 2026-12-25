@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Al2Si2Ni4
+_chemical_formula_sum              "Al2 Si2 Ni4"
+_cell_length_a       4.565192059144746
+_cell_length_b       4.592044670247316
+_cell_length_c       4.61517273
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    91.899649010586
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.15490513  0.34753824  0.65011919  1.0000
+  Al  Al2       1.0  0.34509487  0.65246176  0.15011919  1.0000
+  Si  Si1       1.0  0.64929662  0.15811531999999998  0.3446597900000001  1.0000
+  Si  Si2       1.0  0.85070338  0.84188468  0.84465979  1.0000
+  Ni  Ni1       1.0  0.84656528  0.65696741  0.35620462  1.0000
+  Ni  Ni2       1.0  0.6534347200000001  0.34303259  0.85620462  1.0000
+  Ni  Ni3       1.0  0.36194867  0.85981359  0.6490163900000001  1.0000
+  Ni  Ni4       1.0  0.13805133  0.14018641  0.14901639  1.0000

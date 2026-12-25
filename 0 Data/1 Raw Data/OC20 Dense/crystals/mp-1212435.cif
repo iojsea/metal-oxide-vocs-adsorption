@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Hf4Fe4Sb4
+_chemical_formula_sum              "Hf4 Fe4 Sb4"
+_cell_length_a       4.25913764
+_cell_length_b       6.79482977
+_cell_length_c       7.40883193
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Hf  Hf1       1.0  0.7500000000000001  0.9960862900000002  0.29450934  1.0000
+  Hf  Hf2       1.0  0.25  0.00391371  0.70549066  1.0000
+  Hf  Hf3       1.0  0.25  0.50391371  0.79450934  1.0000
+  Hf  Hf4       1.0  0.7500000000000001  0.49608629  0.20549066  1.0000
+  Fe  Fe1       1.0  0.7500000000000001  0.85571353  0.93773212  1.0000
+  Fe  Fe2       1.0  0.25  0.14428647  0.06226788  1.0000
+  Fe  Fe3       1.0  0.25  0.6442864700000001  0.43773212  1.0000
+  Fe  Fe4       1.0  0.7500000000000001  0.35571353000000006  0.56226788  1.0000
+  Sb  Sb1       1.0  0.7500000000000001  0.72956757  0.60885312  1.0000
+  Sb  Sb2       1.0  0.25  0.27043243  0.39114688  1.0000
+  Sb  Sb3       1.0  0.25  0.77043243  0.10885312  1.0000
+  Sb  Sb4       1.0  0.7500000000000001  0.22956757  0.89114688  1.0000

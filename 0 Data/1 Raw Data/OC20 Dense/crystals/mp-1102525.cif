@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Sc4Si4Ru4
+_chemical_formula_sum              "Sc4 Si4 Ru4"
+_cell_length_a       4.15407673
+_cell_length_b       6.68250045
+_cell_length_c       7.10575663
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Sc  Sc1       1.0  0.75  0.50154812  0.18557307  1.0000
+  Sc  Sc2       1.0  0.75  0.0015481200000000003  0.31442693  1.0000
+  Sc  Sc3       1.0  0.25  0.49845188000000007  0.8144269299999999  1.0000
+  Sc  Sc4       1.0  0.25  0.99845188  0.68557307  1.0000
+  Si  Si1       1.0  0.75  0.20645892  0.8864674199999999  1.0000
+  Si  Si2       1.0  0.75  0.70645892  0.61353258  1.0000
+  Si  Si3       1.0  0.25  0.79354108  0.11353258  1.0000
+  Si  Si4       1.0  0.25  0.29354108000000007  0.38646742  1.0000
+  Ru  Ru1       1.0  0.75  0.34166497000000007  0.56032573  1.0000
+  Ru  Ru2       1.0  0.75  0.8416649700000001  0.9396742699999999  1.0000
+  Ru  Ru3       1.0  0.25  0.65833503  0.43967427  1.0000
+  Ru  Ru4       1.0  0.25  0.15833503  0.06032573  1.0000

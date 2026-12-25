@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Y4Sn4Pt4
+_chemical_formula_sum              "Y4 Sn4 Pt4"
+_cell_length_a       4.60365884
+_cell_length_b       7.26985619
+_cell_length_c       8.11400777
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Y   Y1        1.0  0.75  0.9904265599999998  0.30186865  1.0000
+  Y   Y2        1.0  0.25  0.00957344  0.69813135  1.0000
+  Y   Y3        1.0  0.75  0.49042655999999996  0.19813135  1.0000
+  Y   Y4        1.0  0.25  0.50957344  0.80186865  1.0000
+  Sn  Sn1       1.0  0.75  0.31849357999999994  0.58484969  1.0000
+  Sn  Sn2       1.0  0.25  0.18150641999999997  0.08484969  1.0000
+  Sn  Sn3       1.0  0.25  0.6815064199999998  0.41515031  1.0000
+  Sn  Sn4       1.0  0.75  0.8184935799999999  0.91515031  1.0000
+  Pt  Pt1       1.0  0.25  0.7850313399999999  0.08983768  1.0000
+  Pt  Pt2       1.0  0.25  0.28503134  0.41016232  1.0000
+  Pt  Pt3       1.0  0.75  0.71496866  0.58983768  1.0000
+  Pt  Pt4       1.0  0.75  0.21496865999999998  0.91016232  1.0000

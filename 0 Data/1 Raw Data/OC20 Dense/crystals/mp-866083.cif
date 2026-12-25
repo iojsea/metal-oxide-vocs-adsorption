@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Zr6N4
+_chemical_formula_sum              "Zr6 N4"
+_cell_length_a       5.687811320640208
+_cell_length_b       5.687805645146445
+_cell_length_c       6.208022884180778
+_cell_angle_alpha    117.24679596127467
+_cell_angle_beta     62.75309873844531
+_cell_angle_gamma    120.00192425163303
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Zr  Zr1       1.0  0.5753625300000001  0.7499054299999999  0.24996627999999999  1.0000
+  Zr  Zr2       1.0  0.92456878  0.42456989  0.24999999  1.0000
+  Zr  Zr3       1.0  0.24990471000000003  0.07536227999999999  0.25003327  1.0000
+  Zr  Zr4       1.0  0.7500964300000001  0.92464093  0.7499667399999999  1.0000
+  Zr  Zr5       1.0  0.07543060000000003  0.5754318399999999  0.7500003099999999  1.0000
+  Zr  Zr6       1.0  0.42463752000000005  0.25009693  0.7500349199999999  1.0000
+  N   N1        1.0  0.66120903  0.33863251  0.016268969999999997  1.0000
+  N   N2        1.0  0.8386315400000002  0.16120664999999995  0.48373068999999996  1.0000
+  N   N3        1.0  0.16136815  0.8387949400000001  0.51626988  1.0000
+  N   N4        1.0  0.33879371000000014  0.6613686  0.9837309499999999  1.0000

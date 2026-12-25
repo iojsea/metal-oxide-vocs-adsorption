@@ -1,0 +1,35 @@
+data_image0
+_chemical_formula_structural       Ca2Tc2N6
+_chemical_formula_sum              "Ca2 Tc2 N6"
+_cell_length_a       3.6681299786388157
+_cell_length_b       6.47001696
+_cell_length_c       6.497887146760846
+_cell_angle_alpha    105.06180137336933
+_cell_angle_beta     90.00000325747247
+_cell_angle_gamma    106.46750692139346
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.3784399999999999  0.75688  0.6713300000000001  1.0000
+  Ca  Ca2       1.0  0.62156  0.24312000000000003  0.32867  1.0000
+  Tc  Tc1       1.0  0.15476999999999988  0.30954  0.8492500000000001  1.0000
+  Tc  Tc2       1.0  0.8452299999999998  0.6904600000000001  0.15075  1.0000
+  N   N1        1.0  0.15672999999999992  0.31346  0.5777100000000001  1.0000
+  N   N2        1.0  0.68018  0.3603600000000001  0.9925600000000001  1.0000
+  N   N3        1.0  0.9974899999999999  0.99498  0.09752999999999999  1.0000
+  N   N4        1.0  0.8432699999999999  0.68654  0.42228999999999994  1.0000
+  N   N5        1.0  0.0025100000000000656  0.005020000000000011  0.90247  1.0000
+  N   N6        1.0  0.31982  0.6396400000000001  0.00744000000000001  1.0000

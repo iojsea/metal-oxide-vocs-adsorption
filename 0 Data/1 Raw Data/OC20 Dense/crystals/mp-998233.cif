@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       InGeCl3
+_chemical_formula_sum              "In1 Ge1 Cl3"
+_cell_length_a       5.653986163500987
+_cell_length_b       5.661412245323926
+_cell_length_c       5.757615978278733
+_cell_angle_alpha    90.31876808937064
+_cell_angle_beta     90.11620232246884
+_cell_angle_gamma    85.23207507097612
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  In  In1       1.0  0.91153273  0.9049750900000002  0.08197756  1.0000
+  Ge  Ge1       1.0  0.48585339999999994  0.48394321999999995  0.44897758  1.0000
+  Cl  Cl1       1.0  0.04875917  0.52029851  0.44199553  1.0000
+  Cl  Cl2       1.0  0.5327058  0.53222606  0.028232780000000002  1.0000
+  Cl  Cl3       1.0  0.5211509  0.048559109999999996  0.43881955  1.0000

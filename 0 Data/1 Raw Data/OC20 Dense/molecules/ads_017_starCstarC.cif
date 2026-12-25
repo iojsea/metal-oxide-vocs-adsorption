@@ -1,0 +1,13 @@
+data_image0
+_chemical_formula_structural       C2
+_chemical_formula_sum              "C2"
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_Cartn_x
+  _atom_site_Cartn_y
+  _atom_site_Cartn_z
+  _atom_site_occupancy
+  C   C1        1.0  -0.1508499999999997  0.5  0.4930000000000003  1.0000
+  C   C2        1.0  1.1508500000000002  0.5  0.5070000000000006  1.0000

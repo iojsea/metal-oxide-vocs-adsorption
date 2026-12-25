@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ca8Pb4
+_chemical_formula_sum              "Ca8 Pb4"
+_cell_length_a       5.23194975
+_cell_length_b       8.11026277
+_cell_length_c       9.85625438
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    90.0
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ca  Ca1       1.0  0.75  0.34146114999999994  0.9300678399999999  1.0000
+  Ca  Ca2       1.0  0.25  0.65853885  0.06993216  1.0000
+  Ca  Ca3       1.0  0.75  0.84146115  0.56993216  1.0000
+  Ca  Ca4       1.0  0.25  0.15853885  0.43006784  1.0000
+  Ca  Ca5       1.0  0.75  0.47855229  0.31459174  1.0000
+  Ca  Ca6       1.0  0.25  0.52144771  0.68540826  1.0000
+  Ca  Ca7       1.0  0.75  0.97855229  0.18540826  1.0000
+  Ca  Ca8       1.0  0.25  0.02144771  0.8145917399999999  1.0000
+  Pb  Pb1       1.0  0.75  0.75191372  0.89069256  1.0000
+  Pb  Pb2       1.0  0.25  0.24808628  0.10930744  1.0000
+  Pb  Pb3       1.0  0.75  0.25191372  0.60930744  1.0000
+  Pb  Pb4       1.0  0.25  0.7480862799999999  0.39069256  1.0000

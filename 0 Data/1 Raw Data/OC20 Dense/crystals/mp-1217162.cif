@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       Ti4Co6Si2
+_chemical_formula_sum              "Ti4 Co6 Si2"
+_cell_length_a       4.849489550438305
+_cell_length_b       4.84935671
+_cell_length_c       7.3956804
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    60.00089873931444
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.3333486600000001  0.33332567  0.5580872299999999  1.0000
+  Ti  Ti2       1.0  0.6666513400000001  0.66667433  0.44191276999999995  1.0000
+  Ti  Ti3       1.0  0.6666513400000001  0.66667433  0.05808722999999999  1.0000
+  Ti  Ti4       1.0  0.3333486600000001  0.33332567  0.94191277  1.0000
+  Co  Co1       1.0  0.82899004  0.34193779000000013  0.7499999999999999  1.0000
+  Co  Co2       1.0  0.3419369400000001  0.8290315299999998  0.7499999999999999  1.0000
+  Co  Co3       1.0  0.82899004  0.8290721699999998  0.7499999999999999  1.0000
+  Co  Co4       1.0  0.17100996  0.6580622099999999  0.24999999999999997  1.0000
+  Co  Co5       1.0  0.6580630600000001  0.17096846999999998  0.24999999999999997  1.0000
+  Co  Co6       1.0  0.17100996  0.17092783  0.24999999999999997  1.0000
+  Si  Si1       1.0  0.0  0.0  0.49999999999999994  1.0000
+  Si  Si2       1.0  0.0  0.0  0.0  1.0000

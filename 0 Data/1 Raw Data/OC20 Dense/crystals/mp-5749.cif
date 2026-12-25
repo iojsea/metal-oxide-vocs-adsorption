@@ -1,0 +1,32 @@
+data_image0
+_chemical_formula_structural       Cr2FeSe4
+_chemical_formula_sum              "Cr2 Fe1 Se4"
+_cell_length_a       3.5675533426781523
+_cell_length_b       6.170964995653831
+_cell_length_c       6.546615802150992
+_cell_angle_alpha    118.33989886777678
+_cell_angle_beta     105.81148353331152
+_cell_angle_gamma    90.00000006994306
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cr  Cr1       1.0  0.7443343400000001  0.7280102200000002  0.4886686800000001  1.0000
+  Cr  Cr2       1.0  0.25566566  0.27198978  0.51133132  1.0000
+  Fe  Fe1       1.0  0.0  0.0  0.0  1.0000
+  Se  Se1       1.0  0.36970542000000006  0.03463492  0.7394108399999999  1.0000
+  Se  Se2       1.0  0.63029458  0.96536508  0.26058916  1.0000
+  Se  Se3       1.0  0.8779704500000001  0.54729244  0.7559409000000001  1.0000
+  Se  Se4       1.0  0.12202955000000003  0.45270756000000006  0.24405909999999995  1.0000
