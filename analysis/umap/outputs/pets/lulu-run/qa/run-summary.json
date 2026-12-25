@@ -1,9 +1,0 @@
-{
-    "ok":  true,
-    "run_dir":  "D:\\Projects\\adsorption_energy_prediction_project\\UMAP\\outputs\\pets\\lulu-run",
-    "spritesheet":  "D:\\Projects\\adsorption_energy_prediction_project\\UMAP\\outputs\\pets\\lulu-run\\final\\spritesheet.webp",
-    "validation":  "D:\\Projects\\adsorption_energy_prediction_project\\UMAP\\outputs\\pets\\lulu-run\\final\\validation.json",
-    "contact_sheet":  "D:\\Projects\\adsorption_energy_prediction_project\\UMAP\\outputs\\pets\\lulu-run\\qa\\contact-sheet.png",
-    "review":  "D:\\Projects\\adsorption_energy_prediction_project\\UMAP\\outputs\\pets\\lulu-run\\qa\\review.json",
-    "package":  "C:\\Users\\Lost\\.codex\\pets\\lulu"
-}
